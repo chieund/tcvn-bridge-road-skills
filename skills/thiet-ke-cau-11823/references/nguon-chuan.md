@@ -1,0 +1,55 @@
+# Nguồn tài liệu gốc trên internet (bộ TCVN 11823:2017)
+
+> File này là **danh mục nguồn** cho mọi số liệu đã khóa trong các `references/*.md`.
+> Quy tắc của skill: số liệu chép từ **bản PDF mang trong máy** (`standards/`, không
+> commit vì bản quyền); link dưới đây để người dùng tự đối chiếu và để phục hồi bản
+> máy khi mất. Quy đổi trang: nhiều bản có bìa + mục lục đứng trước trang in đánh số —
+> **xác định offset bằng footer từng file khi phiên**, đừng áp máy móc (riêng Phần 5
+> đã kiểm chứng: trang in = trang PDF + 1).
+
+## A. PDF toàn văn đã xác minh còn sống (HEAD 200, ngày 30-11-2026)
+
+Nguồn: cokhicongtrinh.com.vn — kích thước file khớp 100% với bản `standards/` đã dùng
+để khóa số liệu (tức bản máy chính là bản đang public).
+
+| Phần | Tên file trên máy (`standards/`) | Link |
+|---|---|---|
+| 2 — Tổng thể & đặc điểm vị trí | `TCVN 11823_Phan 2_Tong the va dac diem vi tri cau.pdf` (26 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%202_Tong%20the%20va%20dac%20diem%20vi%20tri%20cau.pdf |
+| 3 — Tải trọng & hệ số tải trọng | `TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf` (97 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf |
+| 4 — Phân tích & đánh giá kết cấu | `TCVN11823_Phan 4_Phan-tich-va-danh-gia-ket-cau.pdf` (71 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN11823_Phan%204_Phan-tich-va-danh-gia-ket-cau.pdf |
+| 5 — Kết cấu bê tông | `TCVN 11823_Phan 5_Ket-cau-be-tong.pdf` (192 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%205_Ket-cau-be-tong.pdf |
+| 10 — Nền móng | `TCVN 11823_Phan 10_Nen-mong.pdf` (150 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2010_Nen-mong.pdf |
+| 11 — Mố, trụ & tường chắn | `TCVN 11823_Phan 11_Mo-tru-va-tuong-chan(1).pdf` (71 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2011_Mo-tru-va-tuong-chan(1).pdf |
+| 14 — Khe co giãn & gối cầu | `TCVN 11823_Phan 14_Khe-co-gian-va-goi-cau.pdf` (64 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2014_Khe-co-gian-va-goi-cau.pdf |
+
+Chưa có nguồn public đã xác minh: Phần 1 (yêu cầu chung), 6 (thép), 9 (mặt cầu),
+12 (kết cấu vùi), 13 (lan can) — hỏi tới thì nói chưa có bản khóa + dẫn mục B.
+
+## B. Trang tra cứu tình trạng hiệu lực (nguồn thứ cấp — mở bằng browser)
+
+- **VSQI (Viện Tiêu chuẩn CLVN, official)** — mỗi trang ghi số trang, tình trạng
+  "A – Còn hiệu lực", Quyết định công bố 3859/QĐ-BKHCN (29-12-2017). Khuôn URL (máy
+  agent bị chặn truy cập tự động, người dùng mở bình thường):
+  `https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+11823-<phần>%3A2017`
+  — ví dụ đã kiểm tra qua search: Part 5: https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+11823-5%3A2017
+- Danh mục ICS 93.040 (cầu): https://tieuchuan.vsqi.gov.vn/tim-kiem?ic=93.040
+- Toàn văn HTML từng phần (có paywall một phần): thuvienphapluat.vn, luatvietnam.vn —
+  chỉ dùng để xem cấu trúc Điều, KHÔNG dùng làm nguồn số liệu (bản HTML hay lỗi font
+  công thức; nguồn số liệu luôn là PDF mục A).
+
+## C. Cơ sở pháp lý của bộ chuẩn (chép từ Lời nói đầu bản in)
+
+- Soạn trên cơ sở tham khảo **AASHTO LRFD Bridge Design Specification**; tương thích
+  Tiêu chuẩn KT thi công cầu AASHTO LRFD.
+- Bộ 12 Phần (1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14) — lưu ý **không có Phần 7/8**
+  trong danh mục tiếng Việt (ấn bản gốc có steel-concrete & wood; bản VN liệt kê 12).
+- Bộ GTVT biên soạn, Tổng cục TCĐLCL thẩm định, Bộ KH&CN công bố (QĐ 3859/QĐ-BKHCN
+  ngày 29-12-2017).
+
+## D. Ghi chú sử dụng
+
+- Khi PDF link chết: tìm lại theo từ khóa `"TCVN 11823-<phần>:2017" pdf site:
+  cokhicongtrinh.com.vn` hoặc mở trang VSQI, và **báo người dùng** — không im lặng
+  đổi nguồn khi chưa đối chiếu từng trang.
+- Mọi số liệu trong references/*.md phải giữ nguyên chú giải "chép từ bản in"; link
+  internet chỉ là đường tới bản in, không phải nguồn để suy diễn.

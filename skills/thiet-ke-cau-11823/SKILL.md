@@ -34,6 +34,7 @@ Trước khi trả lời, xác định câu hỏi thuộc dòng nào và **đọ
 | Phân bố hoạt tải cho từng dầm (g mô men / lực cắt, dầm giữa / dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản), xe quá tải cấp phép | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Kết cấu bê tông Phần 5: hệ số sức kháng φ theo chế độ phá hoại, φ cắt/xoắn theo loại bê tông, giới hạn biến dạng εcu/εcl/εtl, khối chữ nhật α1/β1, vật liệu Ec/fr/Es (Điều 4.2/4.3), lực kháng uốn BTCT & DƯL (pt 23-32), lực cắt Điều 8.3 (4 phương pháp + Bảng 4), Mcr/As,min, khống chế nứt s, ngưỡng mỏi (ΔF)TH mối nối cáp DƯL | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
 | Soạn / định dạng đoạn thuyết minh, văn phong hồ sơ | `references/thuyet-minh.md` | chạy lệnh tính trước, dán kết quả vào khuôn 4 dòng |
+| Xin **link nguồn gốc** chuẩn / tra tình trạng hiệu lực / PDF chết link | `references/nguon-chuan.md` | dẫn bảng A (PDF) + bảng B (VSQI), nói rõ bản nào đã xác minh sống |
 
 Bài toán ngoài phạm vi bản nháp (động đất chi tiết, móng cọc chi tiết, dây văng, đúc hẫng...)
 → nói rõ ngoài phạm vi; hướng dẫn tra bản chuẩn hoặc dùng công cụ chuyên sâu (xem mục 7).

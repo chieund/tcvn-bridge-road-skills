@@ -1,6 +1,7 @@
 # Phần 5 — Kết cấu bê tông (TCVN 11823-5:2017)
 
-> Số liệu **chép từ ảnh trang / text trích** bản gốc, trang in = trang PDF + 1. Nguồn PDF cục bộ,
+> Số liệu **chép từ ảnh trang** bản gốc (đường dẫn PDF ở file `nguon-chuan.md`), trang in =
+> trang PDF + 1. Nguồn PDF cục bộ,
 > https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%205_Ket-cau-be-tong.pdf
 > (192 trang). Đơn vị: **MPa, mm, biến dạng mm/mm**.
 > Đã khóa: φ sức kháng (tr.30–31); giới hạn biến dạng + khối ứng suất chữ nhật (tr.39–40);
