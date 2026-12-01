@@ -372,6 +372,28 @@ class Part6Batch13Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch14Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_lambda_rw_and_awc(self):
+        # Pt (90)–(92), tr.103 — đã soi ảnh
+        for s in ["`λrw = 5,7·√(E / Fyc)` (pt 90)", "`awc = 2·Dc·tw / (bfc·tfc)` (pt 91)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_size_limits_pt93_98(self):
+        # Pt (93)–(98), tr.103–104 — đã soi ảnh
+        for s in ["`D / tw ≤ 150` (pt 93)", "`D / tw ≤ 300` (pt 94)", "`bf / (2·tf) ≤ 12,0` (pt 95)",
+                  "`bf ≥ D / 6` (pt 96)", "`0,1 ≤ Iyc / Iyt ≤ 10` (pt 98)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_construction_checks_pt99_104(self):
+        # Pt (99)–(102), tr.105 — đã soi ảnh; (103)–(104) text
+        for s in ["`fbu + fℓ ≤ φf·Rh·Fyc` (pt 99)", "`fbu + (1/3)·fℓ ≤ φf·Rh·Fnc` (pt 100)",
+                  "`fbu ≤ φf·Fcrw` (pt 101)", "`fbu + fℓ ≤ φf·Rh·Fyt` (pt 102)",
+                  "`Vu ≤ φv·Vcr` (pt 104)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
