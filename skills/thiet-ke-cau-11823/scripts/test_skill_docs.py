@@ -704,6 +704,14 @@ class Part6Batch37Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch38Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_splice_web_pt341(self):
+        for s in ["`Vuw = 1,5·Vu` (pt 341)", "**50 %**", "**hai hàng bulông**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
