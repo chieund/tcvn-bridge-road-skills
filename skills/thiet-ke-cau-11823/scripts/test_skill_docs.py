@@ -641,6 +641,14 @@ class Part6Batch31Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch32Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_composite_shear_and_connection_general(self):
+        for s in ["`Vn = 1,16·D·tw·Fy` (pt 314)", "**75 %**", "**10 mm**", "**hai bulông**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
