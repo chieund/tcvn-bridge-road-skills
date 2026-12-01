@@ -835,6 +835,16 @@ class Part6AppendixAReference(unittest.TestCase):
         self.assertNotIn("7,5·√", self.TEXT)
 
 
+class Part6AppendixCReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-phu-luc-c.md").read_text(encoding="utf-8")
+
+    def test_outline_and_figure_list(self):
+        for s in ["C2. Các xem xét tổng quan", "C3. Thiết kế kết cấu phần trên",
+                  "(6.10.1.1)", "(6.13.6.2)", "Hình C1", "Hình C6", "Hình C8", "Hình C10",
+                  "Điều D4.1"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
