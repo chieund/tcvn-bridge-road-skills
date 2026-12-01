@@ -649,6 +649,15 @@ class Part6Batch32Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch33Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_bolt_resistance_pt315_317(self):
+        for s in ["`Rr = Rn` (pt 315)", "`Rr = φ·Rn` (pt 316)", "`Tr = φ·Tn` (pt 317)",
+                  "**1:20**", "**345 MPa**", "**24 mm**", "**8,0 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
