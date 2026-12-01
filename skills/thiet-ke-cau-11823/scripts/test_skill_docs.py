@@ -470,7 +470,7 @@ class Part6Batch19Reference(unittest.TestCase):
         # Pt (151)–(155), tr.121 — đã soi ảnh
         for s in ["`C = [1,12 / (D / tw)]·√(E·k / Fyw)` (pt 152)",
                   "`k = 5 + 5 / (d0 / D)²` (pt 154)",
-                  "`Vn = Vp · [ C + 0,87·(1 − C) / √(1 + (d0 / D)² + d0 / D) ]` (pt 155)",
+                  "`Vn = Vp · [ C + 0,87·(1 − C) / (√(1 + (d0 / D)²) + d0 / D) ]` (pt 155)",
                   "`Vn = Vcr = C·Vp` (pt 156)", "**1,5 D**"]:
             self.assertIn(s, self.TEXT)
 
