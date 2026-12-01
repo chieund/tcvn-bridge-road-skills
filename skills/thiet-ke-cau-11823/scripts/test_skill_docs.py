@@ -570,6 +570,15 @@ class Part6Batch25Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch26Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_flange_tension_and_shear_pt247_250(self):
+        for s in ["`Fnt = Rh·Fyt` (pt 247)", "`Vui = Vu / cos θ` (pt 248)", "**18·tf**",
+                  "`bι ≤ 0,48·ts·√(E / Fyc)` (pt 250)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
