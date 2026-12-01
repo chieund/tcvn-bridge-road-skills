@@ -216,7 +216,7 @@ Các giá trị dưới đây đã kiểm chứng bằng test.
 Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định tuyến ở mục 2.
 
 - **Phần 2** — TCVN 11823-2:2017, Điều 5.2.6.2: giới hạn võng (`phan-2-3-tai-trong.md`, mục F).
-- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`).
+- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`). Tĩnh tải Bảng 6, va xe và tàu Điều 6.5, tải trọng nước Điều 7 (`phan-3-tinh-tai-nuoc-va-va.md`).
   Nguồn văn bản: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
 - **Phần 4** — TCVN 11823-4:2017, Điều 6.2.2–6.2.3 và 6.2.6 (bề rộng bản cánh có hiệu, mục N).
   - Hệ số phân bố g mô men và g lực cắt cho dầm giữa và dầm biên.
@@ -270,7 +270,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Đã ghi 15 lỗi in (mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
   - Chưa khóa theo mục lục: 5.1.1, 5.1.3, 5.6.7, 5.6.9.1–5.6.9.3, 6.5.1, 7.2.6.1, 7.2.6.2, 7.4.5.1.
 - **Phần 12** — TCVN 11823-12:2017, kết cấu vùi và áo hầm. Đã khóa Điều 1–14 và Phụ lục A, mỗi nhóm điều một file `references/phan-12-*.md` (xem bảng định tuyến mục 2). Các file cuối trên `main` do phiên khác viết; số liệu trong đó chưa được đối chiếu lại trong skill này.
-- **Phần 2, 3, 4, 5 — còn thiếu theo mục lục:** Phần 2 (22 mục), Phần 3 (22), Phần 4 (36), Phần 5 (25). Phạm vi các phần này chỉ gồm những điều đã ghi ở trên; các mục còn lại chưa đối chiếu.
+- **Phần 2, 3, 4, 5 — còn thiếu theo mục lục:** Phần 2 (22 mục), Phần 3 (22; đã khóa thêm Điều 5.1, 6.5, 7; còn Điều 6.1.5–6.1.7, 6.2.2, 8, 9), Phần 4 (36), Phần 5 (25). Phạm vi các phần này chỉ gồm những điều đã ghi ở trên; các mục còn lại chưa đối chiếu.
 - **Tổ chức:** một chuẩn dùng một skill.
   - TCVN 11823 có 14 Phần. Cả 14 Phần giữ trong skill này.
   - Các Phần nằm ở cấp `references/`, có bảng định tuyến ở mục 2.
