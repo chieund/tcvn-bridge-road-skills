@@ -3,7 +3,7 @@
 > Số liệu chép từ bản in (text và ảnh trang 2026-12-01). Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 13_Lan-can.pdf` (28 trang).
 > **Đã khóa:** 7.2 cấp thử nghiệm, Bảng 1, 7.3.3 Bảng 2 lực thiết kế lan can ô tô, 8 người đi bộ, 9 xe đạp, 10 kết hợp, 11 bó vỉa.
-> **CHƯA khóa:** công thức đường chảy lan can bê tông (7.3.4.1, pt 6 trở đi), lan can dạng cột và dầm chắn ngang (7.3.4.2), tường phòng hộ với thanh kim loại (7.3.4.3), phần hẫng mặt cầu (7.3.5), Hình 6–11 (chỉ minh họa).
+> **Đã khóa thêm trong `phan-13-lan-can-tiep.md`:** 7.3.4.1 pt (6)–(9), 7.3.4.2 pt (10)–(12), 7.3.4.3 pt (13)–(17), 7.3.5 pt (18)–(29), Hình 6–11 (Hình 7–11 chỉ minh họa).
 
 ## A. Phạm vi và nguyên tắc — Điều 1, 6 (tr.5, 9–10)
 
@@ -56,8 +56,7 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 ## D. Lan can bê tông — Điều 7.3.4.1 (một phần, tr.18)
 
 - Có thể thiết kế cường độ theo phương pháp đường chảy cho rào chắn và tường phòng hộ bê tông cốt thép hoặc DƯL.
-- Sức kháng danh định `Rw` theo phương pháp đường chảy, pt (6): `Rw = (2/(2Lc − Lt)) · (8Mb + 8Mw·H + Mc·Lc²/H)`.
-  Các ký hiệu `Mb`, `Mw`, `Mc`, `Lc` xác định theo Hình trong tiêu chuẩn; **chưa khóa** (cần soi thêm tr.18–19).
+- Sức kháng danh định `Rw` theo phương pháp đường chảy, pt (6): `Rw = (2/(2Lc − Lt)) · (8Mb + 8Mw·H + Mc·Lc²/H)`. Chi tiết pt (6)–(9) xem `phan-13-lan-can-tiep.md` mục A.
 
 ## E. Người đi bộ — Điều 8 (tr.26–27)
 
@@ -103,7 +102,7 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 3. **Điều 8.2, tr.27:** "7,2x10-4 MPa" cho lan can dây xích: đơn vị là áp lực, nhưng giá trị này rất nhỏ. Nghi thiếu ký tự. **Không dùng khi chưa đối chiếu.**
 4. **Điều 8.2, tr.27:** ghi "Ngoài ra ... tải trọng tập trung 890 N" và pt (30) `PLL = 890 + 0,73·L`. Khớp nhau. Không lỗi.
 5. **Điều 8.1, tr.26:** "quả cầu đường kính 150 mm" và "200 mm" khớp hình học; không lỗi.
-6. **Điều 7.3.4.1, tr.18:** pt (6) ký hiệu `Mc` và `Lc` không có định nghĩa trong text đã soi. **Chưa khóa đến khi soi Hình trang 18–19.**
+6. **Điều 7.3.4.1, tr.18–19:** định nghĩa `Mc` và `Lc` đã đối chiếu ảnh tr.19 (xem `phan-13-lan-can-tiep.md`).
 
 ## J. Đề nghị kiểm tra ngẫu nhiên
 
@@ -117,5 +116,5 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 
 - Hỏi **lực thiết kế lan can ô tô** → chọn cấp TL theo Bảng 1 (xe, tốc độ), tra Bảng 2; nhắc tải ngang và dọc không tính đồng thời.
 - Hỏi **lan can người đi bộ** → Điều 8: khoảng hở 150/200 mm, 1 070 mm, w = 0,37 N/mm, PLL pt (30).
-- Hỏi **lan can bê tông** → nêu pt (6) và phần chưa khóa (Mb, Mw, Mc, Lc).
+- Hỏi **lan can bê tông** → pt (6)–(9) trong `phan-13-lan-can-tiep.md`.
 - Mọi số: công thức → thay số → kết quả → ĐẠT/KHÔNG ĐẠT, kèm "cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ".
