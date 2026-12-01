@@ -317,6 +317,24 @@ class Part6Batch10Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch11Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_cfst_limits(self):
+        # Pt (65), tr.92 — đã soi ảnh
+        for s in ["`D / t ≤ 0,15 · E / Fyst` (pt 65)", "610 mm hoặc nhỏ hơn", "**0,04 %**", "**21 MPa**", "**0,075·Fyst**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_cfst_strength_pt66_73(self):
+        # Pt (66)–(73), tr.93–94 — đã soi ảnh
+        for s in ["`Pn = 0,658·P0` (pt 67)", "`Pn = 0,877·P0` (pt 68)",
+                  "`P0 = 0,95·f'c·Ac + Fyst·Ast + Fyb·Asb`", "`Pe = π²·EIeff / (K·ℓ)²` (pt 70)",
+                  "`EIeff = Est·Ist + Esi·Isi + C'·Ec·Ic` (pt 71)",
+                  "`C' = 0,15 + P/P0 + (Ast + Asb) / (Ast + Asb + Ac) ≤ 0,9` (pt 72)",
+                  "`PD = 0,5 · PC · (Pn / P0)` (pt 73)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
