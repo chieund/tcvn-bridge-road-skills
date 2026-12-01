@@ -19,7 +19,7 @@ Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điề
 [![TCVN 11823:2017](https://img.shields.io/badge/TCVN-11823%3A2017-blue)](https://github.com/chieund/tcvn-bridge-road-skills)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-purple)](https://github.com/chieund/tcvn-bridge-road-skills/tree/main/skills)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-yellow)](https://www.python.org/)
-[![Trạng thái](https://img.shields.io/badge/tr%E1%BA%A1ng%20th%C3%A1i-b%E1%BA%A3n%20nh%C3%A1p-orange)](TIEN-DO.md)
+![Trạng thái](https://img.shields.io/badge/tr%E1%BA%A1ng%20th%C3%A1i-b%E1%BA%A3n%20nh%C3%A1p-orange)
 
 ## Mục lục
 
@@ -111,8 +111,6 @@ Kết quả: xe tải ≈ 2 055,9 kN·m; làn ≈ 1 044,9 kN·m.
 Mỗi chuẩn dùng một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong `thiet-ke-cau-11823`.
 Các Phần nằm ở cấp `references/`. Không tách skill theo Phần.
 Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khuôn thuyết minh.
-
-Tiến độ từng Phần, việc còn nợ và lỗi in đã phát hiện: xem [`TIEN-DO.md`](TIEN-DO.md).
 
 ## Tài liệu tham chiếu
 
