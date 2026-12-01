@@ -913,6 +913,18 @@ class Part12AppendixAReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part13ContinuationReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-13-lan-can-tiep.md").read_text(encoding="utf-8")
+
+    def test_concrete_railing_and_cantilever_equations(self):
+        for s in ["`Rw = [2 / (2·Lc − Lt)] · [8·Mb + 8·Mw·H + Mc·Lc² / H]` (6)",
+                  "`R = [16·Mp + (N − 1)(N + 1)·Pp·L] / (2·N·L − Lt)` (10)",
+                  "`Ȳ = (RR·HR + Rw·Hw) / R̄` (14)", "`T = Rw / (Lc + 2H)` (19)",
+                  "`Md = Mcột / (Wb + D)` (20)", "`νc = (0,166 + 0,332 / βc) · √f'c ≤ 0,332·√f'c` (28)",
+                  "**1,0**", "**Trường hợp thiết kế 3:**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
