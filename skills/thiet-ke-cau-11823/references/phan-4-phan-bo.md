@@ -1,4 +1,4 @@
-# Phần 4 — Phân bố hoạt tải (TCVN 11823-4:2017, Điều 6.2.2 và 6.2.3)
+# Phần 4 — Phân bố hoạt tải (TCVN 11823-4:2017, Điều 6.2.2, 6.2.3 và 6.2.6)
 
 > Số liệu dưới đây **chép từ ảnh trang** bản gốc (150 dpi), không chép từ text trích máy
 > (text bị vỡ phân số/số mũ). Trang in = trang PDF + 1. Nguồn PDF cục bộ, không commit:
@@ -237,6 +237,57 @@ mép-tới-mép (mm); NL = số làn thiết kế theo Điều 6.1.1.1 Phần 3.
 
 Cầu chéo: các hiệu ứng lực dọc giảm bằng hệ số — phương trình (19), tr.56:
 `r = 1,05 − 0,25·tan θ ≤ 1,00` (θ = góc chéo, độ).
+
+## N. Bề rộng bản cánh có hiệu — Điều 6.2.6 (tr.57–62)
+
+> Soi ảnh trang 2026-12-01.
+
+**6.2.6.1 Tổng quát (tr.57–58):**
+
+- Áp dụng cho dầm liên hợp và dầm bê tông liền khối, trừ 6.2.6.2, 6.2.6.3, 6.2.6.5. Bản trực hướng: 6.2.6.4.
+  Độ võng do hoạt tải: theo Điều 5.2.6.2 Phần 2.
+- Gờ chắn bê tông liên tục, đưa vào phân tích (Điều 5.1): mở rộng phần hẫng thêm `Δw = Ab / (2·ts)` — pt (20).
+  `Ab` diện tích gờ chắn (mm²); `ts` chiều dày bản (mm).
+- Bề rộng có hiệu (dầm liên hợp, sườn dọc, mạ trên giàn liên hợp): **một nửa khoảng cách tới tim dầm liền kề mỗi phía**,
+  hoặc **nửa khoảng cách tới dầm liền kề cộng toàn bộ phần hẫng** (dầm biên).
+- Phải dùng **phương pháp chính xác** khi:
+  - mặt cắt chịu nén lớn kết hợp uốn (trừ lực do cưỡng bức nhiệt);
+  - cầu chéo **θ > 75°**;
+  - dầm có **L/S < 2** và cánh hẫng **> 0,5·S**;
+  - bản làm việc theo chiều dọc giữa các dầm ngang;
+  - bản làm việc hai hướng.
+
+**6.2.6.2 Dầm hộp bê tông thi công phân đoạn và dầm hộp đúc tại chỗ (tr.58–61):**
+
+- Lấy bề rộng có hiệu = bề rộng thực nếu **`b ≤ 0,1·li`** và **`b ≤ 0,3·do`**. Nếu không: theo Hình 3–6.
+- `do` chiều cao kết cấu nhịp; `b` bề rộng thực tính từ bản bụng ra mỗi phía (b1, b2, b3, Hình 5);
+  `be`, `bm`, `bs` bề rộng có hiệu (tổng quát, giữa nhịp, tại trụ hoặc cánh hẫng); `a` đoạn chuyển tiếp = nhỏ hơn của `b` và `l/4`.
+- **Chiều dài nhịp quy ước `li` (Hình 3, tr.59):**
+
+| Hệ | li |
+|---|---|
+| Dầm giản đơn | `li = 1.01·l` (bản in, xem ghi chú) |
+| Dầm liên tục — nhịp cuối | `li = 0,8·l` |
+| Dầm liên tục — nhịp giữa | `li = 0,6·l` |
+| Cánh hẫng | `li = 1,5·l` |
+
+- Hình 4 (tr.59): đường cong `bm/b`, `bs/b` theo `b/li` (không số hóa). Số in trên hình: khi **`b/li ≥ 0,7`**: **`bm = 0,173·li`**, **`bs = 0,104·li`**.
+- Hình 3 ghi đoạn chuyển tiếp **0,1·l** hai phía trụ ở dầm liên tục.
+- Quy tắc: `be` không lớn hơn bề rộng thực; bỏ qua chất tải không đối xứng; `bs` lấy theo nhịp **lớn hơn** trong hai nhịp kề trụ;
+  `bm < bs` trong một nhịp: nối đường `bs` giữa hai gối.
+- Cộng nội lực cục bộ và tổng thể: phân bố ứng suất tuyến tính (Hình 5c), bề rộng lớn nhất mỗi bên bụng = **2 lần** bề rộng có hiệu.
+  Lực pháp tuyến: Hình 6 (`bn`) hoặc phân tích chính xác hơn.
+
+**6.2.6.3 Dầm hộp nhiều ngăn đúc tại chỗ (tr.61):** theo 6.2.6.1 với mỗi bản bụng là một dầm, hoặc toàn bề rộng bản; trường hợp sau xét cắt trễ vùng đầu dầm.
+
+**6.2.6.4 Bản trực hướng thép (tr.61–62):** phương pháp đơn giản: `L/B ≥ 5` → toàn bộ bản có hiệu; `L/B < 5` → `bod = L/5`.
+`L` chiều dài nhịp dầm bản trực hướng; `B` chiều rộng bản giữa các dầm. Vùng lực cắt lớn: phương pháp chính xác.
+
+**6.2.6.5 Dầm ngang mặt cầu và xà mũ trụ khung nối cứng (tr.62):** bề rộng hẫng mỗi phía **≤ 6 lần chiều dày nhỏ nhất của bản**
+hoặc **1/10 chiều dài nhịp**. Phần hẫng: chiều dài nhịp = **2 lần** chiều dài hẫng.
+
+**Ghi chú bản in:** Hình 3 ghi "li = 1.01l" cho dầm giản đơn (dấu chấm, gạch chân). Nghi đọc sai từ `li = 1,0·l`. Ghi nhận, không tự sửa.
+Văn bản 6.2.6.2 trích thiếu ký hiệu (mất font); ký hiệu lấy theo ảnh trang tr.58.
 
 ## Đề nghị kiểm tra ngẫu nhiên
 

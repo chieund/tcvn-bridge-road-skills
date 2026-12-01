@@ -120,6 +120,43 @@ class BangCot4(unittest.TestCase):
             rcs.table4(0.10, 0.002)       # εx·1000 = 2 > 1,0
 
 
+class BangCot5(unittest.TestCase):
+    """Bảng 5 tr.70 — mặt cắt có ít hơn cốt thép ngang tối thiểu (soi ảnh 220 dpi)."""
+
+    def test_kich_thuoc(self):
+        self.assertEqual(len(rcs.B5_ROWS), 8)
+        for _, cells in rcs.B5_ROWS:
+            self.assertEqual(len(cells), 2 * len(rcs.B5_COLS))
+
+    def test_o_goc_va_cuoi(self):
+        self.assertEqual(rcs.table5(100, -0.0005), (25.4, 6.36))
+        self.assertEqual(rcs.table5(2000, 0.002), (72.4, 0.62))
+
+    def test_o_giua(self):
+        # sxe 600 → hàng ≤750; εx·1000 = 0,40 → cột ≤0,50 → θ=46,9 β=2,19
+        self.assertEqual(rcs.table5(600, 0.0004), (46.9, 2.19))
+
+    def test_o_in_44_33(self):
+        # bản in ghi 44.33 (hàng ≤2000, cột ≤0) — giữ đúng bản in
+        self.assertEqual(rcs.table5(1800, 0.0), (44.33, 3.10))
+
+    def test_ngoai_bang(self):
+        with self.assertRaises(rcs.ValueRange):
+            rcs.table5(2100, 0.0001)
+        with self.assertRaises(rcs.ValueRange):
+            rcs.table5(500, 0.0021)
+
+    def test_general_b_dung_bang5(self):
+        r = rcs.general_b(None, 0.0004, 40.0, 300, 700, 0.0, 420, 300, sxe=600)
+        self.assertEqual((r.theta, r.beta), (46.9, 2.19))
+        self.assertIn("Bảng 5", r.method)
+        self.assertAlmostEqual(r.Vc, rcs.vc_general(2.19, 40.0, 300, 700))
+
+    def test_general_b_thieu_dau_vao(self):
+        with self.assertRaises(rcs.ValueRange):
+            rcs.general_b(None, 0.0004, 40.0, 300, 700, 0.0, 420, 300)
+
+
 class DonGianHoa8343(unittest.TestCase):
     # Dầm DƯL: f'c=50, bv=180, dv=900, Av=200, fy=420, s=200
     # Vd=120kN, Vi=380kN, Mmax=520kN·m, Sc=Snc=3.6e6 mm³, Mdnc=210kN·m,

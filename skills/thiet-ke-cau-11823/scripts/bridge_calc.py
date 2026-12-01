@@ -439,10 +439,11 @@ def cmd_shear(a):
             r = rcs.general_a(a.eps_s, a.fc, a.bv, a.dv, a.Av, a.fy, a.s,
                               a.Vu * kn, a.Vp * kn, lightweight=a.light)
         elif a.method == "general-b":
-            if a.fuc is None or a.eps_x is None:
-                raise rcs.ValueRange("general-b cần --fuc (Vu/f'c, hàng Bảng 4) và --eps-x")
+            if a.eps_x is None or (a.fuc is None and a.sxe is None):
+                raise rcs.ValueRange("general-b cần --eps-x và --fuc (Bảng 4, có cốt đai "
+                                     "tối thiểu) hoặc --sxe (Bảng 5, thiếu cốt đai tối thiểu)")
             r = rcs.general_b(a.fuc, a.eps_x, a.fc, a.bv, a.dv, a.Av, a.fy, a.s,
-                              a.Vp * kn, phi=None if not a.light else 0.8)
+                              a.Vp * kn, phi=None if not a.light else 0.8, sxe=a.sxe)
         else:  # simplified 8.3.4.3
             for req in ("Vd", "Vi", "Mmax", "Sc", "Mdnc"):
                 if getattr(a, req) is None:
@@ -650,6 +651,7 @@ def main(argv=None):
                     help="εs (pt 80) cho general-a")
     sh.add_argument("--fuc", type=float, help="vu/f'c = Vu/(bv·dv·f'c) không thứ nguyên (hàng Bảng 4) cho general-b")
     sh.add_argument("--eps-x", dest="eps_x", type=float, help="εx (pt 82-84) cho general-b")
+    sh.add_argument("--sxe", type=float, help="sxe (mm, pt 85) cho general-b khi thiếu cốt đai tối thiểu → tra Bảng 5")
     sh.add_argument("--Vd", type=float, help="lực cắt tĩnh tải không nhân hệ số DC+DW (kN) — simplified")
     sh.add_argument("--Vi", type=float, help="lực cắt tính toán đồng thời Mmax (kN) — simplified")
     sh.add_argument("--Mmax", type=float, help="mômen đã nhân hệ số lớn nhất (kN·m) — simplified")
