@@ -5,7 +5,7 @@
 > Đợt 17 khóa: Điều 10.8.1 (mặt cắt liên hợp chịu mô men âm và không liên hợp: kiểm tra ứng suất pt 125–127), Điều 10.8.2.1–10.8.2.2 (ổn định cục bộ bản cánh nén pt 128–132), Điều 10.8.2.3 (ổn định xoắn ngang pt 133–141).
 > Đợt 1–16: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-16.md`.
 > CHƯA khóa: Điều 10.8.3 trở đi (sức kháng bản cánh chịu kéo và phần còn lại của 10.8), Điều 10.9 (sức kháng cắt), Điều 10.10 (neo chống cắt), Điều 10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.116 (pt 129–136), tr.117 (pt 137–141). Pt 125–128 (tr.115) và pt 130–132 đã đọc text, pt 129–132 đã soi ảnh.
+> Đã soi ảnh: tr.115 (pt 125–128), tr.116 (pt 129–136), tr.117 (pt 137–141). Khớp với bản ghi.
 
 ## A. Tổng quát — Điều 10.8.1 (tr.115)
 
@@ -25,7 +25,7 @@ A.3 Bản cánh chịu kéo hoặc nén có giằng liên tục, pt (127):
 
 `fbu ≤ φf·Rh·Fyf` (pt 127)
 
-Ghi chú: pt 127 chép từ text trích PDF, chưa soi ảnh tr.115.
+Ghi chú: pt 127 đã soi ảnh tr.115, khớp: `fbu ≤ φf·Rh·Fyf`.
 
 ## B. Sức kháng oằn cục bộ bản cánh chịu nén — Điều 10.8.2.2 (tr.115–116). Đã soi ảnh tr.116.
 
@@ -95,7 +95,7 @@ Ghi chú: pt 139 dùng f1 và f2. Bản in không định nghĩa f1 và f2 đầ
 ## E. Lỗi in và điểm cần lưu ý
 
 - **Mục 10.8.1.1 (tr.115):** mô tả Fnc là "sức kháng uốn danh định của bản cánh chịu kéo" trong khi pt 125 áp dụng cho bản cánh chịu nén. Ghi nguyên văn. Đọc theo ngữ cảnh là bản cánh chịu nén.
-- **Pt (127) (tr.115):** chưa soi kỹ ảnh tr.115. Ghi nhận.
+- **Pt (127) (tr.115):** đã soi ảnh, khớp.
 - **Pt (131)–(132) (tr.116):** dùng Fyt trong khi λf dùng cho bản cánh chịu nén. Ghi nguyên văn.
 - **Pt (141) (tr.117, đã soi ảnh):** ảnh ghi "Dt" trong thành phần thứ hai của căn. Ký hiệu Dt là tổng chiều cao mặt cắt liên hợp ở Điều 10.7, còn chú thích của pt 141 không định nghĩa Dt. Chưa rõ có phải lỗi in không. Cần soi lại nguồn trước khi dùng pt 141.
 - **Pt (139) (tr.117):** f1 và f2 không được định nghĩa đầy đủ trong đoạn này. Cần soi thêm tr.117–118 hoặc Phụ lục A3.3 để đủ định nghĩa.
