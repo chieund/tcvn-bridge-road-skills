@@ -479,6 +479,23 @@ class Part6Batch19Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch20Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_fatigue_of_studs_pt163_168(self):
+        # Pt (163)–(168), tr.124 — đã soi ảnh
+        for s in ["`Zr = 38·d²` (pt 163)", "`α = 238 − 29,5·log N` (pt 165)",
+                  "`Zr = 368·W` (pt 166)", "`B = 1641 − 189·log N` (pt 168)", "**≥ 960**", "**≥ 1850**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_ultimate_stud_pt170_181(self):
+        # Pt (170)–(181), tr.126–127 — đã soi ảnh
+        for s in ["`Qr = φsc · Qn` (pt 170)", "`n = P / Qr` (pt 171)", "`P = √(Pp² + Fp²)` (pt 172)",
+                  "`Fp = Pp · Lp / R` (pt 175)", "`P = √(PT² + FT²)` (pt 176)",
+                  "`Qn = 0,5·Asc·√(f'c·Ec) ≤ Asc·Fu` (pt 181)", "**25 mm**", "**50 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
