@@ -5,14 +5,37 @@
 > Phạm vi: Điều 14.2.8.5 (cuối), 14.2.8.6 (mối nối thanh mạ, pt 356–359), 14.2.8.7 (độ mảnh mép bản tiếp điểm), 14.2.9 (giàn hở), 14.2.10 (sức kháng tính toán), 14.3 (kết cấu phần trên có bản trực hướng, tr.202–203), 14.4 (vòm bản bụng sườn đặc, pt 360–363, Bảng 19, tr.203–204), Điều 15 (cọc, tr.204–205).
 > Đợt 1–44: xem các file `phan-6-*.md`.
 > CHƯA khóa: Phụ lục A (tr.206–212), Phụ lục B (tr.213–220), Phụ lục C (tr.221–236), Phụ lục D (tr.237–243).
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 356–363 có dạng phân số và căn nhiều, cần soi tr.198–204 trước khi dùng.
+> Lưu ý: đã soi ảnh tr.198–205 (xem mục A, B, F, G, H đã cập nhật). Pt 356–363 khớp ảnh, trừ các ký hiệu nghi lỗi ghi ở mục I.
 
 ## A. Mối nối thanh mạ — Điều 14.2.8.6 (tr.199–201)
 
 - Bản tiếp điểm đóng vai trò nối hai mặt cắt thanh mạ phải kiểm tra bằng kiểm toán mặt cắt xét đến sự lệch tâm tương đối giữa tất cả các bản đi qua mặt cắt và các lực tác dụng trên mặt phẳng được nối.
-- **Mối nối thanh mạ chịu nén**: sức kháng chịu nén tính toán Pr của mặt cắt nối, pt (356). Dạng đầy đủ chưa khóa. Biến: Fcr ứng suất trong mặt cắt nối ở giới hạn sức kháng khả dụng (MPa), lấy bằng cường độ chảy nhỏ nhất quy định của thép bản tiếp điểm nếu pt (357) thỏa; φcs hệ số sức kháng cho mối nối thanh mạ theo Điều 5.4.2; Ag diện tích nguyên của tất cả bản thép trong mặt cắt giao với mặt phẳng nối (mm²); eP khoảng cách giữa trọng tâm mặt cắt và điểm tổng hợp lực vuông góc mặt phẳng nối (mm); K hệ số chiều dài cột có hiệu, lấy **0,5** cho mối nối thanh mạ; Lsplice khoảng cách từ tim đến tim các hàng đinh đầu tiên ở hai đầu thanh mạ liền kề (mm); Sg mô men tĩnh mặt cắt nguyên của tất cả các bản thép trong mặt cắt giao mặt phẳng nối (mm³); tg chiều dày bản tiếp điểm (mm).
-- Điều kiện pt (357) (dạng bất đẳng thức, chưa rõ): liên hệ K·Lsplice/tg với 25.
-- **Mối nối thanh mạ chịu kéo**: sức kháng kéo tính toán Pr lấy giá trị nhỏ hơn trong pt (358) và (359). Dạng đầy đủ chưa khóa. Biến bổ sung: Fy, Fu (cường độ chảy và kéo nhỏ nhất của thép bản tiếp điểm, MPa); An diện tích thực (trừ lỗ) của tất cả bản thép trong mặt cắt giao mặt phẳng nối (mm²); ep khoảng cách giữa trọng tâm mặt cắt và điểm tổng hợp lực vuông góc mặt phẳng nối (mm); Sn mô men tĩnh mặt cắt thực của tất cả bản thép trong mặt cắt giao mặt phẳng nối (mm³); φcx hệ số sức kháng cho mối nối thanh mạ theo Điều 5.4.2.
+- **Mối nối thanh mạ chịu nén** (tr.199, đã soi ảnh): sức kháng chịu nén tính toán của mặt cắt nối:
+
+  `Pr = φcs·Fcr·(Sg·Ag) / (Sg + ep·Ag)` (356)
+
+  - `Fcr` = ứng suất trong mặt cắt nối ở giới hạn sức kháng khả dụng (MPa). Lấy bằng cường độ chảy nhỏ nhất quy định của thép bản tiếp điểm nếu pt (357) thỏa.
+  - Pt (357) (tr.199):
+
+    `K·Lsplice·√12 / tg  [∠] 25` (357)
+
+    ⚠ Ký hiệu giữa vế trái và số 25 in là "∠" trong bản in, có thể là "≤". Giữ nguyên bản in và không dùng cho đến khi đối chiếu.
+  - `φcs` = hệ số sức kháng cho mối nối thanh mạ bản tiếp điểm giàn theo Điều 5.4.2.
+  - `Ag` = diện tích nguyên của tất cả bản thép trong mặt cắt giao với mặt phẳng nối (mm²).
+  - `ep` = khoảng cách giữa trọng tâm mặt cắt với điểm tổng hợp lực vuông góc với mặt phẳng nối (mm). ⚠ Pt 356 ảnh ghi ký hiệu "Ep" và pt 358–359 ghi "ep". Đây là cùng một đại lượng.
+  - `K` = hệ số chiều dài cột có hiệu, lấy bằng 0,5 cho mối nối thanh mạ.
+  - `Lsplice` = khoảng cách từ tim đến tim các hàng định đầu tiên ở hai đầu thanh mạ liền kề (mm), như mô tả trên Hình 11 (tr.201).
+  - `Sg` = mô men tĩnh mặt cắt nguyên của tất cả bản thép trong mặt cắt ngang giao với mặt phẳng nối (mm³).
+  - `tg` = chiều dày bản tiếp điểm (mm).
+- **Mối nối thanh mạ chịu kéo** (tr.200, đã soi ảnh): sức kháng kéo tính toán `Pr` lấy giá trị nhỏ hơn trong hai pt (358) và (359):
+
+  `Pr = φcs·Fy·(Sg·Ag) / (Sg + ep·Ag)` (358)
+
+  `Pr = φcs·Fu·(Sn·An) / (Sn + ep·An)` (359)
+
+  - `Fy`, `Fu` = cường độ chảy và cường độ chịu kéo nhỏ nhất quy định của thép bản tiếp điểm (MPa).
+  - `An` = diện tích thực (diện tích trừ lỗ) của tất cả bản thép trong mặt cắt giao mặt phẳng nối (mm²).
+  - `Sn` = mô men tĩnh mặt cắt thực của tất cả bản thép trong mặt cắt ngang giao với mặt phẳng nối (mm³).
 - Chi tiết mối nối thanh mạ chịu kéo cũng kiểm tra chịu lực cắt khối theo Điều 13.4.
 
 ## B. Độ mảnh mép bản tiếp điểm — Điều 14.2.8.7 (tr.201)
@@ -48,7 +71,11 @@ E.4 Cộng tác dụng hiệu ứng tổng thể và cục bộ — Điều 14.3
 
 F.1 Khuếch đại mô men đối với độ võng — Điều 14.4.1: theo Điều 5.3.2.2.3 Phần 4.
 
-F.2 Độ mảnh của bản bụng — Điều 14.4.2: độ mảnh bản bụng của các sườn vòm thỏa pt (360) (có hệ số k theo Bảng 19 và biến fa, E, D, tw; dạng đầy đủ chưa khóa, chưa soi ảnh):
+F.2 Độ mảnh của bản bụng — Điều 14.4.2 (tr.203), đã soi ảnh: độ mảnh bản bụng của các sườn vòm thỏa:
+
+`D / tw ≤ k·√(E / fa)` (360)
+
+Hệ số `k` theo Bảng 19 (tr.203, đã soi ảnh):
 - Hệ số k và điều kiện sườn theo Bảng 19 (tr.203):
 
   | Điều kiện | k | Is (mô men quán tính sườn, quanh trục song song bản bụng ở đáy sườn) |
@@ -57,15 +84,23 @@ F.2 Độ mảnh của bản bụng — Điều 14.4.2: độ mảnh bản bụn
   | Một sườn tăng cứng dọc | 1,88 | Is = 0,75·D·tw³ |
   | Hai sườn tăng cứng dọc | 2,51 | Is = 2,2·D·tw³ |
 
-- fa: ứng suất dọc trục do tải trọng tính toán (MPa).
+- `fa`: ứng suất dọc trục do tải trọng tính toán (MPa).
 - Mô men quán tính của sườn quanh trục song song bản bụng ở đáy sườn không được nhỏ hơn trị số trong Bảng 19.
 
-F.3 Tỷ số chiều rộng với chiều dày của sườn, pt (361) (tr.204): dạng đầy đủ chưa khóa, text trích có các số 0,408 và biến fa, fb, E, bs, ts. Biến: fb ứng suất lớn nhất do tải trọng tính toán, có tính khuyếch đại mô men (MPa).
+F.3 Tỷ số chiều rộng với chiều dày của sườn — Điều 14.4.2 (tr.204), đã soi ảnh:
+
+`b / ts ≤ 0,408·√(E / (fa + fb/3)) ≤ 12` (361)
+
+Biến: `fb` = ứng suất lớn nhất do các tải trọng tính toán, có tính đến sự khuyếch đại mô men (MPa).
 
 ## G. Ổn định bản cánh vòm — Điều 14.4.3 (tr.204)
 
-- Chiều rộng giữa các bản bụng: pt (362), có hệ số 1,06 và biến fa, fb, E. Dạng đầy đủ chưa khóa.
-- Chiều rộng phần hẫng: pt (363), có hệ số 0,408 và biến fa, fb, E. Dạng đầy đủ chưa khóa.
+- Đối với chiều rộng giữa các bản bụng (tr.204), đã soi ảnh:
+
+  `b / t ≤ 1,06·√(E / (fa + fb))` (362)
+- Đối với các chiều rộng phần hẫng (tr.204), đã soi ảnh:
+
+  `b / t ≤ 0,408·√(E / (fa + fb)) ≤ 12` (363)
 
 ## H. Cọc — Điều 15 (tr.204–205)
 
@@ -86,12 +121,10 @@ H.6 Ứng suất lớn nhất cho phép khi đóng cọc — Điều 15.4: khố
 
 ## I. Lỗi in và điểm cần lưu ý
 
-- **Điều 14.2.8.6 (tr.199–200):** pt (356)–(359) có dạng phân số nhiều lớp. Chưa khóa đầy đủ.
-- **Pt (357) (tr.200):** dạng bất đẳng thức đọc từ text, không chắc. Cần soi ảnh.
-- **Điều 14.2.8.6 (tr.200):** "ep" và "eP" dùng hai cách viết. Ghi nguyên văn.
-- **Điều 14.2.9 (tr.201):** "4,38 N/mm" đọc từ text. Chưa soi ảnh.
-- **Pt (360)–(363) (tr.203–204):** dạng đọc từ text. Cần soi ảnh.
-- **Điều 15.2 (tr.204):** "0,50 tới 0,70" và "0,70 và 0,80" là hai giá trị khác nhau theo bản in. Ghi nguyên văn.
+- **Pt (357) (tr.199):** ký hiệu "∠" trong bản in, có thể là "≤". Ghi nguyên văn, chưa dùng.
+- **Pt (356) và (358)–(359):** ký hiệu "Ep" trong pt 356 và "ep" trong pt 358–359 cùng chỉ một đại lượng. Ghi nguyên văn.
+- **Điều 14.2.8.6 (tr.200):** "ep" và "eP" dùng hai cách viết trong danh mục biến. Ghi nguyên văn.
+- **Điều 15.2 (tr.204):** "0,50 tới 0,70" cho cọc chịu nén không uốn, và "0,70 và 0,80" cho tương tác uốn–nén. Hai khoảng giá trị khác nhau theo bản in. Ghi nguyên văn.
 - **Điều 15.3.3 (tr.205):** "Điều 7.3.13.4 Phần 10" là tham chiếu bản in.
 
 ## J. Chưa khóa (đợt sau)
