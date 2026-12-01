@@ -116,6 +116,22 @@ class Part1Reference(unittest.TestCase):
         self.assertIn("`φ = 1,0`", self.TEXT)
 
 
+class Part13Reference(unittest.TestCase):
+    TEXT = read_part("phan-13-")
+
+    def test_tables_present_with_page(self):
+        for t, page in [(1, 13), (2, 18)]:
+            self.assertRegex(self.TEXT, rf"Bảng {t}\b.*tr\.\s*{page}")
+
+    def test_table2_locked_to_print(self):
+        self.assertIn("| Ft ngang (kN) | **60** | **120** | **240** | **240** | **550** |", self.TEXT)
+        self.assertIn("| Fv thẳng đứng hướng xuống (kN) | **20** | **20** | **20** | **80** | **355** |", self.TEXT)
+
+    def test_pedestrian_formula(self):
+        self.assertIn("`PLL = 890 + 0,73·L`", self.TEXT)
+        self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 
