@@ -1,11 +1,11 @@
 {
-  "name": "tcvn-bridge-road-skills",
+  "name": "tcvn",
   "interface": {
     "displayName": "TCVN Bridge Road Skills"
   },
   "plugins": [
     {
-      "name": "tcvn-bridge-road-skills",
+      "name": "tcvn",
       "source": {
         "source": "url",
         "url": "./"

@@ -1,5 +1,5 @@
 {
-  "name": "tcvn-bridge-road-skills",
+  "name": "tcvn",
   "owner": {
     "name": "chieund"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "tcvn-bridge-road-skills",
+      "name": "tcvn",
       "source": "./",
       "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017: HL-93, phân bố hoạt tải, bê tông, thép, nền móng, mố trụ, gối và khe.",
       "version": "0.1.0"
