@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 36 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 13.2.12 (sức kháng cắt bulông neo, pt 333, tr.180), Điều 13.3.1–13.3.4 (liên kết hàn: tổng quát, sức kháng tính toán pt 334–337, diện tích có hiệu, kích thước đường hàn góc và Bảng 18, tr.180–182).
+> Đợt 36 khóa (đã soi ảnh tr.180–182 cho pt 333–337 và Bảng 18): Điều 13.2.12 (sức kháng cắt bulông neo, pt 333, tr.180), Điều 13.3.1–13.3.4 (liên kết hàn: tổng quát, sức kháng tính toán pt 334–337, diện tích có hiệu, kích thước đường hàn góc và Bảng 18, tr.180–182).
 > Đợt 1–35: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-35.md`.
 > CHƯA khóa: Điều 13.3.4 phần sau Bảng 18 (tr.183), Điều 13.4 (cắt khuôn, tr.183), 13.5 (chi tiết liên kết, tr.184), 13.6 (mối nối, tr.185–191), 13.7 (liên kết khung cứng, tr.191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 334–337 và Bảng 18 cần soi tr.180–182 trước khi dùng cho hồ sơ.
+> Lưu ý: pt 333–337 và Bảng 18 đã soi ảnh và khớp với nội dung. Mục E (ghi chú lỗi in) giữ nguyên.
 
 ## A. Sức kháng cắt của bulông neo — Điều 13.2.12 (tr.180)
 
@@ -81,10 +81,10 @@ Ghi chú: bảng 18 trong text trích chỉ có hai dòng. Cần soi tr.182 đ�
 
 ## F. Lỗi in và điểm cần lưu ý
 
-- **Pt (333) (tr.180):** hệ số 0,48 cho mặt phẳng cắt trong phạm vi ren, trong khi pt (322) đợt 34 dùng 0,38 cho cùng trường hợp. Hai hệ số khác nhau. Có thể là lỗi in hoặc khác loại bulông. Ghi nguyên văn.
+- **Pt (333) (tr.180):** đã soi ảnh: `Rn = 0,48·Ab·Fub·Ns`. Trong khi pt (322) đợt 34 dùng 0,38 cho cùng trường hợp. Hai hệ số khác nhau. Có thể là lỗi in hoặc khác loại bulông. Ghi nguyên văn.
 - **Pt (336) (tr.181):** tham chiếu "fe2 theo Điều 4.2". Điều 4.2 là chốt, con lăn, con lắc. Có thể là lỗi tham chiếu, đúng phải là Điều 5.4.2. Ghi nguyên văn.
-- **Pt (334)–(337):** đọc từ text trích, chưa soi ảnh.
-- **Điều 13.3.4 (tr.182):** "lấy bằng chiều dày của tấm thép" và "2 mm" đọc từ text. Chưa soi ảnh.
+- **Pt (334)–(337):** đã soi ảnh tr.181–182, khớp: `Rr = 0,6·fe1·Fexx` (334, 335), `Rr = 0,6·fe2·Fexx` (336, 337).
+- **Điều 13.3.4 (tr.182):** đã soi ảnh. Tấm dày dưới 6,0 mm: kích thước lớn nhất bằng chiều dày tấm. Tấm dày từ 6,0 mm trở lên: nhỏ hơn chiều dày vật liệu 2 mm. Bảng 18: T ≤ 20 → 6 mm; 20 < T → 8 mm.
 - **Điều 13.3.1 (tr.180):** "Phải sử dụng kim loại hàn tương hợp" — ghi nguyên văn.
 
 ## G. Chưa khóa (đợt sau)
