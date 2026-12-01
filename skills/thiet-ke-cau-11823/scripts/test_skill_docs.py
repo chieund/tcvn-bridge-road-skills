@@ -793,6 +793,17 @@ class Part12CulvertMetalReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12LongSpanReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-ban-mong-nhip-lon.md").read_text(encoding="utf-8")
+
+    def test_long_span_table_and_equations(self):
+        for s in ["| Chiều dày tối thiểu đỉnh vòm (mm) | 2,82 | 3,56 | 4,32 | 5,54 | 6,32 |",
+                  "| 7,11 | 600 | 600 | 750 | 900 | 1200 |", "`Δ ≤ 0,01·S² / R` (7)",
+                  "`P1 = T / (Rc + d1)` (10)", "`d = 300·T / PBrg − Rc` (11)",
+                  "**145 000 N**", "**220 000 N**", "**1800 mm**", "**80°**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
