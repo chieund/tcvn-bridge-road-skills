@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 37 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 13.3.5–13.3.7 (chiều dài có hiệu tối thiểu, vòng đầu đường hàn góc, hàn trám, tr.183), Điều 13.4 (sức kháng cắt khuôn, pt 338, tr.183–184), Điều 13.5.1–13.5.3 (chi tiết liên kết: kéo, cắt chảy và cắt nứt gãy, pt 339–340, tr.184–185), Điều 13.6.1.1–13.6.1.2 (mối nối bulông, tổng quát và cấu kiện chịu kéo, tr.185).
+> Đợt 37 khóa (đã soi ảnh tr.183–185 cho pt 338–340): Điều 13.3.5–13.3.7 (chiều dài có hiệu tối thiểu, vòng đầu đường hàn góc, hàn trám, tr.183), Điều 13.4 (sức kháng cắt khuôn, pt 338, tr.183–184), Điều 13.5.1–13.5.3 (chi tiết liên kết: kéo, cắt chảy và cắt nứt gãy, pt 339–340, tr.184–185), Điều 13.6.1.1–13.6.1.2 (mối nối bulông, tổng quát và cấu kiện chịu kéo, tr.185).
 > Đợt 1–36: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-36.md`.
 > CHƯA khóa: Điều 13.6.1.3 trở đi (tr.185–191), Điều 13.6.2 (mối nối hàn), 13.7 (liên kết khung cứng, tr.191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 338 và 340 có ký hiệu nhiều, cần soi tr.183–185 trước khi dùng.
+> Lưu ý: pt 338 (tr.183), 339 và 340 (tr.185) đã soi ảnh và khớp với nội dung. Các mục 13.3.5–13.3.7, 13.4 và 13.5.2–13.5.3 đối chiếu với ảnh tr.183–185.
 
 ## A. Đường hàn góc — Điều 13.3.5–13.3.7 (tr.183)
 
@@ -77,9 +77,9 @@ D.2 Cấu kiện chịu kéo — Điều 13.6.1.2: mối nối cấu kiện ch�
 
 ## E. Lỗi in và điểm cần lưu ý
 
-- **Pt (338) (tr.183–184):** chép từ text. Có ký hiệu "Rp" và "Ubs" trong cùng biểu thức. Cần soi ảnh.
-- **Pt (339) (tr.185):** text có `φv·0,58·Fy·Avg` (đọc từ text trích, chưa soi ảnh).
-- **Pt (340) (tr.185):** text có `φvu·Rp·0,58·Fu·Avn`. Chưa soi ảnh.
+- **Pt (338) (tr.183):** đã soi ảnh, khớp: `Rr = φbs·Rp·(0,58·Fu·Avn + Ubs·Fu·Atn) ≤ φbs·Rp·(0,58·Fy·Avg + Ubs·Fu·Atn)`.
+- **Pt (339) (tr.185):** đã soi ảnh, khớp: `φv·0,58·Fy·Avg`.
+- **Pt (340) (tr.185):** đã soi ảnh, khớp: `Rr = φvu·0,58·Rp·Fu·Avn` (thứ tự các thừa số khác so với bản ghi cũ, tích như nhau).
 - **Điều 13.5.2 (tr.184):** "Pnu" ghi trong bản in, đối chiếu với Pu của pt 16. Ghi nguyên văn.
 - **Điều 13.3.7 (tr.183):** "trám" là mối hàn trám (plug weld). Ghi nguyên văn.
 
