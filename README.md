@@ -30,6 +30,7 @@ Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điề
 - [Tài liệu tham chiếu](#tài-liệu-tham-chiếu)
 - [Nguyên tắc](#nguyên-tắc)
 - [Cập nhật và gỡ cài](#cập-nhật-và-gỡ-cài)
+- [Giấy phép](#giấy-phép)
 - [Quy ước viết tài liệu](#quy-ước-viết-tài-liệu)
 
 ## Yêu cầu
@@ -150,6 +151,16 @@ git pull                 # symlink tự trỏ về bản mới. Không cần ch�
 ```
 
 Script gỡ cài chỉ xóa liên kết. Script không xóa repo.
+
+## Giấy phép
+
+Repo dùng giấy phép **MIT**. Xem [`LICENSE`](LICENSE).
+Giấy phép áp cho code và tài liệu do tác giả viết: `.md`, `.py`, `.sh`, `.ps1`.
+
+Bản quyền văn bản TCVN vẫn thuộc cơ quan ban hành.
+Repo chỉ chứa số liệu tra cứu, kèm số Điều và số trang.
+Repo không chứa PDF gốc.
+Người dùng phải có bản chuẩn hợp pháp khi lập hồ sơ.
 
 ## Quy ước viết tài liệu
 
