@@ -880,6 +880,27 @@ class Part12PlasticPipeReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12SteelLiningReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-tam-ao-ham-thep.md").read_text(encoding="utf-8")
+
+    def test_liner_equations_and_tables(self):
+        for s in ["`WE = g · Cdt · γS · S × 10⁻⁹` (84)", "`Cs = EI / S²` (85)",
+                  "| 6,08 | 7,92 | 1932 | 15,63 |", "| 9,53 | 11,68 | 5,84 | 2340 | 14,2 |",
+                  "| 7,95 | 16 | - | - | 16 | A 307 | 1679 |", "| Mô đun đàn hồi | 200000 MPa |",
+                  "**0,22 đến 0,44**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12BoxWithThreeSlabsReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-ba-mat-ban.md").read_text(encoding="utf-8")
+
+    def test_three_slab_rules(self):
+        for s in ["`S / 28` (86)", "`(S + 3000) / 30` (87)", "**200 mm**", "250 mm đối với khẩu độ nhịp lớn hơn", "**450 MPa**",
+                  "**90%**", "**lớn hơn 15°**"]:
+            self.assertIn(s, self.TEXT)
+
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 

@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 12.1–12.3.4 (tổng quát, TTGH sử dụng, đặc trưng cơ học, lực nén pt 64–68, Bảng 21–22), 12.3.5 (sức kháng vách, pt 69–71, Bảng 23, ổn định cục bộ pt 72–77, ứng biến kết hợp pt 78–82, Bảng 24). Mục 12.3.6 trở đi chưa khóa.
 > Đợt trước: `phan-12-cong-hop-btct.md` (Điều 11).
 > Trạng thái kiểm chứng: Bảng 21–24, pt (64)–(82) và Hình 13 soi ảnh tr.62–69. Bảng 22 và 24 đã chép lại từ ảnh, không dùng text layer.
-> CHƯA khóa: Điều 12.3.6 (vận chuyển và lắp đặt, pt FF; từ tr.69), 12.4 trở đi, Điều 13 và 14 (đến tr.83).
+> CHƯA khóa: Phụ lục A (tr.76–84+), xem `phan-12-ba-mat-ban.md` mục F. Điều 12.3.6 đã khóa ở mục G.
 
 ## A. Tổng quát và TTGH sử dụng — Điều 12.1–12.2 (tr.61)
 
@@ -293,7 +293,21 @@ Chú thích bảng:
 - **Điều 12.3.5.4.1 (tr.68):** ký hiệu `γp` ghi là hệ số tải trọng tối đa cho EV "đối với kết cấu vùi mềm khác cống hộp kim loại", theo Bảng 3 Phần 3.
 - **Bảng 21 (tr.62):** cột "Giới hạn ứng biến dài hạn" và "Giới hạn ứng biến tính toán" ghi trên hai cột con; giữ nguyên thứ tự ảnh.
 
-## G. Chưa khóa (đợt sau)
+## G. Điều 12.3.6 — Yêu cầu vận chuyển và lắp đặt (tr.69–70)
 
-- Điều 12.3.6 Các yêu cầu về vận chuyển và lắp đặt (từ tr.69): pt FF theo Điều 5.6.3, giới hạn hệ số uốn.
-- Điều 12.4 trở đi (đến tr.70 và sau), Điều 13 và 14 (đến tr.83).
+- Phải kiểm soát giới hạn hệ số uốn `FF` theo Điều 5.6.3. Hệ số uốn `FF` tính bằng mm/N theo pt (83) (ảnh tr.70):
+
+  `FF = S² / (E · I)` (83)
+
+  Ký hiệu:
+  - `I` mômen quán tính (mm⁴/mm);
+  - `E` mô đun đàn hồi (MPa);
+  - `S` đường kính ống (mm).
+
+- Pt (83) ghi trong bản in dạng `FF = S²/EI`; ghi theo ảnh.
+
+## H. Chưa khóa (đợt sau)
+
+- Điều 13 Tấm áo hầm bằng thép: xem `phan-12-tam-ao-ham-thep.md`.
+- Điều 14 Ba mặt bản bê tông đúc sẵn: xem `phan-12-ba-mat-ban.md`.
+- Phụ lục A (từ tr.76): xem mục F của `phan-12-ba-mat-ban.md`.
