@@ -579,6 +579,19 @@ class Part6Batch26Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch27Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_resistance_and_shear_pt252_254(self):
+        for s in ["`Vr = φv·Vn` (pt 253)", "**1,2**", "`Vn = 0,5·Fcr·Ag` (pt 254)", "**0,93**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_flange_slenderness_pt259_261(self):
+        for s in ["`λf = bf / (2·tf)` (pt 259)", "`λpf = 0,38·√(E / Fyf)` (pt 260)",
+                  "`λrf = 0,83·√(E / Fyf)` (pt 261)", "`Mn = Mp` (pt 257)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
