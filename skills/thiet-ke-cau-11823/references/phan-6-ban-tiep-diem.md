@@ -5,7 +5,7 @@
 > Phạm vi: Điều 14.2.7.3 phần cuối (tr.194–195), Điều 14.2.8.1–14.2.8.5 (bản tiếp điểm: tổng quát, nhiều lớp, sức kháng cắt pt 353, sức kháng nén pt 354–355, sức kháng kéo, tr.195–198), Hình 6–8.
 > Đợt 1–43: xem các file `phan-6-*.md`.
 > CHƯA khóa: Điều 14.2.8.5 phần cuối và 14.2.8.6–14.2.8.7 (tr.198–199), Điều 14.2.9 trở đi (thanh mạ chịu nén, tr.199–202), Điều 14.3 (tr.202), Điều 14.4 (tr.203), Phụ lục A–D.
-> Lưu ý: pt (353)–(355) đã soi ảnh tr.197 (pt 355 đã khóa, xem mục B.4). Các mục khác vẫn chép từ text trích.
+> Lưu ý: pt (353)–(355) đã soi ảnh (tr.195, tr.197). Pt 355 đã khóa, xem mục B.4. Các mục khác vẫn chép từ text trích.
 
 ## A. Giằng chống lắc nhịp giàn chạy trên — phần cuối 14.2.7.3 (tr.194–195)
 
@@ -28,7 +28,7 @@
 
 - Khi bản tiếp điểm nhiều lớp và các bản nối, khi xác định sức kháng tính toán theo Điều 14.2.8.3 đến 14.2.8.6, có thể cộng sức kháng của các bản riêng rẽ, miễn là bố trí đủ đinh nối để truyền lực trong các lớp bản tiếp điểm và bản nối.
 
-### B.3 Sức kháng cắt — Điều 14.2.8.3 (tr.195–196). Đã đọc từ text.
+### B.3 Sức kháng cắt — Điều 14.2.8.3 (tr.195–196). Đã soi ảnh tr.195 (pt 353).
 
 - Sức kháng cắt tính toán Vn lấy giá trị nhỏ hơn giữa sức kháng cắt theo cường độ chảy và sức kháng cắt nứt gãy.
 - Sức kháng cắt chảy tính toán, pt (353):
@@ -73,8 +73,8 @@
 
 ## C. Lỗi in và điểm cần lưu ý
 
-- **Pt (353) (tr.195):** `Vr = φvy·0,58·Fy·Avg·Ω`. Đọc từ text, chưa soi ảnh.
-- **Pt (354) (tr.197):** `Pr = φcg·Pn`. Đọc từ text, chưa soi ảnh.
+- **Pt (353) (tr.195):** đã soi ảnh, khớp: `Vr = φvy·0,58·Fy·Avg·Ω`, Ω = 0,88.
+- **Pt (354) (tr.197):** đã soi ảnh, khớp: `Pr = φcg·Pn`.
 - **Pt (355) (tr.197):** đã soi ảnh. `Pe = 3,29E/(Lmid/tg)²·Ag`. Biến `Lwid` nêu trong text không xuất hiện trong pt (355) của ảnh. Ghi nguyên văn, cần đối chiếu nếu dùng.
 - **Điều 14.2.8.4 (tr.197):** "Các qui định của Điều này không được áp dụng cho kiểm toán bản nối của thanh mạ chịu nén." Ghi nguyên văn.
 - **Điều 14.2.8.5 (tr.198):** tham chiếu "Phương trình 15 và 16" của Điều 8.2.1 (đợt 4). Ghi nguyên văn.
