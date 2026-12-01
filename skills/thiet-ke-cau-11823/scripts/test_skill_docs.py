@@ -409,7 +409,7 @@ class Part6Batch15Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
     def test_strength_limits_pt113_114(self):
-        for s in ["`2·Dcp / tw ≤ 3,76·√(E / Fyc)` (pt 113)", "`2·Dc / tw ≤ 7,5·√(E / Fyc)` (pt 114)",
+        for s in ["`2·Dcp / tw ≤ 3,76·√(E / Fyc)` (pt 113)", "`2·Dc / tw ≤ 5,7·√(E / Fyc)` (pt 114)",
                   "**485 MPa**", "**20°**"]:
             self.assertIn(s, self.TEXT)
 
