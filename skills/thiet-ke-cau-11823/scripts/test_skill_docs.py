@@ -195,6 +195,31 @@ class Part6Batch4Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch5Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_table9_rows_locked_to_print(self):
+        # Bảng 9, tr.70–71 — đã soi ảnh
+        for row in ["| 4 | Các bản mà lực kéo truyền bằng đường hàn dọc (*) | L ≥ 2w: U = 1,0; 2w > L ≥ 1,5w: U = 0,87; 1,5w > L ≥ w: U = 0,76 |",
+                    "| 7 | Thép hình dạng W, M, S, HP hoặc hình T cắt từ thép hình đó (tính U cả trường hợp 2, lấy giá trị lớn hơn). Bản cánh nối có 3 bản ốp trở lên theo hướng lực tác dụng | b_f ≥ (2/3)·d: U = 0,90; b_f < (2/3)·d: U = 0,85 |",
+                    "| 8 | Thép góc đơn (tính U cả trường hợp 2, lấy giá trị lớn hơn). Có 4 hoặc nhiều hơn bản nối trên bản nhánh theo chiều lực tác dụng | U = 0,80 |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_combined_tension_bending(self):
+        # Pt (17)–(18), tr.72 — đã soi ảnh
+        for s in ["`Pu / (2,0·Pr) + (Mux / Mrx + Muy / Mry) ≤ 1,0`",
+                  "`Pu / Pr + (8,0 / 9,0)·(Mux / Mrx + Muy / Mry) ≤ 1,0`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_slenderness_and_bolt_hole(self):
+        for s in ["λ/r ≤ **140**", "λ/r ≤ **200**", "λ/r ≤ **240**", "cộng thêm 2 mm", "**38 mm**", "**1,25 lần**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_bolt_plate_limits(self):
+        for s in ["`Pr = φb·Pn = φb·Ab·Fy`", "**1,4 lần**", "**12 %**", "**135 %**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
