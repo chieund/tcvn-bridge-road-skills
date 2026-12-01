@@ -447,6 +447,22 @@ class Part6Batch17Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch18Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_web_shear_pt145_150(self):
+        # Pt (148)–(150), tr.120 — đã soi ảnh
+        for s in ["`2·D·tw / (bfc·tfc + bft·tft) ≤ 2,5` (pt 148)",
+                  "`Vn = Vp · [ C + 0,87·(1 − C) / √(1 + (d0 / D)²) ]` (pt 149)",
+                  "`Vp = 0,58·Fyw·D·tw` (pt 150)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_unstiffened_web_and_flange_pt144_147(self):
+        for s in ["`Fnt = Rh·Fyt` (pt 144)", "`Vr = φv · Vn` (pt 145)", "`Vn = Vcr = C·Vp` (pt 146)",
+                  "**5,0**", "**3D**", "**1,5D**", "**20 %**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
