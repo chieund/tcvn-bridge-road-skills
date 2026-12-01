@@ -49,5 +49,27 @@ class Part4Reference(unittest.TestCase):
             self.assertIn(c, self.TEXT)
 
 
+class Part11Reference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-11-mo-tru.md").read_text(encoding="utf-8")
+
+    def test_all_tables_present_with_page(self):
+        for t, page in [(1, 14), (2, 44), (3, 51), (4, 53)]:
+            self.assertRegex(self.TEXT, rf"Bảng {t}\b.*tr\.\s*{page}")
+
+    def test_table1_values_locked_to_print(self):
+        # Bảng 1, tr.14–15 — đã soi ảnh trang 2026-12-01
+        for row in ["| Sức kháng bị động của cấu kiện đứng | **0,75** |",
+                    "| Sức kháng nhổ của neo (1) — trong đất rời | **0,65** |",
+                    "| — trong đất dính | **0,70** |",
+                    "| — trong đá | **0,50** |",
+                    "| Sức kháng tựa — tường trọng lực và bán trọng lực | **0,55** |",
+                    "| — tường đất có cốt | **0,65** |",
+                    "| Trượt | **1,0** |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_spot_check_section(self):
+        self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()
