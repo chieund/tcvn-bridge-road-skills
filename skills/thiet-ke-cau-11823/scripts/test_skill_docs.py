@@ -256,6 +256,25 @@ class Part6Batch7Reference(unittest.TestCase):
         self.assertIn("`r0² = x0² + y0² + (Ix + Iy) / Ag`", self.TEXT)
 
 
+class Part6Batch8Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_table10_codes_and_rows(self):
+        # Bảng 10, tr.79–80 — đã soi ảnh
+        for s in ["FB: oằn do uốn", "FTB: oằn do xoắn-uốn kết hợp", "SLB: oằn cục bộ cánh (thép góc)",
+                  "A.1 Chữ I", "(25)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_local_buckling_pt35_37(self):
+        for s in ["`b / t ≤ k·√(E / Fy)`", "`b / t ≤ 0,64·√(kc·E / Fy)`", "`0,35 ≤ kc ≤ 0,76`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_pt38_40(self):
+        for s in ["`kc ≤ 4 / √(D / tw)`", "`D / t ≤ 2,8·√(E / Fy)`",
+                  "`Pu / Pr + Mux / Mrx + Muy / Mry ≤ 1,0`"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
