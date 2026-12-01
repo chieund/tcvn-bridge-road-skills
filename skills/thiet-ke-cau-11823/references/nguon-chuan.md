@@ -9,25 +9,26 @@
 
 ## A. PDF toàn văn đã xác minh còn sống (HEAD 200, ngày 01-12-2026)
 
-Nguồn: cokhicongtrinh.com.vn — kích thước file khớp 100% với bản `standards/` đã dùng
-để khóa số liệu (tức bản máy chính là bản đang public).
+Nguồn: kho GitHub `chieund/tieu-chuan-cau-duong-viet-nam`, thư mục `tcvn-11823-2017/pdf/`.
+Đã kiểm sha256 khớp 12/12 với bản `standards/` đã dùng để khóa số liệu (01-12-2026).
+Bản gốc trước đây lấy từ cokhicongtrinh.com.vn (đã thay bằng link GitHub theo yêu cầu).
 
 **Đủ 12/12 Phần của bộ tiêu chuẩn.** Bộ tiếng Việt không có Phần 7 và Phần 8 (xem mục C).
 
 | Phần | Tên file trên máy (`standards/`) | Trang | Link |
 |---|---|---|---|
-| 1 — Yêu cầu chung | `TCVN 11823_Phan 1_Yeu-cau-chung.pdf` | 10 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%201_Yeu-cau-chung.pdf |
-| 2 — Tổng thể & đặc điểm vị trí | `TCVN 11823_Phan 2_Tong the va dac diem vi tri cau.pdf` | 26 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%202_Tong%20the%20va%20dac%20diem%20vi%20tri%20cau.pdf |
-| 3 — Tải trọng & hệ số tải trọng | `TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf` | 97 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf |
-| 4 — Phân tích & đánh giá kết cấu | `TCVN11823_Phan 4_Phan-tich-va-danh-gia-ket-cau.pdf` | 79 | https://cokhicongtrinh.com.vn/upload/files/TCVN11823_Phan%204_Phan-tich-va-danh-gia-ket-cau.pdf |
-| 5 — Kết cấu bê tông | `TCVN 11823_Phan 5_Ket-cau-be-tong.pdf` | 192 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%205_Ket-cau-be-tong.pdf |
-| 6 — Kết cấu thép | `TCVN 11823_Phan 6_Ket-cau-thep.pdf` | 243 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%206_Ket-cau-thep.pdf |
-| 9 — Mặt cầu & hệ mặt cầu | `TCVN 11823_Phan 9_Mat-cau-va-he-mat-cau.pdf` | 29 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%209_Mat-cau-va-he-mat-cau.pdf |
-| 10 — Nền móng | `TCVN 11823_Phan 10_Nen-mong.pdf` | 150 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2010_Nen-mong.pdf |
-| 11 — Mố, trụ & tường chắn | `TCVN 11823_Phan 11_Mo-tru-va-tuong-chan(1).pdf` | 71 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2011_Mo-tru-va-tuong-chan(1).pdf |
-| 12 — Kết cấu vùi & ảo hầm | `TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf` | 83 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2012_Ket-cau-vui-va-ao-ham.pdf |
-| 13 — Lan can | `TCVN 11823_Phan 13_Lan-can.pdf` | 28 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2013_Lan-can.pdf |
-| 14 — Khe co giãn & gối cầu | `TCVN 11823_Phan 14_Khe-co-gian-va-goi-cau.pdf` | 64 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2014_Khe-co-gian-va-goi-cau.pdf |
+| 1 — Yêu cầu chung | `TCVN 11823_Phan 1_Yeu-cau-chung.pdf` | 10 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-01-yeu-cau-chung.pdf |
+| 2 — Tổng thể & đặc điểm vị trí | `TCVN 11823_Phan 2_Tong the va dac diem vi tri cau.pdf` | 26 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf |
+| 3 — Tải trọng & hệ số tải trọng | `TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf` | 97 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf |
+| 4 — Phân tích & đánh giá kết cấu | `TCVN11823_Phan 4_Phan-tich-va-danh-gia-ket-cau.pdf` | 79 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf |
+| 5 — Kết cấu bê tông | `TCVN 11823_Phan 5_Ket-cau-be-tong.pdf` | 192 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf |
+| 6 — Kết cấu thép | `TCVN 11823_Phan 6_Ket-cau-thep.pdf` | 243 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-06-ket-cau-thep.pdf |
+| 9 — Mặt cầu & hệ mặt cầu | `TCVN 11823_Phan 9_Mat-cau-va-he-mat-cau.pdf` | 29 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf |
+| 10 — Nền móng | `TCVN 11823_Phan 10_Nen-mong.pdf` | 150 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-10-nen-mong.pdf |
+| 11 — Mố, trụ & tường chắn | `TCVN 11823_Phan 11_Mo-tru-va-tuong-chan(1).pdf` | 71 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf |
+| 12 — Kết cấu vùi & ảo hầm | `TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf` | 83 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf |
+| 13 — Lan can | `TCVN 11823_Phan 13_Lan-can.pdf` | 28 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-13-lan-can.pdf |
+| 14 — Khe co giãn & gối cầu | `TCVN 11823_Phan 14_Khe-co-gian-va-goi-cau.pdf` | 64 | https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf |
 
 Quy tắc offset đã kiểm chứng cho cả 12 file: **trang in = trang PDF + 1**.
 Kiểm tra bằng footer trang cuối: PDF 10 trang in số 11, PDF 243 trang in số 244.
@@ -55,8 +56,8 @@ Kiểm tra bằng footer trang cuối: PDF 10 trang in số 11, PDF 243 trang in
 
 ## D. Ghi chú sử dụng
 
-- Khi PDF link chết: tìm lại theo từ khóa `"TCVN 11823-<phần>:2017" pdf site:
-  cokhicongtrinh.com.vn` hoặc mở trang VSQI, và **báo người dùng** — không im lặng
+- Khi PDF link chết: tìm lại theo từ khóa `"TCVN 11823-<phần>:2017" pdf site:github.com
+  chieund/tieu-chuan-cau-duong-viet-nam` hoặc mở trang VSQI, và **báo người dùng** — không im lặng
   đổi nguồn khi chưa đối chiếu từng trang.
 - Mọi số liệu trong references/*.md phải giữ nguyên chú giải "chép từ bản in"; link
   internet chỉ là đường tới bản in, không phải nguồn để suy diễn.

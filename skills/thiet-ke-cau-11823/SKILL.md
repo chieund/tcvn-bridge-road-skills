@@ -198,7 +198,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
 
 - **Phần 2** — TCVN 11823-2:2017, Điều 5.2.6.2: giới hạn võng (`phan-2-3-tai-trong.md`, mục F).
 - **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`).
-  Nguồn văn bản: https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf
+  Nguồn văn bản: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
 - **Phần 4** — TCVN 11823-4:2017, Điều 6.2.2–6.2.3 và 6.2.6 (bề rộng bản cánh có hiệu, mục N).
   - Hệ số phân bố g mô men và g lực cắt cho dầm giữa và dầm biên.
   - Đòn bẩy, hiệu chỉnh cầu chéo (Bảng 9, Bảng 13), dầm ngang (Bảng 10), dải tương đương cầu bản (Điều 6.2.3), xe quá tải (pt 16).

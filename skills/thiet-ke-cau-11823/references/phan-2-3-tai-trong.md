@@ -2,7 +2,7 @@
 
 > Nguồn: TCVN 11823-3:2017 "Thiết kế cầu đường bộ — Phần 3: Tải trọng và hệ số tải trọng"
 > (biên soạn theo AASHTO LRFD; số điều khoản đã đánh số lại so với AASHTO).
-> Bản PDF gốc: https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf
+> Bản PDF gốc: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
 > Danh mục nguồn đầy đủ 7 Phần + trang tra hiệu lực: `nguon-chuan.md`.
 > ⛔ Chỉ dùng số liệu trong file này. Ngoài phạm vi file → bảo người dùng kiểm tra trực tiếp
 > bản chuẩn, không đoán, không lấy số của AASHTO LRFD ấn bản mới hoặc 22TCN 272-01.
@@ -145,7 +145,7 @@ toàn dưới đất (6.2.1). Được chiết giảm IM (trừ mối nối) n�
 các làn**, mọi cấu kiện chịu lực coi như võng như nhau. Các tiêu chuẩn võng này là
 **tuỳ chọn**, trừ: mặt cầu trực hướng (bắt buộc), kết cấu ba mặt bê tông đúc sẵn
 (Điều 14.5.9 Phần 12), mặt cầu mạng dầm kim loại/bê tông (Điều 5.2 Phần 9).
-Nguồn PDF: https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%202_Tong%20the%20va%20dac%20diem%20vi%20tri%20cau.pdf
+Nguồn PDF: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
 
 ## G. Mỏi — Điều 6.1.4 (Phần 3)
 
