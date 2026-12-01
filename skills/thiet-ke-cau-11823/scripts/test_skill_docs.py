@@ -220,6 +220,26 @@ class Part6Batch5Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch6Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_compression_resistance_and_interaction(self):
+        # Pt (20)–(22), tr.76 — đã soi ảnh
+        for s in ["`Pr = φc·Pn`", "`Pu / (2,0·Pr) + (Mux / Mrx + Muy / Mry) ≤ 1,0`",
+                  "`Pu / Pr + (8,0 / 9,0)·(Mux / Mrx + Muy / Mry) ≤ 1,0`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_nominal_compression_pt23_24(self):
+        # Pt (23)–(24), tr.78 — đã soi ảnh: điều kiện là Pe/P0
+        for s in ["Pe / P0 ≥ 0,44", "Pe / P0 < 0,44", "`Pn = [0,658^(P0 / Pe)] · P0`",
+                  "`Pn = 0,877 · Pe`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_slenderness_limits(self):
+        self.assertIn("**120**", self.TEXT)
+        self.assertIn("**140**", self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
