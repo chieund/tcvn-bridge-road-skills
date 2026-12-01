@@ -685,6 +685,16 @@ class Part6Batch35Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch36Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_weld_resistance_pt333_337(self):
+        for s in ["`Rn = 0,48·Ab·Fub·Ns` (pt 333)", "`Rr = 0,6·fe1·Fexx` (pt 334)",
+                  "`Rr = 0,6·fe2·Fexx` (pt 337)", "**60 %**", "**2 mm**", "**TCVN 10309:2014**",
+                  "| T ≤ 20 | 6 |", "| 20 < T | 8 |"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
