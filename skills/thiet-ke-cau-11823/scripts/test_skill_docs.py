@@ -153,6 +153,27 @@ class Part6Batch2Reference(unittest.TestCase):
             self.assertIn(c, self.TEXT)
 
 
+class Part6Batch3Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_table8_rows_locked_to_print(self):
+        # Bảng 8, tr.60 — đã soi ảnh
+        for row in ["| 250 | t ≤ 100 | 27 | 34 @ 21 | 20 @ 21 |",
+                    "| 690/690W | 65 < t ≤ 100 | 49 | 68 @ -1 | 48 @ -1 |",
+                    "| HPS 485W | t ≤ 100 | 38 | 48 @ -23 | 34 @ -23 |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_vertical_stiffener_and_bracing_values(self):
+        for s in ["`Lb ≤ Lr ≤ R/10`", "9 000 mm", "12 000 mm", "450 mm rộng × 610 mm cao",
+                  "**0,75 chiều cao dầm tổ hợp**", "**20°**", "1 200 mm"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_min_thickness(self):
+        self.assertIn("**8 mm**", self.TEXT)
+        self.assertIn("**9 mm**", self.TEXT)
+        self.assertIn("**4,5 mm**", self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
