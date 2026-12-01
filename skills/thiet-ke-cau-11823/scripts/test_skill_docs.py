@@ -1174,5 +1174,34 @@ class Part14Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part3OtherLoadsReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-tinh-tai-nuoc-va-va.md").read_text(encoding="utf-8")
+
+    def test_density_table_values(self):
+        self.assertIn("| Thép | 7850 |", self.TEXT)
+        self.assertIn("| Nước mặn | 1025 |", self.TEXT)
+        self.assertIn("2240 + 2,29·f'c", self.TEXT)
+        self.assertIn("0,30 kg/mm", self.TEXT)
+
+    def test_vehicle_impact_values(self):
+        self.assertIn("1370 mm", self.TEXT)
+        self.assertIn("1070 mm", self.TEXT)
+        self.assertIn("9000 mm", self.TEXT)
+        self.assertIn("15000 mm", self.TEXT)
+        self.assertIn("1 800 000 N", self.TEXT)
+        self.assertIn("1200 mm", self.TEXT)
+
+    def test_water_formulas_and_tables(self):
+        self.assertIn("p = 5,14 × 10⁻⁴ · C_D · V²", self.TEXT)
+        self.assertIn("p = 5,14 × 10⁻⁴ · C_L · V²", self.TEXT)
+        self.assertIn("| Trụ đầu vuông | 1,4 |", self.TEXT)
+        self.assertIn("| 10° | 0,7 |", self.TEXT)
+        self.assertIn("| ≥ 30° | 1,0 |", self.TEXT)
+
+    def test_open_warning_present(self):
+        self.assertIn("⚠", self.TEXT)
+        self.assertIn("không ghi đơn vị của V", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()
