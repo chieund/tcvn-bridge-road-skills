@@ -36,6 +36,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Câu hỏi về | File | Lệnh script |
 |---|---|---|
 | Kết cấu vùi và áo hầm (Phần 12), Điều 1–6: phạm vi, Bảng 1 hệ số sức kháng (ống cống, bản mỏng, hộp, BTCT, nhựa), pt (1) Rr = ϕRn, Bảng 2–3 giới hạn hệ số độ uốn, Bảng 4 lớp đất phủ tối thiểu, khoảng cách giữa các ống (6.7) | `references/phan-12-tong-quat.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. Điều 7 trở đi chưa khóa. |
+| Cống ống kim loại và vòm cung tròn (Phần 12), Điều 6.8–7: sức kháng oằn (pt 4–5, k = 0,22), lực nén TL (pt 2), sức kháng vách (pt 3), hệ số uốn FF (pt 6), ống lót trơn (760 mm, 75 mm, 60%) | `references/phan-12-cong-kim-loai.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. Điều 8 trở đi chưa khóa. |
 | Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Mặt cầu (Phần 9): chiều dày tối thiểu 175 mm, điều kiện thiết kế theo kinh nghiệm (7.2), cốt thép phụ `1750/√S` và `3840/√S`, ván khuôn để lại (7.4.1) | `references/phan-9-mat-cau.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Yêu cầu chung (Phần 1): pt (1)–(3), hệ số η = ηD·ηR·ηI theo tính dẻo, tính dư, tầm quan trọng, φ = 1,0 cho TTGH sử dụng và đặc biệt | `references/phan-1-yeu-cau-chung.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
@@ -250,7 +251,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - PTFE Bảng 5–6, mặt trượt cong pt 20–25, gối chậu pt 26–37.
   - Gối cao su phương pháp B pt 38–68 và phương pháp A pt 69–84, Bảng 7. Đồng thiếc Bảng 8, gối đĩa, dẫn hướng, tấm đệm.
   - Đã ghi 15 lỗi in (mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
-- **Phần 12** — kết cấu vùi và áo hầm (`references/phan-12-tong-quat.md`). Đã khóa Điều 1–6 (Bảng 1–4 soi ảnh tr.15–21; 4.2.6 và 6.6 phần văn xuôi chép từ text). Chưa khóa Điều 6.8 trở đi (tr.22–83).
+- **Phần 12** — kết cấu vùi và áo hầm (`references/phan-12-tong-quat.md`). Đã khóa Điều 1–6 (Bảng 1–4 soi ảnh tr.15–21; 4.2.6 và 6.6 phần văn xuôi chép từ text). Điều 6.8–7 (`references/phan-12-cong-kim-loai.md`, pt 2–6 soi ảnh tr.23–25). Chưa khóa Điều 8 trở đi (tr.26–83).
   PDF đã có trong `standards/`. Chưa khóa số liệu. Hỏi tới đâu trả lời thật tới đó, không suy diễn.
 - **Tổ chức:** một chuẩn dùng một skill.
   - TCVN 11823 có 14 Phần. Cả 14 Phần giữ trong skill này.

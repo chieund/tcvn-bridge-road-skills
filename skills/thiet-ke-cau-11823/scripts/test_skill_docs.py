@@ -784,6 +784,15 @@ class Part12GeneralReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12CulvertMetalReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-kim-loai.md").read_text(encoding="utf-8")
+
+    def test_metal_culvert_equations_and_limits(self):
+        for s in ["`TL = PL · (S / 2)` (2)", "`Rn = φ·Fy·A` (3)", "`FF = S² / (Em · I)` (6)",
+                  "**0,22**", "**không quá 760 mm**", "**75 mm**", "**60%**", "**4000 mm**", "**0,3**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
