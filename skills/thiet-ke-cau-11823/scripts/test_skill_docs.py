@@ -71,5 +71,31 @@ class Part11Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part14Reference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-14-goi-khe.md").read_text(encoding="utf-8")
+
+    def test_all_tables_present_with_page(self):
+        for t, page in [(1, 14), (2, 25), (3, 26), (4, 32), (5, 39), (6, 40),
+                        (7, 55), (8, 60)]:
+            self.assertRegex(self.TEXT, rf"Bảng {t}\b.*tr\.\s*{page}")
+
+    def test_table6_friction_locked_to_print(self):
+        # Bảng 6, tr.40 — đã soi ảnh trang 2026-12-01
+        for row in ["| Có lúm lõm được bôi trơn | 20 | **0,04** | **0,030** | **0,025** | **0,020** |",
+                    "| Có chất độn | 20 | **0,24** | **0,170** | **0,090** | **0,060** |",
+                    "| Vải dệt | 20 | **0,08** | **0,070** | **0,060** | **0,045** |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_key_formulas(self):
+        for s in ["hr ≥ 3,33·Dp·θu", "`hrt ≥ 2·ΔS`", "≤ 5,0", "Dr = 0,375",
+                  "Si²/n < 22", "**0,005 rad**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_misprints_and_spot_check_sections(self):
+        self.assertIn("lỗi in", self.TEXT)
+        self.assertIn("(L − W)", self.TEXT)
+        self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()

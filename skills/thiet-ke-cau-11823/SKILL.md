@@ -1,6 +1,6 @@
 ---
 name: thiet-ke-cau-11823
-description: "Trợ lý thiết kế sơ bộ và tra cứu TCVN 11823:2017 (cầu đường bộ Việt Nam). Số liệu khóa theo bản in của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ, Sử dụng, Đặc biệt, Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng của bê tông (Phần 5), hệ số sức kháng theo đất nền và sức kháng cọc đóng, cọc khoan nhồi, cọc siêu nhỏ (Phần 10), hệ số sức kháng mố trụ tường chắn, sức kháng ép nền, lệch tâm, xói ngầm, tường đất có cốt MSE, tường neo, tường mô đun (Phần 11), chọn kích thước sơ bộ dầm và bản mặt cầu, kiểm tra độ võng, hoặc soạn thuyết minh tính toán cầu đường bộ theo TCVN. Từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, nền móng, cọc khoan nhồi, cọc đóng, sức kháng cọc, mố, trụ, tường chắn, tường chắn đất có cốt, MSE, tường neo, 22TCN 272."
+description: "Trợ lý thiết kế sơ bộ và tra cứu TCVN 11823:2017 (cầu đường bộ Việt Nam). Số liệu khóa theo bản in của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ, Sử dụng, Đặc biệt, Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng của bê tông (Phần 5), hệ số sức kháng theo đất nền và sức kháng cọc đóng, cọc khoan nhồi, cọc siêu nhỏ (Phần 10), hệ số sức kháng mố trụ tường chắn, sức kháng ép nền, lệch tâm, xói ngầm, tường đất có cốt MSE, tường neo, tường mô đun (Phần 11), gối cầu và khe co giãn (Phần 14), chọn kích thước sơ bộ dầm và bản mặt cầu, kiểm tra độ võng, hoặc soạn thuyết minh tính toán cầu đường bộ theo TCVN. Từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, nền móng, cọc khoan nhồi, cọc đóng, sức kháng cọc, mố, trụ, tường chắn, tường chắn đất có cốt, MSE, tường neo, 22TCN 272."
 ---
 
 # Thiết kế cầu đường bộ theo TCVN 11823:2017
@@ -40,6 +40,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
 | Nền móng (Phần 10): φ theo đất nền (Bảng 8–12), TTGH đặc biệt, sức kháng cọc đóng, nhóm cọc, sức kháng nhổ, cọc khoan nhồi trong đất dính, đất rời và đá | `references/phan-10-nen-mong.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Mố, trụ, tường chắn (Phần 11): φ theo Bảng 1 và TTGH đặc biệt, sức kháng ép nền, lệch tâm, xói ngầm, ổn định tổng thể, tường hẫng, tường neo, tường đất có cốt MSE (kích thước, ổn định trong–ngoài, ăn mòn, động đất), tường mô đun | `references/phan-11-mo-tru.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
+| Khe co giãn và gối cầu (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3), φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su phương pháp A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi-khe.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. Báo lỗi in pt (38), (59) trước khi tính gối cao su. |
 | Soạn và định dạng thuyết minh, văn phong hồ sơ | `references/thuyet-minh.md` | chạy lệnh tính trước, dán kết quả vào khuôn 4 dòng |
 | Link nguồn gốc, tình trạng hiệu lực, PDF chết link | `references/nguon-chuan.md` | dẫn bảng A (PDF) và bảng B (VSQI). Nói rõ bản đã xác minh sống. |
 
@@ -178,8 +179,12 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Tường MSE (Điều 10): kích thước, ổn định ngoài và trong, ăn mòn, Bảng 2–4, động đất pt 17–34.
   - Tường mô đun (Điều 11).
   - Đã ghi 13 lỗi in (mục I). Chưa số hóa Hình 1–19. Chưa có lệnh script.
-- **Phần 14** — khe co giãn và gối cầu.
-  Chưa đưa hệ số vào bản nháp này. Hỏi tới đâu trả lời thật tới đó.
+- **Phần 14** — TCVN 11823-14:2017 (`references/phan-14-goi-khe.md`). Đã khóa Điều 4–9:
+  - Góc quay dự phòng 0,005 rad (4.2). Khe hở W ≤ 100/75 mm, răng lược, khe mô đun MBJS (Bảng 2–3, pt 1–11).
+  - Gối: φ = 1,0, Bảng 4, lực ngang và mô men pt 12–17.
+  - PTFE Bảng 5–6, mặt trượt cong pt 20–25, gối chậu pt 26–37.
+  - Gối cao su phương pháp B pt 38–68 và phương pháp A pt 69–84, Bảng 7. Đồng thiếc Bảng 8, gối đĩa, dẫn hướng, tấm đệm.
+  - Đã ghi 15 lỗi in (mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
 - **Phần 1, 6, 9, 12, 13** — yêu cầu chung, kết cấu thép, mặt cầu và hệ mặt cầu, kết cấu vùi và ảo hầm, lan can.
   PDF đã có trong `standards/`. Chưa khóa số liệu. Hỏi tới đâu trả lời thật tới đó, không suy diễn.
 - **Tổ chức:** một chuẩn dùng một skill.
