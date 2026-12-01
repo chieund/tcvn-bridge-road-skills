@@ -350,6 +350,28 @@ class Part6Batch12Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch13Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_web_buckling_pt81_84(self):
+        # Pt (81)–(84), tr.101 — đã soi ảnh
+        for s in ["`Fcrw = 0,9·E·k / (D / tw)²` (pt 81)", "`k = 9 / (Dc / D)²` (pt 82)",
+                  "`k = 5,17 / (ds / D)² ≥ 9 / (Dc / D)` (pt 83)", "`k = 11,64 / (Dc − dc)²` (pt 84)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_hybrid_and_web_load_pt85_89(self):
+        # Pt (85)–(89), tr.101–102 — đã soi ảnh
+        for s in ["`Rh = [12 + β·(3ρ − ρ³)] / (12 + 2β)` (pt 85)", "`β = 2·Dn·tw / Afn` (pt 86)",
+                  "`D / tw ≤ 0,95·√(Ek / Fyc)` (pt 87)", "`2·Dc / tw ≤ λrw` (pt 88)",
+                  "`Rb = 1 − [a / (1200 + 300·awc)] · (2·Dc / tw − λrw) ≤ 1,0` (pt 89)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_cracking_and_cover_plate_rules(self):
+        for s in ["`ft ≤ 0,84·(An / Ag)·Fu ≤ Fyt` (pt 80)", "**1 %**", "**400 MPa**", "**300 mm**",
+                  "`fr = 0,24·√f'c`"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
