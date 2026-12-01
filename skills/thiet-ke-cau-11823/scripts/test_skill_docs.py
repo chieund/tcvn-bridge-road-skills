@@ -754,6 +754,15 @@ class Part6FatigueTable3ContinuedReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6FatigueTorsionReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-mo-xoan.md").read_text(encoding="utf-8")
+
+    def test_cross_frame_and_bracing_values(self):
+        for s in ["90 000 N", "**10°**", "**2/3**", "**75 mm**", "**150 mm**", "**100 mm**",
+                  "**Không được hàn đầu trên và đầu dưới**", "**Điều 8.3.6 Phần 9**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
