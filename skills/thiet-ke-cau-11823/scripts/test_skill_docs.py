@@ -813,6 +813,16 @@ class Part6AppendixDReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6AppendixBReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-phu-luc-b.md").read_text(encoding="utf-8")
+
+    def test_limits_and_equations(self):
+        for s in ["485 MPa", "10°", "`D / tw ≤ 150` (B1)", "(B4)", "(B5)", "(B6)", "(B7)",
+                  "(B8)", "(B9)", "(B10)", "(B11)", "(B12)", "(B13)", "(B14)", "(B15)",
+                  "(B16)", "(B17)", "(B18)", "(B19)", "Hình B1"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 

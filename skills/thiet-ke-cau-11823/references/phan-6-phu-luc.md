@@ -27,21 +27,9 @@ Tiêu đề: sức kháng uốn của dầm liên hợp thẳng mặt cắt I tr
   - A3.3 Sức kháng oằn xoắn ngang: chưa đọc (tr.210–212).
 - **A4 Sức kháng uốn theo cánh chịu kéo:** chưa đọc đầy đủ (tr.211–212). Mnt theo A4, được dùng trong pt (A4).
 
-## B. Phụ lục B — Quy định (tr.213–220): phân bố lại mô men trên trụ giữa của cầu thẳng liên tục
+## B. Phụ lục B — chuyển sang file riêng
 
-- **B1 Tổng quát:** áp dụng để tính phân bố lại mô men dầm liên tục mặt cắt chữ I tại trụ giữa, ở TTGH sử dụng và/hoặc cường độ. Chỉ áp dụng cho mặt cắt chữ I thỏa B2.
-- **B2 Điều kiện áp dụng:**
-  - Dầm liên tục thẳng mặt cắt chữ I, đường tim gối không chéo quá **10°** so với đường vuông góc tim cầu, không bố trí khung ngang gián đoạn dọc đường tim này.
-  - Mặt cắt trong đoạn không giằng sát mặt cắt trên trụ giữa có cường độ chảy tối thiểu không vượt **485 MPa**.
-  - Không bố trí lỗ trong phạm vi cánh chịu kéo cách tim mặt cắt trên gối giữa **2 lần** chiều dày bản bụng về hai phía. Các mặt cắt khác có lỗ trên cánh chịu kéo thỏa Điều 10.1.8 sau khi phân bố lại.
-  - Đáp ứng B2.1 đến B2.6 (tỷ lệ bản bụng, tỷ lệ bản cánh chịu nén, chuyển đổi mặt cắt, giằng bản cánh chịu nén, sức kháng cắt, sườn tăng cứng tại gối).
-  - Nếu dùng phương pháp chính xác B6 thì không yêu cầu các mặt cắt trên gối trụ giữa thỏa B2, nhưng không phân bố lại từ mặt cắt không thỏa.
-- **B2.1 Tỷ lệ kích thước bản bụng (tr.214):** bản bụng trong đoạn không giằng có tw thỏa `D / tw ≤ 150` (theo text trích "150"), chi tiết tiếp theo chưa đọc.
-- **B2.2–B2.6:** chưa đọc đầy đủ.
-- **B3 Trạng thái giới hạn sử dụng:** B3.1 tổng quát, B3.2 sức kháng uốn (B3.2.1 các mặt cắt sát trụ giữa), B3.3 mô men phân bố lại (B3.3.1 tại mặt cắt trên gối trụ giữa, B3.3.2 các mặt cắt ở vị trí khác). Chưa đọc công thức.
-- **B4 Trạng thái giới hạn cường độ:** B4.1 sức kháng uốn (B4.1.1 mặt cắt gần gối trên trụ giữa, B4.1.2 các vị trí khác), B4.2 mô men phân bố lại (B4.2.1 tại gối, B4.2.2 các vị trí khác). Chưa đọc công thức.
-- **B5 Mô men dẻo có hiệu:** B5.1 mặt cắt trên gối trụ giữa với đặc trưng tiếp nhận mô men xoay, B5.2 các loại mặt cắt trên gối trụ giữa khác. Chưa đọc.
-- **B6 Phương pháp giải tích chi tiết:** B6.1 tổng quát, B6.2 các đường cong quan hệ mô men – góc quay danh định. Chưa đọc.
+Phụ lục B (tr.213–219) đã chép đầy đủ trong `phan-6-phu-luc-b.md`: điều kiện áp dụng B2.1–B2.6, TTGH sử dụng B3, TTGH cường độ B4, mô men dẻo có hiệu B5, giải tích chi tiết B6 và Hình B1.
 
 ## C. Phụ lục C — Tham khảo (tr.221–236): các bước cơ bản thiết kế kết cấu phần trên cầu thép
 
@@ -66,6 +54,6 @@ Phụ lục D (tr.237–244) đã chép đầy đủ trong `phan-6-phu-luc-d.md`
 ## F. Chưa khóa (đợt sau)
 
 - Phụ lục A: A3.2 phần sau (λrf và công thức nội suy), A3.3 (oằn xoắn ngang), A4 (sức kháng chịu kéo), các pt A12–A17 đầy đủ (tr.207–212).
-- Phụ lục B: B2.1–B2.6 đầy đủ, B3–B6 công thức (tr.214–220).
+- Phụ lục B: đã chuyển sang `phan-6-phu-luc-b.md` (còn pt 111, 146, 156 là tham chiếu chưa đối chiếu).
 - Phụ lục C: các biểu đồ C4.x (hình, không số hóa), tham khảo.
 - Phụ lục D: đã chuyển sang `phan-6-phu-luc-d.md` (còn các pt ⚠ cần soi lại).
