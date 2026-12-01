@@ -335,6 +335,21 @@ class Part6Batch11Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch12Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_composite_moduli_and_mixed_section(self):
+        # Pt (74), tr.96; Điều 10.1.1–10.1.3
+        for s in ["`n = Es / Ec` (pt 74)", "**3n**", "**70 %**", "**250 MPa**", "**120 %**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_flange_bracing_pt75_77(self):
+        # Pt (75)–(77), tr.98 — đã soi ảnh
+        for s in ["`ft ≤ 0,6·Fyf` (pt 75)", "`Lb ≤ 1,2·Lp·√[ Cb·Rb / (fbu / Fyc) ]` (pt 76)",
+                  "`Lb ≤ 1,2·Lp·√[ Cb·Rb / (Mu / Myc) ]` (pt 77)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
