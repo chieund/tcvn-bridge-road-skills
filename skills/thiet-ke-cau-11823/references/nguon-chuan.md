@@ -7,23 +7,30 @@
 > **xác định offset bằng footer từng file khi phiên**, đừng áp máy móc (riêng Phần 5
 > đã kiểm chứng: trang in = trang PDF + 1).
 
-## A. PDF toàn văn đã xác minh còn sống (HEAD 200, ngày 30-11-2026)
+## A. PDF toàn văn đã xác minh còn sống (HEAD 200, ngày 01-12-2026)
 
 Nguồn: cokhicongtrinh.com.vn — kích thước file khớp 100% với bản `standards/` đã dùng
 để khóa số liệu (tức bản máy chính là bản đang public).
 
-| Phần | Tên file trên máy (`standards/`) | Link |
-|---|---|---|
-| 2 — Tổng thể & đặc điểm vị trí | `TCVN 11823_Phan 2_Tong the va dac diem vi tri cau.pdf` (26 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%202_Tong%20the%20va%20dac%20diem%20vi%20tri%20cau.pdf |
-| 3 — Tải trọng & hệ số tải trọng | `TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf` (97 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf |
-| 4 — Phân tích & đánh giá kết cấu | `TCVN11823_Phan 4_Phan-tich-va-danh-gia-ket-cau.pdf` (71 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN11823_Phan%204_Phan-tich-va-danh-gia-ket-cau.pdf |
-| 5 — Kết cấu bê tông | `TCVN 11823_Phan 5_Ket-cau-be-tong.pdf` (192 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%205_Ket-cau-be-tong.pdf |
-| 10 — Nền móng | `TCVN 11823_Phan 10_Nen-mong.pdf` (150 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2010_Nen-mong.pdf |
-| 11 — Mố, trụ & tường chắn | `TCVN 11823_Phan 11_Mo-tru-va-tuong-chan(1).pdf` (71 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2011_Mo-tru-va-tuong-chan(1).pdf |
-| 14 — Khe co giãn & gối cầu | `TCVN 11823_Phan 14_Khe-co-gian-va-goi-cau.pdf` (64 tr.) | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2014_Khe-co-gian-va-goi-cau.pdf |
+**Đủ 12/12 Phần của bộ tiêu chuẩn.** Bộ tiếng Việt không có Phần 7 và Phần 8 (xem mục C).
 
-Chưa có nguồn public đã xác minh: Phần 1 (yêu cầu chung), 6 (thép), 9 (mặt cầu),
-12 (kết cấu vùi), 13 (lan can) — hỏi tới thì nói chưa có bản khóa + dẫn mục B.
+| Phần | Tên file trên máy (`standards/`) | Trang | Link |
+|---|---|---|---|
+| 1 — Yêu cầu chung | `TCVN 11823_Phan 1_Yeu-cau-chung.pdf` | 10 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%201_Yeu-cau-chung.pdf |
+| 2 — Tổng thể & đặc điểm vị trí | `TCVN 11823_Phan 2_Tong the va dac diem vi tri cau.pdf` | 26 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%202_Tong%20the%20va%20dac%20diem%20vi%20tri%20cau.pdf |
+| 3 — Tải trọng & hệ số tải trọng | `TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf` | 97 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf |
+| 4 — Phân tích & đánh giá kết cấu | `TCVN11823_Phan 4_Phan-tich-va-danh-gia-ket-cau.pdf` | 79 | https://cokhicongtrinh.com.vn/upload/files/TCVN11823_Phan%204_Phan-tich-va-danh-gia-ket-cau.pdf |
+| 5 — Kết cấu bê tông | `TCVN 11823_Phan 5_Ket-cau-be-tong.pdf` | 192 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%205_Ket-cau-be-tong.pdf |
+| 6 — Kết cấu thép | `TCVN 11823_Phan 6_Ket-cau-thep.pdf` | 243 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%206_Ket-cau-thep.pdf |
+| 9 — Mặt cầu & hệ mặt cầu | `TCVN 11823_Phan 9_Mat-cau-va-he-mat-cau.pdf` | 29 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%209_Mat-cau-va-he-mat-cau.pdf |
+| 10 — Nền móng | `TCVN 11823_Phan 10_Nen-mong.pdf` | 150 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2010_Nen-mong.pdf |
+| 11 — Mố, trụ & tường chắn | `TCVN 11823_Phan 11_Mo-tru-va-tuong-chan(1).pdf` | 71 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2011_Mo-tru-va-tuong-chan(1).pdf |
+| 12 — Kết cấu vùi & ảo hầm | `TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf` | 83 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2012_Ket-cau-vui-va-ao-ham.pdf |
+| 13 — Lan can | `TCVN 11823_Phan 13_Lan-can.pdf` | 28 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2013_Lan-can.pdf |
+| 14 — Khe co giãn & gối cầu | `TCVN 11823_Phan 14_Khe-co-gian-va-goi-cau.pdf` | 64 | https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%2014_Khe-co-gian-va-goi-cau.pdf |
+
+Quy tắc offset đã kiểm chứng cho cả 12 file: **trang in = trang PDF + 1**.
+Kiểm tra bằng footer trang cuối: PDF 10 trang in số 11, PDF 243 trang in số 244.
 
 ## B. Trang tra cứu tình trạng hiệu lực (nguồn thứ cấp — mở bằng browser)
 
