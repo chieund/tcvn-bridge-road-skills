@@ -5,13 +5,13 @@
 > Đợt 32 khóa: Điều 12.3 (sức kháng cắt cấu kiện liên hợp, pt 313–314, tr.166–167), Điều 13.1 (tổng quát liên kết và mối nối, tr.167–168), Điều 13.2.1 và 13.2.1.1 (liên kết bulông, tổng quát và ma sát, tr.168–169).
 > Đợt 1–31: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-31.md`.
 > CHƯA khóa: Điều 12.3.2.2 (ống tròn, pt không đầy đủ, tr.167), Điều 13.2.2 trở đi (liên kết bulông, tr.169–180), Điều 13.3–13.7 (tr.180–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Đã soi ảnh: chưa. Đợt này chép từ text trích PDF.
+> Đã soi ảnh: có, tr.166–167 (pt 313–314 khớp với ảnh).
 
 ## A. Sức kháng cắt cấu kiện liên hợp — Điều 12.3 (tr.166–167)
 
 A.1 Thép hình bọc bê tông — Điều 12.3.1 (tr.166). Sức kháng cắt danh định, pt (313):
 
-`Vn = 0,58·Fyw·D·tw + (Av·Fyr·(d − c)) / s` (pt 313, đọc từ text trích; cần soi ảnh tr.166)
+`Vn = 0,58·Fyw·D·tw + (Av·Fyr·(d − c)) / s` (pt 313, đã soi ảnh tr.166)
 
 Trong đó:
 - Fyw: cường độ chảy nhỏ nhất quy định của bản bụng thép hình (MPa).
@@ -23,7 +23,7 @@ Trong đó:
 - d: chiều cao của cấu kiện trong mặt phẳng cắt (mm).
 - c: khoảng cách từ tim của cốt thép dọc đến bề mặt gần nhất của cấu kiện trong mặt phẳng uốn (mm).
 
-Lưu ý: pt (313) được đọc từ text, không chắc chắn về thứ tự các số hạng. Xem mục C.
+Lưu ý: pt (313) đã soi ảnh, thứ tự các số hạng khớp với bản in. Xem mục C.
 
 A.2 Ống thép nhồi bê tông — Điều 12.3.2 (tr.167).
 
@@ -66,8 +66,8 @@ C.2 Liên kết bulông ma sát — Điều 13.2.1.1 (tr.168–169):
 
 ## D. Lỗi in và điểm cần lưu ý
 
-- **Pt (313) (tr.166):** text trích có cấu trúc `0,58·Fyw·D·tw + Av·Fyr·(d − c)/s`. Thứ tự và dấu cộng chưa xác nhận. Cần soi ảnh tr.166.
-- **Pt (314) (tr.167):** `Vn = 1,16·D·tw·Fy`. Chưa soi ảnh.
+- **Pt (313) (tr.166):** đã soi ảnh, khớp: `0,58·Fyw·D·tw + Av·Fyr·(d − c)/s`.
+- **Pt (314) (tr.167):** đã soi ảnh, khớp: `Vn = 1,16·D·tw·Fy` (bản in ghi `Fy` trong pt, `Fy` là cường độ chảy của ống).
 - **Điều 12.3.2.2 (tr.167):** công thức ống tròn không đầy đủ trong text trích. Chưa khóa.
 - **Điều 13.1 (tr.167):** "Chiều dày của các thép góc liên kết đầu ... không được nhỏ hơn 10 mm." Ghi nguyên văn.
 - **Điều 13.2.1 (tr.168):** "vảy" dùng thay "vẩy" trong bản in. Ghi nguyên văn.
