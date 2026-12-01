@@ -804,6 +804,16 @@ class Part12LongSpanReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12BoxCulvertReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-hop.md").read_text(encoding="utf-8")
+
+    def test_box_culvert_tables_and_equations(self):
+        for s in ["`Mpc ≥ CH · Pc · [Mdlu + Mllu]` (18)", "`CH = 1,15 − (H − 420) / 4200` (20)",
+                  "| 8 | 0,63 | 0,70 | 0,82 | 0,93 |", "| 142 000 | 1,00 |", "| Rh | 0,66 | 0,74 | 0,87 | 1,00 |",
+                  "`t = tb · RAL · Rc · Rf` (22)", "**1900 kg/m³**", "**1370 mm**", "**1,2**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
