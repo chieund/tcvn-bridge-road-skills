@@ -1224,5 +1224,27 @@ class Part3WindReference(unittest.TestCase):
         self.assertIn("⚠", self.TEXT)
 
 
+class Part3LoadingRulesReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-van-dung-tai-trong.md").read_text(encoding="utf-8")
+
+    def test_buried_distribution_formulas(self):
+        self.assertIn("A_LL = l_w · w_w", self.TEXT)
+        self.assertIn("H_int-t = (s_w − w_i − 0,06·D_i) / LLDF", self.TEXT)
+        self.assertIn("P_L = P · (1 + IM/100) · m / A_LL", self.TEXT)
+        self.assertIn("| Tất cả loại cống khác và kết cấu vùi trong đất | 1,15 |", self.TEXT)
+
+    def test_fatigue_and_pedestrian_values(self):
+        self.assertIn("ADTT_SL = p · ADTT", self.TEXT)
+        self.assertIn("| ≥ 3 | 0,80 |", self.TEXT)
+        self.assertIn("9000 mm", self.TEXT)
+        self.assertIn("3×10⁻³ MPa", self.TEXT)
+        self.assertIn("4×10⁻³ MPa", self.TEXT)
+        self.assertIn("14,6 N/mm", self.TEXT)
+
+    def test_open_warnings_present(self):
+        self.assertIn("LLDF(H)", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()
