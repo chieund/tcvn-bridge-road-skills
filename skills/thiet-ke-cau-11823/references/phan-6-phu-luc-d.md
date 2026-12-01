@@ -134,7 +134,7 @@
   `Dcp = [D / (2·Aw·Fyw)]·[Fyt·At + Fyw·Aw + Fyrs·Ars − Fyc·Ac]` (D7)
 
 - Với mọi mặt cắt không liên hợp khác: `Dcp = D`.
-- ⚠ Pt (D5) và (D7) trong ảnh có dạng giống hệt nhau. Điều kiện áp dụng khác nhau (D5: mặt cắt liên hợp mô men âm; D7: không liên hợp với điều kiện D6). Cần soi lại xem có in lỗi không.
+- Đã soi lại ở 220 dpi (tr.242): D5 và D7 ghi giống hệt nhau. Điều kiện áp dụng khác nhau (D5: mặt cắt liên hợp mô men âm; D7: không liên hợp với điều kiện D6). Giữ nguyên bản in. ⚠ Có thể in lỗi.
 
 ## D4. Oằn xoắn ngang khi Cb > 1,0 (tr.242–243)
 
@@ -149,7 +149,7 @@ Với chiều dài không giằng mà trong khoảng đó cấu kiện có dạn
   - Nếu `Lb ≤ π·rt·√(Cb·E/(Rh·Fyc))`: `Fnc = Rb·Rh·Fyc` (D11)
   - Nếu khác: `Fnc = Fcr ≤ Rb·Rh·Fyc` (D12)
 - Tất cả ký hiệu trong các pt trên lấy theo định nghĩa trong Điều 10.8.2.3.
-- ⚠ Pt (D10) và (D11) trong ảnh có dấu ngoặc phức tạp. Đã chép theo cấu trúc ảnh, chưa đối chiếu với Điều 10.8.2.3 (đợt 14–16).
+- Đã soi lại ở 220 dpi (tr.242): D10 và D11 khớp với ảnh. Chưa đối chiếu với Điều 10.8.2.3 (đợt 14–16).
 
 ### D4.2 Theo Điều A3.3 (tr.242–243)
 Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức kháng oằn xoắn ngang của cánh chịu nén lấy như sau:
@@ -161,8 +161,8 @@ Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức
   - Nếu `Lb ≤ 1,95·rt·(Cb·Sxc·E)/(Rpc·Myc)·√(J/(Sxc·h))·√(1 + √(1 + 6,76·(Rpc·Myc·Sxc·h/(Cb·Sxc·E·J))²))`: `Mnc = Rpc·Myc` (D16)
   - Nếu khác: `Mnc = Fcr·Sxc ≤ Rpc·Myc` (D17)
 - Tất cả ký hiệu trong các pt trên lấy theo định nghĩa trong Điều A3.3.
-- ⚠ Pt (D16) đọc từ ảnh, dạng căn lồng nhau. Cần soi lại với tr.243 ở độ phân giải cao hơn trước khi dùng.
-- ⚠ Pt (D15) và (D16) viết `Lb·Lp` và `Lr·Lp` trong ảnh (không có dấu chia). Có thể là in ký hiệu đứng cạnh nhau. Ghi nguyên văn.
+- Đã soi lại ở 220 dpi (tr.243): D16 khớp với ảnh (căn lồng nhau).
+- ⚠ Pt (D15) (tr.243) ghi `(Lb·Lp)/(Lr·Lp)` trong ảnh, thiếu dấu trừ. Có thể là in mất dấu, bản chuẩn là `(Lb − Lp)/(Lr − Lp)` như D10. Giữ nguyên bản in, không dùng trước khi đối chiếu.
 
 ## D5. Lực tập trung đặt vào bản bụng không có sườn tăng cứng gối (tr.243–244)
 
@@ -206,7 +206,7 @@ Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức
     - Nếu `N/d > 0,2`: `Rn = 0,4·tw²·[1 + (4N/d − 0,2)·(tw/tf)^1,5]·√(E·Fyw·tf/tw)` (D24)
   - `φw` = hệ số sức kháng chống phình bản bụng theo Điều 5.4.2.
   - `tf` = chiều dày cánh chịu tải trọng tập trung hoặc phản lực gối (mm).
-- ⚠ Pt (D22)–(D24) đọc từ ảnh. Điều kiện "lớn hơn d/2" ở D22 là từ bản in.
+- Đã soi lại ở 220 dpi (tr.244): D22–D24 khớp với ảnh, điều kiện "lớn hơn d/2" ở D22 đúng như bản in.
 
 ## E. Lỗi in và điểm cần lưu ý
 
@@ -221,5 +221,5 @@ Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức
 
 ## F. Chưa khóa (đợt sau)
 
-- Các pt có ⚠ ở trên: cần soi lại ở độ phân giải cao hơn (tr.241 D3, tr.242 D4.1, tr.243 D4.2 và D5.3).
+- Đã soi lại D5/D7, D10/D11, D15, D16, D22–D24 ở 220 dpi. Còn ⚠ do nghi in lỗi: D5/D7 (trùng nhau) và D15 (thiếu dấu trừ).
 - Không có phần nào của Phụ lục D còn lại chưa đọc. Trang in 237–244 đã đọc hết.
