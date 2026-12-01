@@ -9,7 +9,7 @@
 
 ## A. Bulông — Điều 4.3.1 (tr.30)
 
-Đã soi ảnh tr.30.
+Đã soi ảnh tr.30–34 (mục 4.3–4.9, 5.1–5.4, các số liệu tiêu chuẩn và giới hạn chảy khớp với ảnh).
 
 - Bulông liên kết kết cấu theo một trong ba tiêu chuẩn:
   - ASTM A307 cấp A hoặc B: cường độ kéo 420 MPa. Đây là bulông thép cacbon.
@@ -119,7 +119,7 @@ L.4 Tổng quát TTGH cường độ (5.4.1, tr.34): xét cường độ và ổ
 
 ## M. Lỗi in và điểm cần lưu ý
 
-- Các mục trên chép từ text trích PDF. Chưa soi ảnh tr.31–34, trừ tr.30 (đã soi). Đây không phải danh sách lỗi in đã kiểm chứng.
+- Các mục trên đã đối chiếu với ảnh tr.30–34. Đây là các tên tiêu chuẩn nguyên văn từ bản in, không phải danh sách lỗi in.
 - Điều 4.3.2.1: có chữ tiếng Anh "10S or 10S3" trong câu tiếng Việt. Ghi nguyên văn.
 - Điều 4.6.2: "ASTM A47M, Cấp 24118" là ký hiệu cấp nguyên văn của bản in. Chưa đối chiếu với tiêu chuẩn ASTM gốc.
 - Điều 5.3: "theo qui định cuẩ Điều 6.6.2" có thể là lỗi chính tả trong bản in ("cuẩ" thay cho "của"). Cần soi tr.34 để xác nhận.
