@@ -5,7 +5,7 @@
 > Phạm vi đợt này: Điều 13.7.2 (phần cuối: sườn tăng cứng bản bụng liên kết khung cứng, pt 351–352, tr.192), Điều 14.1 (nhịp dầm chạy dưới, tr.192), Điều 14.2.1–14.2.7 (giàn: tổng quát, cấu kiện, ứng suất thứ cấp, vách ngang, độ vồng, đường truyền lực, giằng khung cổng và chống lắc, tr.193–194).
 > Đợt 1–42: xem `phan-6-thep-dot-*.md` và `phan-6-mo*.md`.
 > CHƯA khóa: Điều 14.2.7.3 phần sau và Điều 14.2.8 trở đi (tr.195–202), Điều 14.3 (kết cấu phần trên có bản trực hướng, tr.202), Điều 14.4 (vòm bản bụng đặc, tr.203), Phụ lục A–D.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 351–352 là dạng bất đẳng thức có biến nhiều, chỉ ghi biến. Cần soi tr.192 trước khi dùng.
+> Lưu ý: Pt 351–352 đã soi ảnh tr.192 (xem mục B và D). Các mục khác của đợt này vẫn chép từ text trích.
 
 ## A. Liên kết khung cứng — phần cuối Điều 13.7.2 (tr.191–192)
 
@@ -22,7 +22,12 @@ Biến số của pt (351)–(352):
 - tc: chiều dày của bản cánh của cấu kiện được tăng cứng (mm).
 - Af: diện tích của bản cánh truyền tải trọng tập trung (mm²).
 
-Dạng đầy đủ của pt (351) và (352) chưa khóa (text trích dạng bất đẳng thức, không chắc chắn). Xem mục D.
+Dạng đầy đủ của pt (351) và (352) đã soi ảnh tr.192:
+
+- `tw < Af / (tb + 5k)` (351)
+- `tc < 0,4·√Af` (352)
+
+Ở pt (351), ảnh ghi `tb` trong mẫu, nhưng danh mục biến không định nghĩa `tb`. Có thể là `tp` (chiều dày bản cánh truyền lực tập trung). Xem mục D.
 
 ## B. Nhịp dầm chạy dưới — Điều 14.1 (tr.192)
 
@@ -75,7 +80,8 @@ C.7.3 Nhịp giàn chạy trên (đầu phần, tr.194):
 
 ## D. Lỗi in và điểm cần lưu ý
 
-- **Pt (351)–(352) (tr.192):** dạng bất đẳng thức, text trích không đủ rõ. Chưa khóa.
+- **Pt (351) (tr.192):** ảnh ghi `tw < Af/(tb + 5k)`. Biến `tb` không có trong danh mục biến dưới pt. ⚠ Có thể in lỗi, cần đối chiếu với nguồn khác.
+- **Pt (352) (tr.192):** ảnh ghi `tc < 0,4·√Af`. Khớp với biến đã liệt kê.
 - **Điều 14.2.1 (tr.193):** "các tiết điểm đầu mạ thượng" và "giàn chủ" là cách viết bản in. Ghi nguyên văn.
 - **Điều 14.2.6 (tr.194):** câu dài "thanh mạ giàn... có thể lấy như đường định cữ". Ghi nguyên văn.
 - **Điều 14.2.7.3 (tr.194):** đoạn sau "hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn ..." tiếp tục tr.195. Chưa đọc hết.

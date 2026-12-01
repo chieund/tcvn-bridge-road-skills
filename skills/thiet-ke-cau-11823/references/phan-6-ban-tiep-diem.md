@@ -5,7 +5,7 @@
 > Phạm vi: Điều 14.2.7.3 phần cuối (tr.194–195), Điều 14.2.8.1–14.2.8.5 (bản tiếp điểm: tổng quát, nhiều lớp, sức kháng cắt pt 353, sức kháng nén pt 354–355, sức kháng kéo, tr.195–198), Hình 6–8.
 > Đợt 1–43: xem các file `phan-6-*.md`.
 > CHƯA khóa: Điều 14.2.8.5 phần cuối và 14.2.8.6–14.2.8.7 (tr.198–199), Điều 14.2.9 trở đi (thanh mạ chịu nén, tr.199–202), Điều 14.3 (tr.202), Điều 14.4 (tr.203), Phụ lục A–D.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 355 có dạng phân số chưa rõ, cần soi tr.197.
+> Lưu ý: pt (353)–(355) đã soi ảnh tr.197 (pt 355 đã khóa, xem mục B.4). Các mục khác vẫn chép từ text trích.
 
 ## A. Giằng chống lắc nhịp giàn chạy trên — phần cuối 14.2.7.3 (tr.194–195)
 
@@ -56,7 +56,11 @@
 
   Trong đó: φcg hệ số sức kháng chịu nén của bản tiếp điểm giàn theo Điều 5.4.2. Pn sức kháng chịu nén danh định của một mặt cắt chịu nén Whitmore theo pt 24 hoặc 25 (Điều 9.4.1, xem đợt 6), khi thích hợp (N).
 
-- Khi tính Pn: hệ số chiết giảm theo độ mảnh Q lấy bằng **1,0**. Sức kháng oằn tới hạn đàn hồi Pe được tính theo pt (355). Dạng đầy đủ của pt (355) chưa khóa: text trích không rõ.
+- Khi tính Pn: hệ số chiết giảm theo độ mảnh Q lấy bằng **1,0**. Sức kháng oằn tới hạn Pe tính theo pt (355), đã soi ảnh tr.197:
+
+  `Pe = 3,29·E / (Lmid / tg)² · Ag` (355)
+
+  ⚠ Bản in ghi "tới hạn dẻo" trong câu dẫn (text layer và ảnh khớp). Về bản chất, công thức này là sức kháng oằn Euler (đàn hồi). Giữ nguyên bản in.
 
 - Biến của pt (355): Ag diện tích nguyên của mặt cắt Whitmore dựa trên giả thiết góc phân bố **30°** (Hình 8, tr.198) (mm²). Mặt cắt Whitmore không bị giảm đi nếu giao với đường lỗ bulông của thanh bên cạnh. Lwid khoảng cách từ giữa mặt cắt Whitmore đến đường đinh nối của thanh gần nhất theo hướng trục tim thanh (mm). tg chiều dày của bản tiếp điểm (mm). Lmid: chiều dài trong Hình 8.
 
@@ -71,7 +75,7 @@
 
 - **Pt (353) (tr.195):** `Vr = φvy·0,58·Fy·Avg·Ω`. Đọc từ text, chưa soi ảnh.
 - **Pt (354) (tr.197):** `Pr = φcg·Pn`. Đọc từ text, chưa soi ảnh.
-- **Pt (355) (tr.197):** dạng phân số không rõ trong text trích (có "3,29" và các biến Ag, Lwid, tg, Lmid). Chưa khóa. Cần soi ảnh.
+- **Pt (355) (tr.197):** đã soi ảnh. `Pe = 3,29E/(Lmid/tg)²·Ag`. Biến `Lwid` nêu trong text không xuất hiện trong pt (355) của ảnh. Ghi nguyên văn, cần đối chiếu nếu dùng.
 - **Điều 14.2.8.4 (tr.197):** "Các qui định của Điều này không được áp dụng cho kiểm toán bản nối của thanh mạ chịu nén." Ghi nguyên văn.
 - **Điều 14.2.8.5 (tr.198):** tham chiếu "Phương trình 15 và 16" của Điều 8.2.1 (đợt 4). Ghi nguyên văn.
 
