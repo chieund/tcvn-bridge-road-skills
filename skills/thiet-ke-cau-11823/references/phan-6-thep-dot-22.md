@@ -4,8 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 22 khóa: Điều 10.11.2.4.2 (phần cuối: sườn gối khi cường độ bản bụng và sườn khác nhau), Điều 10.11.3 (sườn tăng cứng dọc: tổng quát pt 199, chiều rộng nhô ra pt 200, mô men quán tính pt 201–205), Điều 10.12.1–10.12.2.3 (bản táp: chiều dài tối thiểu pt 206, điểm dừng, đầu nối bulông).
 > Đợt 1–21: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-21.md`.
-> CHƯA khóa: pt 201 (tr.133), Điều 10.12.2.3 phần sau (tr.135–136), Điều 11–14, Điều 6.1 (mỏi, tr.36–59).
-> Đã soi ảnh: tr.134 (pt 202–206). Pt 199–200 và 201 chép từ text (pt 201 chưa soi ảnh tr.133). Pt 200 chưa soi ảnh.
+> CHƯA khóa: Điều 10.12.2.3 phần sau (tr.135–136), Điều 11–14, Điều 6.1 (mỏi, tr.36–59).
+> Đã soi ảnh: tr.133–134 (pt 199–206). Khớp với bản ghi, trừ chỗ ghi chú về ký hiệu.
 
 ## A. Sườn gối khi thép bản bụng và thép sườn khác nhau — Điều 10.11.2.4.2 (tr.132–133)
 
@@ -23,15 +23,17 @@ B.1 Tổng quát — Điều 10.11.3.1 (tr.133). Chép từ text:
 
   Trong đó: φf theo Điều 5.4.2; Fys cường độ chảy nhỏ nhất quy định của sườn tăng cứng (MPa); Rh theo Điều 10.1.10.1.
 
-B.2 Chiều rộng phần nhô ra — Điều 10.11.3.2 (tr.133). Chép từ text, chưa soi ảnh tr.133.
+B.2 Chiều rộng phần nhô ra — Điều 10.11.3.2 (tr.133), đã soi ảnh.
 
-Pt (200), chép từ text trích, chưa soi ảnh: `bt ≤ 0,48·ts·√(E / Fys)`.
+Pt (200), đã soi ảnh: `bλ ≤ 0,48·ts·√(E / Fys)` (200). Ký hiệu chiều rộng nhô ra là `bλ` (chỉ số dưới λ).
 
 Trong đó: ts chiều dày của sườn tăng cứng (mm). Ký hiệu chiều rộng của text trích không rõ là bt hay bs. Xác nhận trước khi dùng.
 
-B.3 Mô men quán tính và bán kính quán tính — Điều 10.11.3.3 (tr.133–134). Đã soi ảnh tr.134 (pt 202–205). Pt 201 chép từ text.
+B.3 Mô men quán tính và bán kính quán tính — Điều 10.11.3.3 (tr.133–134). Đã soi ảnh (pt 201–205).
 
-Độ cứng của sườn tăng cứng dọc phải đảm bảo pt (201). Chưa khóa: text trích PDF không đủ rõ để chép công thức. Xem mục D.
+Độ cứng của sườn tăng cứng dọc phải đảm bảo pt (201), đã soi ảnh tr.133:
+
+`Iλ ≥ D·tw³·[2,4·(do / D)² − 0,13]·β` (201)
 
 Và pt (202), đã soi ảnh:
 
@@ -83,15 +85,14 @@ C.2 Yêu cầu về đầu nối bản táp — Điều 10.12.2 (tr.135):
 
 ## D. Lỗi in và điểm cần lưu ý
 
-- **Pt (201) (tr.133):** chép từ text trích PDF, chưa soi ảnh. Công thức đầy đủ chưa khóa. Không dùng cho hồ sơ trước khi soi lại.
-- **Pt (200) (tr.133):** dùng ký hiệu bs trong text, trong bản in là bt. Chưa soi ảnh. Xác nhận trước khi dùng.
+- **Pt (201) (tr.133):** đã soi ảnh, khớp.
+- **Pt (200) (tr.133):** đã soi ảnh. Ký hiệu chiều rộng nhô ra là `bλ` trên ảnh; bản ghi cũ dùng `bt` và đã sửa.
 - **Pt (202) (tr.134, đã soi ảnh):** bản in ghi `r ≥ 0,16·do·√(Fyc/E) / √(1 − 0,6·Fyc/(Rh·Fys))`. Ghi nguyên văn.
 - **Điều 10.11.3.3 (tr.133–134):** ký hiệu "Il" trong danh sách và "I_l" trong pt. Ghi nguyên văn.
 - **Điều 10.12.2.3 (tr.135):** "Khi đầu bản táp bắt bulông..." — trình tự lắp ráp chưa khóa.
 
 ## E. Chưa khóa (đợt sau)
 
-- Pt (201) đầy đủ (tr.133).
 - Điều 10.12.2.3 phần trình tự lắp ráp (tr.136).
 - Điều 11 (mặt cắt hộp, tr.136–151), Điều 12 (tr.152–166), Điều 13 (tr.167–191), Điều 14 (tr.192–202).
 - Điều 6.1 (mỏi, tr.36–59).
