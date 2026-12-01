@@ -2,86 +2,76 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 25 khóa: Điều 11.8.1 (mô men âm, tổng quát pt 229–230), Điều 11.8.2.1–11.8.2.2 (bản cánh hộp chịu nén không có sườn tăng cứng dọc, pt 231–243), Điều 11.8.2.3 (có sườn tăng cứng dọc, phần đầu pt 244–245).
+> Đợt 25 khóa: Điều 11.8.1 (mô men âm, pt 229–230), Điều 11.8.2.1–11.8.2.3 (bản cánh hộp chịu nén, pt 231–245). Đã soi ảnh tr.146–149 (viết lại đợt này, thay bản chép từ text cũ).
 > Đợt 1–24: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-24.md`.
-> CHƯA khóa: Điều 11.8.2.3 phần sau pt 245 (tr.149–150), Điều 11.8.3 (sức kháng bản cánh chịu kéo, tr.150), Điều 11.9–11.11, Điều 12–14, Điều 6.1 (mỏi).
-> Đã soi ảnh: chưa soi ảnh đợt này. Tất cả pt chép từ text trích PDF. Cần soi lại tr.146–149 trước khi dùng cho hồ sơ.
+> CHƯA khóa: Điều 11.8.3 (tr.150, pt 247 đã có ở đợt 26), Điều 11.9–11.11 (đợt 26), Điều 12–14 (đợt 27–45), Điều 6.1 (mỏi).
+> Lưu ý: các chỗ đánh dấu ⚠ là nghi lỗi in, cần đối chiếu với nguồn khác trước khi dùng.
 
 ## A. Tổng quát — Điều 11.8.1 (tr.146)
 
 A.1 Bản cánh hộp chịu nén, TTGH cường độ, pt (229):
 
-`fbu ≤ φf·Fnc` (pt 229)
+`fbu ≤ φf·Fnc` (229)
 
-Trong đó: fbu ứng suất dọc bản cánh do tải trọng tính toán, không tính hiệu ứng vênh (MPa). Fnc sức kháng uốn danh định của bản cánh theo Điều 11.8.2 (MPa).
+Trong đó: `fbu` ứng suất dọc bản cánh do tải trọng tính toán gây ra tại mặt cắt đang xét, không tính đến hiệu ứng của ứng suất vênh (MPa). `Fnc` sức kháng uốn danh định của bản cánh xác định theo Điều 11.8.2 (MPa). `φf` hệ số sức kháng uốn theo Điều 5.4.2.
 
 A.2 Bản cánh hộp liên tục chịu kéo, pt (230):
 
-`fbu ≤ φf·Fnt` (pt 230)
+`fbu ≤ φf·Fnt` (230)
 
-Trong đó: Fnt sức kháng uốn danh định của bản cánh theo Điều 11.8.3 (MPa).
+Trong đó: `Fnt` sức kháng uốn danh định của bản cánh xác định theo Điều 11.8.3 (MPa).
 
-## B. Sức kháng uốn của bản cánh hộp chịu nén — Điều 11.8.2 (tr.146–148)
+## B. Sức kháng uốn của bản cánh hộp chịu nén — Điều 11.8.2 (tr.146–149)
 
-B.1 Tổng quát — Điều 11.8.2.1: sức kháng uốn danh định của bản cánh hộp chịu nén không có sườn tăng cứng dọc theo Điều 11.8.2.2. Có sườn tăng cứng dọc theo Điều 11.8.2.3.
+B.1 Tổng quát — Điều 11.8.2.1 (tr.146): sức kháng uốn danh định của bản cánh hộp chịu nén không có sườn tăng cứng dọc xác định theo Điều 11.8.2.2. Với bản cánh có sườn tăng cứng dọc, xác định theo Điều 11.8.2.3.
 
-B.2 Bản cánh mặt hộp không có sườn tăng cứng — Điều 11.8.2.2 (tr.146–148). Sức kháng uốn danh định Fnc, pt (231), dạng `Fnc = Fcb + (Fcv...)`. Chưa khóa dạng đầy đủ của pt (231) vì text trích không rõ. Biến và quan hệ:
+B.2 Bản cánh mặt hộp không có sườn tăng cứng — Điều 11.8.2.2 (tr.146–148). Sức kháng uốn danh định:
 
-- Fcb: sức kháng ổn định nén danh định của bản cánh mặt hộp chỉ chịu nén. Xác định như sau:
+`Fnc = Fcb · √(1 − (fv / (φv·Fcv))²)` (231)
 
-  - Nếu `λf ≤ λp`: `Fcb = Rb·Rh·Fyc·Δ` (pt 232).
+Trong đó:
+- `Fcb` sức kháng ổn định nén danh định của bản cánh mặt hộp chỉ chịu nén, xác định như sau:
+  - Nếu `λf ≤ λp`: `Fcb = Rb·Rh·Fyc·Δ` (232).
+  - Nếu `λp < λf ≤ λr` (ghi theo ảnh tr.147 là "λf ≤ λp < λr", ⚠ điều kiện này có thể in nhầm, đối chiếu trước khi dùng):
 
-  - Nếu `λp < λf ≤ λr`: pt (233). Chưa khóa, text trích không đủ rõ. Xem mục D.
+    `Fcb = Rb·Rh·Fyc·[Δ − (Δ − (Δ − 0,3)/Rh)·((λf − λp) / (λr − λp))]` (233)
 
-  - Nếu `λf > λr`: `Fcb = 0,9·E·k / λf²` (pt 234, dạng đọc từ text, chưa soi ảnh). Xem mục D về Rb.
+  - Nếu `λf > λr`: `Fcb = 0,9·E·Rb·k / λf²` (234).
+- `Fcv` sức kháng ổn định cắt của bản cánh mặt hộp chỉ chịu cắt, xác định như sau:
+  - Nếu `λf ≤ 1,12·√(E·ks / Fyc)`: `Fcv = 0,58·Fyc` (235).
+  - Nếu `1,12·√(E·ks / Fyc) < λf ≤ 1,40·√(E·ks / Fyc)`: `Fcv = 0,65·√(Fyc·E·ks) / λf` (236).
+  - Nếu `λf > 1,40·√(E·ks / Fyc)`: `Fcv = 0,9·E·ks / λf²` (237).
+- `λf = bfc / tfc` (238), tỷ số độ mảnh bản cánh chịu nén.
+- `λp = 0,57·√(E·k / (Fyc·Δ))` (239).
+- `λr = 0,95·√(E·k / Fyr)` (240).
+- `Δ = √(1 − 3·(fv / Fyc)²)` (241).
+- `fv = T / (2·A0·tfc)` (242), ứng suất cắt do xoắn St. Venant trong bản cánh mặt hộp do tải trọng tính toán của mặt cắt đang xét (MPa).
+- `Fyr` giá trị nhỏ hơn giữa ứng suất nén trong bản cánh khi bắt đầu chảy danh định, xét đến hiệu ứng của ứng suất dư, và cường độ chảy nhỏ nhất quy định của bản bụng (MPa). Bản in ghi công thức `(Δ − 0,3)·Fyc ≤ Fyw` (243) ở dạng điều kiện giới hạn. ⚠ Đối chiếu trước khi dùng.
+- `k` = 4,0 (hệ số ổn định oằn của tấm với ứng suất pháp phân bố đều).
+- `ks` = 5,34 (hệ số ổn định oằn của tấm với ứng suất cắt).
+- `bfc` bề rộng bản cánh hộp chịu nén giữa hai bản bụng (mm).
+- `A0` diện tích bao trong lòng hộp (mm²).
+- `Rb` hệ số phân tán tải trọng bản bụng theo Điều 10.1.10.2.
+- `Rh` hệ số lai theo Điều 10.1.10.1.
+- `T` nội lực xoắn do tải trọng tính toán (N·mm).
+- `φf`, `φv` hệ số sức kháng theo Điều 5.4.2.
 
-- Fcv: sức kháng ổn định cắt của bản cánh mặt hộp chỉ chịu cắt:
-  - Nếu `λf ≤ 1,12·√(E·ks / Fyc)`: `Fcv = 0,58·Fyc` (pt 235).
-  - Nếu `1,12·√(E·ks / Fyc) < λf ≤ 1,40·√(E·ks / Fyc)`: `Fcv = 0,65·Fyc·√(ks·E / λf)` (pt 236, đọc từ text, chưa soi ảnh).
-  - Nếu `λf > 1,40·√(E·ks / Fyc)`: `Fcv = 0,9·ks·E / λf²` (pt 237).
+B.3 Bản cánh mặt hộp có sườn tăng cứng dọc — Điều 11.8.2.3 (tr.148–149): sức kháng uốn danh định của bản cánh mặt hộp chịu nén có sườn tăng cứng dọc tính như Điều 11.8.2.2, với các thay thế sau:
 
-- λf: tỷ số độ mảnh bản cánh chịu nén, `λf = bfc / tfc` (pt 238).
-- λp: `λp = 0,57·√(E / Fyc)` (pt 239).
-- λr: `λr = 0,95·√(E / Fyr)` (pt 240, dạng đọc từ text). Xem mục D về k.
-- Δ: `Δ = √(1 − 3·(fv / Fyc)²)` (pt 241) — text ghi `1 − (fv/Fyc)²·3`. Chưa soi ảnh.
-- fv: ứng suất cắt do xoắn St. Venant trong bản cánh mặt hộp, `fv = T / (2·Ao·tf)` (pt 242).
-- Fyr: giá trị nhỏ hơn giữa ứng suất nén trong bản cánh khi bắt đầu chảy danh định, có xét ứng suất dư và cường độ chảy bản bụng (pt 243). Dạng đầy đủ chưa khóa. Xem mục D.
-- k: hệ số ổn định oằn của tấm với ứng suất pháp phân bố đều, `k = 4,0`.
-- ks: hệ số ổn định oằn của tấm với ứng suất cắt, `ks = 5,34`.
-- Rb, Rh theo Điều 10.1.10.
+- `w` thay cho `bfc`, với `w` là chiều rộng mặt hộp giữa hai thành hộp (mm).
+- Hệ số ổn định của tấm chịu ứng suất pháp phân bố đều, `k`:
+  - Nếu `n = 1`: `k = (8·Is / (w·t³fc))^(1/3)` (244), đã soi ảnh tr.149.
+  - Nếu `n = 2`: `k = (0,894·Is / (w·t³fc))^(1/3)` (245), đã soi ảnh tr.149.
+  - Điều kiện: `1,0 ≤ k ≤ 4,0`.
+- Hệ số ổn định của tấm chịu ứng suất cắt `ks`: xem pt (246) trong đợt 26, `ks = [5,34 + 2,84·(Is / (w·t³fc))^(1/3)] / (n + 1)² ≤ 5,34`.
 
-Ghi chú: các pt 233, 236, 240, 243 trong text trích không đủ rõ để khóa. Phải soi ảnh tr.147–148 trước khi dùng.
+Trong đó:
+- `n` số sườn tăng cứng dọc cách đều.
+- `Is` mô men quán tính của một sườn tăng cứng dọc lấy với trục song song bản cánh và đi qua chân sườn tăng cứng (mm⁴).
 
-B.3 Bản cánh mặt hộp có sườn tăng cứng dọc — Điều 11.8.2.3 (tr.148–149):
+## C. Lỗi in và điểm cần lưu ý
 
-- Sức kháng uốn danh định của bản cánh mặt hộp chịu nén có sườn tăng cứng dọc tính như Điều 11.8.2.2, với các thay thế:
-  - `w` thay cho `bfc` (w là chiều rộng mặt hộp giữa hai thành hộp).
-  - Hệ số ổn định của tấm chịu ứng suất pháp phân bố đều, k:
-    - Nếu n = 1: pt (244), chép từ text, chưa khóa đầy đủ. Xem mục D.
-    - Nếu n = 2: pt (245), chép từ text, chưa khóa đầy đủ. Xem mục D.
-    - Điều kiện: `1,0 ≤ k ≤ 4,0`.
-  - Hệ số ổn định của tấm chịu ứng suất cắt ks: chưa khóa đầy đủ. Xem mục D.
-
-Trong đó: n số sườn tăng cứng dọc; Is mô men quán tính của sườn tăng cứng dọc. Chưa khóa đầy đủ.
-
-## C. Chưa khóa đợt này
-
-- pt (231), (233), (236), (240), (241) đã đọc text nhưng chưa soi ảnh.
-- pt (243) và dạng đầy đủ của Fyr.
-- Điều 11.8.2.3 phần còn lại (tr.149–150) và pt tiếp theo.
-- Điều 11.8.3 (sức kháng bản cánh chịu kéo, tr.150).
-- Điều 11.9 (cắt), 11.10 (neo), 11.11 (sườn).
-- Điều 12–14 và Điều 6.1 (mỏi).
-
-## D. Lỗi in và điểm cần lưu ý
-
-- **Pt (234) và (237):** chép từ text. Ký hiệu k trong pt 234 (`0,9·E·k / λf²`) và trong pt 240 (`0,95·√(E·k / Fyr)`) không khớp với định nghĩa k = 4,0 cho bản chịu nén đều. Chưa rõ. Cần soi ảnh tr.147.
-- **Pt (240) (tr.148):** text ghi λr = 0,95√(E/Fyr) không có k. Tiêu đề bản in có k. Chưa rõ. Cần soi ảnh.
-- **Pt (243):** dạng Fyr có điều kiện "≤ 0,3 Fyc" trong text. Chưa rõ. Cần soi ảnh.
-- **Pt (244)–(245) (tr.148–149):** chưa soi ảnh. Điều kiện 1,0 ≤ k ≤ 4,0 chép từ text.
-- **Đoạn "Trong đó" tr.148:** liệt kê φf, φv, bfc, Ao, Rb, Rh, T; ký hiệu fc được dùng cho bản cánh chịu nén trong pt (238). Ghi nguyên văn.
-
-## E. Chưa khóa (đợt sau)
-
-- Điều 11.8.2.3 (pt 244–245 đầy đủ, tr.148–149) và Điều 11.8.3 (tr.150).
-- Điều 11.9–11.11, Điều 12–14, Điều 6.1 (mỏi).
+- **Tr.147, pt (233):** điều kiện ghi "λf ≤ λp < λr" trong bản in, không khớp với nhánh (232) "λf ≤ λp". Ghi nguyên văn, ⚠ đối chiếu.
+- **Tr.148, pt (243):** Fyr trong bản in là giá trị nhỏ hơn giữa các đại lượng, công thức chỉ ghi dưới dạng điều kiện. ⚠ Đối chiếu.
+- **Tr.148 và 149:** ký hiệu `k` trong pt (234), (239), (240) và `k = 4,0` của bản chịu nén đều là cùng một đại lượng theo bản in. Ghi nguyên văn.
+- **Tr.146 (pt 229–230):** ký hiệu `φf` và `Fnc`, `Fnt` khớp với tiêu đề mục A.
