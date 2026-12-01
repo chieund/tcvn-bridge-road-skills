@@ -105,6 +105,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Kết cấu thép (Phần 6), đợt 38: mối nối cấu kiện nén (13.6.1.3), mối nối bản bụng với lực cắt thiết kế tối thiểu (pt 341–342), mối nối bản cánh (pt 343–346, chưa khóa đầy đủ) | `references/phan-6-thep-dot-38.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn, soi ảnh tr.186–189 trước khi dùng. |
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
 | Tĩnh tải và khối lượng riêng (Phần 3, Điều 5.1, Bảng 6), va xe và tàu mố trụ (Điều 6.5), tải trọng nước: áp lực tĩnh, đẩy nổi, dòng chảy pt (14)–(15), Bảng 11–12 (Điều 7) | `references/phan-3-tinh-tai-nuoc-va-va.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
+| Gió lên công trình và hoạt tải (Phần 3, Điều 8): V = V_B·S (Bảng 13–14), gió ngang pt (17), gió dọc, WL Bảng 15, gió thẳng đứng pt (18), khí động 8.3 | `references/phan-3-gio.md` | chưa có lệnh. Hình 4 (C_d) chưa số hóa; tra bản in tr.34. |
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
 | Móng nông, φ theo đất nền, TTGH đặc biệt (Phần 10): φ (Bảng 8–12), móng nông (sức kháng nén Bảng 17–20, lún, Bảng 13–14, lệch tâm, trượt) | `references/phan-10-nen-mong.md` |
@@ -216,7 +217,7 @@ Các giá trị dưới đây đã kiểm chứng bằng test.
 Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định tuyến ở mục 2.
 
 - **Phần 2** — TCVN 11823-2:2017, Điều 5.2.6.2: giới hạn võng (`phan-2-3-tai-trong.md`, mục F).
-- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`). Tĩnh tải Bảng 6, va xe và tàu Điều 6.5, tải trọng nước Điều 7 (`phan-3-tinh-tai-nuoc-va-va.md`).
+- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`). Tĩnh tải Bảng 6, va xe và tàu Điều 6.5, tải trọng nước Điều 7 (`phan-3-tinh-tai-nuoc-va-va.md`). Gió Điều 8 (`phan-3-gio.md`).
   Nguồn văn bản: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
 - **Phần 4** — TCVN 11823-4:2017, Điều 6.2.2–6.2.3 và 6.2.6 (bề rộng bản cánh có hiệu, mục N).
   - Hệ số phân bố g mô men và g lực cắt cho dầm giữa và dầm biên.
@@ -270,7 +271,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Đã ghi 15 lỗi in (mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
   - Chưa khóa theo mục lục: 5.1.1, 5.1.3, 5.6.7, 5.6.9.1–5.6.9.3, 6.5.1, 7.2.6.1, 7.2.6.2, 7.4.5.1.
 - **Phần 12** — TCVN 11823-12:2017, kết cấu vùi và áo hầm. Đã khóa Điều 1–14 và Phụ lục A, mỗi nhóm điều một file `references/phan-12-*.md` (xem bảng định tuyến mục 2). Các file cuối trên `main` do phiên khác viết; số liệu trong đó chưa được đối chiếu lại trong skill này.
-- **Phần 2, 3, 4, 5 — còn thiếu theo mục lục:** Phần 2 (22 mục), Phần 3 (22; đã khóa thêm Điều 5.1, 6.5, 7; còn Điều 6.1.5–6.1.7, 6.2.2, 8, 9), Phần 4 (36), Phần 5 (25). Phạm vi các phần này chỉ gồm những điều đã ghi ở trên; các mục còn lại chưa đối chiếu.
+- **Phần 2, 3, 4, 5 — còn thiếu theo mục lục:** Phần 2 (22 mục), Phần 3 (22; đã khóa thêm Điều 5.1, 6.5, 7, 8; còn Điều 6.1.5–6.1.7, 6.2.2, 9), Phần 4 (36), Phần 5 (25). Phạm vi các phần này chỉ gồm những điều đã ghi ở trên; các mục còn lại chưa đối chiếu.
 - **Tổ chức:** một chuẩn dùng một skill.
   - TCVN 11823 có 14 Phần. Cả 14 Phần giữ trong skill này.
   - Các Phần nằm ở cấp `references/`, có bảng định tuyến ở mục 2.

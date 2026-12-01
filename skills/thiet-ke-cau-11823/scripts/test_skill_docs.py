@@ -1203,5 +1203,26 @@ class Part3OtherLoadsReference(unittest.TestCase):
         self.assertIn("không ghi đơn vị của V", self.TEXT)
 
 
+class Part3WindReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-gio.md").read_text(encoding="utf-8")
+
+    def test_wind_speed_and_tables(self):
+        self.assertIn("V = V_B · S", self.TEXT)
+        self.assertIn("| III | 53 |", self.TEXT)
+        self.assertIn("| 50 | 1,21 | 1,16 | 1,01 |", self.TEXT)
+        self.assertIn("0,85", self.TEXT)
+
+    def test_wind_pressure_formulas(self):
+        self.assertIn("P_D = 0,0006 · V² · A_t · C_d ≥ 1,8 · A_t", self.TEXT)
+        self.assertIn("P_v = 0,00045 · V² · A_v", self.TEXT)
+        self.assertIn("| 45 | 0,96 | 0,47 |", self.TEXT)
+        self.assertIn("1,46 N/mm", self.TEXT)
+
+    def test_aero_and_open_warning(self):
+        self.assertIn("vượt 30", self.TEXT)
+        self.assertIn("1,2 lần", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()
