@@ -430,6 +430,23 @@ class Part6Batch16Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch17Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_noncompact_flange_pt128_132(self):
+        # Pt (129)–(132), tr.116 — đã soi ảnh
+        for s in ["`λf = bfc / (2·tfc)` (pt 130)", "`λpf = 0,38·√(E / Fyt)` (pt 131)",
+                  "`λrf = 0,56·√(E / Fyt)` (pt 132)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_lateral_torsional_pt133_141(self):
+        # Pt (133)–(141), tr.116–117 — đã soi ảnh
+        for s in ["`Fnc = Rb·Rh·Fyc` (pt 133)", "`Lp = 1,0·rt·√(E / Fyc)` (pt 136)",
+                  "`Lr = π·rt·√(E / Fyr)` (pt 137)", "`Cb ≤ 2,3` (pt 139)",
+                  "`Fcr = Cb·Rb·π²·E / (Lb / rt)²` (pt 140)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
