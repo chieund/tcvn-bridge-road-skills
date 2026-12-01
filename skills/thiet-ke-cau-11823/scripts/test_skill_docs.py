@@ -847,6 +847,18 @@ class Part12ConcreteCulvertNeoReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12ConcreteCulvertIndirectReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-gian-tiep.md").read_text(encoding="utf-8")
+
+    def test_foundation_factor_and_anchorage_rules(self):
+        for s in ["`BFE = CA / (CN − x·q)` (57)", "`q = 0,23 · (p / Fe) · (1 + 0,35p · Bc / H)` (58)",
+                  "`q = 0,48 · (p / Fe) · (1 + 0,73p · Bc / H)` (59)",
+                  "| Ellip đứng | 1,021 | 3 | 0,615 | 0,3 | 0,238 |",
+                  "| 750 và lớn hơn | 2,2 | 2,2 |", "**không được nhỏ hơn 25%**",
+                  "**Phần 27 \"Cống bê tông\"**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
