@@ -592,6 +592,20 @@ class Part6Batch27Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch28Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_hss_box_pt263_271(self):
+        for s in ["`Mn = Mp = Fy·Z` (pt 263)", "`Mn = Fy·Seff` (pt 265)",
+                  "`λpf = 1,12·√(E / Fy)` (pt 266)", "`λrf = 1,40·√(E / Fy)` (pt 267)",
+                  "`λpw = 2,42·√(E / Fy)` (pt 271)", "**0,93**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_round_tube_pt272(self):
+        for s in ["`Mn = Mp = Fy·Z` (pt 272)", "**0,45·E / Fy**", "**0,07·E / Fy**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
