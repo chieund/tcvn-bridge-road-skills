@@ -88,6 +88,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Tường chế tạo sẵn theo mô đun (Phần 11, Điều 11) | `references/phan-11-tuong-mo-dun.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Gối cầu (Phần 14): φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi.md` | chưa có lệnh. Báo lỗi in pt (38), (59) trước khi tính gối cao su. |
+| Sơ đồ minh họa cầu (mặt đứng, mặt cắt ngang) từ đầu vào và kết quả đã tính | — | `sketch` (xuất PNG/SVG) |
 | Soạn và định dạng thuyết minh, văn phong hồ sơ | `references/thuyet-minh.md` | chạy lệnh tính trước, dán kết quả vào khuôn 4 dòng |
 | Link nguồn gốc, tình trạng hiệu lực, PDF chết link | `references/nguon-chuan.md` | dẫn bảng A (PDF) và bảng B (VSQI). Nói rõ bản đã xác minh sống. |
 
