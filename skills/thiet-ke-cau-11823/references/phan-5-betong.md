@@ -2,7 +2,7 @@
 
 > Số liệu **chép từ ảnh trang** bản gốc (đường dẫn PDF ở file `nguon-chuan.md`), trang in =
 > trang PDF + 1. Nguồn PDF cục bộ,
-> https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/blob/master/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
+> https://github.com/chieund/tcvn-thiet-ke-cau-duong/blob/main/tcvn-11823-2017/pdf/phan-05-ket-cau-be-tong.pdf
 > (192 trang). Đơn vị: **MPa, mm, biến dạng mm/mm**.
 > Đã khóa: φ sức kháng (tr.30–31); giới hạn biến dạng + khối ứng suất chữ nhật (tr.39–40);
 > ngưỡng mỏi mối nối DƯL — Bảng 2 (tr.30); **đợt 2:** lực kháng uốn Điều 7.3.1–7.3.2
