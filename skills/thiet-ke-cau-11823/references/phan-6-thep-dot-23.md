@@ -5,7 +5,7 @@
 > Đợt 23 khóa: Điều 11.1 (tổng quát mặt cắt hộp, 11.1.1 xác định ứng suất, 11.1.2 gối, 11.1.3 liên kết bản cánh–thành hộp, 11.1.4 lỗ kiểm tra), Điều 11.2 (giới hạn tỷ lệ mặt cắt hộp, pt 208–212, Điều 11.2.3 hạn chế mặt cắt nhiều hộp), Điều 11.3 (khả năng thi công, pt 213–217), Điều 11.4–11.5 (tổng quát TTGH sử dụng, mỏi).
 > Đợt 1–22: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-22.md`.
 > CHƯA khóa: Điều 11.6 (TTGH cường độ, tr.142–), Điều 11.7–11.11, Điều 12–14, Điều 6.1 (mỏi, tr.36–59).
-> Đã soi ảnh: tr.137 (pt 207 và 135 MPa). Pt 208–217 và phần còn lại chép từ text trích PDF; tr.139–141 chưa soi ảnh.
+> Đã soi ảnh: tr.137 (pt 207 và 135 MPa), tr.139–141 (pt 210–217, giới hạn hình học 11.2.3, 11.3, 11.4, 11.5). Pt 208–209 (tr.138) vẫn chép từ text.
 
 ## A. Tổng quát — Điều 11.1 (tr.136–137)
 
@@ -82,7 +82,7 @@ F.4 Tỷ lệ bản cánh mặt cắt hình chậu — Điều 11.2.2 (tr.138–
 - `bf ≥ D / 6` (pt 211)
 - Và: `tf ≥ 1,1·tw` (pt 212)
 
-Trong đó: bf chiều rộng bản cánh (mm); tf bề dày bản cánh (mm); D chiều cao hộp (mm). Pt 212 chưa soi ảnh tr.139.
+Trong đó: bf chiều rộng bản cánh (mm); tf bề dày bản cánh (mm); D chiều cao hộp (mm). Pt 210–212 đã soi ảnh tr.139, khớp.
 
 F.5 Hạn chế đặc biệt khi dùng hệ số phân bố hoạt tải cho mặt cắt nhiều hộp — Điều 11.2.3 (tr.139). Chép từ text:
 - Cầu thẳng gồm hai hoặc nhiều hộp khoang đơn, mô men do hoạt tải lên mỗi hộp xác định theo Điều 6.2.2.2.2 Phần 4, phải thỏa hạn chế kích thước hình học. Đường tim gối không được chéo.
@@ -108,7 +108,7 @@ G.2 Khả năng chịu uốn — Điều 11.3.2 (tr.140–141):
 
   Trong đó: fbu ứng suất dọc bản cánh do tải trọng tính toán tại mặt cắt đang xét, không tính hiệu ứng vênh (MPa). Fcrw sức kháng oằn chịu uốn danh định của bản bụng theo Điều 10.1.9 (MPa). Fnc sức kháng uốn danh định của bản cánh chịu nén theo Điều 11.8.2 (MPa); khi tính Fnc cho khả năng thi công, lấy Rb = 1,0.
 - Mặt cắt có bản bụng đặc chắc hoặc không đặc chắc: không cần kiểm tra pt (214).
-- Giai đoạn thi công khống chế, bản cánh hộp không liên hợp chịu kéo và bản cánh hộp giằng liên tục chịu kéo hoặc nén: pt (215) và (216), (217). Chép từ text, chưa soi ảnh tr.141:
+- Giai đoạn thi công khống chế, bản cánh hộp không liên hợp chịu kéo và bản cánh hộp giằng liên tục chịu kéo hoặc nén: pt (215), (216), (217), đã soi ảnh tr.140–141:
 
   `fbu ≤ φf·Rh·Fyf·Δ` (pt 215)
 
@@ -132,11 +132,11 @@ H.2 Điều 11.5 (mỏi và nứt gãy): áp dụng Điều 10.5 trừ khi quy �
 
 - **Điều 11.1 (tr.136):** danh sách "TTGH mỏi và nứt gãy theo Điều 11.3" trong bản in. Điều 11.5 mới là TTGH mỏi. Ghi nhận như lỗi tham chiếu. Chưa sửa.
 - **Pt (207) (tr.137, đã soi ảnh):** Fvr = 0,75 φv Fyf / √3. Ghi nguyên văn.
-- **Pt (210)–(212) (tr.139):** chép từ text. Chưa soi ảnh tr.139.
-- **Pt (213)–(217) (tr.140–141):** chép từ text. Chưa soi ảnh tr.140–141.
+- **Pt (210)–(212) (tr.139):** đã soi ảnh, khớp.
+- **Pt (213)–(217) (tr.140–141):** đã soi ảnh, khớp.
 - **Điều 11.3.2 (tr.140):** pt (215) tham chiếu "Rh" và "Fyf"; Δ được định nghĩa trong pt (216). Ghi nguyên văn.
-- **Điều 11.4 (tr.141):** tham chiếu "Điều 6.10.4" của Phần 4. Chưa đọc Điều này. Chưa khóa.
-- **Điều 11.2.3 (tr.139):** "Điều 6.2.2.2.2 Phần 4" được viện dẫn nhiều lần. Chưa khóa.
+- **Điều 11.4 (tr.141):** đã đọc trên ảnh: áp dụng Điều 6.10.4 của bản in, pt 109–111 (`fλ` bằng không trong pt 109). Chưa đối chiếu các pt 109–111.
+- **Điều 11.2.3 (tr.139):** "Điều 6.2.2.2.2 Phần 4" được viện dẫn nhiều lần. Đã đọc trên ảnh, ghi nguyên văn.
 
 ## J. Chưa khóa (đợt sau)
 
