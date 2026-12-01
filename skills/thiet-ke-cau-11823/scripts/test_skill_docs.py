@@ -394,6 +394,26 @@ class Part6Batch14Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch15Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_stability_pt105_107(self):
+        # Pt (105)–(107), tr.107 — đã soi ảnh
+        for s in ["`Mgs = (π²·wg·E / L²) · √(Ieff · Ix)` (pt 105)", "`Ieff = Iyc + (t / c)·Iyt` (pt 107)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_service_pt108_111(self):
+        # Pt (108)–(111), tr.109 — đã soi ảnh
+        for s in ["`ff ≤ 0,95·Rh·Fyf` (pt 108)", "`ff + fℓ / 2 ≤ 0,95·Rh·Fyf` (pt 109)",
+                  "`ff + fℓ / 2 ≤ 0,80·Rh·Fyf` (pt 110)", "`fc ≤ Fcrw` (pt 111)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_strength_limits_pt113_114(self):
+        for s in ["`2·Dcp / tw ≤ 3,76·√(E / Fyc)` (pt 113)", "`2·Dc / tw ≤ 7,5·√(E / Fyc)` (pt 114)",
+                  "**485 MPa**", "**20°**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
