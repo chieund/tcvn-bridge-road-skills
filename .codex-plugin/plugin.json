@@ -1,5 +1,5 @@
 {
-  "name": "tcvn-bridge-road-skills",
+  "name": "tcvn",
   "version": "0.1.0",
   "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu khóa theo bản in).",
   "author": {

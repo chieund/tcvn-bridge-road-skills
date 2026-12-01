@@ -58,12 +58,12 @@ Repo là một marketplace của Claude Code. Trong Claude Code, chạy:
 
 ```text
 /plugin marketplace add chieund/tcvn-bridge-road-skills
-/plugin install tcvn-bridge-road-skills@tcvn-bridge-road-skills
+/plugin install tcvn
 ```
 
-Skill có tên đầy đủ `tcvn-bridge-road-skills:thiet-ke-cau-11823`.
-Cập nhật: `/plugin marketplace update tcvn-bridge-road-skills`.
-Gỡ: `/plugin uninstall tcvn-bridge-road-skills@tcvn-bridge-road-skills`.
+Skill có tên đầy đủ `tcvn:thiet-ke-cau-11823`.
+Cập nhật: `/plugin marketplace update tcvn`.
+Gỡ: `/plugin uninstall tcvn`.
 
 Cách này chỉ dành cho Claude Code. Codex, Gemini CLI, Copilot CLI và OpenCode vẫn dùng `install.sh`.
 
