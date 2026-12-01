@@ -240,6 +240,22 @@ class Part6Batch6Reference(unittest.TestCase):
         self.assertIn("**140**", self.TEXT)
 
 
+class Part6Batch7Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_elastic_buckling_formulas(self):
+        # Pt (25)–(31), tr.81 — đã soi ảnh
+        for s in ["`Pe = π²·E / (K·ℓ / rs)² · Ag`", "G·J] · Ag / (Ix + Iy)",
+                  "`H = 1 − y0² / r0²`", "`r0² = y0² + (Ix + Iy) / Ag`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_cubic_for_unsymmetric_section(self):
+        # Pt (32)–(34), tr.82 — đã soi ảnh
+        self.assertIn("(Pe − Pex)(Pe − Pey)(Pe − Pez)", self.TEXT)
+        self.assertIn("`Pex = π²·E / (Kx·ℓx / rx)² · Ag`", self.TEXT)
+        self.assertIn("`r0² = x0² + y0² + (Ix + Iy) / Ag`", self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
