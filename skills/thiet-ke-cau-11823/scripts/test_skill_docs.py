@@ -14,6 +14,12 @@ REFERENCE_DIR = SKILL_DIR / "references"
 SKILL_MD = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
 
 
+def read_part(prefix: str) -> str:
+    """Ghép mọi file references/<prefix>*.md (một Phần có thể tách nhiều file)."""
+    return "\n".join(p.read_text(encoding="utf-8")
+                      for p in sorted(REFERENCE_DIR.glob(f"{prefix}*.md")))
+
+
 def referenced_files(skill_md: str) -> set[str]:
     """Mọi `references/<ten>.md` được nhắc tới trong SKILL.md."""
     return set(re.findall(r"references/[\w.-]+\.md", skill_md))
@@ -50,7 +56,7 @@ class Part4Reference(unittest.TestCase):
 
 
 class Part11Reference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-11-mo-tru.md").read_text(encoding="utf-8")
+    TEXT = read_part("phan-11-")
 
     def test_all_tables_present_with_page(self):
         for t, page in [(1, 14), (2, 44), (3, 51), (4, 53)]:
@@ -100,7 +106,7 @@ class Part4EffectiveWidth(unittest.TestCase):
 
 
 class Part10Batch2Reference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-10-nen-mong.md").read_text(encoding="utf-8")
+    TEXT = read_part("phan-10-")
 
     def test_tables_present_with_page(self):
         for t, page in [(13, 42), (14, 49), (17, 52), (18, 53), (19, 53),
@@ -123,7 +129,7 @@ class Part10Batch2Reference(unittest.TestCase):
 
 
 class Part14Reference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-14-goi-khe.md").read_text(encoding="utf-8")
+    TEXT = read_part("phan-14-")
 
     def test_all_tables_present_with_page(self):
         for t, page in [(1, 14), (2, 25), (3, 26), (4, 32), (5, 39), (6, 40),
