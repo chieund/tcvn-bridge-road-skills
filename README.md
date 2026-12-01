@@ -31,7 +31,6 @@ Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điề
 - [Nguyên tắc](#nguyên-tắc)
 - [Cập nhật và gỡ cài](#cập-nhật-và-gỡ-cài)
 - [Giấy phép](#giấy-phép)
-- [Quy ước viết tài liệu](#quy-ước-viết-tài-liệu)
 
 ## Yêu cầu
 
@@ -126,6 +125,9 @@ Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khu
 | [`nguon-chuan.md`](skills/thiet-ke-cau-11823/references/nguon-chuan.md) | Link tải 7 PDF gốc và trạng thái hiệu lực trên VSQI |
 | [`thuyet-minh.md`](skills/thiet-ke-cau-11823/references/thuyet-minh.md) | Khuôn soạn thuyết minh tính toán |
 
+Các file `references/*.md` giữ nguyên văn bản in của TCVN.
+Không viết lại trích dẫn chuẩn.
+
 ## Nguyên tắc
 
 1. Số liệu phải khóa. Mọi hệ số trong `references/` phải đối chiếu bản in gốc. Không tin trí nhớ AI.
@@ -161,30 +163,3 @@ Bản quyền văn bản TCVN vẫn thuộc cơ quan ban hành.
 Repo chỉ chứa số liệu tra cứu, kèm số Điều và số trang.
 Repo không chứa PDF gốc.
 Người dùng phải có bản chuẩn hợp pháp khi lập hồ sơ.
-
-## Quy ước viết tài liệu
-
-Tài liệu trong repo viết theo nguyên tắc ASD-STE100. Nguyên tắc chính:
-
-- Câu ngắn. Tối đa 20 từ cho câu hướng dẫn và 25 từ cho câu mô tả.
-- Một câu một ý. Một lệnh một câu.
-- Dùng thể chủ động. Dùng câu mệnh lệnh cho hướng dẫn.
-- Dùng thì hiện tại.
-- Mỗi khái niệm dùng một thuật ngữ. Không dùng từ đồng nghĩa.
-- Dùng bảng hoặc danh sách cho thông tin phức tạp.
-- Viết đủ từ. Định nghĩa từ viết tắt ở lần dùng đầu.
-
-Thuật ngữ dùng trong tài liệu:
-
-| Thuật ngữ | Nghĩa |
-|---|---|
-| skill | gói hướng dẫn cho agent, gồm `SKILL.md` và `references/` |
-| agent | công cụ AI chạy skill |
-| bản in | bản giấy hoặc PDF của TCVN |
-| khóa | chép số liệu từ bản in vào `references/` |
-| TTGH | trạng thái giới hạn |
-| Điều | điều khoản của TCVN |
-| mục | phần trong file tham chiếu |
-
-Các file `references/*.md` giữ nguyên văn bản in của TCVN.
-Không viết lại các trích dẫn chuẩn.
