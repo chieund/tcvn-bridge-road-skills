@@ -4,8 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 15 khóa: Điều 10.3.4.2 (chuyển vị thứ cấp dầm I mảnh, pt 105–107), Điều 10.3.5, Điều 10.4 (TTGH sử dụng, pt 108–111), Điều 10.5 (mỏi và nứt gãy, pt 112), Điều 10.6.1–10.6.2.3 (TTGH cường độ, pt 113–114).
 > Đợt 1–14: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-14.md`.
-> CHƯA khóa: Điều 10.6.2.3 phần sau pt 114 (tr.112), Điều 10.6.3 trở đi, Điều 10.7–10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.107 (pt 105–107), tr.109 (pt 108–111). Pt 112 (tr.110), pt 113 (tr.111) và pt 114 (tr.111) chép từ text.
+> CHƯA khóa: Điều 10.6.3 trở đi, Điều 10.7–10.11, Điều 6.1 (mỏi), Điều 11–14.
+> Đã soi ảnh: tr.107 (pt 105–107), tr.109 (pt 108–111), tr.110 (pt 112), tr.111 (pt 113–114). Khớp với bản ghi, trừ pt 114 đã sửa về 5,7.
 
 ## A. Chuyển vị thứ cấp của phiến dầm I mảnh — Điều 10.3.4.2 (tr.107–108)
 
@@ -114,7 +114,7 @@ E.4 Mặt cắt không liên hợp chịu mô men âm và mặt cắt không li�
   - cường độ chảy nhỏ nhất quy định của bản cánh không vượt **485 MPa**;
   - bản bụng thỏa độ mảnh giới hạn không đặc chắc, pt (114):
 
-    `2·Dc / tw ≤ 7,5·√(E / Fyc)` (pt 114)
+    `2·Dc / tw ≤ 5,7·√(E / Fyc)` (pt 114)
 
 Ghi chú: pt 114 có ký hiệu Dc (chiều cao bản bụng chịu nén). Điều này khác với Dcp của pt 113 (tính khi có mô men dẻo). Ghi nguyên văn.
 
@@ -123,8 +123,8 @@ Ghi chú: pt 114 có ký hiệu Dc (chiều cao bản bụng chịu nén). Đi�
 - **Pt (105) (tr.107):** ký hiệu Ix không được định nghĩa. Pt (106) dùng Iy. Chưa xác định Ix khác Iy trong công thức. Cần soi lại nguồn.
 - **Danh sách ký hiệu pt 105–107 (tr.107):** Iy được định nghĩa hai lần khác nghĩa. Ghi nguyên văn.
 - **Pt (112) (tr.110):** không có hệ số sức kháng, khác với các pt cường độ. Ghi nguyên văn.
-- **Pt (113) (tr.111), chép từ text:** ký hiệu Dcp (mô men dẻo) và pt có dạng `2·Dcp/tw`. Chưa soi ảnh tr.111. Xác nhận trước khi dùng.
-- **Pt (114) (tr.112), chép từ text:** chưa soi ảnh. Xác nhận trước khi dùng.
+- **Pt (113) (tr.111):** đã soi ảnh, khớp: `2·Dcp / tw ≤ 3,76·√(E/Fyc)`.
+- **Pt (114) (tr.111):** đã soi ảnh. Giới hạn là `5,7`, bản ghi cũ ghi `7,5` đã được sửa.
 - **Điều 10.4.2.2 (tr.109):** "vượt quá 0,6f'c" ghi nguyên văn.
 - **Điều 10.4.2.1 (tr.108):** "2fr" ghi nguyên văn.
 
