@@ -296,6 +296,27 @@ class Part6Batch9Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch10Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_built_up_and_holes(self):
+        # Pt (53)–(54), tr.87–88 — đã soi ảnh
+        self.assertIn("`(Kλ/r)m = √[ (Kλ/r)0² + 0,82 · (α² / (1 + α²)) · (a / rib)² ]`", self.TEXT)
+        self.assertIn("`V = (Pr / 100) · [100 / ((λ/r) + 10) + 8,8·(λ/r)·(Fy / E)]`", self.TEXT)
+
+    def test_angle_members_pt55_58(self):
+        # Pt (55)–(58), tr.89 — đã soi ảnh
+        for s in ["`(Kλ/r)eff = 32 + 1,25·(λ/rx)` (pt 56)", "(pt 57)", "(pt 58)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_composite_columns(self):
+        # Pt (59)–(64), Bảng 12, tr.90–91 — đã soi ảnh
+        for s in ["`Pn = 0,66^λ · Fe · As` (pt 59)", "`Fe = Fy + C1·Fyr·(Ar / As) + C2·f'c·(Ar / As)`",
+                  "`Pe = As·Fe / λ` (pt 64)", "| C1 | 1,0 | 0,70 |", "| C3 | 0,40 | 0,20 |",
+                  "**4 %**", "**20 MPa** đến **55 MPa**", "**420 MPa**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
