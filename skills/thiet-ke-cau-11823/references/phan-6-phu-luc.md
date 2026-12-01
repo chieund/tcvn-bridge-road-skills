@@ -13,15 +13,9 @@ Phụ lục A (tr.206–212) đã chép đầy đủ trong `phan-6-phu-luc-a.md`
 
 Phụ lục B (tr.213–219) đã chép đầy đủ trong `phan-6-phu-luc-b.md`: điều kiện áp dụng B2.1–B2.6, TTGH sử dụng B3, TTGH cường độ B4, mô men dẻo có hiệu B5, giải tích chi tiết B6 và Hình B1.
 
-## C. Phụ lục C — Tham khảo (tr.221–236): các bước cơ bản thiết kế kết cấu phần trên cầu thép
+## C. Phụ lục C — chuyển sang file riêng
 
-- **C1 Tổng quát:** phác thảo trình tự thiết kế chỉ để có cái nhìn tổng quát, không thay thế kiến thức làm việc về các điều khoản. Chú dẫn trong C2–C3: số đứng đầu trong ngoặc là chỉ số Phần của bộ tiêu chuẩn (ví dụ (1.3.1) là Phần 1 Điều 1.3.1).
-- **C2 Các xem xét tổng quan:** triết lý thiết kế (1.3.1), các trạng thái giới hạn (1.3.2), các tiêu chuẩn thiết kế và vị trí cầu (2.3), (2.5).
-- **C3 Thiết kế kết cấu phần trên:**
-  - A. Hoạch định mặt cắt tổng thể cầu: tiêu chuẩn đường, bố trí nhịp (2.3.2, 2.5.4, 2.5.5, 2.6), lựa chọn loại cầu (dầm I hoặc hộp).
-  - B. Hoạch định mặt cắt điển hình: dầm I (liên hợp hoặc không liên hợp, lai hoặc không lai, chiều cao thay đổi, giới hạn tỷ lệ mặt cắt 6.10.2); dầm hộp (nhiều hộp hay hộp đơn, lai, chiều cao thành thay đổi, giới hạn tỷ lệ, các loại gối 6.11.1.2, bản mặt cầu thép trực hướng 6.14.3).
-  - C. Thiết kế bản mặt cầu bê tông cốt thép thường.
-- **C4 Sơ đồ các bước thiết kế mặt cắt I chịu uốn:** C4.2 biểu đồ cho Điều 10.4; C4.3 cho Điều 10.5; C4.4 cho Điều 10.6; C4.5 cho Điều 10.7; C4.6 cho Điều 10.8; C4.7 cho Phụ lục A; C4.10 điều chỉnh gradient mô men Cb (trường hợp mẫu). Các biểu đồ là hình minh họa; chưa số hóa.
+Phụ lục C (tr.220–236, tham khảo) được ghi trong `phan-6-phu-luc-c.md`: dàn ý C2–C3 và danh mục sơ đồ C4.1–C4.10 (Hình C1–C10). Các sơ đồ chưa số hóa.
 
 ## D. Phụ lục D — chuyển sang file riêng
 
