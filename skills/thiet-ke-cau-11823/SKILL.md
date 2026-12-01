@@ -35,6 +35,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 
 | Câu hỏi về | File | Lệnh script |
 |---|---|---|
+| Yêu cầu chung (Phần 1): pt (1)–(3), hệ số η = ηD·ηR·ηI theo tính dẻo, tính dư, tầm quan trọng, φ = 1,0 cho TTGH sử dụng và đặc biệt | `references/phan-1-yeu-cau-chung.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
@@ -168,6 +169,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Đợt 4 (mục L): Bảng 5 trọn ô (lệnh `shear --method general-b --sxe`), xoắn 8.3.6 pt 92–94, ma sát cắt 8.4 pt 95–104, giả thiết 7.2.1.
   - Bản in không có đường cong σ–ε bằng số (7.2.1). CHƯA khóa: 8.5, 8.6.
   - Hỏi tới đâu soi bản in tới đó.
+- **Phần 1** — TCVN 11823-1:2017 (`references/phan-1-yeu-cau-chung.md`). Đã khóa mục 4 (η, TTGH, tính dẻo, tính dư, tầm quan trọng). Ghi 4 mục chưa kiểm hoặc lỗi in.
 - **Phần 10** — TCVN 11823-10:2017 (đợt 1 và 2, `references/phan-10-nen-mong.md`).
   - φ theo đất nền: Bảng 8 móng nông (tr.32), Bảng 9 cọc đóng (tr.33–34), Bảng 10 cọc khoan nhồi (tr.36, giảm 20% cho móng một cọc), Bảng 11–12 cọc siêu nhỏ (tr.37).
   - TTGH đặc biệt (5.5.3, tr.37).
