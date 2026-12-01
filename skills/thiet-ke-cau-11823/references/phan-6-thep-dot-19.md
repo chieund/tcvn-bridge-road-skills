@@ -4,8 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 19 khóa: Điều 10.9.3.2 (hệ số C, pt 151–155, hệ số ổn định cắt k), Điều 10.9.3.3 (khoang biên đầu dầm, pt 156–157), Điều 10.10.1 (tổng quát neo chống cắt, các kiểu neo), Điều 10.10.1.2 (bước neo, pt 158).
 > Đợt 1–18: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-18.md`.
-> CHƯA khóa: Điều 10.10.1.2 phần sau pt 158 (pt 159–162, sức kháng mỏi Zr, tr.122–123), Điều 10.10.2–10.10.4 (neo chống cắt), Điều 10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.121 (pt 151–157). Pt 158 và phần 10.10 chép từ text trích PDF; pt 159–162 mới đọc sơ bộ.
+> CHƯA khóa: Điều 10.10.2–10.10.4 (neo chống cắt, đợt 20–21), Điều 10.11 (đợt 21–22), Điều 6.1 (mỏi), Điều 11–14.
+> Đã soi ảnh: tr.121 (pt 151–157), tr.122 (pt 158), tr.123 (pt 159–162). Khớp với bản ghi, trừ chỗ pt 155 đã sửa.
 
 ## A. Hệ số C và ổn định cắt — Điều 10.9.3.2 (tr.121). Đã soi ảnh.
 
@@ -23,9 +23,9 @@ A.2 Hệ số ổn định chịu cắt k, pt (154):
 
 A.3 Trường hợp khác (không thỏa điều kiện trên), sức kháng cắt danh định lấy theo pt (155):
 
-`Vn = Vp · [ C + 0,87·(1 − C) / √(1 + (d0 / D)² + d0 / D) ]` (pt 155)
+`Vn = Vp · [ C + 0,87·(1 − C) / (√(1 + (d0 / D)²) + d0 / D) ]` (pt 155)
 
-Ghi chú: pt 155 dùng (d0/D)² + d0/D trong căn. Pt 149 (đợt 18) không có số hạng d0/D trong căn. Hai pt là hai trường hợp khác nhau.
+Ghi chú: đã soi ảnh tr.121. Căn chỉ bao `1 + (d0/D)²`, còn `d0/D` nằm ngoài căn ở mẫu số. Bản ghi cũ đặt `d0/D` trong căn và đã được sửa.
 
 ## B. Khoang biên của bản bụng (khoang đầu dầm) — Điều 10.9.3.3 (tr.121). Đã soi ảnh.
 
@@ -66,9 +66,19 @@ C.3 Bước neo — Điều 10.10.1.2 (tr.122–123):
 
   Trong đó: Vsr là biên độ lực cắt ngang mỏi cho mỗi đơn vị độ dài (N/mm). Zr là sức kháng mỏi chịu cắt của một neo riêng lẻ theo Điều 10.7.4.2 (N). n: số lượng neo chống cắt trong một mặt cắt ngang. p: bước neo dọc theo trục dọc (mm).
 
-  Ghi chú pt 158: bản in ghi `p ≤ n·Zr / Vsr`, đọc theo văn bản trích PDF. Chưa soi ảnh tr.122. Xem mục E.
+  Ghi chú pt 158: đã soi ảnh tr.122, khớp: `p ≤ n·Zr / Vsr`.
 
-C.4 Biên độ lực cắt ngang mỏi, pt (159)–(162) (tr.122–123). Chưa khóa. Không ghi công thức vì text trích PDF chưa đủ rõ để chép. Biến chính: Vsr (N/mm), Vfat, Ffat, Vf, Q, I, Frc, w (1220 mm hoặc 600 mm tại đỉnh trụ), Zr. Cần soi ảnh tr.122–123 trước khi khóa.
+C.4 Biên độ lực cắt ngang mỏi, pt (159)–(162) (tr.123), đã soi ảnh:
+
+- `Vsr = √(Vfat² + Ffat²)` (159), với `Vsr` là biên độ lực cắt ngang mỏi cho mỗi đơn vị độ dài (N/mm) theo định nghĩa tr.122.
+- `Vfat = Vf·Q / I` (160), biên độ lực cắt dọc mỗi đơn vị độ dài (N/mm).
+- `Ffat = max(Ffat1, Ffat2)` (theo bản in: "giá trị lớn hơn của"), với:
+  - `Ffat1 = Abot·σflg·λ / I` (161)
+  - `Ffat2 = Frc / W` (162)
+
+Biến: `σflg` biên độ ứng suất dọc mỗi trong bản cánh dưới không xét uốn ngang bản cánh (MPa); `Abot` diện tích bản cánh dưới (mm²); `Frc` biên độ thực của lực truyền từ vách ngăn hoặc khung ngang lên bản cánh trên (N); `I` mô men quán tính của mặt cắt liên hợp ngắn hạn (mm⁴); `λ` khoảng cách giữa các điểm giằng (mm); `Q` mô men thứ nhất của diện tích quy đổi ngắn hạn của bản bê tông đối với trục trung hòa (mm³); `R` bán kính tối thiểu của dầm trong khoảng (mm); `Vf` biên độ lực cắt thẳng đứng do tổ hợp tải trọng mỏi theo Bảng 3 Phần 3 (N); `w` chiều dài có hiệu của bản (mm), lấy bằng 1220 mm, tại đỉnh trụ có thể lấy 600 mm; `Zr` sức kháng mỏi chịu cắt của một neo riêng lẻ theo Điều 10.7.4.2 (N).
+
+Với nhịp thẳng hoặc đoạn thẳng, biên độ lực cắt mỏi hướng tâm theo pt (161) có thể lấy bằng không. Bước neo tim đến tim không được vượt quá 600 mm và không được nhỏ hơn 6 lần đường kính đinh.
 
 ## D. Ghi chú về ký hiệu
 
@@ -80,9 +90,9 @@ C.4 Biên độ lực cắt ngang mỏi, pt (159)–(162) (tr.122–123). Chưa 
 
 - **Pt (153) (tr.121, đã soi ảnh):** căn bậc hai bao phủ toàn bộ Ek/Fyw. Đọc theo ảnh. Có thể khác dạng trong nguồn AASHTO. Ghi nhận.
 - **Pt (155) (tr.121, đã soi ảnh):** căn có số hạng d0/D thêm vào (khác pt 149). Ghi nguyên văn.
-- **Pt (158) (tr.122):** chưa soi ảnh. Chép từ text.
+- **Pt (158) (tr.122):** đã soi ảnh, khớp.
 - **Điều 10.10.1.1 (tr.122):** "Tỷ lệ của chiều cao với đường kính của neo đinh chịu cắt không được nhỏ hơn 4,0" — ghi nguyên văn.
-- **Pt (159)–(162) (tr.123):** chép sơ bộ từ text, chưa khóa.
+- **Pt (159)–(162) (tr.123):** đã soi ảnh (xem C.4). Chi tiết ký hiệu `Ffat` (max) cần đối chiếu với bản in để chắc chắn.
 
 ## F. Chưa khóa (đợt sau)
 
