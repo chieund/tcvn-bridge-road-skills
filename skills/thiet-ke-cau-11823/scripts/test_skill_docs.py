@@ -837,6 +837,16 @@ class Part12ConcreteCulvertShearReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12ConcreteCulvertNeoReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-neo.md").read_text(encoding="utf-8")
+
+    def test_anchorage_and_indirect_design_equations(self):
+        for s in ["`D = [1000 / Si] · [ (WE + WF) / BFE + WL / BFLL ]` (56)",
+                  "| 300 | 4,4 | 3,2 | 2,5 | 1,7 |", "| 3600 | 3,6 | 2,8 | 2,2 | 1,7 |",
+                  "**không được vượt quá 150 mm**", "**0,25 mm**", "**nhân với hệ số lắp đặt 1,10**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
