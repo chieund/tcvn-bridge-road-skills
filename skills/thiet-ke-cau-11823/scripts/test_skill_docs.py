@@ -426,7 +426,7 @@ class Part6Batch16Reference(unittest.TestCase):
 
     def test_noncompact_and_ductility_pt120_124(self):
         for s in ["`fbu ≤ φf·Fnc` (pt 120)", "`fbu + (1/3)·fℓ ≤ φf·Fnt` (pt 121)",
-                  "`Fnc = Rb·Rh·Fyc` (pt 122)", "`Fnt = Rh·Fyt` (pt 123)", "`Dp / Dt ≤ 0,42` (pt 124)"]:
+                  "`Fnc = Rb·Rh·Fyc` (pt 122)", "`Fnt = Rh·Fyt` (pt 123)", "`Dp ≤ 0,42·Dt` (pt 124)"]:
             self.assertIn(s, self.TEXT)
 
 
