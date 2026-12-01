@@ -901,6 +901,18 @@ class Part12BoxWithThreeSlabsReference(unittest.TestCase):
 
 
 
+class Part12AppendixAReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-phu-luc-a.md").read_text(encoding="utf-8")
+
+    def test_appendix_tables(self):
+        for s in ["| 1,0 | 0,97 | 2,07 | 4,15 |", "| 4,27 | 4,52 | 4,56 | 93,8 |",
+                  "| 1,52 | 0,66 | 10,06 | 66,9 |", "| 6,35 | 7,41 | 21,52 | 3430 |",
+                  "| 7,11 | 19,1 | 2100 | 2630 | 2830 |", "| Thép (2) | 310 | 228 | 200000 |",
+                  "| 1200* | 1182 | 1380 | 10,90 | 29,2 | 8900 |", "| 1220 | 1210 | 1350 | 18,7 | 20,0 | 5540 | 4540 |",
+                  "| 1220 | 1200 | 1320 | 6,69 | 9,40 | 1000 | 918 |"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
