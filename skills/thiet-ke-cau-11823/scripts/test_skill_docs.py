@@ -517,6 +517,22 @@ class Part6Batch21Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch22Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_longitudinal_stiffener_pt199_205(self):
+        # Pt (199), (202)–(205) — (202)–(205) đã soi ảnh tr.134
+        for s in ["`fs ≤ φf·Rh·Fys` (pt 199)",
+                  "`r ≥ 0,16·do·√(Fyc / E) / √(1 − 0,6·Fyc / (Rh·Fys))` (pt 202)",
+                  "`β = Z / 6 + 1` (pt 203)", "`β = Z / 12 + 1` (pt 204)",
+                  "`Z = 0,95·do² / (R·tw) ≤ 10` (pt 205)", "**18·tw**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_cover_plates_pt206(self):
+        for s in ["`Lcp ≥ 2·d + 900` (pt 206)", "**20 mm**", "**75 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
