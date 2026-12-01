@@ -275,6 +275,27 @@ class Part6Batch8Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch9Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_table11_values(self):
+        # Bảng 11, tr.84 — đã soi ảnh
+        for row in ["| 0,56 | Nửa bề rộng bản cánh của mặt cắt I", "| 0,45 | Cánh nhô ra của thép góc đơn",
+                    "| 1,40 | Các bản cánh và bản bụng của mặt cắt tổ hợp hộp",
+                    "| 1,49 | Các bản bụng của mặt cắt I, U", "| 1,86 | Các bản nắp có khoét lỗ"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_slender_element_formulas(self):
+        # Pt (41)–(52), tr.85–87 — đã soi ảnh
+        for s in ["`Qs = 1,415 − 0,74·(b/t)·√(Fy/E)`", "`Qs = 1,908 − 1,22·(b/t)·√(Fy/E)`",
+                  "`Qs = 1,34 − 0,76·(b/t)·√(Fy/E)`", "`Qs = 0,53·E / [Fy·(b/t)²]`",
+                  "`Qs = 1,415 − 0,65·(b/t)·√(Fy / (kc·E))`", "`Qa = Aeff / A`",
+                  "`be = 1,92·t·√(E/f)·[1 − (0,38 / (b/t))·√(E/f)] ≤ b`",
+                  "`be = 1,92·t·√(E/f)·[1 − (0,34 / (b/t))·√(E/f)] ≤ b`",
+                  "`Qa = 0,038·E / [Fy·(D/t)] + 2/3`"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
