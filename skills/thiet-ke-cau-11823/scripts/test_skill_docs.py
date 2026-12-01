@@ -606,6 +606,20 @@ class Part6Batch28Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch29Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_round_tube_local_buckling_pt273_275(self):
+        for s in ["`Mn = [0,021·E / (D/t) + Fy]·S` (pt 273)", "`Mn = Fcr·S` (pt 274)",
+                  "`Fcr = 0,33·E / (D/t)` (pt 275)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_tee_and_angle_pt276_283(self):
+        for s in ["`Mn = Mp = Fy·Zx` (pt 276)", "**1,6 My**", "Mp = Fy·Zx ≤ 1,6·My",
+                  "λpf = 0,38·√(E / Fy)", "`G = 0,385·E`"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
