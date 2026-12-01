@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 35 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 13.2.8 phần cuối (hệ số giảm lực kẹp, pt 332, tr.177), Điều 13.2.9 (sức kháng ép mặt ở lỗ bulông, pt 324–327, tr.177), Điều 13.2.10 (sức kháng kéo, pt 328–329, tr.178–179), Điều 13.2.11 (kéo và cắt kết hợp, pt 330–331, tr.179–180).
+> Đợt 35 khóa (đã soi ảnh tr.177–180): Điều 13.2.8 phần cuối (hệ số giảm lực kẹp, pt 332, tr.177), Điều 13.2.9 (sức kháng ép mặt ở lỗ bulông, pt 324–327, tr.177), Điều 13.2.10 (sức kháng kéo, pt 328–329, tr.178–179), Điều 13.2.11 (kéo và cắt kết hợp, pt 330–331, tr.179–180).
 > Đợt 1–34: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-34.md`.
 > CHƯA khóa: Điều 13.3 (liên kết hàn, tr.180–183), 13.4 (cắt khuôn, tr.183), 13.5 (chi tiết liên kết, tr.184), 13.6 (mối nối, tr.185–191), 13.7 (liên kết khung cứng, tr.191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt (329) và (331) có dạng căn và phân số phức tạp. Chép từ text, cần soi ảnh tr.178–180.
+> Lưu ý: đã soi ảnh pt 324–332. Pt 329 và 331 đã sửa theo ảnh (xem mục B và D).
 
 ## A. Hệ số giảm lực kẹp — pt (332) (tr.177)
 
@@ -17,7 +17,7 @@ Trong đó:
 - Tu: lực kéo do tải trọng tính toán theo Tổ hợp tải trọng Sử dụng II (N).
 - Pt: lực kéo nhỏ nhất yêu cầu của bulông theo Bảng 15 (đợt 34) (N).
 
-Ghi chú: dạng pt 332 (`1 − Tu/Pt`) đọc từ text trích, chưa soi ảnh. Có thể có số mũ hoặc hệ số khác.
+Ghi chú: pt 332 (`1 − Tu/Pt`) đã soi ảnh tr.177 và tr.179, khớp với dạng trên.
 
 ## B. Sức kháng ép mặt ở lỗ bulông — Điều 13.2.9 (tr.177)
 
@@ -68,9 +68,11 @@ C.3 Sức kháng mỏi — Điều 13.2.10.3 (tr.178):
 C.4 Lực kéo do hiệu ứng cạy nắp mặt bích — Điều 13.2.10.4 (tr.178–179):
 - Các bulông thường xuyên chịu tải kéo như mối nối mặt bích hoặc kết cấu tương đương. Ví dụ: liên kết đầu thanh treo, đầu thanh giằng chéo vào bản bụng dầm chủ, mối nối dầm vào cột (tương tự đầu dầm dọc vào bụng dầm ngang hệ mặt cầu).
 - Tùy chiều của mô men uốn, phía trên hoặc phía dưới bản nối đầu mặt bích chịu kéo. Khi có lực kéo, biến dạng bản nối làm phát sinh thêm lực kéo trong bulông. Hiệu ứng này gọi là hiệu ứng cạy nắp mặt bích.
-- Lực kéo do hiệu ứng biến dạng bản nối, pt (329), đọc từ text (chưa soi ảnh):
+- Lực kéo do hiệu ứng biến dạng bản nối, pt (329), đã soi ảnh tr.179:
 
-  Dạng đầy đủ chưa khóa: text trích không đủ rõ để chép. Các biến: Qu lực cạy nắp trên một bulông (N), lấy bằng 0 khi âm; Pu lực kéo trực tiếp trên một bulông (N); a khoảng cách từ tim bulông đến mép bản táp (mm); b khoảng cách từ tim bulông đến chân đường hàn của bộ phận liên kết (mm); t chiều dày của chi tiết liên kết mỏng nhất (mm).
+  `Qu = [3b/(8a) − t³/328000]·Pu` (329)
+
+  Các biến: Qu lực cạy nắp trên một bulông (N), lấy bằng 0 khi âm; Pu lực kéo trực tiếp trên một bulông (N); a khoảng cách từ tim bulông đến mép bản táp (mm); b khoảng cách từ tim bulông đến chân đường hàn của bộ phận liên kết (mm); t chiều dày của chi tiết liên kết mỏng nhất (mm).
 
 ## D. Kéo và cắt kết hợp — Điều 13.2.11 (tr.179–180)
 
@@ -78,9 +80,11 @@ D.1 Nếu `Pu / Rn ≤ 0,33`: pt (330):
 
 `Tn = 0,76·Ab·Fub` (pt 330)
 
-D.2 Nếu không thỏa điều kiện trên: pt (331), đọc từ text (chưa soi ảnh):
+D.2 Nếu không thỏa điều kiện trên: pt (331), đã soi ảnh tr.179:
 
-`Tn = 0,76·Ab·Fub·√(1 − (Pu / Rn)²)` (pt 331)
+`Tn = 0,76·Ab·Fub·√(1 − [Pu / (φs·Rn)]²)` (pt 331)
+
+⚠ Bản in dùng ký hiệu `φs` trong pt 331 nhưng không định nghĩa trong danh mục biến dưới pt. Bản in không định nghĩa ký hiệu này. Ghi nguyên văn, cần đối chiếu trước khi dùng.
 
 Trong đó:
 - Ab: diện tích mặt cắt thân bulông theo đường kính danh định (mm²).
@@ -96,8 +100,8 @@ Trong đó: Tu lực kéo do tải trọng tính toán theo Tổ hợp Sử dụ
 
 ## E. Lỗi in và điểm cần lưu ý
 
-- **Pt (328)–(331):** pt 328 và 330 đọc rõ. Pt 331 có dạng căn, đọc từ text, chưa soi ảnh.
-- **Pt (329) (tr.179):** dạng đầy đủ chưa khóa. Đọc từ text trích không đủ rõ.
+- **Pt (328)–(331):** đã soi ảnh, khớp. Pt 331 có `φs` trong mẫu (xem mục D.2).
+- **Pt (329) (tr.179):** đã soi ảnh: `Qu = [3b/(8a) − t³/328000]·Pu`.
 - **Pt (332) (tr.177 và tr.180):** xuất hiện hai lần trong bản in, dạng `1 − Tu/Pt`.
 - **Điều 13.2.10.3 (tr.178):** "phương trình 1" tham chiếu đến Phương trình 1 của phần mỏi, chưa đọc (xem Điều 6.1).
 - **Điều 13.2.10.3 (tr.178):** "ASTM 307" trong bản in; đúng là ASTM A307. Ghi nguyên văn.
