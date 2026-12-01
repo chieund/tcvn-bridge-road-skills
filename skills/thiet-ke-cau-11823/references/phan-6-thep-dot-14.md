@@ -5,7 +5,7 @@
 > Đợt 14 khóa: λrw và awc (pt 90–92, tr.103), Điều 10.2 (giới hạn kích thước mặt cắt: bản bụng pt 93–94, bản cánh pt 95–98), Điều 10.3.1–10.3.3 (kiểm tra khả năng thi công: sức kháng uốn pt 99–103, sức kháng cắt pt 104), Điều 10.3.4.1 (lắp đặt bản mặt cầu, tổng quát).
 > Đợt 1–13: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-13.md`.
 > CHƯA khóa: Điều 10.3.4.2 trở đi (tr.106–), Điều 10.4–10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.103 (pt 90–92), tr.104 (pt 94–98), tr.105 (pt 99–102). Pt 103 (tr.106) và pt 104 (tr.106) chép từ text.
+> Đã soi ảnh: tr.103 (pt 90–92), tr.104 (pt 94–98), tr.105 (pt 99–102), tr.106 (pt 103–104). Khớp với bản ghi.
 
 ## A. Hệ số λrw và awc — Điều 10.1.10.2 (tr.103). Đã soi ảnh.
 
@@ -110,7 +110,7 @@ Trong các giai đoạn thi công:
 
 Với mặt cắt không liên hợp có bản bụng mảnh: bản cánh chịu nén phải thỏa pt 101.
 
-Ghi chú: pt 103 trong bản in chỉ có Rh và Fyf, không có số hạng fℓ/3. Chưa soi ảnh tr.106. Xem mục D.
+Ghi chú: đã soi ảnh tr.106, pt 103 là `fbu ≤ φf·Rh·Fyf`, không có số hạng fℓ/3. Xem mục D.
 
 C.3.4 Bản bê tông — Điều 10.3.2.4 (tr.106). Chép từ text:
 
@@ -140,7 +140,7 @@ C.5.1 Tổng quát — Điều 10.3.4.1:
 
 - **Pt (97) (tr.104):** bản in ghi "tf ≥ 1,lt_w" (có vẻ là "1,1·tw"). Đọc theo ngữ cảnh là 1,1·tw. Chưa soi ảnh chi tiết để xác nhận. Nên xác nhận trước khi dùng.
 - **Pt (92) (tr.103):** bản in liệt kê k dưới pt nhưng pt không dùng k. Ghi nguyên văn.
-- **Pt (103) (tr.106):** bản in chỉ có Rh·Fyf, khác dạng pt 99 và 102 (có fℓ). Chưa soi ảnh tr.106. Cần xác nhận.
+- **Pt (103) (tr.106):** đã soi ảnh, khớp: `fbu ≤ φf·Rh·Fyf` (khác dạng pt 99 và 102 có fℓ).
 - **Điều 10.3.1 (tr.104):** bản in ghi "giới hạn chảy danh định hoặc dựa vào sức kháng sau oằn" — câu dài, ghi nguyên văn.
 - **Điều 10.3.2.1 (tr.105):** "phương trình101" thiếu khoảng trắng trong bản in. Lỗi trình bày.
 - **Điều 10.3.4.1 (tr.106) chữ "đọan":** lỗi chính tả trong bản in ("giai đọan"). Ghi nguyên văn.
