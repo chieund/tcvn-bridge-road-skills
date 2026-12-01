@@ -1,0 +1,24 @@
+{
+  "name": "tcvn-bridge-road-skills",
+  "displayName": "TCVN Bridge Road Skills",
+  "version": "0.1.0",
+  "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017",
+  "suggestedPrompts": [
+    "Tính tải HL-93 cho nhịp 30 m",
+    "Hệ số phân bố hoạt tải g cho dầm giữa"
+  ],
+  "category": "Developer Tools",
+  "keywords": [
+    "tcvn",
+    "cau-duong-bo",
+    "tcvn-11823",
+    "bridge",
+    "vietnam"
+  ],
+  "author": {
+    "name": "chieund"
+  },
+  "homepage": "https://github.com/chieund/tcvn-bridge-road-skills",
+  "repository": "https://github.com/chieund/tcvn-bridge-road-skills",
+  "license": "MIT"
+}
