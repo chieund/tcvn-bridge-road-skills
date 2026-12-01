@@ -125,7 +125,7 @@ F.3 Lắp đặt (8.6.3, tr.74):
 
 G.1 Tổng quát (8.7.1): nên tránh bản ốp liên kết chốt khi có thể (gọi tắt là bản chốt). Bản ốp nối chốt theo Điều 8.2.1.
 
-G.2 Sức kháng ép mặt bản chốt (8.7.2). Pt (19), chép từ text (chưa soi ảnh):
+G.2 Sức kháng ép mặt bản chốt (8.7.2). Pt (19), đã soi ảnh tr.75:
 
 `Pr = φb·Pn = φb·Ab·Fy` (pt 19)
 

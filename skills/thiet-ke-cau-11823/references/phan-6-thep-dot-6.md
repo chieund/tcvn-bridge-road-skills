@@ -5,7 +5,7 @@
 > Đợt 6 khóa: Điều 9.1, 9.2 (pt 20–22), 9.3 (giới hạn độ mảnh), 9.4.1.1 (sức kháng nén danh định, pt 23–24).
 > Đợt 1–5: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-5.md`.
 > CHƯA khóa: Điều 9.4.1.2 (sức kháng ổn định đàn hồi, pt Pe), 9.4.2 (hệ số Q, chi tiết mảnh), 9.4.3–9.4.4, Bảng 10, 9.5–9.6, Điều 6.1 (mỏi), Điều 10–14.
-> Đã soi ảnh: tr.76 (pt 20–22), tr.78 (pt 23–24). Pt 9.3 (tr.77) chép từ text.
+> Đã soi ảnh: tr.76 (pt 20–22), tr.77 (Điều 9.3), tr.78 (pt 23–24).
 
 ## A. Tổng quát — Điều 9.1 (tr.76)
 
@@ -45,7 +45,7 @@ Lỗi in: mục Mry ghi "sức kháng uốn danh định theo trục x" (tr.76).
 
 Phân tích bậc hai (tr.77): tính Mux, Muy bằng giải tích đàn hồi bậc hai có xét khuếch đại mô men do tải trục tính toán, hoặc tính gần đúng bằng phương pháp điều chỉnh bước đơn theo Điều 5.3.2.2.2 Phần 4.
 
-## C. Giới hạn độ mảnh — Điều 9.3 (tr.77). Chép từ text.
+## C. Giới hạn độ mảnh — Điều 9.3 (tr.77). Đã soi ảnh.
 
 - Bộ phận chính: K·ℓ / r ≤ **120**.
 - Bộ phận giằng liên kết: K·ℓ / r ≤ **140**.
