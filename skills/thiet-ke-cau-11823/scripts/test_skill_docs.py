@@ -174,6 +174,27 @@ class Part6Batch3Reference(unittest.TestCase):
         self.assertIn("**4,5 mm**", self.TEXT)
 
 
+class Part6Batch4Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_pin_formulas(self):
+        # Pt (7)–(10), tr.66 — đã soi ảnh
+        for s in ["`6,0·Mu / (φf·D³·Fy)", "≤ 0,95", "`(RpB)n = 1,5·t·D·Fy`",
+                  "`D ≥ [3/4 + Fy / 2760] · b`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_curvature_and_camber_formulas(self):
+        # Pt (11)–(14), tr.67–68 — đã soi ảnh
+        for s in ["`R = 37·b·D / √(Fyw·ψ·tw)`", "`R = 51 700·b / (Fyw·ψ·t)`",
+                  "45 750 mm", "305 000 mm", "`Δ = (ΔDL / ΔM) · (ΔM + ΔR)`",
+                  "305 000 − R) / 259 000"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_tension_resistance(self):
+        for s in ["`Pr = φy·Pny = φy·Fy·Ag`", "`Pr = φu·Pnu = φu·Fu·An·U`", "**85 %**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
