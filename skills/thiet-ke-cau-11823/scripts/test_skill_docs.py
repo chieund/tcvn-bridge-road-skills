@@ -533,6 +533,20 @@ class Part6Batch22Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch23Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_box_limits_and_flange_pt208_212(self):
+        for s in ["`D / tw ≤ 150` (pt 208)", "`D / tw ≤ 300` (pt 209)", "`bf / (2·tf) ≤ 12,0` (pt 210)",
+                  "`bf ≥ D / 6` (pt 211)", "**120 %**", "**1800 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_shear_torsion_and_construction_pt207_217(self):
+        for s in ["`Fvr = 0,75·φv·Fyf / √3` (pt 207)", "**135 MPa**", "`fbu ≤ φf·Fnc` (pt 213)",
+                  "`Δ = √(1 − 3·(fv / Fyf)²)` (pt 216)", "`fv = T / (2·Ao·tf)` (pt 217)", "**1/360**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
