@@ -791,6 +791,15 @@ class Part6ColumnsCoreReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6AppendixMapReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-phu-luc.md").read_text(encoding="utf-8")
+
+    def test_appendix_structure_and_limits(self):
+        for s in ["Phụ lục A", "Phụ lục B", "Phụ lục C", "Phụ lục D",
+                  "0,85·f'c", "Bảng D1", "Bảng D2", "485 MPa", "10°", "20°"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
