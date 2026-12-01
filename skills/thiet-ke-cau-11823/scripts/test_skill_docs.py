@@ -1112,6 +1112,19 @@ class Part10AppendixCReference(unittest.TestCase):
         self.assertIn("Đá rất mềm yếu", self.TEXT)
 
 
+class Part10AppendixAReference(unittest.TestCase):
+    # Phụ lục A tham khảo (tr.128–139) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_formula_and_limits(self):
+        self.assertIn("`(Th)av / σ′o = 0,65·rd·(amax/g)·(σo/σ′o)`", self.TEXT)
+        for s in ["**0,1 g**", "**9 cầu**", "**26 cầu**", "**1,5**", "**10 %**", "**50 %**", "**4d đến 6d**", "**5d**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_reference_only_flag(self):
+        self.assertIn("mang tính **tham khảo**", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 

@@ -18,7 +18,8 @@
 > Đợt 3 (mục G): 7.2.3.1–7.2.3.2 lún nhóm cọc (pt 52–54, Hình 15–16 mô tả), tr.65–69.
 > Đợt 4 (mục G2): Điều 9 cọc siêu nhỏ (tr.116–127), pt (103)–(117), Bảng 10.9.3.5.2-1 (tr.122). Hệ số sức kháng Bảng 13, 14 của Điều 9 **không có trong bản in** (xem G2.6).
 > Đợt 5 (mục G3): Phụ lục C phân loại nền đá RMR (Bảng C1–C3, tr.149–151, soi ảnh).
-> **CHƯA khóa:** Phụ lục A (động đất).
+> Đợt 6 (mục G4): Phụ lục A (Tham khảo) tr.128–139: khảo sát hoá lỏng, pt (A1), Hình A1–A9. Phụ lục A không có điều khoản bắt buộc.
+> **Phần 10 đã khóa đủ** (Điều 5–9, Phụ lục A–C). Hình chỉ mô tả, không số hóa.
 >
 > ⚠ Nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác AASHTO LRFD ấn bản khác.
 > Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in. Các biểu đồ (Hình 4–14, 18–31, B1, B3)
@@ -538,6 +539,49 @@ Chú thích (1) của bảng: xem Điều 9.1 mô tả các loại cọc siêu n
 - **Phụ lục C, tr.149:** văn bản nêu cấp IV "Đá yếu" và cấp V "Đá rất yếu", nhưng Bảng C3 (tr.151) ghi cấp IV "Đá mềm" và cấp V "Đá rất mềm yếu". Ghi theo cả hai, chưa đối chiếu nguồn khác.
 - **Phụ lục C, tr.149 (mục 4):** "Tình trạng của khe nứt; **and**" — từ tiếng Anh còn sót trong bản in.
 - **Bảng C1 mục 5 (tr.150):** ô trị số 10 / 7 / 4 / 0 nằm ở dòng tổng hợp, không ở từng dòng thông số nước ngầm. Ghi theo bản in.
+
+## G4. Phụ lục A — Tính và thiết kế nền móng chịu động đất (Tham khảo, tr.128–139)
+
+Phụ lục A mang tính **tham khảo**: trình bày khảo sát, phương pháp đánh giá hoá lỏng và yêu cầu đặc biệt về cọc. Không có điều khoản bắt buộc nào; mọi con số trong đó là dẫn giải từ tài liệu gốc. Dùng để tham khảo, không đưa thành yêu cầu thiết kế.
+
+### G4.1 Khảo sát — A1 (tr.128–133)
+
+- Mất ổn định mái dốc, hoá lỏng, đất lún và tăng áp lực đất ngang là các nguy hiểm động đất chính đối với cầu. Các nguy hiểm này quan trọng khi gia tốc động đất cực đại vượt quá **0,1 g**; nên tiến hành khảo sát hiện trường cụ thể.
+- **Khả năng hoá lỏng:** hoá lỏng đất nền hạt mịn bão hoà là nguyên nhân hư hỏng cầu trong các trận động đất lịch sử. Ví dụ trận động đất Alaska 1964 làm sập hoàn toàn **9 cầu** và làm **26 cầu** biến dạng nghiêm trọng hoặc sập một phần. Nên tránh đặt móng trong lớp cát, độ chặt trung bình hoặc xốp có rủi ro hoá lỏng cao.
+- Có hai phương pháp đánh giá hoá lỏng tuần hoàn của trầm tích trong cát bão hoà (Seed 1979): (1) phương pháp thực nghiệm dựa trên quan sát địa tầng cát và số nhát búa SPT; (2) phương pháp phân tích dựa trên thí nghiệm mẫu nguyên dạng và phân tích đáp ứng động lực tại hiện trường.
+- **Pt (A1)** (phương pháp ứng suất tổng cộng, ghi theo ảnh):
+  `(Th)av / σ′o = 0,65·rd·(amax/g)·(σo/σ′o)`
+  - `amax` gia tốc đất cực đại / hiệu ứng đỉnh tại mặt đất (m/s²);
+  - `σo` ứng suất tổng cộng lớp phủ trên lớp cát được xét đến (MPa); `σ′o` ứng suất có hiệu ban đầu trên lớp cát được xét đến (MPa);
+  - `rd` hệ số giảm ứng suất, thay đổi từ **1,0** tại mặt đất xuống còn **0,9** ở độ sâu **9 m**.
+- Phương pháp thực nghiệm: hệ số ứng suất tuần hoàn quan hệ với số nhát búa chỉnh lý `N1 = CN·N` (N: sức kháng xuyên tiêu chuẩn đo được, số nhát búa/300 mm; CN: hệ số hiệu chỉnh lấy theo Hình A2). Hệ số an toàn **1,5** để đảm bảo an toàn chống hoá lỏng cho vị trí cầu quan trọng.
+- **Hình A1:** tương quan giữa đặc tính hoá lỏng và sức kháng xuyên tiêu chuẩn (trục: hệ số ứng suất tuần hoàn; trục: N1, số nhát búa/300 mm). **Hình A2:** tương quan giữa CN và áp lực có hiệu của lớp phủ (MPa). Hai hình này mô tả đường cong, không số hóa.
+- Phương pháp đo bằng CPT: khuyến nghị dùng điểm kháng mũi côn qc làm thước đo khả năng hoá lỏng cho cát, vì CPT kinh tế hơn và cho số liệu liên tục theo chiều sâu.
+- Hạn chế: tương quan thực nghiệm được thiết lập từ cơ sở dữ liệu rất hạn chế, chủ yếu trầm tích cát bùn hạt nhỏ; có thể sai lệch với bùn cát, bùn sỏi và cát thô.
+- **Hình A4:** phương pháp ứng suất có hiệu để nhận biết hoá lỏng nhờ hiệu ứng thấm (Finn 1977), hai trường hợp k = 0 và k = 10 mm/giây.
+- **Hình A5:** khoảng cách cực đại đến vùng hoá lỏng đáng kể như một hàm của cấp động đất (chấn cấp M, từ 4 đến 9; khoảng cách R, km, từ 1 đến 1000), theo Youd (1978) và Kuribayashi & Tatsuoka (1975).
+
+### G4.2 Thiết kế móng — A2 (tr.133–135)
+
+- Thường chấp nhận thiết kế móng chống động đất bằng phương pháp tĩnh học: tải trọng động đất tác động lên móng xác định từ các phản lực và mô men cần thiết để cân bằng kết cấu.
+- Dưới tải trọng chu kỳ, sức kháng được huy động của nhiều loại đất lớn hơn cường độ kháng tĩnh học: đất không dính và không bão hoà có thể tăng khoảng **10 %**, đất dính có thể tăng khoảng **50 %**. Đất sét bão hoà yếu hơn và cát bão hoà thì cường độ và độ cứng dưới tải trọng lặp giảm đi.
+- Cầu khu vực 2: dùng sức kháng tĩnh học của đất để đánh giá móng thường đủ tin cậy về an toàn. Cầu khu vực 3: cần quan tâm khả năng về độ cứng, độ bền của đất ngoài hiện trường khi đánh giá khả năng giới hạn của móng cho thiết kế động đất.
+- Tải trọng động đất ngắn trong thiên nhiên nên suy giảm khả năng chịu lực của đất trong thời gian ngắn có thể không đáng kể. Cần quan tâm chuyển vị hoặc độ quay của móng theo chu kỳ kết hợp với biến dạng của đất, vì có thể ảnh hưởng đến chuyển vị kết cấu hoặc phân bố mô men uốn và lực cắt trong trụ.
+- Móng có thể bị nâng lên hoặc quay lắc làm móng tách rời khỏi nền đất khi chịu động đất (Taylor và Williams 1979); các giải pháp thích hợp để ngăn ngừa.
+- **Hình A6:** biến đổi của mô đun chống cắt G/Gmax theo ứng biến cắt γ đối với cát (vùng tiêu biểu của dữ liệu).
+- **Tải trọng ngang của cọc:** giả thiết đàn hồi và dầm hằng tương đương (Davisson và Gill 1960), dầm trên nền đàn hồi Winkler (Matlock và Reese 1960), giải pháp chuỗi liên tục đàn hồi (Poulos 1971). Phản lực nền phi tuyến (đường cong P–y) cho cọc nằm trong đất sét mềm và cát chịu tải trọng ngang lớn; áp dụng cho dàn khoan ngoài khơi theo API.
+- **Hình A7:** tải trọng ngang của cọc trong cát, sử dụng tiêu chuẩn API. Giới hạn bền p_u đối với tải trọng ngang tương ứng với độ võng đầu cọc y_u, khoảng 3d/80 (d là đường kính cọc). Phần lớn sức kháng theo phương ngang tập trung bên trên với độ sâu khoảng **5d**. Sự suy giảm độ bền chống lực ngang khi chịu tải trọng theo chu kỳ được ghi nhận.
+- Ảnh hưởng nhóm cọc: thực nghiệm cho thấy tác dụng của nhóm là không đáng kể đối với cọc có khoảng cách trống lớn hơn **4d đến 6d**.
+- **Cọc xiên:** tính độ cứng ngang phức tạp; biến dạng uốn trong nhóm cọc xiên tạo phản lực lớn trên bệ cọc. Cọc xiên kinh tế khi chịu tải trọng ngang, nhưng cọc cứng theo phương ngang nếu chỉ phát sinh nội lực dọc trục. Cọc thẳng, dẻo hơn được khuyến nghị để chịu lực ngang do phát sinh mô men uốn đầu cọc; có thể bố trí cọc xiên tách rời ở khoảng cách nhất định.
+- **Tương tác cọc–đất (Hình A8, A9):** mô men uốn ở vùng gần đầu cọc bị ảnh hưởng bởi tải trọng tương tác ngang do tác dụng quán tính của kết cấu cầu. Ở độ sâu lớn hơn (ví dụ hơn **10d**), cọc liên kết biến dạng như trường tự do. **Hình A8:** cơ chế tương tác giữa cọc và đất trong khi có tải trọng động đất. **Hình A9:** mặt cắt tiêu biểu của dịch chuyển do động đất (El Centro, đất rời sâu 61 m), các trị số chuyển vị ghi trên hình: 36 mm tại t₁ = 1,4 s, 182 mm tại t₂ = 1,9 s, 396 mm tại t₃ = 2,8 s (ghi theo ảnh; mặt cắt chuyển vị theo độ sâu).
+- Độ cong lớn có thể tăng tại mặt phân cách giữa lớp đất yếu và đất cứng; cần dùng cọc dẻo dễ uốn. Margason (1979) cho rằng động đất mạnh có thể sinh ra độ cong lớn đến **2,36 × 10⁻⁵ mm**, nhưng không có vấn đề với cọc thép thiết kế tốt hay cọc bê tông dự ứng lực.
+
+### G4.3 Yêu cầu đặc biệt về cọc — A3 (tr.139)
+
+- Cọc cần có độ dai do biến dạng cong và lực cắt sinh ra. Cọc thép mặt cắt H và cọc bê tông bọc vỏ thép thích hợp ở khu vực có khả năng xảy ra địa chấn cao.
+- Cọc bê tông không cốt thép thường bị gãy giòn; cần bố trí cốt thép dọc để giảm tai biến. Cốt thép chịu lực nên kéo dài vào tận bệ để liên kết chặt các bộ phận.
+- Cọc bê tông cốt thép thường có xu hướng bị tạo chốt chảy hoặc vỡ vụn ngay dưới đáy bệ: nên giảm khoảng cách cốt đai tại khu vực này để bê tông được bọc kiềm chế tốt hơn. Cọc đóng chế tạo sẵn cần được chế tạo với số lượng cốt đai xoắn ốc đáng kể để bảo đảm sức bền mặt cắt và khả năng chịu biến dạng cong.
+- Các yêu cầu thêm về thiết kế cọc tập trung vào cọc cho cầu được phân loại ở **vùng động đất 3**.
 
 ## H. Sai lệch / lỗi in ấn phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
 
