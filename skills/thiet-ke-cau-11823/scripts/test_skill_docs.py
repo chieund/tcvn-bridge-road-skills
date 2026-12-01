@@ -71,6 +71,34 @@ class Part11Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part5Batch4Reference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-5-betong.md").read_text(encoding="utf-8")
+
+    def test_table5_rows(self):
+        self.assertIn("| ≤ 130 | 25,4 / 6,36 |", self.TEXT)
+        self.assertIn("| 44,33 / 3,10 |", self.TEXT)
+        self.assertIn("72,4 / 0,62 |", self.TEXT)
+
+    def test_interface_shear_factors(self):
+        for row in ["| **2,8** | **1,4** | **0,25** | **10,3** |",
+                    "| **0,52** | **0,6** | **0,2** | **5,5** |",
+                    "| **0,17** | **0,7** | **0,2** | **5,5** |"]:
+            self.assertIn(row, self.TEXT)
+        self.assertIn("`Avf ≥ 0,35·Acv / fy`", self.TEXT)
+
+    def test_torsion(self):
+        self.assertIn("`Tn = 2·Ao·At·fy·cot θ / s`", self.TEXT)
+
+
+class Part4EffectiveWidth(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-4-phan-bo.md").read_text(encoding="utf-8")
+
+    def test_effective_width(self):
+        for s in ["`Δw = Ab / (2·ts)`", "`b ≤ 0,1·li`", "`bm = 0,173·li`",
+                  "`bs = 0,104·li`", "`li = 0,8·l`", "`bod = L/5`"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-10-nen-mong.md").read_text(encoding="utf-8")
 

@@ -167,29 +167,42 @@ def _beta_no_min(eps_s: float, fpc: float, bv: float, dv: float, ag: float,
     return 4.8 / (1 + 750 * eps_s) * 51 / (39 + sxe)
 
 
-def general_b(fuc: float, eps_x: float, fpc: float, bv: float, dv: float,
+def general_b(fuc: float | None, eps_x: float, fpc: float, bv: float, dv: float,
               Av: float, fy: float, s: float, Vp: float = 0.0,
-              phi: float | None = None) -> Shear:
-    """8.3.4.2(b) — tra Bảng 4 (tr.70): hàng vu/f'c (KHÔNG PHẢI Vu/f'c thô!),
-    vu = Vu/(bv·dv) — ứng suất cắt danh nghĩa MPa, tỉ số không thứ nguyên 0,075–0,25;
-    cột εx·1000. Giá trị lấy tại ô CHẶN TRÊN đúng bảng in (không nội suy).
-    Bảng 4 chỉ dùng khi có cốt thép ngang tối thiểu (8.2.5); εx theo pt (82)-(84).
-    fuc truyền = Vu/(bv·dv·f'c)."""
+              phi: float | None = None, sxe: float | None = None) -> Shear:
+    """8.3.4.2(b) — tra bảng θ/β của bản in, lấy ô CHẶN TRÊN (không nội suy).
+
+    - Có cốt thép ngang tối thiểu (8.2.5): Bảng 4 (tr.70), hàng vu/f'c
+      (vu = Vu/(bv·dv); truyền fuc = Vu/(bv·dv·f'c), không thứ nguyên 0,075–0,25).
+    - Ít hơn cốt thép ngang tối thiểu: truyền sxe (mm, pt 85) → Bảng 5 (tr.70),
+      hàng sxe 130–2000 mm; fuc bỏ qua.
+    Cột εx·1000 theo pt (82)-(84)."""
     phi = 0.9 if phi is None else phi
-    theta, beta = table4(fuc, eps_x)
-    r, c = row_index(fuc), col_index(eps_x * 1000)
+    if sxe is None:
+        if fuc is None:
+            raise ValueRange("Bảng 4 cần vu/f'c (fuc); hoặc truyền sxe để dùng Bảng 5")
+        theta, beta = table4(fuc, eps_x)
+        r, c = row_index(fuc), col_index(eps_x * 1000)
+        label = (f"8.3.4.2(b) Bảng 4 — ô (vu/f'c ≤ {B4_ROWS[r][0]:.3f}; "
+                 f"εx·1000 ≤ {B4_COLS[c]:.2f})")
+        notes = ["Tra o chan tren dung bang in - khong noi suy"]
+    else:
+        theta, beta = table5(sxe, eps_x)
+        r, c = row5_index(sxe), col5_index(eps_x * 1000)
+        label = (f"8.3.4.2(b) Bảng 5 — ô (sxe ≤ {B5_ROWS[r][0]:.0f} mm; "
+                 f"εx·1000 ≤ {B5_COLS[c]:.3g})")
+        notes = ["Tra o chan tren dung bang in - khong noi suy",
+                 "Bang 5: mat cat it hon cot thep ngang toi thieu (8.2.5)"]
+        if (r, c) == (7, 3):
+            notes.append("O (sxe<=2000; ex<=0) ban in ghi 44.33 - lay dung ban in")
     Vc = vc_general(beta, fpc, bv, dv)
     Vs = vs_steel(Av, fy, dv, s, theta)
     Vn, Vr, cap = _vn(Vc, Vs, Vp, fpc, bv, dv, phi)
-    return Shear(f"8.3.4.2(b) Bảng 4 — ô (vu/f'c ≤ {B4_ROWS[r][0]:.3f}; "
-                 f"εx·1000 ≤ {B4_COLS[c]:.2f})",
-                 beta, theta, Vc, Vs, Vp, Vn, Vr, phi, cap,
-                 ["Tra o chan tren dung bang in - khong noi suy",
-                  "Bang 5 (thep ngang < toi thieu) chua phi en tron - soi tr.69 ban in"])
+    return Shear(label, beta, theta, Vc, Vs, Vp, Vn, Vr, phi, cap, notes)
 
 
-# BANG 4 tr.69 (ban in, o tren = theta do, o duoi = beta). Hang: Vu/f'c chan tren.
-# Cột Bảng 4: εx×1000 chặn trên — các mốc ĐẦU TIÊN là giá trị ÂM (tr.69).
+# BANG 4 tr.70 (ban in, o tren = theta do, o duoi = beta). Hang: Vu/f'c chan tren.
+# Cột Bảng 4: εx×1000 chặn trên — các mốc ĐẦU TIÊN là giá trị ÂM (tr.70).
 B4_COLS = [-0.20, -0.10, -0.05, 0.0, 0.125, 0.25, 0.50, 0.75, 1.00]
 B4_ROWS = [
     (0.075, (22.3, 6.32, 20.4, 4.75, 21.0, 4.10, 21.8, 3.75, 24.3, 3.24,
@@ -222,13 +235,56 @@ def col_index(eps_x_1000: float) -> int:
     for j, cap in enumerate(B4_COLS):
         if eps_x_1000 <= cap + 1e-9:
             return j
-    raise ValueRange(f"εx·1000 = {eps_x_1000:.3f} > 1,00 — ngoài Bảng 4 (tr.69)")
+    raise ValueRange(f"εx·1000 = {eps_x_1000:.3f} > 1,00 — ngoài Bảng 4 (tr.70)")
 
 
 def table4(fuc: float, eps_x: float):
     """(theta, beta) tu Bang 4; eps_x truyen gia tri thuc (khong nhan 1000)."""
     r, c = row_index(fuc), col_index(eps_x * 1000)
     pair = B4_ROWS[r][1]
+    return pair[2 * c], pair[2 * c + 1]
+
+
+# BANG 5 tr.70 (ban in, soi anh 220 dpi 2026-12-01): mat cat co it hon cot thep ngang
+# toi thieu. Hang: sxe (mm) chan tren; moi o = (theta do, beta).
+B5_COLS = [-0.20, -0.10, -0.05, 0.0, 0.125, 0.25, 0.50, 0.75, 1.00, 1.50, 2.00]
+B5_ROWS = [
+    (130, (25.4, 6.36, 25.5, 6.06, 25.9, 5.56, 26.4, 5.15, 27.7, 4.41, 28.9, 3.91,
+           30.9, 3.26, 32.4, 2.86, 33.7, 2.58, 35.6, 2.21, 37.2, 1.96)),
+    (250, (27.6, 5.78, 27.6, 5.78, 28.3, 5.38, 29.3, 4.89, 31.6, 4.05, 33.5, 3.52,
+           36.3, 2.88, 38.4, 2.50, 40.1, 2.23, 42.7, 1.88, 44.7, 1.65)),
+    (380, (29.5, 5.34, 29.5, 5.34, 29.7, 5.27, 31.1, 4.73, 34.1, 3.82, 36.5, 3.28,
+           39.9, 2.64, 42.4, 2.26, 44.4, 2.01, 47.4, 1.68, 49.7, 1.46)),
+    (500, (31.2, 4.99, 31.2, 4.99, 31.2, 4.99, 32.3, 4.61, 36.0, 3.65, 38.8, 3.09,
+           42.7, 2.46, 45.5, 2.09, 47.6, 1.85, 50.9, 1.52, 53.4, 1.31)),
+    (750, (34.1, 4.46, 34.1, 4.46, 34.1, 4.46, 34.2, 4.43, 38.9, 3.39, 42.3, 2.82,
+           46.9, 2.19, 50.1, 1.84, 52.6, 1.60, 56.3, 1.30, 59.0, 1.10)),
+    (1000, (36.6, 4.06, 36.6, 4.06, 36.6, 4.06, 36.6, 4.06, 41.2, 3.20, 45.0, 2.62,
+            50.2, 2.00, 53.7, 1.66, 56.3, 1.43, 60.2, 1.14, 63.0, 0.95)),
+    (1500, (40.8, 3.50, 40.8, 3.50, 40.8, 3.50, 40.8, 3.50, 44.5, 2.92, 49.2, 2.32,
+            55.1, 1.72, 58.9, 1.40, 61.8, 1.18, 65.8, 0.92, 68.6, 0.75)),
+    (2000, (44.3, 3.10, 44.3, 3.10, 44.3, 3.10, 44.33, 3.10, 47.1, 2.71, 52.3, 2.11,
+            58.7, 1.52, 62.8, 1.21, 65.7, 1.01, 69.7, 0.76, 72.4, 0.62))]
+
+
+def row5_index(sxe: float) -> int:
+    for i, (cap, _) in enumerate(B5_ROWS):
+        if sxe <= cap + 1e-9:
+            return i
+    raise ValueRange(f"sxe = {sxe:.0f} mm > 2000 — ngoài Bảng 5 (tr.70); pt (85) chặn sxe ≤ 2000")
+
+
+def col5_index(eps_x_1000: float) -> int:
+    for j, cap in enumerate(B5_COLS):
+        if eps_x_1000 <= cap + 1e-9:
+            return j
+    raise ValueRange(f"εx·1000 = {eps_x_1000:.3f} > 2,00 — ngoài Bảng 5 (tr.70)")
+
+
+def table5(sxe: float, eps_x: float):
+    """(theta, beta) tu Bang 5; eps_x truyen gia tri thuc (khong nhan 1000)."""
+    r, c = row5_index(sxe), col5_index(eps_x * 1000)
+    pair = B5_ROWS[r][1]
     return pair[2 * c], pair[2 * c + 1]
 
 

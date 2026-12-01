@@ -36,8 +36,8 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Câu hỏi về | File | Lệnh script |
 |---|---|---|
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
-| Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải | `references/phan-4-phan-bo.md` | `dist`, `special` |
-| Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
+| Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` |
+| Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
 | Nền móng (Phần 10): φ theo đất nền (Bảng 8–12), TTGH đặc biệt, móng nông (sức kháng nén Bảng 17–20, lún, Bảng 13–14, lệch tâm, trượt), sức kháng cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-nen-mong.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Mố, trụ, tường chắn (Phần 11): φ theo Bảng 1 và TTGH đặc biệt, sức kháng ép nền, lệch tâm, xói ngầm, ổn định tổng thể, tường hẫng, tường neo, tường đất có cốt MSE (kích thước, ổn định trong–ngoài, ăn mòn, động đất), tường mô đun | `references/phan-11-mo-tru.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Khe co giãn và gối cầu (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3), φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su phương pháp A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi-khe.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. Báo lỗi in pt (38), (59) trước khi tính gối cao su. |
@@ -145,7 +145,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
 - **Phần 2** — TCVN 11823-2:2017, Điều 5.2.6.2: giới hạn võng (`phan-2-3-tai-trong.md`, mục F).
 - **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`).
   Nguồn văn bản: https://cokhicongtrinh.com.vn/upload/files/TCVN%2011823_Phan%203_Tai-trong-va-he-so-tai-trong.pdf
-- **Phần 4** — TCVN 11823-4:2017, Điều 6.2.2–6.2.3.
+- **Phần 4** — TCVN 11823-4:2017, Điều 6.2.2–6.2.3 và 6.2.6 (bề rộng bản cánh có hiệu, mục N).
   - Hệ số phân bố g mô men và g lực cắt cho dầm giữa và dầm biên.
   - Đòn bẩy, hiệu chỉnh cầu chéo (Bảng 9, Bảng 13), dầm ngang (Bảng 10), dải tương đương cầu bản (Điều 6.2.3), xe quá tải (pt 16).
   - Đã khóa trong `references/phan-4-phan-bo.md`. Tính bằng lệnh `dist` và `special`.
@@ -161,7 +161,8 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Vật liệu (Điều 4.2.4, 4.2.5, 4.2.6, 4.3.2, tr.24–25): Ec pt(8), fr 0,63/0,52/0,45√f'c, Es = 2·10⁵.
   - Lực cắt (Điều 8.3, tr.60–72): 4 phương pháp 8.3.4.1, 8.3.4.2(a), 8.3.4.2(b) Bảng 4, 8.3.4.3 Vci–Vcw. Lệnh `shear` và `mcr`.
   - Đã soi 7 điểm đối chiếu ngẫu nhiên. Sai lệch thuật ngữ ở mục φ đã sửa theo bản in. Xem `references/phan-5-betong.md`, mục K.
-  - CHƯA khóa: Bảng 5 từng ô, xoắn 8.3.6, ma sát mặt tiếp xúc 8.4, đường cong σ–ε 7.2.1.
+  - Đợt 4 (mục L): Bảng 5 trọn ô (lệnh `shear --method general-b --sxe`), xoắn 8.3.6 pt 92–94, ma sát cắt 8.4 pt 95–104, giả thiết 7.2.1.
+  - Bản in không có đường cong σ–ε bằng số (7.2.1). CHƯA khóa: 8.5, 8.6.
   - Hỏi tới đâu soi bản in tới đó.
 - **Phần 10** — TCVN 11823-10:2017 (đợt 1 và 2, `references/phan-10-nen-mong.md`).
   - φ theo đất nền: Bảng 8 móng nông (tr.32), Bảng 9 cọc đóng (tr.33–34), Bảng 10 cọc khoan nhồi (tr.36, giảm 20% cho móng một cọc), Bảng 11–12 cọc siêu nhỏ (tr.37).
