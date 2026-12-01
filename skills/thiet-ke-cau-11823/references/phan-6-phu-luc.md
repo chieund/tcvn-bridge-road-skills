@@ -5,27 +5,9 @@
 > Trạng thái đợt này: **chỉ lập bản đồ nội dung** (cấu trúc mục, điều kiện áp dụng, các pt đánh số). Chưa chép công thức đầy đủ của Phụ lục A–D. Lý do: các phụ lục là quy định (A, B, D) có nhiều phân số, căn và bảng D1/D2 phức tạp. Chép đúng cần soi ảnh từng trang, khối lượng lớn hơn các đợt trước.
 > Các phần đã nắm đủ điều kiện áp dụng và cấu trúc: A1, A2, A3 (đầu), B2 (đầu), D1–D3 (đầu).
 
-## A. Phụ lục A — Quy định (tr.206–212)
+## A. Phụ lục A — chuyển sang file riêng
 
-Tiêu đề: sức kháng uốn của dầm liên hợp thẳng mặt cắt I trong vùng mô men âm và dầm thẳng mặt cắt I không liên hợp có bản bụng đặc chắc hoặc không đặc chắc.
-
-- **A1 Tổng quát (tr.206):** áp dụng cho mặt cắt trong dầm cầu thẳng có gối đặt vuông góc hoặc chéo không quá 20° so với vuông góc trục dầm, có vách ngăn hoặc dầm ngang trong lòng dầm tại tim các đường song song với gối. Điều kiện:
-  - cường độ chảy quy định tối thiểu của bản cánh và bản bụng không vượt **485 MPa**;
-  - bản bụng thỏa độ mảnh không đặc chắc: `2·Dc / tw < 7,5·√(E / Fyc)` (A1);
-  - tỷ lệ bản cánh: `Iyc / Iyt ≥ 0,3` (A2).
-  Dc: chiều cao bản bụng chịu nén trong phạm vi đàn hồi (Phụ lục D, D3.1 đối với mặt cắt liên hợp). Iyc, Iyt: mô men quán tính của bản cánh chịu nén, chịu kéo quanh trục thẳng đứng trong mặt phẳng bản bụng.
-- **A1.1 Mặt cắt có bản cánh chịu nén được giằng cách đoạn (tr.206–207), pt (A3):** `Mu + (1/3)·fℓ·Sxc ≤ φf·Mnc` (dạng đọc từ text, cần soi ảnh tr.206).
-- **A1.2 Mặt cắt có cánh chịu kéo được giằng cách đoạn, pt (A4):** `Mu + (1/3)·fℓ·Sxt ≤ φf·Mnt` (dạng đọc từ text).
-- **A1.3 Mặt cắt có cánh chịu nén được giằng liên tục, pt (A5):** `Mu ≤ φf·Rpc·Myc` (dạng đọc từ text).
-- **A1.4 Mặt cắt có cánh chịu kéo được giằng liên tục, pt (A6):** `Mu ≤ φf·Rpt·Myt` (dạng đọc từ text).
-- **A2 Hệ số dẻo bản bụng (tr.207–209):**
-  - A2.1 Mặt cắt bản bụng đặc chắc, pt (A7): `2·Dcp / tw ≤ λpw(Dcp)` và pt (A8) xác định λpw(Dcp), pt (A9) λrw = 7,5·√(E / Fyc). Hệ số dẻo `Rpc = Mp / Myc` (A10) và `Rpt = Mp / Myt` (A11).
-  - A2.2 Mặt cắt bản bụng không đặc chắc, pt (A12)–(A14): điều kiện `λw < λrw`, λw = 2·Dc / tw (A13). Hệ số dẻo tính theo pt (A15), (A16), với λw(Dcp) theo pt (A17).
-- **A3 Sức kháng uốn theo cánh chịu nén (tr.209–210):**
-  - A3.1: pt (A3) phải thỏa cho cả kiểm soát oằn cục bộ và oằn do xoắn ngang theo Mnc của A3.2 và A3.3.
-  - A3.2 Sức kháng oằn cục bộ: nếu `λf ≤ λpf`: `Mnc = Rpc·Myc` (A18). Nếu không: công thức nội suy theo λrf (chưa khóa).
-  - A3.3 Sức kháng oằn xoắn ngang: chưa đọc (tr.210–212).
-- **A4 Sức kháng uốn theo cánh chịu kéo:** chưa đọc đầy đủ (tr.211–212). Mnt theo A4, được dùng trong pt (A4).
+Phụ lục A (tr.206–212) đã chép đầy đủ trong `phan-6-phu-luc-a.md`: A1 điều kiện áp dụng (A1–A2), A1.1–A1.4 (A3–A6), A2 hệ số dẻo (A7–A17), A3 sức kháng oằn cục bộ và xoắn ngang (A18–A35), A4 chảy cánh chịu kéo (A36).
 
 ## B. Phụ lục B — chuyển sang file riêng
 
@@ -53,7 +35,7 @@ Phụ lục D (tr.237–244) đã chép đầy đủ trong `phan-6-phu-luc-d.md`
 
 ## F. Chưa khóa (đợt sau)
 
-- Phụ lục A: A3.2 phần sau (λrf và công thức nội suy), A3.3 (oằn xoắn ngang), A4 (sức kháng chịu kéo), các pt A12–A17 đầy đủ (tr.207–212).
+- Phụ lục A: đã chuyển sang `phan-6-phu-luc-a.md` (còn ⚠: A8, A29 Cb, A32 J, tham chiếu D6.2).
 - Phụ lục B: đã chuyển sang `phan-6-phu-luc-b.md` (còn pt 111, 146, 156 là tham chiếu chưa đối chiếu).
 - Phụ lục C: các biểu đồ C4.x (hình, không số hóa), tham khảo.
 - Phụ lục D: đã chuyển sang `phan-6-phu-luc-d.md` (còn các pt ⚠ cần soi lại).

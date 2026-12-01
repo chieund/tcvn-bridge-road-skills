@@ -795,8 +795,7 @@ class Part6AppendixMapReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-phu-luc.md").read_text(encoding="utf-8")
 
     def test_appendix_structure_and_limits(self):
-        for s in ["Phụ lục A", "Phụ lục B", "Phụ lục C", "Phụ lục D",
-                  "485 MPa", "10°", "20°"]:
+        for s in ["Phụ lục A", "Phụ lục B", "Phụ lục C", "Phụ lục D"]:
             self.assertIn(s, self.TEXT)
 
 
@@ -821,6 +820,19 @@ class Part6AppendixBReference(unittest.TestCase):
                   "(B8)", "(B9)", "(B10)", "(B11)", "(B12)", "(B13)", "(B14)", "(B15)",
                   "(B16)", "(B17)", "(B18)", "(B19)", "Hình B1"]:
             self.assertIn(s, self.TEXT)
+
+
+class Part6AppendixAReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-phu-luc-a.md").read_text(encoding="utf-8")
+
+    def test_limits_and_equations(self):
+        for s in ["485 MPa", "20°", "`2·Dc / tw < 5,7·√(E / Fyc)` (A1)", "(A2)", "(A3)", "(A4)",
+                  "(A5)", "(A6)", "(A7)", "(A8)", "(A9)", "(A10)", "(A11)", "(A12)", "(A13)",
+                  "(A14)", "(A15)", "(A16)", "(A17)", "(A18)", "(A19)", "(A20)", "(A21)",
+                  "(A22)", "(A23)", "(A24)", "(A25)", "(A26)", "(A27)", "(A28)", "(A30)",
+                  "(A31)", "(A32)", "(A33)", "(A36)"]:
+            self.assertIn(s, self.TEXT)
+        self.assertNotIn("7,5·√", self.TEXT)
 
 
 class Part1Reference(unittest.TestCase):
