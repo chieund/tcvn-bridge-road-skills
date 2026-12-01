@@ -171,7 +171,9 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - CHƯA khóa: móng nông Điều 6, lún Điều 10, ổn định Điều 11, P–y 7.3.12 và Bảng 21, Phụ lục B (IGM).
   - Chưa số hóa Hình 18–31.
 - **Phần 11 và 14** — mố trụ, tường chắn, khe co giãn và gối cầu.
-  Chưa đưa hệ số vào bản nháp này. Hỏi tới đâu trả lời thật tới đó. PDF nguồn có trong `nguon-chuan.md`.
+  Chưa đưa hệ số vào bản nháp này. Hỏi tới đâu trả lời thật tới đó.
+- **Phần 1, 6, 9, 12, 13** — yêu cầu chung, kết cấu thép, mặt cầu và hệ mặt cầu, kết cấu vùi và ảo hầm, lan can.
+  PDF đã có trong `standards/`. Chưa khóa số liệu. Hỏi tới đâu trả lời thật tới đó, không suy diễn.
 - **Tổ chức:** một chuẩn dùng một skill.
   - TCVN 11823 có 14 Phần. Cả 14 Phần giữ trong skill này.
   - Các Phần nằm ở cấp `references/`, có bảng định tuyến ở mục 2.
