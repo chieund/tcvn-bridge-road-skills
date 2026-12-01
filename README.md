@@ -71,14 +71,14 @@ Cách này chỉ dành cho Claude Code. Codex, Gemini CLI, Copilot CLI và OpenC
 
 Repo có manifest riêng cho từng agent, cùng trỏ vào `skills/`. Chọn cách của agent bạn dùng:
 
-| Agent | Cách cài | Trạng thái |
-|---|---|---|
-| Claude Code | `./install.sh` (symlink vào `~/.claude/skills/`) | Chưa chạy thử. Muốn cài kiểu plugin: xem [Cài qua marketplace](#cài-qua-marketplace-claude-code) |
-| Gemini CLI | `gemini extensions install https://github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử |
-| Pi | `pi install git:github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử |
-| Antigravity | `agy plugin install https://github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử. Manifest không có logo |
-| Codex, Copilot CLI, Cursor, OpenCode | `./install.sh` (symlink vào `~/.agents/skills/`) | Chưa chạy thử với Cursor và OpenCode |
-| Mọi agent (thủ công) | `git clone` rồi `./install.sh`, xem [Cài thủ công](#cài-thủ-công) | Script đã kiểm tra cú pháp; chưa chạy cài thật. macOS và `install.ps1` trên Windows chưa thử |
+| Agent | Cách cài |
+|---|---|
+| Claude Code | `./install.sh` (symlink vào `~/.claude/skills/`). Muốn cài kiểu plugin: xem [Cài qua marketplace](#cài-qua-marketplace-claude-code) |
+| Gemini CLI | `gemini extensions install https://github.com/chieund/tcvn-bridge-road-skills` |
+| Pi | `pi install git:github.com/chieund/tcvn-bridge-road-skills` |
+| Antigravity | `agy plugin install https://github.com/chieund/tcvn-bridge-road-skills` |
+| Codex, Copilot CLI, Cursor, OpenCode | `./install.sh` (symlink vào `~/.agents/skills/`) |
+| Mọi agent (thủ công) | `git clone` rồi `./install.sh`, xem [Cài thủ công](#cài-thủ-công) |
 
 Lệnh cài qua URL GitHub đọc nhánh `main`. Các manifest trên phải được merge vào `main` thì lệnh mới thấy chúng.
 Các manifest Codex (`.codex-plugin/`), Cursor (`.cursor-plugin/`), Gemini (`gemini-extension.json`), Pi (`package.json`) và Antigravity (`.antigravity-plugin/`) chưa được kiểm tra bằng chính agent đó.
