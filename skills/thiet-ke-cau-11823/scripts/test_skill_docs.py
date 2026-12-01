@@ -496,6 +496,27 @@ class Part6Batch20Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch21Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_stiffener_flange_pt183_184(self):
+        # Pt (183)–(184), tr.129 — đã soi ảnh
+        for s in ["`bt ≥ 50 + D / 30` (pt 183)", "`16,0·tp ≥ bt ≥ 0,25·bf` (pt 184)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_stiffener_inertia_pt185_192(self):
+        # Pt (187)–(192), tr.129–130 — đã soi ảnh
+        for s in ["`It1 = b·tw³·J` (pt 187)", "`J = 2,5 / (d / D)² − 2,0 ≥ 0,5` (pt 189)",
+                  "`Fcrs = 0,31·E / (bt / tp)² ≤ Fys` (pt 190)",
+                  "`It ≥ It1 + (It2 − It1)·ρw` (pt 191)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_bearing_stiffener_pt196_198(self):
+        for s in ["`bt ≤ 0,48·tp·√(E / Fys)` (pt 196)", "`(Rsb)r = φb·(Rsb)n` (pt 197)",
+                  "`(Rsb)n = 1,4·Apn·Fys` (pt 198)", "**0,75 D**", "**9·tw**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
