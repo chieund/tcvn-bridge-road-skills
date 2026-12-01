@@ -50,17 +50,10 @@ B.6 Với các thép góc và bản liên kết của vách ngăn liên kết h�
 
 ## E. Điều 6.2 — Phá hủy nứt gãy (tóm tắt, tr.59)
 
-Đã khóa chi tiết ở đợt 3 (`phan-6-thep-dot-3.md`, mục A). Ghi chú bổ sung từ tr.59:
+Đã khóa chi tiết ở đợt 3 (`phan-6-thep-03-tiet-dien-vach-khung-giang.md`, mục A). Ghi chú bổ sung từ tr.59:
 - Các loại trừ không nhất thiết xét độ dai Charpy: bản nối và bản táp trong mối nối bulông chịu cắt 2 mặt; sườn tăng cường ngang trung gian không làm việc như bản liên kết; gối, bản trên và bản đáy gối; khe co dãn; vật liệu hệ thoát nước.
 - Năng lượng tác động thử máy va đập Charpy trên rãnh khía chữ V theo AASHTO M270M/M270 (ASTM A709/A709M) theo nhiệt độ quy định.
 - Mọi chi tiết phụ gắn vào (trừ bản đệm gối) có chiều dài theo phương ứng suất kéo lớn hơn **100 mm**, hàn vào vực chịu kéo của FCM, phải được xem là một phần của bộ phận chịu kéo và được xem như FCM.
-
-## F. Lỗi in và điểm cần lưu ý
-
-- **Điều 6.1.3 (tr.57):** "Điều 6.10.5.3" trong bản in không có tiền tố Phần. Xác nhận trước khi dùng.
-- **Điều 6.1.3.1 (tr.58):** "tải trọng nằm ngang 90 000 N" khác đơn vị với các điều khác. Ghi nguyên văn.
-- **Điều 6.1.3.1 (tr.58):** "Chiều cao của bản liên kết hoặc thép góc ở đầu mút vách ngăn tối thiểu phải bằng hai phần ba chiều cao bụng dầm." Ghi nguyên văn.
-- **Điều 6.1.3.3 (tr.59):** "Chi tiết cấu tạo phải thỏa tất cả các qui định của Điều 8.3.6 Phần 9 bộ tiêu chuẩn này." Ghi nguyên văn.
 
 ## G. Chưa khóa (đợt sau)
 

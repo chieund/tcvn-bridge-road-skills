@@ -1,4 +1,4 @@
-# Phần 14 — Khe co giãn (TCVN 11823-14:2017): tách từ phan-14-goi-khe.md
+# Phần 14 — Khe co giãn (TCVN 11823-14:2017)
 
 > Điều 4 (chuyển vị, góc quay) và Điều 5 (khe co giãn, khe mô đun MBJS). Gối: `phan-14-goi.md`.
 

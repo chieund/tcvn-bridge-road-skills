@@ -4,8 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi: Điều 14.2.7.3 phần cuối (tr.194–195), Điều 14.2.8.1–14.2.8.5 (bản tiếp điểm: tổng quát, nhiều lớp, sức kháng cắt pt 353, sức kháng nén pt 354–355, sức kháng kéo, tr.195–198), Hình 6–8.
 > Đợt 1–43: xem các file `phan-6-*.md`.
-> CHƯA khóa: Điều 14.2.8.5 phần cuối và 14.2.8.6–14.2.8.7 (tr.198–199), Điều 14.2.9 trở đi (thanh mạ chịu nén, tr.199–202), Điều 14.3 (tr.202), Điều 14.4 (tr.203), Phụ lục A–D.
-> Lưu ý: pt (353)–(355) đã soi ảnh (tr.195, tr.197). Pt 355 đã khóa, xem mục B.4. Các mục khác vẫn chép từ text trích.
+> CHƯA khóa trong file này: không còn. Điều 14.2.8.6–14.2.8.7 và 14.2.9–14.2.10 đã khóa ở `phan-6-giang-vom-coc.md` (đợt 45, soi ảnh tr.198–205). Điều 14.3 (tr.202), Điều 14.4 (tr.203), Điều 15 và Phụ lục A–D cũng ở đợt 45 và các file phụ lục.
+> Lưu ý: pt (353)–(355) đã soi ảnh (tr.195, tr.197). Điều 14.2.8.5 đã soi ảnh tr.198–199 (mục B.5). Pt 355 đã khóa, xem mục B.4.
 
 ## A. Giằng chống lắc nhịp giàn chạy trên — phần cuối 14.2.7.3 (tr.194–195)
 
@@ -66,19 +66,13 @@
 
 - Các quy định của điều này không áp dụng cho kiểm toán bản nối của thanh mạ chịu nén.
 
-### B.5 Sức kháng chịu kéo — Điều 14.2.8.5 (tr.198). Đọc từ text.
+### B.5 Sức kháng chịu kéo — Điều 14.2.8.5 (tr.198–199). Đã soi ảnh tr.198 và tr.199.
 
-- Sức kháng chịu kéo tính toán Rr của bản tiếp điểm lấy bằng sức kháng chịu kéo tính toán nhỏ nhất theo điều kiện cường độ chảy, nứt gãy, hoặc cắt khuôn theo Điều 13.5.2.
-- Khi kiểm toán theo pt 15 và 16, mặt cắt Whitmore quy định trên Hình 9 phải dùng để tính diện tích mặt cắt có hiệu. Mặt cắt Whitmore không bị giảm đi nếu chiều rộng của nó giao với đường lỗ bulông của thanh bên cạnh.
-
-## C. Lỗi in và điểm cần lưu ý
-
-- **Pt (353) (tr.195):** đã soi ảnh, khớp: `Vr = φvy·0,58·Fy·Avg·Ω`, Ω = 0,88.
-- **Pt (354) (tr.197):** đã soi ảnh, khớp: `Pr = φcg·Pn`.
-- **Pt (355) (tr.197):** đã soi ảnh. `Pe = 3,29E/(Lmid/tg)²·Ag`. Biến `Lwid` nêu trong text không xuất hiện trong pt (355) của ảnh. Ghi nguyên văn, cần đối chiếu nếu dùng.
-- **Điều 14.2.8.4 (tr.197):** "Các qui định của Điều này không được áp dụng cho kiểm toán bản nối của thanh mạ chịu nén." Ghi nguyên văn.
-- **Điều 14.2.8.5 (tr.198):** tham chiếu "Phương trình 15 và 16" của Điều 8.2.1 (đợt 4). Ghi nguyên văn.
+- Sức kháng chịu kéo tính toán Rr của bản tiếp điểm lấy bằng sức kháng chịu kéo tính toán nhỏ nhất theo điều kiện cường độ chảy, nứt gãy, hoặc cắt khuôn xác định theo các qui định của Điều 13.5.2.
+- Khi kiểm toán theo các Phương trình 15 và 16, mặt cắt Whitmore quy định trên Hình 9 phải được dùng để tính diện tích mặt cắt có hiệu. Mặt cắt Whitmore không bị giảm đi nếu chiều rộng của nó giao với các đường lỗ bulông của các thanh bên cạnh.
+- Các qui định của Điều này không được áp dụng cho kiểm toán nối của thanh mạ chịu kéo (tr.199).
+- Hình 8 (tr.198) và Hình 9 (tr.199) minh họa mặt cắt Whitmore với góc phân bố 30°; Hình 9 ghi chú "góc phân bố lực 30°".
 
 ## D. Chưa khóa (đợt sau)
 
-- Điều 14.2.8.5 phần còn lại (tr.198), 14.2.8.6–14.2.8.7 (tr.198–199), 14.2.9 trở đi (tr.199–202), 14.3 (tr.202), 14.4 (tr.203), Phụ lục A–D.
+- Không còn trong file này. Các điều tiếp theo (14.2.8.6 trở đi) ở `phan-6-giang-vom-coc.md`.

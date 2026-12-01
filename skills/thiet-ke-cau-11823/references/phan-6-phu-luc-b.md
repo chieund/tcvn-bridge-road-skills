@@ -65,7 +65,7 @@ Các bản bụng không có sườn tăng cứng dọc trong phạm vi chiều 
 Trong đó:
 - `φv` = hệ số sức kháng cắt theo Điều 5.4.2.
 - `Vu` = lực cắt trong bản bụng do tải trọng tính toán (N).
-- `Vcr` = sức kháng cắt chống oằn xác định theo **pt 146** khi bản bụng không có sườn tăng cứng và **pt 156** khi bản bụng có sườn tăng cứng (N). Hai pt này là pt của Phần 6 (xem `phan-6-thep-dot-*.md` tương ứng).
+- `Vcr` = sức kháng cắt chống oằn xác định theo **pt 146** khi bản bụng không có sườn tăng cứng và **pt 156** khi bản bụng có sườn tăng cứng (N). Hai pt này là pt của Phần 6 (xem `phan-6-thep-*.md` tương ứng).
 
 ### B2.6 Các sườn tăng cứng tại gối (tr.215)
 
@@ -183,15 +183,6 @@ Trong đó:
 
 - Có thể sử dụng các quan hệ mô men–góc quay danh định khác cho các mặt cắt trên gối trụ giữa thỏa mãn yêu cầu của Điều B2, miễn là khi xây dựng đường cong quan hệ đó có xét đến tất cả các yếu tố có tiềm năng ảnh hưởng tới đặc tính quan hệ mô men–góc quay trong phạm vi giằng buộc của các yêu cầu đó.
 - Các mặt cắt trên gối trụ giữa không thỏa mãn các yêu cầu của Điều B2 thì khi giải tích phải được coi là còn làm việc đàn hồi và phải thỏa mãn các quy định của các Điều **10.4.2, 10.8.1** hoặc **Điều A1**, khi có thể sau khi tìm được lời giải.
-
-## C. Lỗi in và điểm cần lưu ý
-
-- **Tr.214, B2.4:** "Bán kính quán tính có hiệu … theo phương trình A33 Phụ lục A". Ghi nguyên văn.
-- **Tr.215, B3.2.1:** "Ngoại trừ các yêu cầu của Phương trình. 111" có dấu chấm thừa. Ghi nguyên văn.
-- **Tr.215, B3.1:** "Bảng 3.Phần 3" thiếu khoảng trắng. Ghi nguyên văn.
-- **Tr.216, B4.2.1:** định nghĩa `ft` trong bản in, Hình B1 ghi `f1`. Xem ghi chú ⚠ ở B4.2.
-- **Tr.218, B5.2:** cả hai pt B16 và B17 có cùng cấu trúc, chỉ khác hằng số (2,90 và 2,63). Ghi nguyên văn.
-- **Tr.219, Hình B1:** `θRL` và `θp` là ký hiệu trong hình. Ghi nguyên văn.
 
 ## D. Chưa khóa (đợt sau)
 

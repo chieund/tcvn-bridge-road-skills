@@ -237,17 +237,6 @@ Trong đó:
 - `Myt` = mô men chảy theo cánh dưới chịu kéo, xác định theo Điều **D2 Phụ lục D** (N·mm).
 - `Rpt` = hệ số dẻo bản bụng cho chảy cánh chịu kéo, xác định theo Điều **A2.1** hay **A2.2**, khi thích hợp.
 
-## B. Lỗi in và điểm cần lưu ý
-
-- **Tr.206, A1 (A1):** ngưỡng `5,7`. Bản ghi cũ (7,5) là sai. Đã sửa.
-- **Tr.208, A9 và A14:** `λrw = 5,7·√(E/Fyc)`. Bản ghi cũ (7,5) là sai. Đã sửa.
-- **Tr.207–208, A8:** đã soi lại ở 220 dpi, khớp với ảnh.
-- **Tr.208, A10–A11:** "Điều D6.2" ghi cho `Myc`. ⚠ Có thể là in nhầm thay cho D2.
-- **Tr.211, A29:** `Cb = 0` theo ảnh đã soi lại. ⚠ Khác giá trị thường gặp (1,0), cần đối chiếu.
-- **Tr.211, A32:** hai số hạng cánh đều dùng `bft, tft` theo ảnh đã soi lại. ⚠ Có thể in lỗi.
-- **Tr.206:** "Đối với mặt cắt liên hợp, Dc được xác định theo quy định trong Điều D6.3.1 Phụ lục D" (bản in ghi D6.3.1 ở A1, D3.1 ở A2.1 và A2.2). ⚠ Ghi nhận cả hai cách viết; tham chiếu đúng là D3.1.
-- **Tr.212, A3.3:** "Đối với chiều dài giữa hai điểm giằng … 20% chiều dài đoạn không giằng". Ghi nguyên văn.
-
 ## C. Chưa khóa (đợt sau)
 
 - Đã soi lại A8, A29, A32 ở 220 dpi. Còn ⚠ do nghi in lỗi: A29 (Cb), A32 (bfc/bft), A10–A11 (D6.2). Cần đối chiếu nguồn khác trước khi dùng các chỗ này.

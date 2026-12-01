@@ -12,6 +12,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 SKILL_DIR = HERE.parent
 REFERENCE_DIR = SKILL_DIR / "references"
 SKILL_MD = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+INDEX_MD = (REFERENCE_DIR / "INDEX.md").read_text(encoding="utf-8")
+# Định tuyến nằm trong SKILL.md (quy tắc) và references/INDEX.md (bảng tra).
+ROUTED_MD = SKILL_MD + "\n" + INDEX_MD
 
 
 def read_part(prefix: str) -> str:
@@ -28,10 +31,10 @@ def referenced_files(skill_md: str) -> set[str]:
 class SkillRouting(unittest.TestCase):
     def test_every_reference_file_is_routed(self):
         on_disk = {f"references/{p.name}" for p in REFERENCE_DIR.glob("*.md")}
-        self.assertEqual(on_disk, referenced_files(SKILL_MD))
+        self.assertEqual(on_disk, referenced_files(ROUTED_MD))
 
     def test_routed_files_exist(self):
-        for f in referenced_files(SKILL_MD):
+        for f in referenced_files(ROUTED_MD):
             self.assertTrue((SKILL_DIR / f).is_file(), f)
 
     def test_frontmatter(self):
@@ -607,7 +610,8 @@ class Part6Batch28Reference(unittest.TestCase):
 
 
 class Part6Batch29Reference(unittest.TestCase):
-    TEXT = read_part("phan-6-")
+    # Lỗi in gom ở LOI-IN.md (đã chuyển khỏi các file phần), vẫn thuộc Phần 6.
+    TEXT = read_part("phan-6-") + (REFERENCE_DIR / "LOI-IN.md").read_text(encoding="utf-8")
 
     def test_round_tube_local_buckling_pt273_275(self):
         for s in ["`Mn = [0,021·E / (D/t) + Fy]·S` (pt 273)", "`Mn = Fcr·S` (pt 274)",
@@ -772,6 +776,159 @@ class Part6GirderRulesReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12GeneralReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-tong-quat.md").read_text(encoding="utf-8")
+
+    def test_resistance_factors_and_limits(self):
+        for s in ["`Rr = ϕ·Rn` (1)", "| Ống cống bê tông cốt thép, phương pháp thiết kế trực tiếp, lắp đặt loại 1 | Uốn | 0,9 |",
+                  "| Ống nhựa dẻo nóng (PE và PVC) | Lực đẩy ϕT | 1,00 |",
+                  "| Bản nhôm 230 × 64 | Vòm | 0,41 |", "`Cs ≥ 8,75` N/mm", "`Cs ≥ 19,5` N/mm",
+                  "| Ống kim loại gợn sóng | - | S/8 ≥ 300 mm |", "**450 MPa**", "**480 MPa**",
+                  "**một nửa** đường kính ống", "**600 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12CulvertMetalReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
+
+    def test_metal_culvert_equations_and_limits(self):
+        for s in ["`TL = PL · (S / 2)` (2)", "`Rn = φ·Fy·A` (3)", "`FF = S² / (Em · I)` (6)",
+                  "**0,22**", "**không quá 760 mm**", "**75 mm**", "**60%**", "**4000 mm**", "**0,3**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12LongSpanReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
+
+    def test_long_span_table_and_equations(self):
+        for s in ["| Chiều dày tối thiểu đỉnh vòm (mm) | 2,82 | 3,56 | 4,32 | 5,54 | 6,32 |",
+                  "| 7,11 | 600 | 600 | 750 | 900 | 1200 |", "`Δ ≤ 0,01·S² / R` (7)",
+                  "`P1 = T / (Rc + d1)` (10)", "`d = 300·T / PBrg − Rc` (11)",
+                  "**145 000 N**", "**220 000 N**", "**1800 mm**", "**80°**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12BoxCulvertReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
+
+    def test_box_culvert_tables_and_equations(self):
+        for s in ["`Mpc ≥ CH · Pc · [Mdlu + Mllu]` (18)", "`CH = 1,15 − (H − 420) / 4200` (20)",
+                  "| 8 | 0,63 | 0,70 | 0,82 | 0,93 |", "| 142 000 | 1,00 |", "| Rh | 0,66 | 0,74 | 0,87 | 1,00 |",
+                  "`t = tb · RAL · Rc · Rf` (22)", "**1900 kg/m³**", "**1370 mm**", "**1,2**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12ConcreteCulvertReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_concrete_culvert_equations_and_tables(self):
+        for s in ["`WE = g · Fe · γs · Bc · H × 10⁻⁹` (23)", "`h2 = (1,5·A2) / [(d)·(1 + v) + (2e)]` (26)",
+                  "| VAF (hiệu ứng vòm thẳng đứng) | 1,35 | 1,40 | 1,40 | 1,45 |",
+                  "`As ≥ 2,26×10⁻⁵ · (Si + h)² / fy ≥ 0,15` (29)", "`g = 0,85·f'c` (28)",
+                  "không ít hơn 1760 kg/m³", "**0,25 mm**", "**10°**", "**840 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12ConcreteCulvertShearReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_crack_shear_and_stirrup_equations(self):
+        for s in ["`Frt = (3660 − Si)² / (16,77×10⁶) + 0,80`", "`Fcr = [1,9×10⁻⁴·B1·φ / (d·As)]",
+                  "`Vn = 5,23·d·Fvp·√f'c · (0,0175 + ρ) · [Fd·Fn / Fc]` (43)",
+                  "`Fd = 0,8 + 41/d ≤ 1,3` (45)", "`Fd = 0,8 + 41/d ≤ 1,4` (46)",
+                  "`Vc = 4·Vr / (Mnu/(Vu·d) + 1) ≤ 0,166·φv·d·√f'c` (55)", "**49 MPa**",
+                  "| 3 | Thanh có gờ hoặc thanh cốt thép bất kỳ có cốt đai vòng móc neo vào đó | 1,9 |"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12ConcreteCulvertNeoReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_anchorage_and_indirect_design_equations(self):
+        for s in ["`D = [1000 / Si] · [ (WE + WF) / BFE + WL / BFLL ]` (56)",
+                  "| 300 | 4,4 | 3,2 | 2,5 | 1,7 |", "| 3600 | 3,6 | 2,8 | 2,2 | 1,7 |",
+                  "**không được vượt quá 150 mm**", "**0,25 mm**", "**nhân với hệ số lắp đặt 1,10**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12ConcreteCulvertIndirectReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_foundation_factor_and_anchorage_rules(self):
+        for s in ["`BFE = CA / (CN − x·q)` (57)", "`q = 0,23 · (p / Fe) · (1 + 0,35p · Bc / H)` (58)",
+                  "`q = 0,48 · (p / Fe) · (1 + 0,73p · Bc / H)` (59)",
+                  "| Ellip đứng | 1,021 | 3 | 0,615 | 0,3 | 0,238 |",
+                  "| 750 và lớn hơn | 2,2 | 2,2 |", "**không được nhỏ hơn 25%**",
+                  "**Phần 27 \"Cống bê tông\"**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12BoxBTCTReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_box_culvert_equations_and_limits(self):
+        for s in ["`Fe = 1 + 0,20 · (H / Bc)` (61)", "`Ft = Cd · Bd² / (H · Bc)` ≤ `Fe` (63)",
+                  "| Đất sét bão hòa nước (max) | 0,110 |", "**1,15**", "**1,40**", "**45°**",
+                  "**0,002**", "**0,06 mm²/mm**", "**5000 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12PlasticPipeReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-ong-nhua.md").read_text(encoding="utf-8")
+
+    def test_plastic_pipe_equations_and_tables(self):
+        for s in ["`TL = PF · (Do / 2)`", "`fcr = 9,24 · (R / Aeff) · √[ B′ · Rw · φs · Ms · (EI / (0,149·R³)) ]` (71)",
+                  "`λ = (w / t) · √(εyc / k) ≥ 0,673` (76)", "| 0,287 | 51,708 | 29,301 | 14,478 | 5,688 |",
+                  "| 0,496 | 3,3 | 3,8 | 3,5 | 4,5 |", "| ống PVC vách đặc, AASHTO M278 / ASTM F679 | ASTM D1784, 12364C | 3,5 | 2,6 | 41,4 | 3030 | 17,9 | 1090 | 17,2 | 1075 |",
+                  "`γB` = **1,5**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12SteelLiningReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
+
+    def test_liner_equations_and_tables(self):
+        for s in ["`WE = g · Cdt · γS · S × 10⁻⁹` (84)", "`Cs = EI / S²` (85)",
+                  "| 6,08 | 7,92 | 1932 | 15,63 |", "| 9,53 | 11,68 | 5,84 | 2340 | 14,2 |",
+                  "| 7,95 | 16 | - | - | 16 | A 307 | 1679 |", "| Mô đun đàn hồi | 200000 MPa |",
+                  "**0,22 đến 0,44**"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part12BoxWithThreeSlabsReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
+
+    def test_three_slab_rules(self):
+        for s in ["`S / 28` (86)", "`(S + 3000) / 30` (87)", "**200 mm**", "250 mm đối với khẩu độ nhịp lớn hơn", "**450 MPa**",
+                  "**90%**", "**lớn hơn 15°**"]:
+            self.assertIn(s, self.TEXT)
+
+
+
+class Part12AppendixAReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-phu-luc-a.md").read_text(encoding="utf-8")
+
+    def test_appendix_tables(self):
+        for s in ["| 1,0 | 0,97 | 2,07 | 4,15 |", "| 4,27 | 4,52 | 4,56 | 93,8 |",
+                  "| 1,52 | 0,66 | 10,06 | 66,9 |", "| 6,35 | 7,41 | 21,52 | 3430 |",
+                  "| 7,11 | 19,1 | 2100 | 2630 | 2830 |", "| Thép (2) | 310 | 228 | 200000 |",
+                  "| 1200* | 1182 | 1380 | 10,90 | 29,2 | 8900 |", "| 1220 | 1210 | 1350 | 18,7 | 20,0 | 5540 | 4540 |",
+                  "| 1220 | 1200 | 1320 | 6,69 | 9,40 | 1000 | 918 |"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part13ContinuationReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-13-lan-can-tiep.md").read_text(encoding="utf-8")
+
+    def test_concrete_railing_and_cantilever_equations(self):
+        for s in ["`Rw = [2 / (2·Lc − Lt)] · [8·Mb + 8·Mw·H + Mc·Lc² / H]` (6)",
+                  "`R = [16·Mp + (N − 1)(N + 1)·Pp·L] / (2·N·L − Lt)` (10)",
+                  "`Ȳ = (RR·HR + Rw·Hw) / R̄` (14)", "`T = Rw / (Lc + 2H)` (19)",
+                  "`Md = Mcột / (Wb + D)` (20)", "`νc = (0,166 + 0,332 / βc) · √f'c ≤ 0,332·√f'c` (28)",
+                  "**1,0**", "**Trường hợp thiết kế 3:**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
@@ -884,6 +1041,94 @@ class Part9Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part9ContinuationReference(unittest.TestCase):
+    # Điều 7.4.2–7.6 (tr.18–20) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-9-")
+
+    def test_formulas_and_limits_locked(self):
+        for s in ["**55%**", "**90 mm**", "**20 mm**", "**175 mm**",
+                  "**1,7 MPa**", "**35 MPa**", "**24 giờ**", "**300 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_section_headings(self):
+        for h in ["7.4.3.3", "7.4.3.4", "7.5.2", "7.5.3", "7.6.2"]:
+            self.assertIn(h, self.TEXT)
+
+    def test_no_pending_chua_khoa_for_74_76(self):
+        self.assertNotIn("ván khuôn 7.4.2–7.4.3, bản đúc sẵn 7.5–7.6", self.TEXT)
+
+    def test_dieu8_locked_to_print(self):
+        # Điều 8.2–8.5, tr.21–30 — đã soi ảnh 2026-12-01
+        for s in ["**75 mm**", "**40 mm**", "**13 mm**", "**19 mm**", "**25 mm**",
+                  "**45 mm**", "**97,5%**", "**0,01%**", "4500 mm",
+                  "3000 mm", "6000 mm", "−30 °C", "+50 °C",
+                  "**80 %**", "**70 %**", "0,5 mm", "**1,0**"]:
+            self.assertIn(s, self.TEXT)
+        self.assertIn("f_lss = 1,5·f_0,5 − 0,5·f_1,5", self.TEXT)
+
+
+class Part10SettlementGroupReference(unittest.TestCase):
+    # 7.2.3.1–7.2.3.2 (tr.65–69) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_settlement_formulas_locked(self):
+        for s in ["`ρ = 30·q·I·√B / N1₆₀` (52)", "`ρ = q·B·I / (24·qc)` (53)",
+                  "`I = 1 − 0,125·(D′/B) ≥ 0,5` (54)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_figures_and_clause_refs(self):
+        self.assertIn("Hình 15", self.TEXT)
+        self.assertIn("Hình 16", self.TEXT)
+        self.assertIn("Điều 4.6.2.4", self.TEXT)
+        self.assertIn("không áp dụng chiết giảm kích thước", self.TEXT)
+
+
+class Part10PileMicroReference(unittest.TestCase):
+    # Điều 9 cọc siêu nhỏ (tr.116–127) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_formulas_locked(self):
+        for s in ["`RR = φ·Rn = φqp·Rp + φqs·Rs` (103)", "`Rs = π·db·αb·Lb` (106)",
+                  "`Pt = φ[π·db·αb·Lp]` (116)", "`Pu = Q − Pt` (117)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_limits_and_table_locked(self):
+        for s in ["**750 mm**", "**3,0 lần**", "**3000 mm**", "**0,29–1,00 MPa**",
+                  "**15–25 phút**", "| Cuội sỏi (lẫn cát) (chặt vừa đến rất chặt) | 0,096–0,263 |",
+                  "**5 %**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_missing_table_13_14_flagged(self):
+        self.assertIn("Bản in không có bảng số 13/14 nào trong Điều 9", self.TEXT)
+
+
+class Part10AppendixCReference(unittest.TestCase):
+    # Phụ lục C RMR (tr.149–151) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_rmr_tables_locked(self):
+        self.assertIn("| 2. Trị số RQD của mẫu khoan | 90–100 % / 75–90 % / 50–75 % / 25–50 % / <25 % | 20 / 17 / 13 / 8 / 3 |", self.TEXT)
+        self.assertIn("| Công trình hầm | 0 | −2 | −5 | −10 | −12 |", self.TEXT)
+        self.assertIn("| Lực dính của khối đá (MPa) | >0,4 | 0,3–0,4 | 0,2–0,3 | 0,1–0,2 | <0,1 |", self.TEXT)
+
+    def test_mismatch_flagged(self):
+        self.assertIn("Đá mềm", self.TEXT)
+        self.assertIn("Đá rất mềm yếu", self.TEXT)
+
+
+class Part10AppendixAReference(unittest.TestCase):
+    # Phụ lục A tham khảo (tr.128–139) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_formula_and_limits(self):
+        self.assertIn("`(Th)av / σ′o = 0,65·rd·(amax/g)·(σo/σ′o)`", self.TEXT)
+        for s in ["**0,1 g**", "**9 cầu**", "**26 cầu**", "**1,5**", "**10 %**", "**50 %**", "**4d đến 6d**", "**5d**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_reference_only_flag(self):
+        self.assertIn("mang tính **tham khảo**", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 
@@ -931,6 +1176,102 @@ class Part14Reference(unittest.TestCase):
         self.assertIn("lỗi in", self.TEXT)
         self.assertIn("(L − W)", self.TEXT)
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
+
+
+class Part3OtherLoadsReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-tinh-tai-nuoc-va-va.md").read_text(encoding="utf-8")
+
+    def test_density_table_values(self):
+        self.assertIn("| Thép | 7850 |", self.TEXT)
+        self.assertIn("| Nước mặn | 1025 |", self.TEXT)
+        self.assertIn("2240 + 2,29·f'c", self.TEXT)
+        self.assertIn("0,30 kg/mm", self.TEXT)
+
+    def test_vehicle_impact_values(self):
+        self.assertIn("1370 mm", self.TEXT)
+        self.assertIn("1070 mm", self.TEXT)
+        self.assertIn("9000 mm", self.TEXT)
+        self.assertIn("15000 mm", self.TEXT)
+        self.assertIn("1 800 000 N", self.TEXT)
+        self.assertIn("1200 mm", self.TEXT)
+
+    def test_water_formulas_and_tables(self):
+        self.assertIn("p = 5,14 × 10⁻⁴ · C_D · V²", self.TEXT)
+        self.assertIn("p = 5,14 × 10⁻⁴ · C_L · V²", self.TEXT)
+        self.assertIn("| Trụ đầu vuông | 1,4 |", self.TEXT)
+        self.assertIn("| 10° | 0,7 |", self.TEXT)
+        self.assertIn("| ≥ 30° | 1,0 |", self.TEXT)
+
+    def test_open_warning_present(self):
+        self.assertIn("⚠", self.TEXT)
+        self.assertIn("không ghi đơn vị của V", self.TEXT)
+
+
+class Part3WindReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-gio.md").read_text(encoding="utf-8")
+
+    def test_wind_speed_and_tables(self):
+        self.assertIn("V = V_B · S", self.TEXT)
+        self.assertIn("| III | 53 |", self.TEXT)
+        self.assertIn("| 50 | 1,21 | 1,16 | 1,01 |", self.TEXT)
+        self.assertIn("0,85", self.TEXT)
+
+    def test_wind_pressure_formulas(self):
+        self.assertIn("P_D = 0,0006 · V² · A_t · C_d ≥ 1,8 · A_t", self.TEXT)
+        self.assertIn("P_v = 0,00045 · V² · A_v", self.TEXT)
+        self.assertIn("| 45 | 0,96 | 0,47 |", self.TEXT)
+        self.assertIn("1,46 N/mm", self.TEXT)
+
+    def test_aero_and_open_warning(self):
+        self.assertIn("vượt 30", self.TEXT)
+        self.assertIn("1,2 lần", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
+
+
+class Part3LoadingRulesReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-van-dung-tai-trong.md").read_text(encoding="utf-8")
+
+    def test_buried_distribution_formulas(self):
+        self.assertIn("A_LL = l_w · w_w", self.TEXT)
+        self.assertIn("H_int-t = (s_w − w_i − 0,06·D_i) / LLDF", self.TEXT)
+        self.assertIn("P_L = P · (1 + IM/100) · m / A_LL", self.TEXT)
+        self.assertIn("| Tất cả loại cống khác và kết cấu vùi trong đất | 1,15 |", self.TEXT)
+
+    def test_fatigue_and_pedestrian_values(self):
+        self.assertIn("ADTT_SL = p · ADTT", self.TEXT)
+        self.assertIn("| ≥ 3 | 0,80 |", self.TEXT)
+        self.assertIn("9000 mm", self.TEXT)
+        self.assertIn("3×10⁻³ MPa", self.TEXT)
+        self.assertIn("4×10⁻³ MPa", self.TEXT)
+        self.assertIn("14,6 N/mm", self.TEXT)
+
+    def test_open_warnings_present(self):
+        self.assertIn("LLDF(H)", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
+
+
+class Part3SeismicReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-dong-dat.md").read_text(encoding="utf-8")
+
+    def test_seismic_zones_and_soil_factors(self):
+        self.assertIn("| 0,19 < A < 0,29 | 3 | 7,5 < Cấp ≤ 8 |", self.TEXT)
+        self.assertIn("| S | 1,0 | 1,2 | 1,5 | 2,0 |", self.TEXT)
+        self.assertIn("60 000 mm", self.TEXT)
+        self.assertIn("12 000 mm", self.TEXT)
+
+    def test_response_coefficient_formulas(self):
+        self.assertIn("C_sm = 1,2 · A · S / T_m^(2/3)  ≤ 2,5 · A", self.TEXT)
+        self.assertIn("C_sm = A · (0,8 + 4,0 · T_m)", self.TEXT)
+        self.assertIn("C_sm = 3 · A · S / T_m^(4/3)", self.TEXT)
+        self.assertIn("2,0·A", self.TEXT)
+
+    def test_r_factors_and_combination(self):
+        self.assertIn("| Cột đơn | 1,5 | 2,0 | 3,0 |", self.TEXT)
+        self.assertIn("| Bệ nhóm cột | 1,5 | 3,5 | 5,0 |", self.TEXT)
+        self.assertIn("| Kết cấu nhịp với mố | 0,8 |", self.TEXT)
+        self.assertIn("100%", self.TEXT)
+        self.assertIn("30%", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
 
 
 if __name__ == "__main__":

@@ -244,16 +244,6 @@ Ghi chú: Bảng 6 trong bản in có hai khối. Khối đầu cho cấu kiện
 - Phải cấu tạo chi tiết các đường truyền lực đảm bảo đủ để truyền tất cả các lực đã dự kiến và không được dự kiến bằng cách liên kết tất cả các bộ phận ngang vào các thành phần thích hợp cấu thành mặt cắt ngang của cấu kiện chịu lực dọc. Các đường truyền tải phải được bố trí bằng cách liên kết các thành phần khác nhau thông qua hàn nối hoặc bắt bulông.
 - Để kiểm soát ổn định và uốn đàn hồi của bản bụng, các quy định của Điều 6.10.5.3 phải được thỏa mãn.
 
-## N. Lỗi in và điểm cần lưu ý
-
-- **Bảng 3 mục 6.2 (tr.47–48):** ô loại, hằng số, ngưỡng để trống trong bản in. Các điều kiện con (thanh đệm được gỡ bỏ / không gỡ bỏ) có giá trị. Ghi nguyên văn.
-- **Bảng 3 mục 6.2 không gỡ thanh đệm (tr.48):** dòng "R ≥ 590 mm" có loại C và ngưỡng 110, trong khi "590 > R ≥ 150 mm" có loại C và ngưỡng 69. Ngưỡng 110 của loại C không khớp với Bảng 7 (C = 69). Ghi nguyên văn, cần soi lại tr.48.
-- **Bảng 3 mục 6.3 (tr.49):** hằng số đối chiếu ảnh là 7,21 × 10¹¹ và 3,61 × 10¹¹.
-- **Bảng 3 mục 8.6 (tr.53):** loại ghi "C (Xem Ghi chú 1)". Ghi chú 1 ở tr.54.
-- **Bảng 3 mục 9.2 (tr.54):** hai trạng thái mỏi có hai loại khác nhau. Ghi nguyên văn.
-- **Pt (5) (tr.56):** dạng "1,12 − 1,01(2a/tp) + 1,24(w/tp)" chia cho tp^0,167. Đã soi ảnh, khớp.
-- **Bảng 6 (tr.57):** dòng "Các dầm hẫng" và "Các giàn" là ô gộp cho cả hai cột. Ghi nguyên văn.
-
 ## O. Chưa khóa (đợt sau)
 
 - Điều 6.1.3.1–6.1.3.3 (tr.58–59): các bản liên kết ngang, bản liên kết nằm ngang, mặt cầu thép bản trực hướng.

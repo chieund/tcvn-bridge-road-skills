@@ -58,13 +58,6 @@ Các tài liệu AASHTO LRFD thiết kế 2007–2014 (tham khảo Phần 1 mụ
 - Tải trọng tính toán = tải danh định × hệ số tương ứng của tổ hợp.
 - Sức kháng tính toán = sức kháng danh định × hệ số sức kháng.
 
-## E. Sai lệch và lỗi in (ghi nhận, KHÔNG tự sửa)
-
-1. **Điều 1, tr.5:** "toàn bộ 11 Phần khác" — đúng với 12 Phần của bộ.
-2. **Điều 4.2.1, tr.8:** văn bản dẫn "Điều 10.11.4.1.2 Phần 5" cho cột BTCT vùng động đất 3. Chưa đối chiếu với Phần 5 đã khóa (Điều 10 chưa khóa): **chưa kiểm**.
-3. **Danh mục tài liệu viện dẫn, tr.5:** ghi "TCVN 4954:05" (in thiếu định dạng năm). Ghi nhận.
-4. **Điều 4.3 và 4.4, tr.9–10:** dấu "≥" và "=" đứng sai dòng trong bản in (ví dụ "ηD ≥ 1,05" và "= 1,00"); nội dung đọc được rõ theo ảnh. Ghi nhận.
-
 ## F. Đề nghị kiểm tra ngẫu nhiên
 
 1. Pt (2) và (3), tr.8: ηi ≥ 0,95 và ηi = 1/(ηDηRηI) ≤ 1,0.

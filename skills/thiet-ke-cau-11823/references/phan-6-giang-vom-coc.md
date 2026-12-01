@@ -119,14 +119,6 @@ H.5 Ổn định — Điều 15.3.3: phải xét hiệu ứng mất ổn định
 
 H.6 Ứng suất lớn nhất cho phép khi đóng cọc — Điều 15.4: khống chế theo Điều 7.8 Phần 10 cho đầu cọc thép.
 
-## I. Lỗi in và điểm cần lưu ý
-
-- **Pt (357) (tr.199):** ký hiệu "∠" trong bản in, có thể là "≤". Ghi nguyên văn, chưa dùng.
-- **Pt (356) và (358)–(359):** ký hiệu "Ep" trong pt 356 và "ep" trong pt 358–359 cùng chỉ một đại lượng. Ghi nguyên văn.
-- **Điều 14.2.8.6 (tr.200):** "ep" và "eP" dùng hai cách viết trong danh mục biến. Ghi nguyên văn.
-- **Điều 15.2 (tr.204):** "0,50 tới 0,70" cho cọc chịu nén không uốn, và "0,70 và 0,80" cho tương tác uốn–nén. Hai khoảng giá trị khác nhau theo bản in. Ghi nguyên văn.
-- **Điều 15.3.3 (tr.205):** "Điều 7.3.13.4 Phần 10" là tham chiếu bản in.
-
 ## J. Chưa khóa (đợt sau)
 
 - Phụ lục A (tr.206–212), Phụ lục B (tr.213–220), Phụ lục C (tr.221–236, tham khảo), Phụ lục D (tr.237–243).
