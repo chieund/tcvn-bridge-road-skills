@@ -730,6 +730,19 @@ class Part6FatigueReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6FatigueTable3Reference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-mo-bang3.md").read_text(encoding="utf-8")
+
+    def test_table3_rows_locked_to_images(self):
+        # Bảng 3 tr.38–42 — đã soi ảnh
+        for row in ["| 1.3 Các bộ phận đầu nối dầm", "| 1.5 Vị trí khoét lỗ",
+                    "| 2.1 Kim loại cơ bản tại mặt cắt nguyên", "| 2.4 Kim loại cơ bản tại mặt cắt thực của đầu thanh",
+                    "| 3.1 Kim loại cơ bản và kim loại hàn", "| 3.5 Kim loại cơ bản tại điểm kết thúc",
+                    "| 3.7 Kim loại cơ bản tại điểm kết thúc của đường hàn"]:
+            self.assertIn(row, self.TEXT)
+        self.assertIn("1,28 × 10¹¹", self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
