@@ -38,6 +38,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Mặt cầu (Phần 9): chiều dày tối thiểu 175 mm, điều kiện thiết kế theo kinh nghiệm (7.2), cốt thép phụ `1750/√S` và `3840/√S`, ván khuôn để lại (7.4.1) | `references/phan-9-mat-cau.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Yêu cầu chung (Phần 1): pt (1)–(3), hệ số η = ηD·ηR·ηI theo tính dẻo, tính dư, tầm quan trọng, φ = 1,0 cho TTGH sử dụng và đặc biệt | `references/phan-1-yeu-cau-chung.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
+| Kết cấu thép (Phần 6), đợt 1: vật liệu Bảng 1 (cấp 250–690W, Fy, Fu theo chiều dày), chốt và con lăn Bảng 2, E = 200 000 MPa, hệ số φ Điều 5.4.2 (uốn, cắt, kéo, nén, bulông, hàn, cọc), TTGH đặc biệt Điều 5.5 | `references/phan-6-thep-dot-1.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
@@ -171,6 +172,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Đợt 4 (mục L): Bảng 5 trọn ô (lệnh `shear --method general-b --sxe`), xoắn 8.3.6 pt 92–94, ma sát cắt 8.4 pt 95–104, giả thiết 7.2.1.
   - Bản in không có đường cong σ–ε bằng số (7.2.1). CHƯA khóa: 8.5, 8.6.
   - Hỏi tới đâu soi bản in tới đó.
+- **Phần 6** — TCVN 11823-6:2017 (`references/phan-6-thep-dot-1.md`). Khóa đợt 1: Điều 4.1 (E, α, Bảng 1 vật liệu), Điều 4.2 (Bảng 2 chốt), Điều 5.4.2 (φ đầy đủ, soi ảnh tr.34–35), Điều 5.5. Chưa khóa: Điều 4.3–4.8, Điều 5.1–5.3, Điều 6 mỏi, Điều 7–14.
 - **Phần 1** — TCVN 11823-1:2017 (`references/phan-1-yeu-cau-chung.md`). Đã khóa mục 4 (η, TTGH, tính dẻo, tính dư, tầm quan trọng). Ghi 4 mục chưa kiểm hoặc lỗi in.
 - **Phần 13** — TCVN 11823-13:2017 (`references/phan-13-lan-can.md`). Đã khóa 7.2, Bảng 1–2, Điều 8–11. Chưa khóa 7.3.4 lan can bê tông (pt 6 trở đi), 7.3.5 phần hẫng.
 - **Phần 9** — TCVN 11823-9:2017 (`references/phan-9-mat-cau.md`). Khóa một phần: 7.1–7.4.1. Chưa khóa: ván khuôn 7.4.2–7.4.3, bản đúc sẵn 7.5–7.6, Điều 8 bản thép.
@@ -197,7 +199,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - PTFE Bảng 5–6, mặt trượt cong pt 20–25, gối chậu pt 26–37.
   - Gối cao su phương pháp B pt 38–68 và phương pháp A pt 69–84, Bảng 7. Đồng thiếc Bảng 8, gối đĩa, dẫn hướng, tấm đệm.
   - Đã ghi 15 lỗi in (mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
-- **Phần 1, 6, 9, 12, 13** — yêu cầu chung, kết cấu thép, mặt cầu và hệ mặt cầu, kết cấu vùi và ảo hầm, lan can.
+- **Phần 12** — kết cấu vùi và ảo hầm. Chưa khóa số liệu.
   PDF đã có trong `standards/`. Chưa khóa số liệu. Hỏi tới đâu trả lời thật tới đó, không suy diễn.
 - **Tổ chức:** một chuẩn dùng một skill.
   - TCVN 11823 có 14 Phần. Cả 14 Phần giữ trong skill này.
