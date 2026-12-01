@@ -414,6 +414,22 @@ class Part6Batch15Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch16Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_compact_section_pt115_119(self):
+        # Pt (115)–(119), tr.112–113 — đã soi ảnh
+        for s in ["`Iyc / Iyt ≥ 0,3` (pt 115)", "`Mu + (1/3)·fℓ·Sxt ≤ φf·Mn` (pt 116)",
+                  "`Mn = Mp · (1,07 − 0,7·Dp / Dt)` (pt 118)", "`Mn ≤ 1,3·Rh·My` (pt 119)",
+                  "**0,009 rad**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_noncompact_and_ductility_pt120_124(self):
+        for s in ["`fbu ≤ φf·Fnc` (pt 120)", "`fbu + (1/3)·fℓ ≤ φf·Fnt` (pt 121)",
+                  "`Fnc = Rb·Rh·Fyc` (pt 122)", "`Fnt = Rh·Fyt` (pt 123)", "`Dp / Dt ≤ 0,42` (pt 124)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
