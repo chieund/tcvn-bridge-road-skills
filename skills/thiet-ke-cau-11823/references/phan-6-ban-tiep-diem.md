@@ -73,14 +73,6 @@
 - Các qui định của Điều này không được áp dụng cho kiểm toán nối của thanh mạ chịu kéo (tr.199).
 - Hình 8 (tr.198) và Hình 9 (tr.199) minh họa mặt cắt Whitmore với góc phân bố 30°; Hình 9 ghi chú "góc phân bố lực 30°".
 
-## C. Lỗi in và điểm cần lưu ý
-
-- **Pt (353) (tr.195):** đã soi ảnh, khớp: `Vr = φvy·0,58·Fy·Avg·Ω`, Ω = 0,88.
-- **Pt (354) (tr.197):** đã soi ảnh, khớp: `Pr = φcg·Pn`.
-- **Pt (355) (tr.197):** đã soi ảnh. `Pe = 3,29E/(Lmid/tg)²·Ag`. Biến `Lwid` nêu trong text không xuất hiện trong pt (355) của ảnh. Ghi nguyên văn, cần đối chiếu nếu dùng.
-- **Điều 14.2.8.4 (tr.197):** "Các qui định của Điều này không được áp dụng cho kiểm toán bản nối của thanh mạ chịu nén." Ghi nguyên văn.
-- **Điều 14.2.8.5 (tr.198):** tham chiếu "Phương trình 15 và 16" của Điều 8.2.1 (đợt 4), ảnh ghi "15 và16" (thiếu khoảng trắng, không ảnh hưởng nội dung). Ghi nguyên văn.
-
 ## D. Chưa khóa (đợt sau)
 
 - Không còn trong file này. Các điều tiếp theo (14.2.8.6 trở đi) ở `phan-6-giang-vom-coc.md`.

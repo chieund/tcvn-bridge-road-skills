@@ -37,13 +37,3 @@ Ghi chú bảng: mục 2.5 không ghi loại, hằng số và ngưỡng riêng, 
 | 3.5 Kim loại cơ bản tại điểm kết thúc của các bản ốp phủ cục bộ có đầu vuông hoặc hình vát cạnh hẹp hơn so với bản cánh, có hoặc không có mối hàn ngang ở đầu; hoặc bản phủ rộng hơn bản cánh có mối hàn ngang ở đầu. (a) Chiều dày bản cánh ≤ 20 mm: loại E, hằng số 3,61 × 10¹¹, ngưỡng 31. (b) Chiều dày bản cánh > 20 mm: loại E′, hằng số 1,28 × 10¹¹, ngưỡng 18 | E / E′ | 3,61 × 10¹¹ (E) / 1,28 × 10¹¹ (E′) | 31 (E) / 18 (E′) | Trong bản cánh tại chân đầu mút đường hàn hoặc tại điểm kết thúc mối hàn dọc ở bản cánh hoặc tại mép của bản cánh nối với bản phủ rộng | |
 | 3.6 Kim loại cơ bản tại điểm kết thúc của mối hàn của bản phủ cục bộ trên cấu kiện, có một đầu có liên kết bằng bu lông cường độ cao chịu ma sát thỏa mãn theo yêu cầu Điều 10.12.2.3 | B | 3,93 × 10¹² | 110 | Trong bản cánh tại điểm kết thúc của mối hàn dọc | |
 | 3.7 Kim loại cơ bản tại điểm kết thúc của đường hàn của bản phủ cục bộ có chiều rộng lớn hơn chiều rộng bản cánh và không có mối hàn ngang ở đầu | E′ | 1,28 × 10¹¹ | 18 | Ở mép bản cánh tại đầu mối hàn bản phủ | |
-
-## Lỗi in và điểm cần lưu ý
-
-- **Mục 3.5 (tr.42):** bản in có hai dòng phân loại theo chiều dày bản cánh (≤ 20 mm và > 20 mm). Ghi thành (a) và (b) trong bảng.
-- **Mục 2.5 (tr.40):** bản in không có hằng số riêng, dẫn "xem các hằng số có thể áp dụng như trên". Ghi nguyên văn.
-- **Mục 1.5 (tr.38):** tham chiếu "(Brown, 2007)" là nguồn trích dẫn trong bản in.
-- **Mục 2.3 (tr.39):** tham chiếu "(Huhn và Valtinat, 2004)" và "(Brown, 2007)" là nguồn trích dẫn trong bản in.
-- **Mục 2.5 (tr.40):** tham chiếu "(McDonald và Frank, 2009)" là nguồn trích dẫn trong bản in.
-- **Mục 3.5 (tr.42):** E′ và E là hai loại khác nhau trong bản in. Ghi nguyên văn.
-- **Mục 1.1–1.2 (tr.37, đã soi ảnh):** 1.1 loại A hằng số 8,19 × 10¹², ngưỡng 165; 1.2 loại B hằng số 3,93 × 10¹¹, ngưỡng 110. Các mục 2.1, 2.2, 3.1, 3.4, 3.6 loại B ghi 3,93 × 10¹². Hai hằng số khác mũ cho cùng loại B. Ghi nguyên văn, chưa sửa.

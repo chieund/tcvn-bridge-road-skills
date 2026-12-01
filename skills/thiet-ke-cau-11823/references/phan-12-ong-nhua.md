@@ -3,7 +3,7 @@
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 12.1–12.3.4 (tổng quát, TTGH sử dụng, đặc trưng cơ học, lực nén pt 64–68, Bảng 21–22), 12.3.5 (sức kháng vách, pt 69–71, Bảng 23, ổn định cục bộ pt 72–77, ứng biến kết hợp pt 78–82, Bảng 24). Mục 12.3.6 trở đi chưa khóa.
-> Đợt trước: `phan-12-cong-hop-btct.md` (Điều 11).
+> Đợt trước: `phan-12-btct.md` (Điều 11).
 > Trạng thái kiểm chứng: Bảng 21–24, pt (64)–(82) và Hình 13 soi ảnh tr.62–69. Bảng 22 và 24 đã chép lại từ ảnh, không dùng text layer.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
@@ -281,17 +281,6 @@ Chú thích bảng:
 - (2) SW, SP, SM, SC, GM và GC hoặc hỗn hợp theo ASTM D 2487.
 - (3) < 85% trọng lượng thể tích khô tối đa theo AASHTO T99, < 40% tỷ trọng tương đối (ASTM D 4253 và D 4254).
 - (4) ≤ 85% trọng lượng thể tích khô tối đa theo AASHTO T99, ≥ 40% tỷ trọng tương đối (ASTM D 4253 và D 4254).
-
-## F. Lỗi in và điểm cần lưu ý
-
-- **Pt (65) (tr.63):** ký hiệu hệ số trọng lượng nước ghi là `γWA` trong công thức, nhưng danh mục biến ghi `γW`. Ghi theo ảnh; ⚠ nghi lỗi ký hiệu.
-- **Pt (68) (tr.63):** công thức ghi `γEV` trong `PW = g·γEV·Hs × 10⁻⁹`, nhưng danh mục ghi `γW` là trọng lượng riêng của nước. Ghi theo ảnh; ⚠ nghi lỗi ký hiệu (có thể phải là `γW`).
-- **Bảng 22 (tr.64):** khối Si không có cột Si-100; ô PSP = 0,431 của khối Si để trống trong bản in. Ghi theo ảnh.
-- **Điều 12.3.5.1 (tr.65):** bản in có hai mục đánh số 12.3.5.1 (Tổng quát và Ổn định oằn). Mục ổn định oằn nên là 12.3.5.2; ghi theo số trong bản in.
-- **Pt (71) (tr.66):** ký hiệu `B′` là hệ số phân bố ứng suất không đều; ghi theo ảnh.
-- **Pt (77) (tr.67):** danh mục biến có `Ag` nhưng công thức không dùng; ghi theo bản in.
-- **Điều 12.3.5.4.1 (tr.68):** ký hiệu `γp` ghi là hệ số tải trọng tối đa cho EV "đối với kết cấu vùi mềm khác cống hộp kim loại", theo Bảng 3 Phần 3.
-- **Bảng 21 (tr.62):** cột "Giới hạn ứng biến dài hạn" và "Giới hạn ứng biến tính toán" ghi trên hai cột con; giữ nguyên thứ tự ảnh.
 
 ## G. Điều 12.3.6 — Yêu cầu vận chuyển và lắp đặt (tr.69–70)
 

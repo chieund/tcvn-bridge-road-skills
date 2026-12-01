@@ -173,12 +173,6 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 
 - Hình 1 đã có ở các điều trước; Hình 2 và Hình 3 đã mô tả ở Điều 8.3.4.4 và 8.3.6.4. Các Hình khác của Phần 9 (ngoài Hình 1–3) chưa khóa.
 
-## F. Sai lệch và lỗi in (ghi nhận, KHÔNG tự sửa)
-
-1. **Điều 7.2.4, tr.16:** "Chiều dầy phần lõi của bản không được ít hơn **100 cm**". Đơn vị có vẻ sai (100 mm hoặc 1 000 mm). **Không dùng khi chưa đối chiếu.**
-2. **Điều 7.4.1, tr.18:** "**2,4 × 10⁻³ MPa**" cho tải thi công: đơn vị và trị số cần đối chiếu. Ghi nhận.
-3. **Điều 7.2.4, tr.16:** tiêu đề gạch đầu dòng kèm dấu "**và**" thừa sau mục cuối (văn bản đọc được). Không ảnh hưởng số.
-
 ## G. Đề nghị kiểm tra ngẫu nhiên
 
 1. Điều 7.3.2, tr.18: `1750/√S ≤ 50 %` và `3840/√S ≤ 67 %`.

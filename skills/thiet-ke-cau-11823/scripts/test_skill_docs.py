@@ -12,6 +12,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 SKILL_DIR = HERE.parent
 REFERENCE_DIR = SKILL_DIR / "references"
 SKILL_MD = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+INDEX_MD = (REFERENCE_DIR / "INDEX.md").read_text(encoding="utf-8")
+# Định tuyến nằm trong SKILL.md (quy tắc) và references/INDEX.md (bảng tra).
+ROUTED_MD = SKILL_MD + "\n" + INDEX_MD
 
 
 def read_part(prefix: str) -> str:
@@ -28,10 +31,10 @@ def referenced_files(skill_md: str) -> set[str]:
 class SkillRouting(unittest.TestCase):
     def test_every_reference_file_is_routed(self):
         on_disk = {f"references/{p.name}" for p in REFERENCE_DIR.glob("*.md")}
-        self.assertEqual(on_disk, referenced_files(SKILL_MD))
+        self.assertEqual(on_disk, referenced_files(ROUTED_MD))
 
     def test_routed_files_exist(self):
-        for f in referenced_files(SKILL_MD):
+        for f in referenced_files(ROUTED_MD):
             self.assertTrue((SKILL_DIR / f).is_file(), f)
 
     def test_frontmatter(self):
@@ -607,7 +610,8 @@ class Part6Batch28Reference(unittest.TestCase):
 
 
 class Part6Batch29Reference(unittest.TestCase):
-    TEXT = read_part("phan-6-")
+    # Lỗi in gom ở LOI-IN.md (đã chuyển khỏi các file phần), vẫn thuộc Phần 6.
+    TEXT = read_part("phan-6-") + (REFERENCE_DIR / "LOI-IN.md").read_text(encoding="utf-8")
 
     def test_round_tube_local_buckling_pt273_275(self):
         for s in ["`Mn = [0,021·E / (D/t) + Fy]·S` (pt 273)", "`Mn = Fcr·S` (pt 274)",
@@ -785,7 +789,7 @@ class Part12GeneralReference(unittest.TestCase):
 
 
 class Part12CulvertMetalReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-kim-loai.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
 
     def test_metal_culvert_equations_and_limits(self):
         for s in ["`TL = PL · (S / 2)` (2)", "`Rn = φ·Fy·A` (3)", "`FF = S² / (Em · I)` (6)",
@@ -794,7 +798,7 @@ class Part12CulvertMetalReference(unittest.TestCase):
 
 
 class Part12LongSpanReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-ban-mong-nhip-lon.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
 
     def test_long_span_table_and_equations(self):
         for s in ["| Chiều dày tối thiểu đỉnh vòm (mm) | 2,82 | 3,56 | 4,32 | 5,54 | 6,32 |",
@@ -805,7 +809,7 @@ class Part12LongSpanReference(unittest.TestCase):
 
 
 class Part12BoxCulvertReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-hop.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
 
     def test_box_culvert_tables_and_equations(self):
         for s in ["`Mpc ≥ CH · Pc · [Mdlu + Mllu]` (18)", "`CH = 1,15 − (H − 420) / 4200` (20)",
@@ -815,7 +819,7 @@ class Part12BoxCulvertReference(unittest.TestCase):
 
 
 class Part12ConcreteCulvertReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-btct.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_concrete_culvert_equations_and_tables(self):
         for s in ["`WE = g · Fe · γs · Bc · H × 10⁻⁹` (23)", "`h2 = (1,5·A2) / [(d)·(1 + v) + (2e)]` (26)",
@@ -826,7 +830,7 @@ class Part12ConcreteCulvertReference(unittest.TestCase):
 
 
 class Part12ConcreteCulvertShearReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-tiep.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_crack_shear_and_stirrup_equations(self):
         for s in ["`Frt = (3660 − Si)² / (16,77×10⁶) + 0,80`", "`Fcr = [1,9×10⁻⁴·B1·φ / (d·As)]",
@@ -838,7 +842,7 @@ class Part12ConcreteCulvertShearReference(unittest.TestCase):
 
 
 class Part12ConcreteCulvertNeoReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-neo.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_anchorage_and_indirect_design_equations(self):
         for s in ["`D = [1000 / Si] · [ (WE + WF) / BFE + WL / BFLL ]` (56)",
@@ -848,7 +852,7 @@ class Part12ConcreteCulvertNeoReference(unittest.TestCase):
 
 
 class Part12ConcreteCulvertIndirectReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-gian-tiep.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_foundation_factor_and_anchorage_rules(self):
         for s in ["`BFE = CA / (CN − x·q)` (57)", "`q = 0,23 · (p / Fe) · (1 + 0,35p · Bc / H)` (58)",
@@ -860,7 +864,7 @@ class Part12ConcreteCulvertIndirectReference(unittest.TestCase):
 
 
 class Part12BoxBTCTReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-cong-hop-btct.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_box_culvert_equations_and_limits(self):
         for s in ["`Fe = 1 + 0,20 · (H / Bc)` (61)", "`Ft = Cd · Bd² / (H · Bc)` ≤ `Fe` (63)",
@@ -881,7 +885,7 @@ class Part12PlasticPipeReference(unittest.TestCase):
 
 
 class Part12SteelLiningReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-tam-ao-ham-thep.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-kim-loai.md").read_text(encoding="utf-8")
 
     def test_liner_equations_and_tables(self):
         for s in ["`WE = g · Cdt · γS · S × 10⁻⁹` (84)", "`Cs = EI / S²` (85)",
@@ -892,7 +896,7 @@ class Part12SteelLiningReference(unittest.TestCase):
 
 
 class Part12BoxWithThreeSlabsReference(unittest.TestCase):
-    TEXT = (REFERENCE_DIR / "phan-12-ba-mat-ban.md").read_text(encoding="utf-8")
+    TEXT = (REFERENCE_DIR / "phan-12-btct.md").read_text(encoding="utf-8")
 
     def test_three_slab_rules(self):
         for s in ["`S / 28` (86)", "`(S + 3000) / 30` (87)", "**200 mm**", "250 mm đối với khẩu độ nhịp lớn hơn", "**450 MPa**",

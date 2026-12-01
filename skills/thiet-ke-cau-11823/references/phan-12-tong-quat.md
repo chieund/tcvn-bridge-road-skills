@@ -201,15 +201,7 @@ Ký hiệu: S đường kính ống cống (mm); Bc đường kính ngoài hoặ
 - Ống đường kính lớn hơn 1800 mm: cự ly nên là **900 mm**.
 
 ### D.8 Các điều còn lại
-- 6.8 Xử lý đầu cống và 6.9 Các điều kiện gỉ và bào mòn (tr.22) đã chép từ text, xem `phan-12-cong-kim-loai.md` mục A.
-
-## E. Lỗi in và điểm cần lưu ý
-
-- **Điều 5.1 (tr.13):** text ghi "Sức kháng tính toán Rr'" nhưng công thức ghi `Rr`. Ghi theo công thức (1).
-- **Bảng 1 (tr.15):** cột "Hệ số sức kháng" có các ô ghi "Theo qui định Phần 10" cho hạng mục móng. Không có số cụ thể trong Phần 12.
-- **Điều 5.4 (tr.14):** câu "kết cấu vùi phải được xem là không dư dưới tải trọng đất đắp và dư dưới hoạt tải và lực xung kích" ghi đúng như bản in.
-- **Điều 6.2.2.2 (tr.18):** "Phần 26 và 27, Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD" là tham chiếu bản in.
-- **Điều 4.2.6 (tr.12):** giá trị 450 MPa và 480 MPa chép từ text trích, chưa soi ảnh tr.12.
+- 6.8 Xử lý đầu cống và 6.9 Các điều kiện gỉ và bào mòn (tr.22) đã chép từ text, xem `phan-12-kim-loai.md` mục A.
 
 ## Trạng thái phần tiếp theo
 

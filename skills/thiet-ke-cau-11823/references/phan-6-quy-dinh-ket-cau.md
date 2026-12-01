@@ -3,7 +3,7 @@
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi đợt này: Điều 13.7.2 (phần cuối: sườn tăng cứng bản bụng liên kết khung cứng, pt 351–352, tr.192), Điều 14.1 (nhịp dầm chạy dưới, tr.192), Điều 14.2.1–14.2.7 (giàn: tổng quát, cấu kiện, ứng suất thứ cấp, vách ngang, độ vồng, đường truyền lực, giằng khung cổng và chống lắc, tr.193–194).
-> Đợt 1–42: xem `phan-6-thep-dot-*.md` và `phan-6-mo*.md`.
+> Đợt 1–42: xem `phan-6-thep-*.md` và `phan-6-mo*.md`.
 > CHƯA khóa: Điều 14.2.7.3 phần cuối (tr.195, đã đọc đến "...đầu nhịp dàn"). Điều 14.2.8–14.2.10 đã khóa ở `phan-6-ban-tiep-diem.md` và `phan-6-giang-vom-coc.md`. Điều 14.3–14.4 và Điều 15 ở `phan-6-giang-vom-coc.md`.
 > Lưu ý: đã soi ảnh tr.192 (pt 351–352, Điều 14.1), tr.193 (14.2.1–14.2.5) và tr.194 (14.2.6–14.2.7.3). Các chỗ đánh dấu ⚠ là nghi lỗi in, cần đối chiếu với nguồn khác trước khi dùng.
 
@@ -78,15 +78,6 @@ C.7.2 Nhịp giàn chạy dưới:
 C.7.3 Nhịp giàn chạy trên (tr.194, đến hết đoạn đầu):
 - Các nhịp giàn chạy trên phải có hệ giằng chống lắc ngang trong mặt phẳng của các thanh đứng đầu dàn, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ.
 - Ở nơi mà hệ giằng chống lắc ngang được sử dụng, thì hệ này phải kéo dài đủ chiều cao của các giàn ở bên dưới hệ dầm mặt cầu, và hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn ... (tiếp tục tr.195, phần còn lại xem `phan-6-ban-tiep-diem.md` mục A).
-
-## D. Lỗi in và điểm cần lưu ý
-
-- **Pt (351) (tr.192):** ảnh ghi `tw < Af/(tb + 5k)`. Biến `tb` không có trong danh mục biến dưới pt. ⚠ Có thể in lỗi, cần đối chiếu với nguồn khác.
-- **Pt (350) (tr.192):** ảnh ghi `fv` trong danh mục biến, pt (350) đợt 39 ghi `φv`. ⚠ Có thể in lỗi.
-- **Pt (352) (tr.192):** ảnh ghi `tc < 0,4·√Af`. Khớp với biến đã liệt kê.
-- **Điều 14.2.1 (tr.193):** "các tiết điểm đầu mạ thượng" và "giàn chủ" là cách viết bản in. Ghi nguyên văn.
-- **Điều 14.2.5 (tr.193):** "khối lượng thực" trong bản in, có thể là "diện tích thực". ⚠ Chưa đối chiếu.
-- **Điều 14.2.7.3 (tr.194):** đoạn sau "hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn ..." tiếp tục tr.195. Phần còn lại đã đọc ở `phan-6-ban-tiep-diem.md` mục A.
 
 ## E. Chưa khóa (đợt sau)
 

@@ -1,4 +1,4 @@
-# Phần 14 — Gối cầu (TCVN 11823-14:2017): tách từ phan-14-goi-khe.md
+# Phần 14 — Gối cầu (TCVN 11823-14:2017)
 
 > Điều 6–9: gối chung, PTFE, gối chậu, gối cao su, đồng, gối đĩa, dẫn hướng. Khe: `phan-14-khe.md`.
 
@@ -402,30 +402,6 @@ Có lỗ: tăng theo bội số 2 × chiều rộng nguyên / chiều rộng tr�
 
 Phần thép lộ không bằng thép không gỉ: phủ kẽm, mạ kẽm nóng hoặc sơn phủ.
 
-## H. Sai lệch và lỗi in phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
-
-1. **pt (38), tr.46 — nghiêm trọng:** in `Si = LW / [2·hri·(L − W)]`. Định nghĩa ngay trên là "diện tích mặt bằng / diện tích chu vi mép tự do".
-   Chu vi gối chữ nhật là `2(L + W)`, nên mẫu số đúng về cơ học là `2·hri·(L + W)`.
-   Với gối vuông, công thức in cho mẫu số bằng 0. **Khi tính: báo người dùng, dùng `(L + W)` và ghi rõ là diễn giải.**
-2. **pt (59), tr.51 — nghiêm trọng:** mẫu số dưới căn `√(1 + 2,0L/…)` **bị mất** phần dưới vạch phân số.
-   Theo cấu trúc pt (60) có `W`, nghi là `2,0L/W`. Không tự điền. Hỏi lại chủ trì hoặc đối chiếu bản gốc khác.
-3. **pt (18), tr.36:** phần định nghĩa có `W = chiều rộng gối`, nhưng công thức in không có `W` và `D1` ở tử số.
-   Công thức in mất thứ nguyên lực. Không dùng trực tiếp.
-4. **7.5.3.5, tr.52:** "chiều dày nhỏ nhất của dải cốt thép tăng cường `hs` phải là **15mm**". Giá trị bất thường với lá thép gối cao su.
-   Nghi lỗi in (thiếu dấu phẩy). Ghi nhận; hỏi lại khi dùng.
-5. **pt (50), tr.49:** công thức in `γs = Δs/hri`, nhưng định nghĩa ghi "`hri` = tổng chiều dày gối chất dẻo".
-   Theo nghĩa phải là `hrt`. Ghi nhận.
-6. **7.6.3.3, tr.57:** in "**009hri**". Đọc là `0,09·hri`.
-7. **7.2.4 và Bảng 5, tr.38–39:** lời văn nói ứng suất "ở TTGH cường độ"; tên Bảng 5 ghi "TTGH Sử dụng". 7.3.2 và 7.8.3 dùng Bảng 5 cho TTGH sử dụng.
-8. **7.7.3 và Bảng 8, tr.60:** lời văn nói "TTGH sử dụng"; tên Bảng 8 ghi "TTGH cường độ". 7.3.2 dùng Bảng 8 cho TTGH sử dụng.
-9. **5.6.9.5, tr.26:** "trong mọi trường hợp hệ số phân bố sẽ được lấy **nhỏ hơn 50%**". Mâu thuẫn với Bảng 3 (50–80%). Nghi thiếu chữ "không".
-10. **5.6.9.4, tr.25:** đoạn TTGH cường độ ghi "hệ số tải trọng ... cho **Trường hợp Mỏi I**". Mâu thuẫn với 5.6.9.6 (Cường độ I). Ghi nhận.
-11. **7.3.3, tr.41–42:** pt (22)–(23) dùng `Hs`; phần định nghĩa ghi `Hu` "tính theo tổ hợp TTGH sử dụng". Cùng một đại lượng.
-12. **6.3.1, tr.33:** lời văn dùng `Hbu`, công thức (12)–(13) dùng `Hu`. Cùng một đại lượng.
-13. **Bảng 6, tr.40:** chỉ in hàng 20 °C. Bản in không có hệ số ma sát cho nhiệt độ thấp.
-14. **Mục lục, tr.3–6:** tiêu đề 4.2.2.1, 5.6.9.x, 7.2.3.2, 7.4.5.x, 7.5.3.x, 7.6.3.x in lỗi font (mất dấu). Nội dung trang không ảnh hưởng.
-15. **5.6.9.7.2, tr.30:** danh sách ký hiệu in `SWbo` (thiếu "t") cho `S_Wbot`, và `Dsb` cho `d_sb`.
-
 ## I. Quy ước dùng cho skill
 
 - Hỏi **gối cao su** → hỏi rõ phương pháp A hay B. Nêu hệ số hình dạng pt (38) **kèm cảnh báo lỗi in (L − W)**.
@@ -450,4 +426,3 @@ Người dùng nên mở PDF và soi thêm:
 4. pt (59), tr.51 — xác nhận mẫu số bị mất.
 5. 7.5.3.5, tr.52 — xác nhận "15mm".
 6. pt (31) và (33), tr.44–45 — vách chậu.
-

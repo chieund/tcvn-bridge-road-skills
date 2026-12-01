@@ -3,7 +3,7 @@
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 40 khóa (đã soi ảnh tr.36–37, khớp với bản ghi): Điều 6.1.1, 6.1.2.1, 6.1.2.2, 6.1.2.3 phần mở đầu (tr.36–37), Bảng 3 (các loại chi tiết mỏi do tải trọng gây ra) phần 1.1–1.2 (tr.37). Các phần còn lại của Bảng 3 chưa khóa.
-> Đợt 1–39: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-39.md`.
+> Đợt 1–39: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-39-moi-noi-ban-canh.md`.
 > CHƯA khóa: Bảng 3 từ mục 1.3 trở đi (tr.37–55), Điều 6.1.2.4 (cấu tạo giảm chịu lực cưỡng bức, tr.55), Điều 6.1.2.5 (sức kháng mỏi, tr.55–57), Điều 6.1.3 (mỏi do xoắn vặn, tr.57–59), Điều 6.2 (phá hủy nứt gãy, đã khóa ở đợt 3), Điều 11–14 và phụ lục còn lại.
 > Lưu ý: tr.36–37 đã soi ảnh. Bảng 3 từ tr.38 trở đi đã soi ảnh ở `phan-6-mo-bang3*.md`.
 
@@ -54,13 +54,6 @@ Phần 1 — Vật liệu thép thường ở xa mối hàn bất kỳ:
 Ghi chú: số liệu hằng số A đã soi ảnh tr.37 (1.1: 8,19 × 10¹², 1.2: 3,93 × 10¹¹). Chi tiết mục 1.3–3.7 xem `phan-6-mo-bang3.md`.
 
 Các mục 1.3 trở đi của Bảng 3 và các phần 2–7 chưa khóa. Xem mục E.
-
-## D. Lỗi in và điểm cần lưu ý
-
-- **Pt (1) (tr.36):** đã soi ảnh, khớp: `γ·(Δf) ≤ (ΔF)n`. Ký hiệu Δ trong bản in là ∆. Ghi nguyên văn.
-- **Điều 6.1.2.3 (tr.37):** "Tiêu chuẩn kỹ thuật thi công cầu đường bộ AASHTO LRFD" — ghi nguyên văn.
-- **Bảng 3 (tr.37):** có ký hiệu (ΔF)TH cho ngưỡng mỏi. Bản in ghi "ÄF" trong text trích (lỗi mã hóa). Đọc là ΔF.
-- **Bảng 3 (tr.37):** đã soi ảnh: hằng số 8,19 × 10¹² (loại A) và 3,93 × 10¹¹ (loại B), khớp.
 
 ## E. Chưa khóa (đợt sau)
 

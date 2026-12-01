@@ -314,22 +314,6 @@ Nếu hợp lực nằm ngoài đoạn 1/3 giữa:
 - **Bảo vệ chống ăn mòn (9.7):** theo tình trạng đất và nước ngầm; áp dụng Phần 6 "Các neo đất" của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD.
 - **Thi công (9.8):** mọi neo phải thử tải và căng dự ứng lực theo Điều 6.5.5 AASHTO LRFD. Khóa neo sau thử để giảm biến dạng tường sau thi công. Tải khóa neo theo Điều 6.5.5.6 AASHTO LRFD.
 
-## I. Sai lệch / lỗi in phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
-
-1. **Bảng 1, tr.14:** cả khối 6 dòng của nhóm "Các tường hẫng không trọng lực và tường neo" **in lặp hai lần** trên cùng trang. Giá trị giống nhau. Khác duy nhất: dòng cuối lần hai in "Thép thanh cường độ cao)" thiếu ví dụ ASTM A72. Dùng một lần.
-2. **Mục lục, tr.3–6:** mục 6.1.1 in thành "**1.1** Tổng quát" (thiếu số 6). Mục lục **bỏ sót** 10.2.2, 10.2.3, 10.2.3.1. Ba dòng mục lục của 5.7, 6.3, 8.4 bị mất phần đầu tên, chỉ còn "ĐỘ …", "HẠN CƯỜNG ĐỘ …".
-3. **10.6.3.2, tr.43, pt (9):** công thức in bị đảo thứ tự phân số (`L_e ≥ ...` xếp ngược). Đọc theo định nghĩa ký hiệu: `L_e ≥ T_max/(φ F* α σ_v C R_C)`.
-4. **10.7.1, tr.56, pt (19) và (20):** bản in ghi **cả hai** là `P_AE`. Câu dẫn ngay trên nói "các trị số P_AE và P_IR … xác định bằng … phương trình đơn giản hóa sau", nên pt (20) phải là `P_IR`. Ghi nhận, không tự sửa.
-5. **10.5.3, tr.36:** câu "ρ = 2/3φ_f **hoặc 2/3φ_f**" — vế sau in lặp `φ_f`; theo ngữ cảnh phải là `2/3φ_r`. Ghi nhận.
-6. **10.6.4.4.2, tr.54:** "chiều dài xếp chồng phải **nhỏ hơn 900 mm**" — thiếu chữ "không" (nghĩa đúng là không nhỏ hơn 900 mm). Ghi nhận; khi dùng phải hỏi lại chủ trì.
-7. **10.10.2, tr.65:** in `P_H = 4,45×10¹⁰ N` cho chiều dài 1500 mm, nhưng cùng trang in `P_H = 4,45×10⁴ N` cho chiều dài 6000 mm. Số mũ 10 mâu thuẫn với `P_H1 = 29,2 N/mm` (≈ 4,45×10⁴/1524). Ghi nhận lỗi số mũ; không tự sửa.
-8. **7.2.2, tr.24:** "nằm trong phạm vi **cách đường sắt 7,5 m**" — bản in không nêu chiều so sánh (nhỏ hơn hay lớn hơn). Ghi nhận; hỏi lại khi áp dụng.
-9. **9.4.2, tr.27:** phần định nghĩa ký hiệu ghi `τn`, nhưng pt (6) in `τa`. Cùng một đại lượng: ứng suất dính kết danh định.
-10. **10.6.4.2.1, tr.49:** "**Sun phat** ≤ 200 ppm" — lỗi chính tả của "Sun phát". Ghi nhận.
-11. **10.10.2, tr.66:** "**P_H1 = 4,38 N** trên mỗi mm dài của tường" — thiếu đơn vị N/mm trong câu, nhưng đơn vị đúng là N/mm theo ngữ cảnh "trên mỗi mm dài".
-12. **10.2.3.1, tr.32:** tiêu đề in lỗi font thành "T m m t t ng c ngb ng bê tông và thép"; đọc là "Tấm mặt tường cứng bằng bê tông và thép".
-13. **10.6.2.1, tr.41, pt (8):** công thức in dính `Tmax = σHSV(8)`; đọc là `T_max = σ_H S_V`, số (8) là số phương trình.
-
 ## J. Quy ước dùng cho skill
 
 - Hỏi **φ của tường chắn** → phân biệt: tường vĩnh cửu (Bảng 1) hay TTGH đặc biệt (5.8).
@@ -361,4 +345,3 @@ Người dùng nên mở PDF và soi thêm:
 3. Hệ số `A_m = (1,45 − A)A`, pt (18), mục 10.7.1 (tr.55–56).
 4. Lệch tâm cho phép 2/3 và 9/10 (6.3.3, tr.21).
 5. pt (6) sức kháng nhổ neo, 9.4.2 (tr.27).
-

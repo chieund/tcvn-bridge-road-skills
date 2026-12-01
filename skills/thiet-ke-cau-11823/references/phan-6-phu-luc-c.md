@@ -129,13 +129,6 @@ Các sơ đồ dưới đây minh họa các điều tương ứng. Chỉ có t�
 - Lưu ý C4.1 (tr.224): cụm "Kh«ng (gi»ng liªn tôc)" có ký tự lỗi font trong text trích. Ảnh trang đọc được như bản in.
 - Lưu ý C4.2 (tr.225): sơ đồ có nhãn "Sai" và "Đúng" minh họa các cách bố trí. Chỉ liệt kê, không chép.
 
-## D. Lỗi in và điểm cần lưu ý
-
-- **Tr.220, C2.C:** "Các trưng thiết kế" là cách viết của bản in. Ghi nguyên văn.
-- **Tr.221, mục H:** "bước C6.3.F" tham chiếu không có trong danh mục C3. Ghi nguyên văn.
-- **Tr.224, C4.1:** chú dẫn "Hệ số tải trọng = 1,0". Ghi nguyên văn.
-- **Tr.231–232, Hình C7:** Phụ lục A đọc ở tiêu đề sơ đồ. Ghi nguyên văn.
-
 ## E. Chưa khóa (đợt sau)
 
 - Các sơ đồ C4.1–C4.10 chưa số hóa. Nếu cần dùng trong tính toán, phải soi ảnh từng trang và chép điều kiện từng ô.

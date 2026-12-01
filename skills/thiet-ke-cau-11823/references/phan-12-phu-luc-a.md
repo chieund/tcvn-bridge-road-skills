@@ -2,7 +2,7 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
-> Phạm vi file này: Phụ lục A, Bảng A1–A13. Phụ lục được Điều 7.2.1 (`phan-12-cong-kim-loai.md`) và Điều 12.3.2 (`phan-12-ong-nhua.md`, Bảng A11–A13) viện dẫn.
+> Phạm vi file này: Phụ lục A, Bảng A1–A13. Phụ lục được Điều 7.2.1 (`phan-12-kim-loai.md`) và Điều 12.3.2 (`phan-12-ong-nhua.md`, Bảng A11–A13) viện dẫn.
 > Trạng thái kiểm chứng: tất cả Bảng A1–A13 đã soi ảnh tr.76–84 (đọc từng bảng từ ảnh). Ghi chú "⚠" là lỗi nghi in, chưa sửa.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
@@ -318,12 +318,3 @@ Ghi chú bảng: * Với các ống đường kính 1050 mm và 1200 mm, chiều
 | 914 | 897 | 1000 | 5,50 | 7,87 | 574 | 508 |
 | 1070 | 1050 | 1170 | 6,14 | 8,64 | 770 | 705 |
 | 1220 | 1200 | 1320 | 6,69 | 9,40 | 1000 | 918 |
-
-## F. Lỗi in và điểm cần lưu ý
-
-- **Bảng A5 (tr.79):** dòng 3,43 mm, A = 1,48 trùng dòng 2,67 mm; nghi lỗi in.
-- **Bảng A7 (tr.80):** "1,.52" (lỗi gõ).
-- **Bảng A7 (tr.81):** "42,7" ở cột độ dày, đọc là 4,27 mm; đơn vị "N/m" và "Nm" khác "N/mm" của các bảng cùng nhóm; "64 vμ 67" là lỗi font của "64 và 67".
-- **Bảng A9 (tr.82):** ký hiệu chú thích (2) và (3) gắn chưa khớp với ô bảng; ghi theo bản in.
-- **Bảng A11 (tr.83):** "6,21 M Pa,." (lỗi gõ).
-- **Bảng A12–A13 (tr.84):** các dòng có "Min. I" tách hai loại hạt; ghi theo tên cột in.

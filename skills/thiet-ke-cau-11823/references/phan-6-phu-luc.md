@@ -21,12 +21,6 @@ Phụ lục C (tr.220–236, tham khảo) được ghi trong `phan-6-phu-luc-c.m
 
 Phụ lục D (tr.237–244) đã chép đầy đủ trong `phan-6-phu-luc-d.md`: Bảng D1, D2, các pt D1–D24.
 
-## E. Lỗi in và điểm cần lưu ý
-
-- **Phụ lục A, pt (A1) (tr.206):** bản in ghi `Dc` là chiều cao bản bụng chịu nén. Đã đọc.
-- **Phụ lục A và B, B2 (tr.214):** hai trường hợp "10°" và "20°" trong điều kiện gối chéo của Phụ lục A và B. Phụ lục A dùng 20°, B2 dùng 10°. Ghi nguyên văn; cần xác nhận khi dùng.
-- **Phụ lục D1 (tr.237):** "gây ra.." (dấu chấm đôi) là lỗi trình bày. Ghi nguyên văn.
-
 ## F. Chưa khóa (đợt sau)
 
 - Phụ lục A: đã chuyển sang `phan-6-phu-luc-a.md` (còn ⚠: A8, A29 Cb, A32 J, tham chiếu D6.2).

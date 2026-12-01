@@ -200,18 +200,6 @@ Ký hiệu:
 
 **Hình 10 — Trạng thái phá hoại cắt xuyên thủng** (tr.26): sơ đồ phân bố giả định của lực để tính sức kháng cắt xuyên thủng; không có số liệu.
 
-## E. Lỗi in và điểm cần lưu ý
-
-- **Pt (27)–(29) (tr.25):** ghi theo ảnh. Danh mục biến ghi `b = h + Wb` trong khi pt (24) ghi `b = 2X + Wb`, hai định nghĩa khác nhau cho cùng ký hiệu `b`. ⚠ Nghi lỗi trong danh mục.
-- **Danh mục biến Điều 7.3.5.3.2 (tr.25):** ghi `Af` ở đầu danh mục nhưng pt (25) dùng `At`. ⚠ Nghi lỗi ký hiệu.
-- **`db` (tr.25):** ký hiệu có trong danh mục nhưng không xuất hiện trong pt (26)–(29). Ghi theo bản in.
-- **Điều 7.3.5.1 (tr.23):** trường hợp thiết kế 3 ghi "trạng thái giới hạn cường độ I". Ghi theo ảnh.
-- **Hình 7 và 8:** chú thích chữ trong ảnh có "Tay vịn", "Cột", "Tường", "Bản mặt cầu"; số liệu không có trong ảnh.
-
-## F. Lỗi in liên quan đến file trước
-
-- **Điều 8.2 (tr.27):** `7,2×10⁻⁴ MPa` đã soi lại ảnh tr.27; bản in ghi đúng như vậy. Vẫn nghi thiếu ký tự, chưa đối chiếu nguồn khác. Không dùng khi chưa kiểm chứng.
-
 ## G. Điểm chưa khóa
 
 - Hình 10 chỉ là sơ đồ minh họa; không có công thức bổ sung.

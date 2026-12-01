@@ -583,32 +583,6 @@ Phụ lục A mang tính **tham khảo**: trình bày khảo sát, phương phá
 - Cọc bê tông cốt thép thường có xu hướng bị tạo chốt chảy hoặc vỡ vụn ngay dưới đáy bệ: nên giảm khoảng cách cốt đai tại khu vực này để bê tông được bọc kiềm chế tốt hơn. Cọc đóng chế tạo sẵn cần được chế tạo với số lượng cốt đai xoắn ốc đáng kể để bảo đảm sức bền mặt cắt và khả năng chịu biến dạng cong.
 - Các yêu cầu thêm về thiết kế cọc tập trung vào cọc cho cầu được phân loại ở **vùng động đất 3**.
 
-## H. Sai lệch / lỗi in ấn phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
-
-1. **8.3.5 tr.106:** dẫn φqp, φqs theo "Bảng 12" — Bảng 12 là hệ số kết cấu **cọc siêu nhỏ**
-   (tr.37). Bảng đúng là **Bảng 10** (tr.36). Skill dùng Bảng 10, ghi chú khi trích.
-2. **5.5.3.2 tr.37:** câu "…và các hệ số sức kháng bằng." **thiếu số** (bản in khuyết). Không điền;
-   riêng nhổ cọc/cọc khoan bản in ghi rõ **0,8 hoặc nhỏ hơn**.
-3. **Bảng 9 tr.33:** dòng "công thức đóng cọc mới (ENR)… **0,1**" — đúng bản in, rất thấp; dùng
-   phải nêu rõ nguồn. Dòng "GAT/FHWA **0,4**" cũng đúng bản in.
-4. **Bảng 10 tr.36:** "Kuhawy" = typo của **Kulhawy**; "đát nền" = typo "đất nền" ở tiêu đề.
-5. **Bảng 8 tr.32:** ô "Đất trên đất **0.90**" in dấu chấm thập phân (các ô khác dùng phẩy).
-6. **7.3.8.5 tr.76:** giới hạn "**2,5x10⁶ N**" in dạng `2,5x106` (lỗi số mũ) — đọc là 2,5×10⁶ N.
-
-7. **Bảng 15, 16:** bản in không có. Số Bảng nhảy từ 14 (tr.49) sang 17 (tr.52).
-8. **Bảng 14 tr.49:** hai hàng cát hạt nhỏ ghi khoảng "rất chặt" là "**0,29-0,18**" (đảo chiều, thấp hơn khuyến nghị 0,29). Ô sét "0,048- 0,0960." thừa dấu chấm.
-9. **pt (16) tr.44:** số hạng thứ hai `log(σ'f/σ'p)` **thiếu hệ số `Ccε`**. pt (17), (18): **thiếu `log`**, in `Hc·Ccε·(σ'f/σ'p)`. Không tự sửa; báo khi dùng.
-10. **pt (23) tr.47:** công thức in `λ`; phần định nghĩa chỉ có `r` (bán kính). Đọc là `r`.
-11. **pt (28) tr.51:** số hạng thứ ba in `Cwq`; định nghĩa nêu `Cwγ`, và Bảng 18 có cột `Cwγ` riêng. Ghi nhận, báo khi dùng.
-12. **pt (33) tr.51:** in `Ic` hoa (là `ic`). **6.3.1.2.3 tr.54:** "Trong Phương trình 27" — phương trình cơ sở là pt (28).
-13. **Bảng 20 tr.53:** câu chú thích nói nội suy "giá trị cho trong **Bảng 19**" — Bảng có góc ma sát là Bảng 20.
-14. **Bảng 17 tr.52:** ô Φf = 6 in "6.8", Φf = 24 in "9.4" (dấu chấm). Giá trị không đổi.
-15. **pt (48) tr.59:** in "**3,,2**×10⁻⁵" (thừa dấu phẩy). Đọc là 3,2×10⁻⁵.
-16. **Phụ lục B (B3)–(B5) tr.142:** `qu (MPa) = 1,66·N`, `fSN = 0,52·N`, `qBN = 6,35·N`. Với N = 50: qu = 83 MPa cho "đá sét giống đất" (N < 100) — **bất hợp lý về độ lớn**. Nghi sai đơn vị hoặc thiếu số mũ. Không dùng khi chưa đối chiếu.
-17. **Phụ lục B (B9) tr.144:** mẫu số in `1 − µb` (đúng ra `νb`); (B9)–(B10) dùng `L`, (B16) dùng `D` cho cùng chiều sâu ngàm. Dòng thừa "D13" dưới (B13).
-18. **Phụ lục B (B36), (B39), (B40) tr.148:** `faa` **không định nghĩa**; (B38) có dấu "−" thừa trước ngoặc nhọn; (B37) dùng `kf`, (B40) dùng `Kf`.
-19. **Phụ lục B tr.146:** "điểm (Qc1, wc1) trên Hình B1" — đường cong ở **Hình B2**.
-
 ## I. Đề nghị kiểm tra ngẫu nhiên (đợt sau)
 
 Các mục **chưa số hóa** vì là **biểu đồ** trong bản in — khi dùng phải mở đúng hình:
@@ -646,4 +620,3 @@ Các mục **chưa số hóa** vì là **biểu đồ** trong bản in — khi d
 - Hỏi **IGM / Phụ lục B** → nói rõ là phụ lục tham khảo; cảnh báo (B3)–(B5).
 - Mọi câu trả lời có số: **công thức → thay số → kết quả → ĐẠT/KHÔNG ĐẠT**, kèm dòng "cần kỹ sư
   kiểm chứng trước khi đưa vào hồ sơ".
-

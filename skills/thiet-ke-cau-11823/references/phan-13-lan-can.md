@@ -95,15 +95,6 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 - Chiều cao bó vỉa trên cầu khác ngoài cầu: làm đoạn chuyển tiếp dài **≥ 20 lần** chênh lệch chiều cao.
 - Xử lý đầu lan can ô tô và rào chắn: Điều 7.1.2 và 7.1.3.
 
-## I. Sai lệch và lỗi in (ghi nhận, KHÔNG tự sửa)
-
-1. **Bảng 1, tr.13:** cột xe kéo móc cuối ghi "2450" (thiếu dấu phân cách, các ô khác dùng dấu chấm). Ghi nhận, không ảnh hưởng số.
-2. **Bảng 2, tr.18:** ký hiệu "Lt vµ LL" lẫn ký tự lỗi font trong bản in. Ghi nhận.
-3. **Điều 8.2, tr.27:** "7,2x10-4 MPa" cho lan can dây xích: đơn vị là áp lực, nhưng giá trị này rất nhỏ. Nghi thiếu ký tự. **Không dùng khi chưa đối chiếu.**
-4. **Điều 8.2, tr.27:** ghi "Ngoài ra ... tải trọng tập trung 890 N" và pt (30) `PLL = 890 + 0,73·L`. Khớp nhau. Không lỗi.
-5. **Điều 8.1, tr.26:** "quả cầu đường kính 150 mm" và "200 mm" khớp hình học; không lỗi.
-6. **Điều 7.3.4.1, tr.18–19:** định nghĩa `Mc` và `Lc` đã đối chiếu ảnh tr.19 (xem `phan-13-lan-can-tiep.md`).
-
 ## J. Đề nghị kiểm tra ngẫu nhiên
 
 1. Bảng 2, tr.18 — cột TL-5: Ft = 550 kN, FL = 183 kN, Fv = 355 kN.

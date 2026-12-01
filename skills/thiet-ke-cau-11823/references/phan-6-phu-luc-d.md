@@ -208,17 +208,6 @@ Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức
   - `tf` = chiều dày cánh chịu tải trọng tập trung hoặc phản lực gối (mm).
 - Đã soi lại ở 220 dpi (tr.244): D22–D24 khớp với ảnh, điều kiện "lớn hơn d/2" ở D22 đúng như bản in.
 
-## E. Lỗi in và điểm cần lưu ý
-
-- **Tr.237, D1 đoạn đầu:** "gây ra.." (dấu chấm đôi). Ghi nguyên văn.
-- **Tr.238, Bảng D1, trường hợp III–VII:** ký hiệu `Crb`, `Crt`, `crb` không có định nghĩa trong các ký hiệu dưới bảng. Lấy theo hình minh họa.
-- **Tr.240, D2.2 và D2.3:** "Điều D2.2" trong D2.3 là tham chiếu nội bộ của phụ lục D.
-- **Tr.241, D3.2:** pt (D4) áp dụng cho mặt cắt vùng mô men âm, khi trục trung hòa dẻo đi qua bản bụng. Dạng `0,85·f'c·As` là bản in.
-- **Tr.242, D4.1:** "(D11) Nếu Lb ≤ π·rt·√(Cb·E/(Rh·Fyc))". Ghi nguyên văn.
-- **Tr.242, D4.2:** "canh chịu nén" (chữ "canh" thay cho "cánh"). Ghi nguyên văn.
-- **Tr.243, D4.2:** "(D17) Mnc = Fcr·Sxc ≤ Rpc·Myc". Ghi nguyên văn.
-- **Tr.243–244:** chữ "d" trong D5.3 (chiều cao cắt thép) và "d/2" dùng lẫn với `d` trong D5.2. Ghi nguyên văn.
-
 ## F. Chưa khóa (đợt sau)
 
 - Đã soi lại D5/D7, D10/D11, D15, D16, D22–D24 ở 220 dpi. Còn ⚠ do nghi in lỗi: D5/D7 (trùng nhau) và D15 (thiếu dấu trừ).
