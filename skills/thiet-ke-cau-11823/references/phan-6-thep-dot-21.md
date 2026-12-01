@@ -2,14 +2,18 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 21 khóa: Điều 10.10.4.3 (pt 182, neo U — chưa khóa, xem mục E), Điều 10.11.1 (sườn tăng cứng ngang: tổng quát, chiều rộng nhô ra pt 183–184, mô men quán tính pt 185–192), Điều 10.11.2.1–10.11.2.4.2 (sườn tăng cứng gối: chiều rộng pt 196, sức kháng tựa pt 197–198, mặt cắt có hiệu).
+> Đợt 21 khóa: Điều 10.10.4.3 (pt 182, neo U — đã soi ảnh tr.128), Điều 10.11.1 (sườn tăng cứng ngang: tổng quát, chiều rộng nhô ra pt 183–184, mô men quán tính pt 185–192), Điều 10.11.2.1–10.11.2.4.2 (sườn tăng cứng gối: chiều rộng pt 196, sức kháng tựa pt 197–198, mặt cắt có hiệu).
 > Đợt 1–20: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-20.md`.
-> CHƯA khóa: pt 182 (neo U), pt 195 (điều kiện sườn dọc), Điều 10.11.2.4.2 phần cuối (tr.132–133), Điều 10.11.3 (sườn tăng cứng dọc), Điều 10.12 (bản táp), Điều 11–14, Điều 6.1 (mỏi, tr.36–59).
-> Đã soi ảnh: tr.129 (pt 183–190), tr.130 (pt 191–194). Pt 195–198 và phần mô tả chép từ text; pt 196–198 chưa soi ảnh.
+> CHƯA khóa: Điều 10.11.2.4.2 phần cuối (tr.132–133), Điều 10.11.3 (sườn tăng cứng dọc), Điều 10.12 (bản táp), Điều 11–14, Điều 6.1 (mỏi, tr.36–59).
+> Đã soi ảnh: tr.128 (pt 182), tr.129 (pt 183–190), tr.130 (pt 191–194), tr.131–132 (pt 195–198). Khớp với bản ghi, trừ các chỗ đã ghi.
 
 ## A. Sức kháng cắt của neo U — pt (182) (tr.128)
 
-Chưa khóa. Text trích PDF không đủ rõ để chép công thức. Biến: tf, tw (bản cánh và bản bụng của neo U), Lc (chiều dài neo U). Cần soi ảnh tr.128 trước khi khóa.
+Đã soi ảnh tr.128:
+
+`Qn = 0,3·(tf + 0,5·tw)·Lc·√(f'c·Ec)` (182)
+
+Biến: `tf` chiều dày bản cánh của neo U (mm); `tw` chiều dày bản bụng của neo U (mm); `Lc` chiều dài của neo U (mm).
 
 ## B. Sườn tăng cứng ngang — Điều 10.11.1 (tr.128–131)
 
@@ -79,7 +83,11 @@ Trong đó:
 
 Ghi chú: pt 191 dùng ρw. Nhánh "nếu không" của bản in dùng Pw. Ghi nguyên văn, xem mục D.
 
-B.5 Sườn tăng cứng ngang của khoang có sườn tăng cứng dọc — pt (195) (tr.131). Chép từ text, chưa soi ảnh. Điều kiện liên quan bt, bl, Il, do, D và λ; không khóa đến khi soi lại.
+B.5 Sườn tăng cứng ngang của khoang có sườn tăng cứng dọc — pt (195) (tr.131), đã soi ảnh:
+
+`It ≥ (bt / bλ)·(D / (3,0·do))·Iλ` (195)
+
+Biến: `bt` chiều rộng thiết kế của sườn tăng cứng ngang (mm); `bλ` chiều rộng thiết kế của sườn tăng cứng dọc (mm); `Iλ` mô men quán tính của sườn tăng cứng dọc theo Điều 10.11.3.3 (mm⁴); `do` khoảng cách sườn tăng cứng ngang (mm).
 
 Chú thích (tr.131): tác động trường-kéo-chéo là khả năng bản bụng dầm có thể chịu thêm lực cắt sau khi bản bụng bị oằn.
 
@@ -93,7 +101,7 @@ C.1 Tổng quát — Điều 10.11.2.1 (tr.131). Chép từ text:
 
 C.2 Chiều rộng phần nhô ra — Điều 10.11.2.2 (tr.131–132). Đã soi ảnh tr.131 (chỉ dòng mở đầu). Chép từ text:
 
-`bt ≤ 0,48·tp·√(E / Fys)` (pt 196). Chưa soi ảnh để xác nhận.
+`bt ≤ 0,48·tp·√(E / Fys)` (pt 196), đã soi ảnh tr.131.
 
 Trong đó: tp: chiều dày của phần nhô sườn tăng cứng (mm). Fys: cường độ chảy nhỏ nhất quy định của sườn tăng cứng (MPa).
 
@@ -119,15 +127,14 @@ C.4 Sức kháng dọc trục — Điều 10.11.2.4 (tr.132). Chép từ text:
 - **Pt (189) (tr.129, đã soi ảnh):** bản in ghi d/D trong J. Danh sách ký hiệu có do (bề rộng khoang liền kề). Chưa rõ d là d0 hay ký hiệu khác. Ghi nhận.
 - **Pt (191) (tr.130, đã soi ảnh):** viết ρw trong công thức, còn danh sách ghi Pw trong nhánh "Nếu không". Đây là hai ký hiệu cho hai trường hợp. Ghi nguyên văn.
 - **Pt (188) (tr.129, đã soi ảnh):** ρt^1,3 và (Fyw/E)^1,5. Ghi nguyên văn.
-- **Pt (196), (197), (198):** chép từ text, chưa soi ảnh tr.131–132.
-- **Pt (195) (tr.131):** chép từ text, không khóa.
+- **Pt (196), (197), (198):** đã soi ảnh tr.131–132, khớp.
+- **Pt (195) (tr.131):** đã soi ảnh (xem B.5).
 - **Điều 10.11.1.1 (tr.128):** "Khoảng cách … không nhỏ hơn 4tw … nhưng không được lớn hơn giá trị nhỏ hơn giữa 6tw và 100 mm." Ghi nguyên văn.
 - **Điều 10.11.2.4.2 (tr.132):** có lỗi chính tả "giưa", "tằng cứng" trong bản in. Ghi nhận.
 
 ## E. Chưa khóa (đợt sau)
 
-- pt (182) neo U (tr.128).
-- Pt (195) (tr.131) và phần còn lại của Điều 10.11.2.4.2 (tr.133).
+- Phần còn lại của Điều 10.11.2.4.2 (tr.133).
 - Điều 10.11.3 (sườn tăng cứng dọc, tr.133–134).
 - Điều 10.12 (bản táp, tr.134–135).
 - Điều 11 (mặt cắt hộp, tr.136–151), Điều 12 (tr.152–166), Điều 13 (tr.167–191), Điều 14 (tr.192–202).
