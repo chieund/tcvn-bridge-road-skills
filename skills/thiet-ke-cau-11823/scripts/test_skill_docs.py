@@ -1053,6 +1053,15 @@ class Part9ContinuationReference(unittest.TestCase):
     def test_no_pending_chua_khoa_for_74_76(self):
         self.assertNotIn("ván khuôn 7.4.2–7.4.3, bản đúc sẵn 7.5–7.6", self.TEXT)
 
+    def test_dieu8_locked_to_print(self):
+        # Điều 8.2–8.5, tr.21–30 — đã soi ảnh 2026-12-01
+        for s in ["**75 mm**", "**40 mm**", "**13 mm**", "**19 mm**", "**25 mm**",
+                  "**45 mm**", "**97,5%**", "**0,01%**", "4500 mm",
+                  "3000 mm", "6000 mm", "−30 °C", "+50 °C",
+                  "**80 %**", "**70 %**", "0,5 mm", "**1,0**"]:
+            self.assertIn(s, self.TEXT)
+        self.assertIn("f_lss = 1,5·f_0,5 − 0,5·f_1,5", self.TEXT)
+
 
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
