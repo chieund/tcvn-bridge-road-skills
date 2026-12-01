@@ -1098,6 +1098,20 @@ class Part10PileMicroReference(unittest.TestCase):
         self.assertIn("Bản in không có bảng số 13/14 nào trong Điều 9", self.TEXT)
 
 
+class Part10AppendixCReference(unittest.TestCase):
+    # Phụ lục C RMR (tr.149–151) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_rmr_tables_locked(self):
+        self.assertIn("| 2. Trị số RQD của mẫu khoan | 90–100 % / 75–90 % / 50–75 % / 25–50 % / <25 % | 20 / 17 / 13 / 8 / 3 |", self.TEXT)
+        self.assertIn("| Công trình hầm | 0 | −2 | −5 | −10 | −12 |", self.TEXT)
+        self.assertIn("| Lực dính của khối đá (MPa) | >0,4 | 0,3–0,4 | 0,2–0,3 | 0,1–0,2 | <0,1 |", self.TEXT)
+
+    def test_mismatch_flagged(self):
+        self.assertIn("Đá mềm", self.TEXT)
+        self.assertIn("Đá rất mềm yếu", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 

@@ -17,7 +17,8 @@
 > **7.2.4 và 7.3.12** sức kháng ngang, P–y, **Bảng 21** Pm; **Phụ lục B** (IGM, pt B1–B40).
 > Đợt 3 (mục G): 7.2.3.1–7.2.3.2 lún nhóm cọc (pt 52–54, Hình 15–16 mô tả), tr.65–69.
 > Đợt 4 (mục G2): Điều 9 cọc siêu nhỏ (tr.116–127), pt (103)–(117), Bảng 10.9.3.5.2-1 (tr.122). Hệ số sức kháng Bảng 13, 14 của Điều 9 **không có trong bản in** (xem G2.6).
-> **CHƯA khóa:** Phụ lục A (động đất), Phụ lục C (RMR).
+> Đợt 5 (mục G3): Phụ lục C phân loại nền đá RMR (Bảng C1–C3, tr.149–151, soi ảnh).
+> **CHƯA khóa:** Phụ lục A (động đất).
 >
 > ⚠ Nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác AASHTO LRFD ấn bản khác.
 > Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in. Các biểu đồ (Hình 4–14, 18–31, B1, B3)
@@ -496,6 +497,47 @@ Chú thích (1) của bảng: xem Điều 9.1 mô tả các loại cọc siêu n
 - **Viện dẫn Điều 10.7.3.9, 10.7.3.11, 10.7.3.12 (tr.123):** ghi "Điều 10.7.3.x" trong khi các mục tương ứng của Phần 10 là 7.3.9, 7.3.11, 7.3.12. Ghi theo ảnh; đây là nghi lỗi viện dẫn.
 - **Điều 9.3.10.4 (tr.126):** pt (116) có ký hiệu `Lp` chiều dài phần ngập; xem pt (106).
 - **Điều 9.1.5 (tr.119):** danh sách mục "độ xuyên sâu tối thiểu ... Điều 7.6" — ghi theo ảnh.
+
+## G3. Phụ lục C — Phân loại nền đá RMR (quy định, tr.149–151)
+
+- Phân loại nền đá RMR dựa trên: (1) cường độ chịu nén của mẫu đá nguyên dạng; (2) trị số RQD; (3) khoảng cách giữa các khe nứt; (4) tình trạng khe nứt; (5) tình trạng nước ngầm.
+- Mỗi thông số được phân loại bằng một trị số độc lập theo tầm quan trọng ảnh hưởng tới ứng xử của nền đá (**Bảng C1**). Trị số này được điều chỉnh giảm tùy theo hướng của khe nứt ảnh hưởng đến sự chịu lực của từng loại công trình (**Bảng C2**). Tổng các trị số phân loại theo các thông số độc lập trừ đi trị số xét đến ảnh hưởng của hướng khe nứt là trị số tổng hợp **RMR**.
+- Theo RMR, nền đá được phân cấp I–V (**Bảng C3**). Từ RMR có thể xác định mô đun biến dạng của nền đá và cường độ kháng cắt của nền đá để thiết kế móng nông.
+
+**Bảng C1 — Các thông số để phân loại và trị số phân loại đá (tr.150):**
+
+| Thông số | Khoảng giá trị | Trị số phân loại |
+|---|---|---|
+| 1. Cường độ đá nguyên dạng — thí nghiệm tải trọng điểm tập trung | >8 MPa / 4–8 MPa / 2–4 MPa / 1–2 MPa | 15 / 12 / 7 / 4 |
+| 1. Cường độ đá nguyên dạng — nén mẫu | >200 MPa / 100–200 / 50–100 / 25–50 / 10–25 / 3–10 / 1–3 MPa | 15 / 12 / 7 / 4 / 2 / 1 / 0 |
+| 2. Trị số RQD của mẫu khoan | 90–100 % / 75–90 % / 50–75 % / 25–50 % / <25 % | 20 / 17 / 13 / 8 / 3 |
+| 3. Khoảng cách giữa các vết nứt | >3 m / 1–3 m / 0,3–1 m / 50–300 mm / <50 mm | 30 / 25 / 20 / 10 / 5 |
+| 4. Tình trạng khe nứt | Bề mặt nhám, không liên tục, không tách rời, thành khe nứt rắn chắc / bề mặt hơi nhám, bề rộng khe nứt <1 mm, thành khe nứt rắn / bề mặt hơi nhám, bề rộng khe nứt <1 mm, thành khe nứt mềm / khe nứt có tích mùn, bề rộng <5 mm hoặc khe nứt rộng 1–5 mm kéo dài liên tục / khe nứt có tích mùn, bề rộng >5 mm hoặc khe nứt rộng >5 mm kéo dài liên tục | 25 / 20 / 12 / 6 / 0 |
+| 5. Nước ngầm — lưu lượng nước chảy trên chiều dài hầm 10 m | Không / <25 lít/phút / 25–125 lít/phút / >125 lít/phút | (xem dòng tổng hợp) |
+| 5. Nước ngầm — tỷ lệ áp lực nước với ứng suất chính | 0 / 0,0–0,2 / 0,2–0,5 / >0,5 | (xem dòng tổng hợp) |
+| 5. Nước ngầm — tình trạng chung | Hoàn toàn khô / chỉ ẩm / có nước áp lực vừa phải / tình trạng nước nhiều | 10 / 7 / 4 / 0 |
+
+**Bảng C2 — Hiệu chỉnh phân loại đá theo điều kiện hướng của khe nứt (khe nối) (tr.151):**
+
+| Phân loại theo công trình | Rất có lợi | Có lợi | Trung bình | Có hại | Rất hại |
+|---|---|---|---|---|---|
+| Công trình hầm | 0 | −2 | −5 | −10 | −12 |
+| Nền móng | 0 | −2 | −7 | −15 | −25 |
+| Làm mái dốc | 0 | −5 | −25 | −50 | −60 |
+
+**Bảng C3 — Cấp của nền đá theo phân loại RMR (tr.151):**
+
+| Trị số RMR | 100–81 | 80–61 | 60–41 | 40–21 | <20 |
+|---|---|---|---|---|---|
+| Cấp đá | I | II | III | IV | V |
+| Mô tả tình trạng đá | Đá rất tốt | Đá tốt | Đá trung bình | Đá mềm | Đá rất mềm yếu |
+| Lực dính của khối đá (MPa) | >0,4 | 0,3–0,4 | 0,2–0,3 | 0,1–0,2 | <0,1 |
+| Góc ma sát của khối đá | >45° | 35°–45° | 25°–35° | 15°–25° | <15° |
+
+**Ghi nhận lỗi in và điểm cần lưu ý (KHÔNG tự sửa):**
+- **Phụ lục C, tr.149:** văn bản nêu cấp IV "Đá yếu" và cấp V "Đá rất yếu", nhưng Bảng C3 (tr.151) ghi cấp IV "Đá mềm" và cấp V "Đá rất mềm yếu". Ghi theo cả hai, chưa đối chiếu nguồn khác.
+- **Phụ lục C, tr.149 (mục 4):** "Tình trạng của khe nứt; **and**" — từ tiếng Anh còn sót trong bản in.
+- **Bảng C1 mục 5 (tr.150):** ô trị số 10 / 7 / 4 / 0 nằm ở dòng tổng hợp, không ở từng dòng thông số nước ngầm. Ghi theo bản in.
 
 ## H. Sai lệch / lỗi in ấn phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
 
