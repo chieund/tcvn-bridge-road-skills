@@ -1,98 +1,181 @@
 # tcvn-bridge-road-skills
 
-Bộ skill AI chuyên ngành **cầu đường bộ Việt Nam** (TCVN 11823:2017 và các chuẩn liên quan),
-dùng chung cho Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, OpenCode — chỉ cần cài một lần.
+Bộ skill AI thiết kế cầu đường bộ theo TCVN 11823:2017, dùng cho kỹ sư Việt Nam.
+Skill tra số liệu và tính sơ bộ theo bản in của chuẩn.
+
+Skill làm các việc sau:
+
+- Tra tải trọng HL-93, hệ số xung kích IM và hệ số làn.
+- Tra hệ số phân bố hoạt tải cho từng dầm.
+- Tra hệ số sức kháng của bê tông (Phần 5) và của nền móng (Phần 10).
+- Chọn kích thước sơ bộ cho dầm và bản mặt cầu.
+- Soạn đoạn thuyết minh tính toán.
+
+Skill chạy trên Claude Code, Codex, Gemini CLI, GitHub Copilot CLI và OpenCode.
+Cài một lần cho tất cả các agent.
+
+Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điều và số trang in.
+
+[![TCVN 11823:2017](https://img.shields.io/badge/TCVN-11823%3A2017-blue)](https://github.com/chieund/tcvn-bridge-road-skills)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-purple)](https://github.com/chieund/tcvn-bridge-road-skills/tree/main/skills)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-yellow)](https://www.python.org/)
+[![Trạng thái](https://img.shields.io/badge/tr%E1%BA%A1ng%20th%C3%A1i-b%E1%BA%A3n%20nh%C3%A1p-orange)](TIEN-DO.md)
+
+## Mục lục
+
+- [Yêu cầu](#yêu-cầu)
+- [Cài đặt](#cài-đặt)
+- [Kiểm tra sau khi cài](#kiểm-tra-sau-khi-cài)
+- [Skill hiện có](#skill-hiện-có)
+- [Tài liệu tham chiếu](#tài-liệu-tham-chiếu)
+- [Nguyên tắc](#nguyên-tắc)
+- [Cập nhật và gỡ cài](#cập-nhật-và-gỡ-cài)
+- [Quy ước viết tài liệu](#quy-ước-viết-tài-liệu)
 
 ## Yêu cầu
 
-- `git`, và **Python 3.10+** để chạy `scripts/bridge_calc.py` (thuần thư viện chuẩn,
-  không cài package thêm). Windows mặc định **không có sẵn Python**: kiểm tra
-  `python --version` hoặc `py -3 --version`; nếu báo lỗi, mở Terminal chạy
-  `winget install Python.Python.3.12` rồi mở lại Terminal. Trên Windows dùng lệnh
-  `python` / `py -3` (không tồn tại `python3`).
-- Một trong các agent ở bảng dưới, bản có hỗ trợ Agent Skills (`SKILL.md`).
+- Cài `git`.
+- Cài Python 3.10 trở lên để chạy `scripts/bridge_calc.py`. Script chỉ dùng thư viện chuẩn. Không cần cài thêm package.
+  - Windows không có sẵn Python. Kiểm tra bằng lệnh `python --version` hoặc `py -3 --version`.
+  - Nếu lệnh báo lỗi, mở Terminal và chạy `winget install Python.Python.3.12`. Mở lại Terminal sau khi cài.
+  - Trên Windows, dùng `python` hoặc `py -3`. Windows không có lệnh `python3`.
+- Cài một agent trong bảng ở mục [Cài đặt](#cài-đặt). Agent phải hỗ trợ Agent Skills (`SKILL.md`).
 
-## Cài đặt (2 bước)
+## Cài đặt
+
+Bước 1. Clone repo:
 
 ```bash
 git clone git@github.com:chieund/tcvn-bridge-road-skills.git
-cd tcvn-bridge-road-skills && ./install.sh        # Linux / macOS / WSL
 ```
 
-Windows PowerShell: chạy `.\install.ps1` (không cần quyền Administrator).
-
-Script tạo symlink (Windows: junction) từ `skills/*` vào hai thư mục cấp người dùng.
-Hai thư mục này đủ cho cả 5 agent:
-
-| Agent | Thư mục skill cấp người dùng mà agent đọc | Kiểm tra đã nhận skill |
-|---|---|---|
-| Claude Code | `~/.claude/skills/` | gõ `/` hoặc hỏi thử (bên dưới) |
-| Codex (CLI / IDE / app) | `~/.agents/skills/` | hỏi thử |
-| Gemini CLI | `~/.agents/skills/` (alias của `~/.gemini/skills/`) | `/skills` hoặc `gemini skills list` |
-| GitHub Copilot CLI | `~/.agents/skills/` (hoặc `~/.copilot/skills/`) | `/skills list` (hoặc `/skills reload` nếu đang mở) |
-| OpenCode | `~/.agents/skills/` và `~/.claude/skills/` | hỏi thử |
-
-OpenCode đọc cả hai thư mục nên thấy skill hai lần. Cả hai bản trỏ về cùng một thư mục
-trong repo nên nội dung giống hệt, không ảnh hưởng.
-
-Muốn dùng riêng cho một dự án: copy hoặc symlink `skills/thiet-ke-cau-11823` vào
-`.agents/skills/` (Codex, Gemini, Copilot, OpenCode) hoặc `.claude/skills/` (Claude Code)
-trong dự án đó. Muốn thêm đích khác cho cài đặt toàn máy, sửa mảng `TARGETS` trong script.
-
-Repo theo mảng cầu đường (chuẩn bị thêm `thiet-ke-duong-4054`, `thiet-ke-cau-22tcn-272`): truyền tên skill để cài chọn lọc.
+Bước 2. Chạy script cài đặt:
 
 ```bash
-./install.sh --list                    # xem skill có trong repo (Windows: .\install.ps1 -List)
-./install.sh thiet-ke-cau-11823        # chỉ skill này (Windows: .\install.ps1 -Only thiet-ke-cau-11823)
+cd tcvn-bridge-road-skills
+./install.sh
 ```
 
-Không truyền tên = cài tất cả — cũng chẳng nặng: khi câu hỏi chưa khớp, agent chỉ "thấy"
-tên + description của mỗi skill; nội dung đầy đủ chỉ nạp lúc kích hoạt. Nhiều skill cài
-sẵn không làm session chậm đi.
+Windows PowerShell: chạy `.\install.ps1`. Không cần quyền Administrator.
 
-Sau khi cài, **mở session mới** và hỏi thử: *"Theo TCVN 11823, hệ số xung kích cho mối nối
-bản mặt cầu là bao nhiêu?"* — agent phải tự nạp skill và trả lời 75% kèm số điều khoản.
-Hỏi tiếp *"Tính mô men HL-93 cho dầm giản đơn nhịp 30 m"* — agent phải chạy
-`bridge_calc.py` (xe tải ≈ 2 055.9 kN·m, làn ≈ 1 044.9 kN·m) chứ không tự nhẩm.
+Script tạo liên kết (symlink) từ `skills/*` vào hai thư mục cấp người dùng.
+Windows dùng junction thay symlink.
+Hai thư mục này đủ cho 5 agent.
 
-Gỡ cài: `./install.sh --uninstall` hoặc `.\install.ps1 -Uninstall` (chỉ xóa liên kết,
-không xóa repo).
+| Agent | Thư mục skill | Lệnh kiểm tra |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | gõ `/` |
+| Codex (CLI, IDE, app) | `~/.agents/skills/` | hỏi thử |
+| Gemini CLI | `~/.agents/skills/` (alias của `~/.gemini/skills/`) | `/skills` hoặc `gemini skills list` |
+| GitHub Copilot CLI | `~/.agents/skills/` (hoặc `~/.copilot/skills/`) | `/skills list` |
+| OpenCode | `~/.agents/skills/` và `~/.claude/skills/` | hỏi thử |
+
+OpenCode đọc cả hai thư mục. Vì vậy OpenCode thấy skill hai lần.
+Hai bản trỏ về cùng một thư mục trong repo. Nội dung giống nhau. Không ảnh hưởng kết quả.
+
+### Cài cho một dự án
+
+Copy hoặc symlink thư mục `skills/thiet-ke-cau-11823` vào `.agents/skills/` của dự án.
+Với Claude Code, dùng `.claude/skills/`.
+Muốn thêm đích cài đặt toàn máy, sửa mảng `TARGETS` trong script.
+
+### Cài chọn lọc
+
+Repo có nhiều mảng cầu đường. Truyền tên skill để cài một skill.
+
+```bash
+./install.sh --list                    # Windows: .\install.ps1 -List
+./install.sh thiet-ke-cau-11823        # Windows: .\install.ps1 -Only thiet-ke-cau-11823
+```
+
+Không truyền tên: script cài tất cả skill.
+Agent chỉ đọc tên và description của skill khi chưa khớp câu hỏi.
+Agent đọc nội dung đầy đủ khi skill được kích hoạt.
+Nhiều skill không làm session chậm.
+
+## Kiểm tra sau khi cài
+
+Mở session mới. Hỏi: *"Theo TCVN 11823, hệ số xung kích cho mối nối bản mặt cầu là bao nhiêu?"*
+Agent phải nạp skill và trả lời 75%, kèm số điều khoản.
+
+Hỏi tiếp: *"Tính mô men HL-93 cho dầm giản đơn nhịp 30 m"*.
+Agent phải chạy `bridge_calc.py`, không được tự nhẩm.
+Kết quả: xe tải ≈ 2 055,9 kN·m; làn ≈ 1 044,9 kN·m.
 
 ## Skill hiện có
 
 | Skill | Phạm vi | Trạng thái |
 |---|---|---|
-| `thiet-ke-cau-11823` | Tra cứu hệ số, tính sơ bộ tải trọng/kích thước, hệ số phân bố hoạt tải g (Phần 4), sức kháng bê tông–cắt (Phần 5), hệ số nền móng + sức kháng cọc đóng/cọc khoan (Phần 10), soạn đoạn thuyết minh theo TCVN 11823 | Bản nháp |
+| `thiet-ke-cau-11823` | Tra hệ số, tính sơ bộ tải trọng và kích thước, hệ số phân bố hoạt tải g (Phần 4), sức kháng bê tông và lực cắt (Phần 5), hệ số nền móng và sức kháng cọc (Phần 10), soạn thuyết minh theo TCVN 11823 | Bản nháp |
 
-**Tiến độ khóa số liệu từng Phần** (đã khóa gì, còn nợ gì, lỗi in đã phát hiện):
-xem [`TIEN-DO.md`](TIEN-DO.md).
+Mỗi chuẩn dùng một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong `thiet-ke-cau-11823`.
+Các Phần nằm ở cấp `references/`. Không tách skill theo Phần.
+Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khuôn thuyết minh.
 
-Nguyên tắc tổ chức: **một chuẩn = một skill** — trọn TCVN 11823 (các Phần 2→14) nằm trong
-`thiet-ke-cau-11823`, phân Phần ở cấp `references/`, không tách theo Phần. Chỉ tách khi một
-thành phần thật sự dùng chéo nhiều mảng (ví dụ khuôn thuyết minh → `thuyet-minh-cau`).
+Tiến độ từng Phần, việc còn nợ và lỗi in đã phát hiện: xem [`TIEN-DO.md`](TIEN-DO.md).
 
-## Nguyên tắc của bộ skill
+## Tài liệu tham chiếu
 
-1. **Số liệu phải khóa**: mọi hệ số ghi trong `references/` được đối chiếu văn bản chuẩn
-   gốc (không tin trí nhớ AI). Test ban đầu cho thấy model tự bịa tải trọng trục HL-93
-   (80/200/200 kN thay vì 35/145/145 kN) và nhầm bảng hệ số giữa TCVN/AASHTO/22TCN 272.
-2. **Không chắc thì nói không chắc**: hệ số ngoài file tham chiếu → yêu cầu người dùng
-   kiểm tra trực tiếp bản chuẩn, nghiêm cấm suy diễn.
-3. **Kỹ sư duyệt cuối**: output là bản nháp kỹ thuật, không thay chữ ký chủ trì thiết kế.
-4. Thêm skill mới: tạo `skills/<ten-skill>/SKILL.md` rồi chạy lại `install.sh`.
-   Tên viết thường, không dấu, kebab **mọi từ** (đúng đặc tả Agent Skills), khuôn
-   `<chủ-đề>-<mảng>-<mã-chuẩn>`:
-   - Ví dụ: `thiet-ke-cau-11823` · `thiet-ke-duong-4054` · `thi-cong-cau-4447`.
-   - Mã chuẩn là token cuối (số, hoặc nhãn chuẩn Bộ tách từng token: `thiet-ke-cau-22tcn-272`).
-     Skill không gắn một mã chuẩn (khuôn thuyết minh) bỏ phần code: `thuyet-minh-cau`.
-   - Không tự nhét namespace kiểu `repo:ten` vào tên — dấu `:` sai đặc tả; marketplace plugin
-     tự thêm prefix lúc cài đặt.
-   - **Mỗi chuẩn một skill riêng** — không gộp nhiều chuẩn vào một skill (số liệu dễ lẫn,
-     như TCVN 11823 vs 22TCN 272-01). Ngược lại, một chuẩn (kể cả bộ nhiều phần như
-     11823-1→-14) giữ trong MỘT skill, phân phần ở cấp `references/`.
+Đây là nguồn số liệu của skill. Mỗi giá trị có số Điều và số trang in.
 
-## Cập nhật
+| File | Nội dung đã khóa |
+|---|---|
+| [`phan-2-3-tai-trong.md`](skills/thiet-ke-cau-11823/references/phan-2-3-tai-trong.md) | HL-93 (35/145/145 kN), IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng |
+| [`phan-4-phan-bo.md`](skills/thiet-ke-cau-11823/references/phan-4-phan-bo.md) | Hệ số phân bố hoạt tải g cho dầm giữa và dầm biên, cầu chéo, dầm ngang, cầu bản, xe quá tải |
+| [`phan-5-betong.md`](skills/thiet-ke-cau-11823/references/phan-5-betong.md) | φ theo chế độ phá hoại, εcu và α1/β1, Ec/fr/Es, uốn BTCT và DƯL, lực cắt 4 phương pháp, Mcr, As,min, nứt, mỏi |
+| [`phan-10-nen-mong.md`](skills/thiet-ke-cau-11823/references/phan-10-nen-mong.md) | φ theo đất nền (Bảng 8–12), cọc đóng Điều 7.3.8, nhóm cọc và sức kháng nhổ, cọc khoan nhồi Điều 8.3.5 |
+| [`nguon-chuan.md`](skills/thiet-ke-cau-11823/references/nguon-chuan.md) | Link tải 7 PDF gốc và trạng thái hiệu lực trên VSQI |
+| [`thuyet-minh.md`](skills/thiet-ke-cau-11823/references/thuyet-minh.md) | Khuôn soạn thuyết minh tính toán |
+
+## Nguyên tắc
+
+1. Số liệu phải khóa. Mọi hệ số trong `references/` phải đối chiếu bản in gốc. Không tin trí nhớ AI.
+   Test ban đầu cho thấy model bịa tải trọng trục HL-93: 80/200/200 kN thay vì 35/145/145 kN.
+   Model cũng nhầm bảng hệ số giữa TCVN, AASHTO và 22TCN 272.
+2. Không chắc thì nói không chắc. Hệ số ngoài file tham chiếu: yêu cầu người dùng kiểm tra bản chuẩn. Cấm suy diễn.
+3. Kỹ sư duyệt cuối. Kết quả là bản nháp kỹ thuật. Kết quả không thay chữ ký chủ trì thiết kế.
+4. Mỗi chuẩn một skill. Không gộp nhiều chuẩn vào một skill. Số liệu dễ lẫn, ví dụ TCVN 11823 và 22TCN 272-01.
+5. Một chuẩn giữ trong một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong một skill. Các Phần nằm ở cấp `references/`.
+6. Tên skill viết thường, không dấu, kebab cho mọi từ. Khuôn: `<chủ-đề>-<mảng>-<mã-chuẩn>`.
+   - Ví dụ: `thiet-ke-cau-11823`, `thiet-ke-duong-4054`, `thi-cong-cau-4447`.
+   - Mã chuẩn là token cuối. Chuẩn có nhiều token thì tách từng token: `thiet-ke-cau-22tcn-272`.
+   - Skill không gắn một mã chuẩn thì bỏ phần mã: `thuyet-minh-cau`.
+   - Không dùng dấu `:` trong tên. Marketplace tự thêm prefix khi cài đặt.
+
+Thêm skill mới: tạo `skills/<ten-skill>/SKILL.md`. Chạy lại `install.sh`.
+
+## Cập nhật và gỡ cài
 
 ```bash
-git pull   # symlink tự trỏ về bản mới, không cần chạy lại install
+git pull                 # symlink tự trỏ về bản mới. Không cần chạy lại install.
+./install.sh --uninstall # Windows: .\install.ps1 -Uninstall
 ```
+
+Script gỡ cài chỉ xóa liên kết. Script không xóa repo.
+
+## Quy ước viết tài liệu
+
+Tài liệu trong repo viết theo nguyên tắc ASD-STE100. Nguyên tắc chính:
+
+- Câu ngắn. Tối đa 20 từ cho câu hướng dẫn và 25 từ cho câu mô tả.
+- Một câu một ý. Một lệnh một câu.
+- Dùng thể chủ động. Dùng câu mệnh lệnh cho hướng dẫn.
+- Dùng thì hiện tại.
+- Mỗi khái niệm dùng một thuật ngữ. Không dùng từ đồng nghĩa.
+- Dùng bảng hoặc danh sách cho thông tin phức tạp.
+- Viết đủ từ. Định nghĩa từ viết tắt ở lần dùng đầu.
+
+Thuật ngữ dùng trong tài liệu:
+
+| Thuật ngữ | Nghĩa |
+|---|---|
+| skill | gói hướng dẫn cho agent, gồm `SKILL.md` và `references/` |
+| agent | công cụ AI chạy skill |
+| bản in | bản giấy hoặc PDF của TCVN |
+| khóa | chép số liệu từ bản in vào `references/` |
+| TTGH | trạng thái giới hạn |
+| Điều | điều khoản của TCVN |
+| mục | phần trong file tham chiếu |
+
+Các file `references/*.md` giữ nguyên văn bản in của TCVN.
+Không viết lại các trích dẫn chuẩn.
