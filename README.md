@@ -9,6 +9,7 @@ Skill làm các việc sau:
 - Tra hệ số phân bố hoạt tải cho từng dầm.
 - Tra hệ số sức kháng của bê tông (Phần 5) và của nền móng (Phần 10).
 - Tra hệ số sức kháng và yêu cầu kiểm tra mố, trụ, tường chắn và tường đất có cốt (Phần 11).
+- Tra yêu cầu thiết kế khe co giãn và gối cầu: PTFE, gối chậu, gối cao su (Phần 14).
 - Chọn kích thước sơ bộ cho dầm và bản mặt cầu.
 - Soạn đoạn thuyết minh tính toán.
 
@@ -107,7 +108,7 @@ Kết quả: xe tải ≈ 2 055,9 kN·m; làn ≈ 1 044,9 kN·m.
 
 | Skill | Phạm vi | Trạng thái |
 |---|---|---|
-| `thiet-ke-cau-11823` | Tra hệ số, tính sơ bộ tải trọng và kích thước, hệ số phân bố hoạt tải g (Phần 4), sức kháng bê tông và lực cắt (Phần 5), hệ số nền móng và sức kháng cọc (Phần 10), mố trụ và tường chắn (Phần 11), soạn thuyết minh theo TCVN 11823 | Bản nháp |
+| `thiet-ke-cau-11823` | Tra hệ số, tính sơ bộ tải trọng và kích thước, hệ số phân bố hoạt tải g (Phần 4), sức kháng bê tông và lực cắt (Phần 5), hệ số nền móng và sức kháng cọc (Phần 10), mố trụ và tường chắn (Phần 11), khe co giãn và gối cầu (Phần 14), soạn thuyết minh theo TCVN 11823 | Bản nháp |
 
 Mỗi chuẩn dùng một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong `thiet-ke-cau-11823`.
 Các Phần nằm ở cấp `references/`. Không tách skill theo Phần.
@@ -124,6 +125,7 @@ Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khu
 | [`phan-5-betong.md`](skills/thiet-ke-cau-11823/references/phan-5-betong.md) | φ theo chế độ phá hoại, εcu và α1/β1, Ec/fr/Es, uốn BTCT và DƯL, lực cắt 4 phương pháp, Mcr, As,min, nứt, mỏi |
 | [`phan-10-nen-mong.md`](skills/thiet-ke-cau-11823/references/phan-10-nen-mong.md) | φ theo đất nền (Bảng 8–12), cọc đóng Điều 7.3.8, nhóm cọc và sức kháng nhổ, cọc khoan nhồi Điều 8.3.5 |
 | [`phan-11-mo-tru.md`](skills/thiet-ke-cau-11823/references/phan-11-mo-tru.md) | φ tường chắn (Bảng 1) và TTGH đặc biệt, sức kháng ép, lệch tâm, xói ngầm, ổn định tổng thể, trụ, tường hẫng, tường neo, tường MSE (Bảng 2–4, ăn mòn, động đất), tường mô đun |
+| [`phan-14-goi-khe.md`](skills/thiet-ke-cau-11823/references/phan-14-goi-khe.md) | Khe co giãn (khe hở, răng lược, khe mô đun MBJS Bảng 2–3), gối cầu: Bảng 4 chọn gối, PTFE Bảng 5–6, mặt trượt cong, gối chậu, gối cao su phương pháp A và B (Bảng 7), đồng thiếc Bảng 8, gối đĩa, dẫn hướng |
 | [`nguon-chuan.md`](skills/thiet-ke-cau-11823/references/nguon-chuan.md) | Link tải 12 PDF gốc và trạng thái hiệu lực trên VSQI |
 | [`thuyet-minh.md`](skills/thiet-ke-cau-11823/references/thuyet-minh.md) | Khuôn soạn thuyết minh tính toán |
 
