@@ -658,6 +658,19 @@ class Part6Batch33Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch34Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_bolt_hole_and_spacing_pt318(self):
+        for s in ["`S ≤ 100 + 4,0·t ≤ 175` (pt 318)", "**125 mm**", "**1270 mm**", "**25 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_shear_and_slip_pt321_323(self):
+        for s in ["`Rn = 0,48·Ab·Fub·Ns` (pt 321)", "`Rn = 0,38·Ab·Fub·Ns` (pt 322)",
+                  "`Rn = Kh·Ks·Ns·Pt` (pt 323)", "**1,0 %**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
