@@ -695,6 +695,15 @@ class Part6Batch36Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch37Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_block_shear_and_connection_plates(self):
+        for s in ["`Rr = φbs·Rp·(0,58·Fu·Avn + Ubs·Fu·Atn) ≤ φbs·Rp·(0,58·Fy·Avg + Ubs·Fu·Atn)` (pt 338)", "**85 %**", "**4 lần**",
+                  "**40 mm**", "**2 lần**", "`Rr = φv · 0,58 · Fy · Avg` (pt 339)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
