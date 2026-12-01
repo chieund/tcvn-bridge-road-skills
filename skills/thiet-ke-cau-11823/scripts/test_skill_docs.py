@@ -547,6 +547,19 @@ class Part6Batch23Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch24Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_ductile_compact_limits_pt218_221(self):
+        for s in ["`2·Dcp / tw ≤ 3,76·√(E / Fyc)` (pt 218)", "`Mu ≤ φf·Mn` (pt 219)",
+                  "`fbu ≤ φf·Fnc` (pt 220)", "`fbu ≤ φf·Fnt` (pt 221)", "**480 MPa**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_box_flange_resistance_pt222_228(self):
+        for s in ["`Fnc = Rb·Rh·Fyc` (pt 222)", "`fv = T / (2·Ao·tf)` (pt 225)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
