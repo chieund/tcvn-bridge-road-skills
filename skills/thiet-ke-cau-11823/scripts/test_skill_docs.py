@@ -859,6 +859,16 @@ class Part12ConcreteCulvertIndirectReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12BoxBTCTReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-hop-btct.md").read_text(encoding="utf-8")
+
+    def test_box_culvert_equations_and_limits(self):
+        for s in ["`Fe = 1 + 0,20 · (H / Bc)` (61)", "`Ft = Cd · Bd² / (H · Bc)` ≤ `Fe` (63)",
+                  "| Đất sét bão hòa nước (max) | 0,110 |", "**1,15**", "**1,40**", "**45°**",
+                  "**0,002**", "**0,06 mm²/mm**", "**5000 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
