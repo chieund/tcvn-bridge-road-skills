@@ -105,6 +105,31 @@ class Part4EffectiveWidth(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch1Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_table1_rows_locked_to_print(self):
+        # Bảng 1, tr.29 — đã soi ảnh
+        for row in ["| M270M cấp 250 (thép kết cấu) | A709M cấp 250 | tới 100, tất cả thép hình | 400 | 250 |",
+                    "| M270M cấp 690/690W | A709M cấp 690/690W | trên 65 đến 100 | 690 | 620 |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_modulus_and_expansion(self):
+        self.assertIn("200 000 MPa", self.TEXT)
+        self.assertIn("11,7 × 10⁻⁶", self.TEXT)
+
+    def test_phi_factors_locked_to_print(self):
+        # Điều 5.4.2, tr.34–35 — đã soi ảnh
+        for row in ["| Uốn (φf) | 1,00 |", "| Kéo, chảy trong mặt cắt nguyên (φy) | 0,95 |",
+                    "| Neo đinh chịu cắt khi kéo (φst) | 0,75 |",
+                    "| Cọc chịu nén trong điều kiện đóng thuận lợi, không cần mũi cọc, cọc ống (φc) | 0,70 |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_table2_pile_sizes(self):
+        # Bảng 2, tr.30 — đã soi ảnh
+        self.assertIn("Cột A668 hạng F có giới hạn đường kính 250 mm", self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 

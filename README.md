@@ -7,6 +7,7 @@ Skill làm các việc sau:
 
 - Tra tải trọng HL-93, hệ số xung kích IM và hệ số làn.
 - Tra hệ số phân bố hoạt tải cho từng dầm.
+- Tra vật liệu thép kết cấu, cấp thép theo chiều dày và hệ số sức kháng φ của thép (Phần 6, đợt 1).
 - Tra hệ số sức kháng của bê tông (Phần 5) và của nền móng (Phần 10). Tra sức kháng và lún móng nông (Phần 10).
 - Tra hệ số sức kháng và yêu cầu kiểm tra mố, trụ, tường chắn và tường đất có cốt (Phần 11).
 - Tra yêu cầu thiết kế khe co giãn và gối cầu: PTFE, gối chậu, gối cao su (Phần 14).
