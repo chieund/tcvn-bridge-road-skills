@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 10.4.3.2.2 (hệ số nền cho vòm và ống ellip, pt 57–59, Bảng 19), 10.4.3.2.3 (hệ số nền cho hoạt tải, Bảng 20), 10.4.4 (khai triển lưới cốt thép vòng bổ sung vùng chịu kéo), 10.5 (thi công và lắp đặt).
 > Đợt trước: `phan-12-cong-btct-neo.md` (Điều 10.4.2.7–10.4.3.2.1).
 > Trạng thái kiểm chứng: pt (57)–(59), Bảng 19, Bảng 20 và Điều 10.4.4.1 soi ảnh tr.54–55; Điều 10.4.4.2–10.4.4.4 và 10.5 soi ảnh tr.56.
-> CHƯA khóa: Điều 11 (cống hộp bê tông cốt thép và vòm, từ tr.57) đến Điều 14 (đến tr.83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Hệ số nền cho vòm và ống ellip — Điều 10.4.3.2.2 (tr.54–55)
 
@@ -102,7 +102,6 @@ Khi dùng thanh có gờ, sợi có gờ hoặc lưới cốt sợi có gờ, c�
 - **Pt (58) và (59) (tr.54–55):** hệ số 0,23 (pt 58) và 0,48 (pt 59) và các số 0,35, 0,73 ghi theo ảnh.
 - **Bảng 19 (tr.55):** dòng "Ellip đứng" dùng CA 1,021; các dòng P ghi theo cặp (0,9; 0,7) cho loại 2 và (0,5; 0,3) cho loại 3 theo bố cục ảnh.
 
-## F. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 11 cống hộp bê tông cốt thép đúc tại chỗ và đúc sẵn, vòm bê tông cốt thép (từ tr.57): 11.1, 11.2 (tải trọng, pt 60–61 và các phần sau).
-- Điều 11 còn lại và Điều 12–14 (đến tr.83), xem `SKILL.md` mục 7.
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

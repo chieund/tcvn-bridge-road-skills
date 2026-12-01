@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 6.8 (xử lý đầu cống), 6.9 (gỉ và bào mòn), Điều 7 (cống ống kim loại gợn sóng, vòm cung tròn, kết cấu bản mỏng: tổng quát, sức kháng, ống lót trơn, chi tiết tăng cứng, thi công).
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6).
 > Trạng thái kiểm chứng: pt (2)–(6) và các mục 7.2.1–7.2.6 soi ảnh tr.23–25; mục 7.3 (760 mm, 75 mm, 60%) soi ảnh tr.25; Điều 6.8–6.9 và 7.1 chép từ text trích, chưa soi ảnh tr.22.
-> CHƯA khóa: Điều 8 (kết cấu bản mỏng nhịp lớn, từ tr.26, có Bảng 5 nhiều cột), Điều 9–14 (tr.…–83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Xử lý đầu cống và gỉ — Điều 6.8–6.9 (tr.22, chép từ text)
 
@@ -100,7 +100,6 @@ Khi thiết kế cần yêu cầu việc thi công và lắp đặt theo Phần 
 - **Điều 7.2.2 (tr.23):** "PL áp lực tính toán ở đỉnh (MPa)" ghi nguyên văn.
 - **Điều 7.1 (tr.22):** tỷ lệ "không nhỏ hơn 0,3" chép từ text, chưa soi ảnh tr.22.
 
-## H. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 8 kết cấu bản mỏng nhịp lớn (từ tr.26): Hình 1, 8.2, 8.3 (có Bảng 5 nhiều cột, chưa đọc ảnh), 8.4 thiết kế nền móng (tr.28–29).
-- Điều 9 trở đi (tr.29–83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 13.1–13.3.5 (tổng quát, tải trọng đất pt 84, Hình 14, hoạt tải, áp lực phun vữa, đặc trưng mặt cắt, diện tích vách, oằn, mối nối, độ cứng thi công pt 85), Bảng 25, Bảng 26, Bảng 27.
 > Đợt trước: `phan-12-ong-nhua.md` (Điều 12.3.5 và mục 12.3.6 pt 83 nằm trong file này, xem mục G của file đó).
 > Trạng thái kiểm chứng: pt (83)–(85), Bảng 25–27 soi ảnh tr.70–73; Hình 14 là đồ thị, chỉ ghi đường cong và trục.
-> CHƯA khóa: không còn trong Điều 13. Điều 14 xem `phan-12-ba-mat-ban.md`. Phụ lục A (tr.76–84+) chưa khóa.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát — Điều 13.1 (tr.70)
 

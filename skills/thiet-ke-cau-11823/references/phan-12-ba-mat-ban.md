@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 14.1–14.5.12 (tổng quát, vật liệu, lớp bảo vệ, đặc trưng hình học, thiết kế, pt 86–87). Phụ lục A (tr.76 trở đi) không thuộc file này.
 > Đợt trước: `phan-12-tam-ao-ham-thep.md` (Điều 13).
 > Trạng thái kiểm chứng: Điều 14.2–14.5 soi ảnh tr.74–75; Điều 14.1 chép từ text, khớp ảnh tr.73.
-> CHƯA khóa: Phụ lục A (tr.76–84+) và các bảng A1–A13, xem `SKILL.md` mục 7.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát và vật liệu — Điều 14.1–14.2 (tr.73–74)
 
@@ -94,6 +94,6 @@
 - **Điều 14.5.8 (tr.75):** văn bản "Không được áp dụng" là quy định loại trừ; ghi nguyên văn.
 - **Pt (86) và (87) (tr.74):** ảnh ghi `S/28` và `(S+3000)/30`, khớp với danh mục biến.
 
-## F. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Phụ lục A (từ tr.76): các bảng đặc trưng mặt cắt A1–A13 và Bảng A7–A10 về cường độ mối nối và đặc trưng cơ học. Các bảng này nhiều cột, cần soi ảnh từng trang.
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

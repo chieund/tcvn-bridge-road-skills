@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 10.4.2.7.1 (neo cốt đai chịu kéo hướng tâm), 10.4.2.7.2 (neo cốt đai chịu cắt), 10.4.2.7.3 (độ chôn sâu của đai), 10.4.3.1 (sức kháng ép, pt 56), 10.4.3.2 (hệ số nền, đầu mục), 10.4.3.2.1 (hệ số nền cho ống tròn, Bảng 18).
 > Đợt trước: `phan-12-cong-btct-tiep.md` (Điều 10.4.2.4.3–10.4.2.7.1 đầu).
 > Trạng thái kiểm chứng: tiêu đề và đoạn văn Điều 10.4.2.7–10.4.3.2.1, pt (56), Bảng 18 soi ảnh tr.52–54.
-> CHƯA khóa: Điều 10.4.3.2.2 (hệ số nền vòm và ống ellip, pt 57–58 và Bảng 19, từ tr.54), 10.4.3.2.3 trở đi, 10.4.4 và Điều 11–14 (đến tr.83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Neo cốt đai — Điều 10.4.2.7 (tr.52–53)
 
@@ -72,7 +72,6 @@ Cột "Loại 1–4" nằm dưới tiêu đề "Các lắp đặt tiêu chuẩn"
 - **Điều 10.4.2.7.1 (tr.52):** văn xuôi đã soi ảnh tr.52. Bản in ghi "lồng ngoài" và "vùng chịu nén", khớp với bản text.
 - **Điều 10.4.3.2.1 (tr.54):** đoạn thứ hai ghi "Bảng18" liền (lỗi khoảng trắng), đoạn đầu ghi "Bảng 18". Không ảnh hưởng số liệu.
 
-## D. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 10.4.3.2.2 hệ số nền cho vòm và ống ellip (tr.54–55): pt (57) `BFE = CA/(CN − x·q)`, pt (58) `q = 0,23·(p/Fe)·(1 + 0,35p·Be/H)`, Bảng 19 (CA, CN, x).
-- Điều 10.4.3.2.3 trở đi, Điều 10.4.4 và Điều 11–14 (đến tr.83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

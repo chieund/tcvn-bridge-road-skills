@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 8 (kết cấu bản mỏng nhịp lớn): 8.1 tổng quát, 8.2 TTGH sử dụng, 8.3 sức kháng (đặc trưng mặt cắt, Bảng 5, lực nén, sườn), 8.4 thiết kế nền móng (pt 7–9), 8.5 đất lấp bao (pt 10–11), 8.6 xử lý phần đầu, 8.7 bản giảm tải, 8.8 thi công.
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-cong-kim-loai.md` (Điều 6.8–7).
 > Trạng thái kiểm chứng: pt (7)–(11), Bảng 5 soi ảnh tr.27–31. Điều 8.3.2–8.3.5, 8.6.3–8.7 chép từ text, chưa soi ảnh tr.28, 32–34. Hình 1, 2 (sơ đồ) và Hình 4 (chi tiết đầu cống) không số hóa.
-> CHƯA khóa: Điều 9 từ tr.34 (kết cấu hộp bản mỏng, Bảng 7 chưa soi ảnh) và các điều sau (tr.36–83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát và TTGH — Điều 8.1–8.2 (tr.26, chép từ text)
 
@@ -169,7 +169,6 @@ Hồ sơ thiết kế quy định thi công và lắp đặt theo Phần 26 củ
 - **Điều 8.4.2 (tr.29):** `VDL` ghi `2×10⁹` trong mẫu số. Ghi nguyên văn.
 - **Điều 8.6.2 (tr.33):** bậc dưới cùng "ít nhất 150 mm" và dốc "hơn 3:1" chép từ text, chưa soi ảnh tr.33.
 
-## I. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 9 từ tr.34: 9.1 (lớp đất phủ 430–1500 mm, sườn tăng cường, Bảng 7 trên tr.35 chưa soi ảnh), 9.2–9.4 (sức kháng cống hộp).
-- Điều 10–14 (tr.36–83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

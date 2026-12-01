@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 11.1–11.5 (tổng quát, tải trọng và phân bố hoạt tải, điều chỉnh tải trọng đất pt 60–63, Hình 10–12, TTGH sử dụng, thiết kế kết cấu, cốt thép tối thiểu, lớp bảo vệ, thi công).
 > Đợt trước: `phan-12-cong-btct-gian-tiep.md` (Điều 10.4.3.2.2–10.5).
 > Trạng thái kiểm chứng: pt (60)–(63), Hình 10–12 và Điều 11.2–11.4 soi ảnh tr.57–60; Điều 11.5 chép từ text, đã khớp ảnh tr.61 ở phần chữ.
-> CHƯA khóa: Điều 12 ống nhựa dẻo nóng (từ tr.61), Điều 13 và 14 (đến tr.83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát — Điều 11.1 (tr.57)
 
@@ -136,7 +136,6 @@ Hình 10 và 11 là sơ đồ mặt cắt: Hình 10 thi công đắp nền (lớ
 - **Điều 11.2.1 (tr.57):** văn bản ghi "đối với cốt thép thường" và "đối với cốt thép dự ứng lực" sau cụm "Điều 7.3.2 Phần 9"; ghi theo ảnh.
 - **Hình 12 (tr.59):** đồ thị, chỉ chép công thức và các trị số Kμ'; giá trị Cd đọc từ đồ thị chưa đối chiếu số liệu cụ thể.
 
-## G. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 12 ống nhựa dẻo nóng (từ tr.61): 12.1–12.3, Bảng 21 và sau.
-- Điều 13 và Điều 14 (đến tr.83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

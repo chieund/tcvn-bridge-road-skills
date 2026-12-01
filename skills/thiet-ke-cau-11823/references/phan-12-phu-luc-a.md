@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Phụ lục A, Bảng A1–A13. Phụ lục được Điều 7.2.1 (`phan-12-cong-kim-loai.md`) và Điều 12.3.2 (`phan-12-ong-nhua.md`, Bảng A11–A13) viện dẫn.
 > Trạng thái kiểm chứng: tất cả Bảng A1–A13 đã soi ảnh tr.76–84 (đọc từng bảng từ ảnh). Ghi chú "⚠" là lỗi nghi in, chưa sửa.
-> CHƯA khóa: không còn trong Phần 12 theo mục 7 của SKILL.md.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Ống thép gợn sóng và kết cấu thép — Bảng A1–A3
 
