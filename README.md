@@ -62,7 +62,7 @@ không xóa repo).
 
 | Skill | Phạm vi | Trạng thái |
 |---|---|---|
-| `thiet-ke-cau-11823` | Tra cứu hệ số, tính sơ bộ tải trọng/kích thước, hệ số phân bố hoạt tải g (Phần 4), soạn đoạn thuyết minh theo TCVN 11823 | Bản nháp |
+| `thiet-ke-cau-11823` | Tra cứu hệ số, tính sơ bộ tải trọng/kích thước, hệ số phân bố hoạt tải g (Phần 4), sức kháng bê tông–cắt (Phần 5), hệ số nền móng + sức kháng cọc đóng/cọc khoan (Phần 10), soạn đoạn thuyết minh theo TCVN 11823 | Bản nháp |
 
 Nguyên tắc tổ chức: **một chuẩn = một skill** — trọn TCVN 11823 (các Phần 2→14) nằm trong
 `thiet-ke-cau-11823`, phân Phần ở cấp `references/`, không tách theo Phần. Chỉ tách khi một

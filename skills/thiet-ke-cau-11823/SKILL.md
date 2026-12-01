@@ -1,6 +1,6 @@
 ---
 name: thiet-ke-cau-11823
-description: Trợ lý thiết kế sơ bộ và tra cứu tiêu chuẩn TCVN 11823:2017 (cầu đường bộ Việt Nam) — hệ số khóa sẵn theo văn bản gốc của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ/Sử dụng/Đặc biệt/Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng kết cấu bê tông (Phần 5), chọn sơ bộ kích thước dầm/bản mặt cầu, kiểm tra độ võng, hoặc cần viết đoạn thuyết minh tính toán cầu đường bộ theo TCVN. Các từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, 22TCN 272.
+description: Trợ lý thiết kế sơ bộ và tra cứu tiêu chuẩn TCVN 11823:2017 (cầu đường bộ Việt Nam) — hệ số khóa sẵn theo văn bản gốc của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ/Sử dụng/Đặc biệt/Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng kết cấu bê tông (Phần 5), hệ số sức kháng theo đất nền và sức kháng cọc đóng/cọc khoan nhồi/cọc siêu nhỏ (Phần 10), chọn sơ bộ kích thước dầm/bản mặt cầu, kiểm tra độ võng, hoặc cần viết đoạn thuyết minh tính toán cầu đường bộ theo TCVN. Các từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, nền móng, cọc khoan nhồi, cọc đóng, sức kháng cọc, 22TCN 272.
 ---
 
 # Thiết kế cầu đường bộ theo TCVN 11823:2017 (bản nháp bao quát)
@@ -33,11 +33,13 @@ Trước khi trả lời, xác định câu hỏi thuộc dòng nào và **đọ
 | Hệ số Phần 2–3: tải HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR / ly tâm CE / gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
 | Phân bố hoạt tải cho từng dầm (g mô men / lực cắt, dầm giữa / dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản), xe quá tải cấp phép | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Kết cấu bê tông Phần 5: hệ số sức kháng φ theo chế độ phá hoại, φ cắt/xoắn theo loại bê tông, giới hạn biến dạng εcu/εcl/εtl, khối chữ nhật α1/β1, vật liệu Ec/fr/Es (Điều 4.2/4.3), lực kháng uốn BTCT & DƯL (pt 23-32), lực cắt Điều 8.3 (4 phương pháp + Bảng 4), Mcr/As,min, khống chế nứt s, ngưỡng mỏi (ΔF)TH mối nối cáp DƯL | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
+| Nền móng Phần 10: hệ số sức kháng theo đất nền của móng nông / cọc đóng / cọc khoan nhồi / cọc siêu nhỏ (Bảng 8–12), TTGH đặc biệt (xói, động đất, nhổ), sức kháng nén cọc đóng (thử tĩnh Davisson, công thức động FHWA/ENR, α–β–λ, Nordlund, SPT, CPT), nhóm cọc + sức kháng nhổ, sức kháng cọc khoan nhồi trong đất dính / đất rời / đá | `references/phan-10-nen-mong.md` | chưa có lệnh — tra số + tính tay theo pt đã dẫn |
 | Soạn / định dạng đoạn thuyết minh, văn phong hồ sơ | `references/thuyet-minh.md` | chạy lệnh tính trước, dán kết quả vào khuôn 4 dòng |
 | Xin **link nguồn gốc** chuẩn / tra tình trạng hiệu lực / PDF chết link | `references/nguon-chuan.md` | dẫn bảng A (PDF) + bảng B (VSQI), nói rõ bản nào đã xác minh sống |
 
-Bài toán ngoài phạm vi bản nháp (động đất chi tiết, móng cọc chi tiết, dây văng, đúc hẫng...)
-→ nói rõ ngoài phạm vi; hướng dẫn tra bản chuẩn hoặc dùng công cụ chuyên sâu (xem mục 7).
+Bài toán ngoài phạm vi bản nháp (động đất chi tiết, thiết kế móng cọc đầy đủ gồm lún–ổn định–P–y,
+dây văng, đúc hẫng...) → nói rõ ngoài phạm vi; hướng dẫn tra bản chuẩn hoặc dùng công cụ chuyên sâu
+(xem mục 7). Phần 10 mới khóa **hệ số + sức kháng danh định**, chưa có lún/ổn định/P–y.
 
 ## 3. Kiểm tra đầu vào trước khi tính
 
@@ -142,8 +144,18 @@ Số liệu của từng Phần nằm trong file tham chiếu riêng (bảng đ�
   xem `references/phan-5-betong.md` mục K. CHƯA khóa: Bảng 5 từng ô, xoắn 8.3.6, ma sát mặt
   tiếp xúc 8.4, đường cong σ–ε bê tông 7.2.1 (tương thích ứng biến). Hỏi tới đâu soi bản gốc
   tới đó.
-- **Phần 10, 11, 14** (móng, mố trụ, gối khe) chưa đưa hệ số vào bản nháp này (đang mở rộng)
-  → hỏi tới đâu thành thật tới đó.
+- **Phần 10** — TCVN 11823-10:2017 (đợt khóa 1, `references/phan-10-nen-mong.md`): hệ số sức
+  kháng theo đất nền Bảng 8 (móng nông, tr.32), Bảng 9 (cọc đóng, tr.33–34), Bảng 10 (cọc khoan
+  nhồi, tr.36, kèm quy tắc giảm 20% cho móng một cọc), Bảng 11–12 (cọc siêu nhỏ, tr.37), TTGH
+  đặc biệt 5.5.3 (tr.37); sức kháng cọc đóng Điều 7.3.8 (tr.73–88: Davisson pt 55, công thức động
+  FHWA pt 56 / ENR pt 57, α–β–λ pt 62–65, Nordlund pt 66–67, SPT pt 68–70, CPT pt 71–72);
+  nhóm cọc + nhổ (7.3.9–7.3.11, pt 73–75); cọc khoan nhồi Điều 8.3.5 (tr.106–111: α/Nc pt 85–89,
+  β/N60 pt 90–95, đá pt 96–100 + Bảng 22 αE). **Đã ghi rõ 6 sai lệch/lỗi in** (mục E — đáng chú ý
+  nhất: 8.3.5 dẫn nhầm "Bảng 12", đúng phải là Bảng 10). CHƯA khóa: móng nông Điều 6 (sức kháng
+  danh định + lún), Điều 10 (lún cố kết), Điều 11 (ổn định), P–y 7.3.12 + Bảng 21, Phụ lục B
+  (IGM), các biểu đồ Hình 18–31 chưa số hóa.
+- **Phần 11, 14** (mố trụ/tường chắn, khe co giãn & gối cầu) chưa đưa hệ số vào bản nháp này
+  → hỏi tới đâu thành thật tới đó (PDF nguồn đã có trong `nguon-chuan.md`).
 - Tổ chức: **một chuẩn = một skill** — trọn TCVN 11823 (Phần 2→14) giữ trong skill này,
   phân Phần ở cấp `references/` + bảng định tuyến mục 2; KHÔNG tách theo Phần (hai skill
   cùng từ khóa cầu/HL-93 sẽ tranh kích hoạt, và người dùng chọn theo mảng chứ không theo
