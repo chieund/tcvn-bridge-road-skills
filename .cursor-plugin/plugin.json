@@ -1,0 +1,19 @@
+{
+  "name": "tcvn-bridge-road-skills",
+  "displayName": "TCVN Bridge Road Skills",
+  "version": "0.1.0",
+  "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu khóa theo bản in).",
+  "author": {
+    "name": "chieund"
+  },
+  "homepage": "https://github.com/chieund/tcvn-bridge-road-skills",
+  "repository": "https://github.com/chieund/tcvn-bridge-road-skills",
+  "license": "MIT",
+  "keywords": [
+    "tcvn",
+    "cau-duong-bo",
+    "bridge",
+    "vietnam"
+  ],
+  "skills": "./skills/"
+}

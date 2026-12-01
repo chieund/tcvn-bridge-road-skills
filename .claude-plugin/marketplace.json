@@ -1,0 +1,17 @@
+{
+  "name": "tcvn-bridge-road-skills",
+  "owner": {
+    "name": "chieund"
+  },
+  "metadata": {
+    "description": "Marketplace skill thiết kế cầu đường bộ Việt Nam theo TCVN 11823:2017."
+  },
+  "plugins": [
+    {
+      "name": "tcvn-bridge-road-skills",
+      "source": "./",
+      "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017: HL-93, phân bố hoạt tải, bê tông, thép, nền móng, mố trụ, gối và khe.",
+      "version": "0.1.0"
+    }
+  ]
+}

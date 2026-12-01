@@ -46,6 +46,45 @@ Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điề
 
 ## Cài đặt
 
+Có ba cách cài, theo thứ tự:
+
+- **Marketplace** (Claude Code): xem [Cài qua marketplace](#cài-qua-marketplace-claude-code).
+- **Theo agent**: dùng lệnh của agent bạn chọn, xem [Cài theo từng agent](#cài-theo-từng-agent).
+- **Thủ công** (khi agent không có trong bảng hoặc lệnh trên lỗi): xem [Cài thủ công](#cài-thủ-công).
+
+### Cài qua marketplace (Claude Code)
+
+Repo là một marketplace của Claude Code. Trong Claude Code, chạy:
+
+```text
+/plugin marketplace add chieund/tcvn-bridge-road-skills
+/plugin install tcvn-bridge-road-skills@tcvn-bridge-road-skills
+```
+
+Skill có tên đầy đủ `tcvn-bridge-road-skills:thiet-ke-cau-11823`.
+Cập nhật: `/plugin marketplace update tcvn-bridge-road-skills`.
+Gỡ: `/plugin uninstall tcvn-bridge-road-skills@tcvn-bridge-road-skills`.
+
+Cách này chỉ dành cho Claude Code. Codex, Gemini CLI, Copilot CLI và OpenCode vẫn dùng `install.sh`.
+
+### Cài theo từng agent
+
+Repo có manifest riêng cho từng agent, cùng trỏ vào `skills/`. Chọn cách của agent bạn dùng:
+
+| Agent | Cách cài | Trạng thái |
+|---|---|---|
+| Claude Code | `./install.sh` (symlink vào `~/.claude/skills/`) | Chưa chạy thử. Muốn cài kiểu plugin: xem [Cài qua marketplace](#cài-qua-marketplace-claude-code) |
+| Gemini CLI | `gemini extensions install https://github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử |
+| Pi | `pi install git:github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử |
+| Antigravity | `agy plugin install https://github.com/chieund/tcvn-bridge-road-skills` | Chưa chạy thử. Manifest không có logo |
+| Codex, Copilot CLI, Cursor, OpenCode | `./install.sh` (symlink vào `~/.agents/skills/`) | Chưa chạy thử với Cursor và OpenCode |
+| Mọi agent (thủ công) | `git clone` rồi `./install.sh`, xem [Cài thủ công](#cài-thủ-công) | Script đã kiểm tra cú pháp; chưa chạy cài thật. macOS và `install.ps1` trên Windows chưa thử |
+
+Lệnh cài qua URL GitHub đọc nhánh `main`. Các manifest trên phải được merge vào `main` thì lệnh mới thấy chúng.
+Các manifest Codex (`.codex-plugin/`), Cursor (`.cursor-plugin/`), Gemini (`gemini-extension.json`), Pi (`package.json`) và Antigravity (`.antigravity-plugin/`) chưa được kiểm tra bằng chính agent đó.
+
+### Cài thủ công
+
 Bước 1. Clone repo:
 
 ```bash

@@ -1,0 +1,18 @@
+{
+  "name": "tcvn-bridge-road-skills",
+  "version": "0.1.0",
+  "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu khóa theo bản in).",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "skills",
+    "tcvn",
+    "bridge"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
