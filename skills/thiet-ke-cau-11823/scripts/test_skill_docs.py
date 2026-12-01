@@ -671,6 +671,20 @@ class Part6Batch34Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch35Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_bearing_pt324_327(self):
+        for s in ["`Rn = 2,4·d·t·Fu` (pt 324)", "`Rn = 1,2·Lc·t·Fu` (pt 325)",
+                  "`Rn = 2,0·d·t·Fu` (pt 326)", "`Rn = Lc·t·Fu` (pt 327)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_tension_and_combined_pt328_331(self):
+        for s in ["`Tn = 0,76·Ab·Fub` (pt 328)", "`Tn = 0,76·Ab·Fub` (pt 330)", "**30 %**",
+                  "**ASTM A307 không được dùng**", "`1 − Tu / Pt` (pt 332)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
