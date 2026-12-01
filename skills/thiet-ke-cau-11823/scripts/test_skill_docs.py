@@ -564,9 +564,9 @@ class Part6Batch25Reference(unittest.TestCase):
     TEXT = read_part("phan-6-")
 
     def test_box_flange_limits_pt229_242(self):
-        for s in ["`fbu ≤ φf·Fnc` (pt 229)", "`fbu ≤ φf·Fnt` (pt 230)", "`λp = 0,57·√(E / Fyc)` (pt 239)",
-                  "`Fcv = 0,58·Fyc` (pt 235)", "`Fcv = 0,9·ks·E / λf²` (pt 237)",
-                  "`λf = bfc / tfc` (pt 238)", "`fv = T / (2·Ao·tf)` (pt 242)", "`ks = 5,34`"]:
+        for s in ["`fbu ≤ φf·Fnc` (229)", "`fbu ≤ φf·Fnt` (230)", "`λp = 0,57·√(E·k / (Fyc·Δ))` (239)",
+                  "`Fcv = 0,58·Fyc` (235)", "`Fcv = 0,9·E·ks / λf²` (237)",
+                  "`λf = bfc / tfc` (238)", "`fv = T / (2·A0·tfc)` (242)", "`ks` = 5,34"]:
             self.assertIn(s, self.TEXT)
 
 
