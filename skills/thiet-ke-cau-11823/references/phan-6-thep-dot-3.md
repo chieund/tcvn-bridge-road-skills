@@ -163,8 +163,8 @@ F.4 Giàn (7.5.4, tr.65):
 ## G. Lỗi in và điểm cần lưu ý
 
 - Điều 6.2 (tr.59): "Trừ khi có chỉ dẫn khác" lặp lại trong danh sách không cần Charpy. Ghi nguyên văn.
-- Điều 7.3 (tr.61), chưa soi ảnh: "4% khoảng cách lớn hơn giữa các sườn" được ghi theo text trích PDF. Cần soi trang để xác nhận cách đọc "lớn hơn" (có thể là "4 % khoảng cách giữa các sườn, lấy giá trị lớn hơn").
-- Điều 7.4.2 (tr.62), chưa soi ảnh: "vj trí" và "cẩu lắp" trong text trích. Chữ "vj" có thể là lỗi chính tả của bản in.
+- Điều 7.3 (tr.61), đã soi ảnh: chiều dày bản mặt cầu trực hướng không nhỏ hơn 15 mm hoặc 4% khoảng cách lớn hơn giữa các sườn, khớp với ảnh.
+- Điều 7.4.2 (tr.62), đã soi ảnh: chữ "vị trí" và các cụm khác khớp với ảnh; text trích cũ có lỗi OCR ("vj trí"), không phải lỗi bản in.
 - Điều 7.4.3 (tr.63): "cuả" (cuả thay cho của). Lỗi chính tả trong bản in.
 - Các tham chiếu pt 88, pt 137, pt 156 và Điều 11.1.1, 11.2.3 nằm ngoài đợt này. Chưa kiểm chứng.
 
