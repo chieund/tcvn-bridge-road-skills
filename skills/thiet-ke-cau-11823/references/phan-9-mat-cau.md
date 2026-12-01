@@ -2,8 +2,8 @@
 
 > Số liệu chép từ bản in (text và ảnh tr.18, 2026-12-01). Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 9_*.pdf` (29 trang).
-> **Đã khóa (một phần):** 7.1 tổng quát, 7.2 thiết kế theo kinh nghiệm, 7.3 thiết kế truyền thống, 7.4.1 ván khuôn để lại (tổng quát).
-> **CHƯA khóa:** 7.4.2–7.4.3 ván khuôn (thép, bê tông), 7.5 bản đúc sẵn, 7.6 bản thi công phân đoạn, 8 sàn mạng bản thép và bản thép trực hướng (Điều 8.2–8.5), Hình 1–20.
+> **Đã khóa (một phần):** 7.1–7.6 (tổng quát, kinh nghiệm, truyền thống, ván khuôn để lại và ván khuôn thép/bê tông, bản đúc sẵn, bản phân đoạn).
+> **CHƯA khóa:** Điều 8 mặt cầu kim loại (sàn mạng bản thép, bản thép trực hướng), Hình 1–20.
 
 ## A. Tổng quát — Điều 7.1 (tr.14–15)
 
@@ -74,11 +74,33 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
   - Nhịp ván từ **3 000 mm** trở xuống: `nhịp / 180`, nhưng **≤ 6 mm**;
   - Nhịp trên 3 000 mm: `nhịp / 240`, nhưng **≤ 20 mm**.
 
-## E. Chưa khóa
+## E. Ván khuôn, bản đúc sẵn và bản phân đoạn — Điều 7.4.2–7.6 (tr.18–20)
 
-- 7.4.2 ván khuôn thép; 7.4.3 ván khuôn bê tông (chiều dày, cốt thép, từ biến và co ngót, lớp đệm).
-- 7.5 bản đúc sẵn đặt trên dầm (liên kết ngang, DƯL nối ghép). 7.6 bản thi công phân đoạn và mối nối.
-- 8 mặt cầu sàn mạng bản thép (8.2), bản thép trực hướng (8.3: phân bố tải bánh, lớp phủ, phân tích mức 2 và 3, thiết kế, cấu tạo), 8.5.
+- **Ván khuôn thép — Điều 7.4.2 (tr.19):** các tấm ván khuôn phải được quy định liên kết với nhau về cơ khí ở mặt tiếp giáp chung và cột chặt với gối đỡ. Không được phép hàn ván khuôn thép vào cấu kiện đỡ. Ván khuôn thép không được xét làm việc liên hợp với bản bê tông.
+- **Ván khuôn bê tông — Điều 7.4.3.1 Chiều dày (tr.19):** chiều dày ván khuôn để lại bằng bê tông không được vượt quá **55%** chiều dày của bản sau khi hoàn thành và cũng không được nhỏ hơn **90 mm**.
+- **Điều 7.4.3.2 Cốt thép (tr.19):**
+  - tấm ván khuôn bằng bê tông có thể được tạo dự ứng lực theo phương của nhịp thiết kế;
+  - nếu là bản dự ứng lực thì các bó cáp có thể được coi là cốt thép chính của bản mặt cầu; chiều dài truyền lực và chiều dài khai triển của các bó cáp cần được kiểm soát theo điều kiện trong thi công và khai thác;
+  - bó cáp dự ứng lực hoặc thanh cốt thép ở trong tấm ván khuôn đúc sẵn không cần phải kéo dài lên phần bản bê tông đổ tại chỗ ở phía trên dầm;
+  - nếu được dùng, cốt thép phân bố ở phía dưới có thể đặt thẳng lên mặt tấm ván khuôn; mối nối của cốt thép chủ ở phía trên của bản mặt cầu không được đặt trên các mối nối của các tấm ván khuôn đúc sẵn;
+  - lớp bê tông bảo vệ ở phía dưới các bó cáp không nên nhỏ hơn **20 mm**.
+- **Điều 7.4.3.3 Khống chế từ biến và co ngót (tr.19):** tuổi bê tông của tấm ván khuôn đúc sẵn tại lúc đổ bê tông tại chỗ cần tính sao cho chênh lệch giữa co ngót và từ biến của tấm ván khuôn đúc sẵn với co ngót của bê tông đổ tại chỗ là ít nhất. Mặt trên của tấm ván khuôn bê tông đúc sẵn cần được làm nhám để đảm bảo làm việc liên hợp với bê tông đổ tại chỗ.
+- **Điều 7.4.3.4 Lớp đệm lót tấm ván khuôn (tr.19):** các đầu của tấm ván khuôn đúc sẵn cần được tựa liên tục trên vữa đệm hoặc các con kê khi thi công, để bê tông đổ tại chỗ không chảy vào khoảng trống giữa tấm ván khuôn và con kê đỡ, hình thành lớp lót bê tông.
+- **Điều 7.5.1 Tổng quát (tr.20):** có thể dùng bản bê tông cốt thép và bản bê tông dự ứng lực đúc sẵn. Chiều dày của bản, không kể dự phòng về mài, xoi rãnh ghép mộng và lớp mặt bỏ đi, không được nhỏ hơn **175 mm**.
+- **Điều 7.5.2 Mặt cầu đúc sẵn được liên kết ngang (tr.20):** có thể dùng mặt cầu không liên tục chịu uốn bằng tấm đúc sẵn và nối với nhau bằng mối nối có chốt chịu cắt. Thiết kế mối nối chốt chịu cắt và vữa dùng trong chốt mối nối phải là một hạng mục của hồ sơ thiết kế. Thiết kế lớp đệm lót theo Điều 7.4.3.4.
+- **Điều 7.5.3 Mặt cầu đúc sẵn nối ghép bằng DƯL kéo sau theo chiều dọc (tr.20):**
+  - dự ứng lực có hiệu bình quân tối thiểu không được thấp hơn **1,7 MPa**;
+  - mối nối ngang giữa các cấu kiện và các hốc của đầu neo bó cáp kéo sau phải quy định lấp kín bằng vữa không co ngót có cường độ nén tối thiểu **35 MPa** ở tuổi **24 giờ**;
+  - phải tạo các hốc trong bản quanh mấu chốt neo chịu cắt và cầu được lấp bằng vữa cùng loại như trên sau khi hoàn thiện kéo cáp dự ứng lực.
+- **Điều 7.6.1 Tổng quát (tr.20):** áp dụng cho bản phía trên dầm kéo sau mà mặt cắt ngang của chúng gồm một hộp hoặc hộp có nhiều ngăn. Bản được phân tích theo Điều 6.2.1.6 Phần 4 bộ tiêu chuẩn này.
+- **Điều 7.6.2 Mối nối mặt cầu (tr.20):** mối nối mặt cầu của cầu phân đoạn đúc sẵn có thể là nối khô, dán keo ở mặt tiếp xúc hoặc đổ bê tông tại chỗ (nối ướt). Cường độ bê tông đổ tại chỗ không được thấp hơn cường độ bê tông đúc sẵn. Bề rộng của mối nối bê tông phải cho phép triển khai cốt thép ở mối nối hoặc chỗ nối của các ống bọc nếu có, nhưng không được nhỏ hơn **300 mm**.
+
+**Ghi nhận lỗi in (KHÔNG tự sửa):**
+- Điều 7.5.3, tr.20: "và cầu được lấp bằng vữa" — chữ "cầu" nghi lỗi in (có thể không đúng ngữ cảnh). Ghi theo ảnh.
+
+## E2. Chưa khóa
+
+- Điều 8 mặt cầu kim loại (tr.21 trở đi): 8.1 tổng quát (Phần 6), 8.2 sàn mạng bản thép, 8.3 bản thép trực hướng, 8.5. Hình 1–20.
 
 ## F. Sai lệch và lỗi in (ghi nhận, KHÔNG tự sửa)
 
@@ -97,6 +119,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 
 - Hỏi **bản mặt cầu** → kiểm tra điều kiện theo kinh nghiệm (7.2.4) trước; nếu không thỏa, chuyển thiết kế truyền thống (7.3) và nói rõ.
 - Hỏi **phân bố cốt thép phụ** → pt 7.3.2 với `S` lấy theo 7.2.3; nêu cả giới hạn 50 % và 67 %.
-- Hỏi **ván khuôn để lại** → 7.4.1 đã khóa; 7.4.2–7.4.3 chưa khóa, nói rõ.
+- Hỏi **ván khuôn để lại** → 7.4.1–7.4.3 đã khóa; ván khuôn thép 7.4.2 và ván khuôn bê tông 7.4.3 đã khóa.
+- Hỏi **bản đúc sẵn, mối nối phân đoạn** → 7.5–7.6 đã khóa.
 - Hỏi **sàn thép, bản trực hướng** → chưa khóa (Điều 8). Không suy diễn từ AASHTO.
 - Mọi số: công thức → thay số → kết quả → ĐẠT/KHÔNG ĐẠT, kèm "cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ".
