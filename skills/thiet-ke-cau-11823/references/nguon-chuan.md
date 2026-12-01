@@ -33,17 +33,12 @@ Bản gốc trước đây lấy từ cokhicongtrinh.com.vn (đã thay bằng li
 Quy tắc offset đã kiểm chứng cho cả 12 file: **trang in = trang PDF + 1**.
 Kiểm tra bằng footer trang cuối: PDF 10 trang in số 11, PDF 243 trang in số 244.
 
-## B. Trang tra cứu tình trạng hiệu lực (nguồn thứ cấp — mở bằng browser)
+## B. Nguồn thứ cấp (đã thay bằng repo GitHub)
 
-- **VSQI (Viện Tiêu chuẩn CLVN, official)** — mỗi trang ghi số trang, tình trạng
-  "A – Còn hiệu lực", Quyết định công bố 3859/QĐ-BKHCN (29-12-2017). Khuôn URL (máy
-  agent bị chặn truy cập tự động, người dùng mở bình thường):
-  `https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+11823-<phần>%3A2017`
-  — ví dụ đã kiểm tra qua search: Part 5: https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+11823-5%3A2017
-- Danh mục ICS 93.040 (cầu): https://tieuchuan.vsqi.gov.vn/tim-kiem?ic=93.040
-- Toàn văn HTML từng phần (có paywall một phần): thuvienphapluat.vn, luatvietnam.vn —
-  chỉ dùng để xem cấu trúc Điều, KHÔNG dùng làm nguồn số liệu (bản HTML hay lỗi font
-  công thức; nguồn số liệu luôn là PDF mục A).
+- Kho PDF và mục lục từng Điều: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/tree/master/tcvn-11823-2017
+- Thư mục PDF: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/tree/master/tcvn-11823-2017/pdf
+- Tình trạng hiệu lực, quyết định công bố và số trang: không còn link tra cứu riêng trong skill. Xem `index.md` của repo trên.
+- Các trang HTML ngoài (thuvienphapluat, luatvietnam) không dùng làm nguồn số liệu, nên không liệt kê.
 
 ## C. Cơ sở pháp lý của bộ chuẩn (chép từ Lời nói đầu bản in)
 
@@ -57,7 +52,7 @@ Kiểm tra bằng footer trang cuối: PDF 10 trang in số 11, PDF 243 trang in
 ## D. Ghi chú sử dụng
 
 - Khi PDF link chết: tìm lại theo từ khóa `"TCVN 11823-<phần>:2017" pdf site:github.com
-  chieund/tieu-chuan-cau-duong-viet-nam` hoặc mở trang VSQI, và **báo người dùng** — không im lặng
+  chieund/tieu-chuan-cau-duong-viet-nam` hoặc mở repo GitHub `chieund/tieu-chuan-cau-duong-viet-nam`, và **báo người dùng** — không im lặng
   đổi nguồn khi chưa đối chiếu từng trang.
 - Mọi số liệu trong references/*.md phải giữ nguyên chú giải "chép từ bản in"; link
   internet chỉ là đường tới bản in, không phải nguồn để suy diễn.
