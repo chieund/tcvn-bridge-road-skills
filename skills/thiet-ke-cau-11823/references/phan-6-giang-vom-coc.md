@@ -1,0 +1,99 @@
+# Phần 6 — Mối nối thanh mạ, giàn hở, bản trực hướng, vòm bản bụng và cọc (đợt 45, tr.198–205)
+
+> Số liệu chép từ bản in. Trang in = trang PDF + 1.
+> Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
+> Phạm vi: Điều 14.2.8.5 (cuối), 14.2.8.6 (mối nối thanh mạ, pt 356–359), 14.2.8.7 (độ mảnh mép bản tiếp điểm), 14.2.9 (giàn hở), 14.2.10 (sức kháng tính toán), 14.3 (kết cấu phần trên có bản trực hướng, tr.202–203), 14.4 (vòm bản bụng sườn đặc, pt 360–363, Bảng 19, tr.203–204), Điều 15 (cọc, tr.204–205).
+> Đợt 1–44: xem các file `phan-6-*.md`.
+> CHƯA khóa: Phụ lục A (tr.206–212), Phụ lục B (tr.213–220), Phụ lục C (tr.221–236), Phụ lục D (tr.237–243).
+> Lưu ý: toàn bộ đợt này chưa soi ảnh. Pt 356–363 có dạng phân số và căn nhiều, cần soi tr.198–204 trước khi dùng.
+
+## A. Mối nối thanh mạ — Điều 14.2.8.6 (tr.199–201)
+
+- Bản tiếp điểm đóng vai trò nối hai mặt cắt thanh mạ phải kiểm tra bằng kiểm toán mặt cắt xét đến sự lệch tâm tương đối giữa tất cả các bản đi qua mặt cắt và các lực tác dụng trên mặt phẳng được nối.
+- **Mối nối thanh mạ chịu nén**: sức kháng chịu nén tính toán Pr của mặt cắt nối, pt (356). Dạng đầy đủ chưa khóa. Biến: Fcr ứng suất trong mặt cắt nối ở giới hạn sức kháng khả dụng (MPa), lấy bằng cường độ chảy nhỏ nhất quy định của thép bản tiếp điểm nếu pt (357) thỏa; φcs hệ số sức kháng cho mối nối thanh mạ theo Điều 5.4.2; Ag diện tích nguyên của tất cả bản thép trong mặt cắt giao với mặt phẳng nối (mm²); eP khoảng cách giữa trọng tâm mặt cắt và điểm tổng hợp lực vuông góc mặt phẳng nối (mm); K hệ số chiều dài cột có hiệu, lấy **0,5** cho mối nối thanh mạ; Lsplice khoảng cách từ tim đến tim các hàng đinh đầu tiên ở hai đầu thanh mạ liền kề (mm); Sg mô men tĩnh mặt cắt nguyên của tất cả các bản thép trong mặt cắt giao mặt phẳng nối (mm³); tg chiều dày bản tiếp điểm (mm).
+- Điều kiện pt (357) (dạng bất đẳng thức, chưa rõ): liên hệ K·Lsplice/tg với 25.
+- **Mối nối thanh mạ chịu kéo**: sức kháng kéo tính toán Pr lấy giá trị nhỏ hơn trong pt (358) và (359). Dạng đầy đủ chưa khóa. Biến bổ sung: Fy, Fu (cường độ chảy và kéo nhỏ nhất của thép bản tiếp điểm, MPa); An diện tích thực (trừ lỗ) của tất cả bản thép trong mặt cắt giao mặt phẳng nối (mm²); ep khoảng cách giữa trọng tâm mặt cắt và điểm tổng hợp lực vuông góc mặt phẳng nối (mm); Sn mô men tĩnh mặt cắt thực của tất cả bản thép trong mặt cắt giao mặt phẳng nối (mm³); φcx hệ số sức kháng cho mối nối thanh mạ theo Điều 5.4.2.
+- Chi tiết mối nối thanh mạ chịu kéo cũng kiểm tra chịu lực cắt khối theo Điều 13.4.
+
+## B. Độ mảnh mép bản tiếp điểm — Điều 14.2.8.7 (tr.201)
+
+- Nếu chiều dài mép bản tiếp điểm không được giằng vượt quá `2,06·tg·√(E / Fy)` (tg chiều dày bản tiếp điểm, Fy cường độ chảy nhỏ nhất quy định của thép bản tiếp điểm), mép tiếp điểm phải được tăng cứng.
+
+## C. Giàn hở — Điều 14.2.9 (tr.201)
+
+- Các thanh đứng của giàn và các dầm hệ mặt cầu cùng liên kết của chúng trong nhịp giàn hở (không có hệ giằng ngang trong mặt phẳng thanh mạ trên) phải thiết kế để chịu lực nằm ngang dải đều không nhỏ hơn **4,38 N/mm** đặt tại các điểm khoang giàn mạ trên của mỗi giàn.
+- Lực này coi là tải trọng dài hạn thuộc Tổ hợp tải trọng I về cường độ, và nhân với hệ số tương ứng.
+- Mạ trên xem như cột thanh bị nén có các gối tựa ngang đàn hồi tại các điểm khoang giàn.
+
+## D. Sức kháng tính toán — Điều 14.2.10 (tr.201)
+
+- Cấu kiện chịu kéo thỏa Điều 8.2.
+- Cấu kiện chịu nén thỏa Điều **6.9.2** (tham chiếu của bản in, nằm ngoài Phần 6).
+- Cấu kiện có sức kháng tính toán bị khống chế bởi phương trình tương tác (Điều 8.2.3 hoặc 9.2.2): sức kháng uốn danh định tính theo Điều 12.
+
+## E. Kết cấu phần trên có bản trực hướng — Điều 14.3 (tr.202–203)
+
+E.1 Tổng quát — Điều 14.3.1: áp dụng cho cầu thép sử dụng bản thép có sườn tăng cứng làm mặt cầu. Mặt cầu bản trực hướng là phần tích hợp của kết cấu phần trên và tham gia chịu toàn bộ lực tác dụng. Liên kết giữa mặt cầu và bộ phận kết cấu chính thiết kế chịu tác động tương tác theo Điều 4.1 Phần 9. Khi tính bản trực hướng, tổng hợp nội lực do hiệu ứng lực cục bộ với hiệu ứng lực tổng thể của kết cấu nhịp. Méo vặn do xoắn của hình dạng mặt cắt ngang phải xét trong phân tích bản mặt và dầm của cầu dầm hộp bản trực hướng.
+
+E.2 Bản mặt cầu chịu nén tổng thể — Điều 14.3.2:
+- 14.3.2.1: các yếu tố ổn định tiềm ẩn phải đánh giá: ổn định của bản thép mặt trong phạm vi giữa các sườn; ổn định cục bộ thành hộp của sườn kín; ổn định toàn khoang bản mặt cầu giữa các dầm ngang.
+- 14.3.2.2 (ổn định cục bộ): kiểm tra độ mảnh từng chi tiết thành phần: quan hệ khoảng cách giữa các sườn với tỷ lệ độ dày bản mặt; khoảng cách giữa các sườn kín với tỷ lệ chiều dày bản mặt; chiều cao sườn với tỷ lệ chiều dày thành sườn tăng cứng. Bề rộng có hiệu cho từng chi tiết theo Điều 9.4.2.
+- 14.3.2.3 (ổn định của khoang): xét một khoang mặt cầu trực hướng giữa hai dầm ngang đơn giản hóa bằng dải mặt trực hướng gồm sườn dọc và bề rộng bản có hiệu (Hình 12, tr.202). Chú dẫn Hình 12: a chiều rộng sườn kín tại bản mặt (tim đến tim thành hộp của sườn kín); e khoảng cách tịnh giữa các sườn liền kề (tim các thành hộp).
+
+E.3 Chiều rộng có hiệu của mặt cầu — Điều 14.3.3 (tr.203): áp dụng Điều 6.2.6.4 Phần 4.
+
+E.4 Cộng tác dụng hiệu ứng tổng thể và cục bộ — Điều 14.3.4 (tr.203): khi tính tác động lực cực trị lên mặt cầu, xét cộng tác dụng của hiệu ứng lực tổng thể và cục bộ. Các tác động lực tổ hợp như vậy tính cho cùng một cấu hình và một vị trí hoạt tải.
+
+## F. Vòm bản bụng sườn đặc — Điều 14.4 (tr.203–204)
+
+F.1 Khuếch đại mô men đối với độ võng — Điều 14.4.1: theo Điều 5.3.2.2.3 Phần 4.
+
+F.2 Độ mảnh của bản bụng — Điều 14.4.2: độ mảnh bản bụng của các sườn vòm thỏa pt (360) (có hệ số k theo Bảng 19 và biến fa, E, D, tw; dạng đầy đủ chưa khóa, chưa soi ảnh):
+- Hệ số k và điều kiện sườn theo Bảng 19 (tr.203):
+
+  | Điều kiện | k | Is (mô men quán tính sườn, quanh trục song song bản bụng ở đáy sườn) |
+  |---|---|---|
+  | Không có sườn tăng cứng dọc | 1,25 | — |
+  | Một sườn tăng cứng dọc | 1,88 | Is = 0,75·D·tw³ |
+  | Hai sườn tăng cứng dọc | 2,51 | Is = 2,2·D·tw³ |
+
+- fa: ứng suất dọc trục do tải trọng tính toán (MPa).
+- Mô men quán tính của sườn quanh trục song song bản bụng ở đáy sườn không được nhỏ hơn trị số trong Bảng 19.
+
+F.3 Tỷ số chiều rộng với chiều dày của sườn, pt (361) (tr.204): dạng đầy đủ chưa khóa, text trích có các số 0,408 và biến fa, fb, E, bs, ts. Biến: fb ứng suất lớn nhất do tải trọng tính toán, có tính khuyếch đại mô men (MPa).
+
+## G. Ổn định bản cánh vòm — Điều 14.4.3 (tr.204)
+
+- Chiều rộng giữa các bản bụng: pt (362), có hệ số 1,06 và biến fa, fb, E. Dạng đầy đủ chưa khóa.
+- Chiều rộng phần hẫng: pt (363), có hệ số 0,408 và biến fa, fb, E. Dạng đầy đủ chưa khóa.
+
+## H. Cọc — Điều 15 (tr.204–205)
+
+H.1 Tổng quát — Điều 15.1: thiết kế cọc như cấu kiện kết cấu đủ an toàn chịu tác động. Nhóm chỉ gồm cọc thẳng đứng chịu tải trọng ngang: phân tích kết cấu cọc xét hiệu ứng tương tác giữa cọc và đất theo Điều 7.3.9 Phần 10.
+
+H.2 Sức kháng kết cấu — Điều 15.2:
+- Hệ số sức kháng φc và φf cho TTGH cường độ theo Điều 5.4.2.
+- Sức kháng của cọc chịu nén dọc trục bị phá hoại do quá trình đóng cọc chỉ áp dụng cho mặt cắt cọc bị phá hủy theo kinh nghiệm hiện có. Vì vậy hệ số φc cho sức kháng dọc trục là **0,50 đến 0,70** cho cọc chịu nén không uốn, chỉ áp dụng cho khả năng chịu lực dọc trục.
+- φc bằng **0,70** và **0,80**, và φf bằng **1,00**, áp dụng cho sức kháng uốn và nén kết hợp của cọc trong phương trình tương tác.
+
+H.3 Nén dọc trục — Điều 15.3.1: sức kháng tính toán cọc chịu nén Pr tính theo Điều 9.2.1, hệ số φc theo Điều 5.4.2.
+
+H.4 Nén và uốn kết hợp — Điều 15.3.2: thiết kế theo Điều 9.2.2 với hệ số φc và φf theo Điều 5.4.2.
+
+H.5 Ổn định — Điều 15.3.3: phải xét hiệu ứng mất ổn định của cọc có chiều dài tự do trong nước hoặc không khí theo Điều 9. Giả thiết cọc xuyên qua nước và không khí được ngàm tại một chiều sâu nào đó dưới đất. Chiều dài tương đương bằng chiều dài không được chống đỡ ngang cộng với chiều sâu đến vị trí ngàm. Chiều sâu đến vị trí ngàm xác định theo Điều 7.3.13.4 Phần 10 cho cọc xiên, hoặc phân tích P–Δ cho cọc thẳng đứng.
+
+H.6 Ứng suất lớn nhất cho phép khi đóng cọc — Điều 15.4: khống chế theo Điều 7.8 Phần 10 cho đầu cọc thép.
+
+## I. Lỗi in và điểm cần lưu ý
+
+- **Điều 14.2.8.6 (tr.199–200):** pt (356)–(359) có dạng phân số nhiều lớp. Chưa khóa đầy đủ.
+- **Pt (357) (tr.200):** dạng bất đẳng thức đọc từ text, không chắc. Cần soi ảnh.
+- **Điều 14.2.8.6 (tr.200):** "ep" và "eP" dùng hai cách viết. Ghi nguyên văn.
+- **Điều 14.2.9 (tr.201):** "4,38 N/mm" đọc từ text. Chưa soi ảnh.
+- **Pt (360)–(363) (tr.203–204):** dạng đọc từ text. Cần soi ảnh.
+- **Điều 15.2 (tr.204):** "0,50 tới 0,70" và "0,70 và 0,80" là hai giá trị khác nhau theo bản in. Ghi nguyên văn.
+- **Điều 15.3.3 (tr.205):** "Điều 7.3.13.4 Phần 10" là tham chiếu bản in.
+
+## J. Chưa khóa (đợt sau)
+
+- Phụ lục A (tr.206–212), Phụ lục B (tr.213–220), Phụ lục C (tr.221–236, tham khảo), Phụ lục D (tr.237–243).

@@ -781,6 +781,16 @@ class Part6GussetReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6ColumnsCoreReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-giang-vom-coc.md").read_text(encoding="utf-8")
+
+    def test_arch_table19_and_piles(self):
+        for s in ["| Không có sườn tăng cứng dọc | 1,25 |", "| Một sườn tăng cứng dọc | 1,88 |",
+                  "| Hai sườn tăng cứng dọc | 2,51 |", "**4,38 N/mm**", "2,06·tg·√(E / Fy)",
+                  "**0,50 đến 0,70**", "Điều 7.3.9 Phần 10"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
