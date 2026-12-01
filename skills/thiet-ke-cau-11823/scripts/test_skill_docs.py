@@ -1246,5 +1246,29 @@ class Part3LoadingRulesReference(unittest.TestCase):
         self.assertIn("⚠", self.TEXT)
 
 
+class Part3SeismicReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-3-dong-dat.md").read_text(encoding="utf-8")
+
+    def test_seismic_zones_and_soil_factors(self):
+        self.assertIn("| 0,19 < A < 0,29 | 3 | 7,5 < Cấp ≤ 8 |", self.TEXT)
+        self.assertIn("| S | 1,0 | 1,2 | 1,5 | 2,0 |", self.TEXT)
+        self.assertIn("60 000 mm", self.TEXT)
+        self.assertIn("12 000 mm", self.TEXT)
+
+    def test_response_coefficient_formulas(self):
+        self.assertIn("C_sm = 1,2 · A · S / T_m^(2/3)  ≤ 2,5 · A", self.TEXT)
+        self.assertIn("C_sm = A · (0,8 + 4,0 · T_m)", self.TEXT)
+        self.assertIn("C_sm = 3 · A · S / T_m^(4/3)", self.TEXT)
+        self.assertIn("2,0·A", self.TEXT)
+
+    def test_r_factors_and_combination(self):
+        self.assertIn("| Cột đơn | 1,5 | 2,0 | 3,0 |", self.TEXT)
+        self.assertIn("| Bệ nhóm cột | 1,5 | 3,5 | 5,0 |", self.TEXT)
+        self.assertIn("| Kết cấu nhịp với mố | 0,8 |", self.TEXT)
+        self.assertIn("100%", self.TEXT)
+        self.assertIn("30%", self.TEXT)
+        self.assertIn("⚠", self.TEXT)
+
+
 if __name__ == "__main__":
     unittest.main()
