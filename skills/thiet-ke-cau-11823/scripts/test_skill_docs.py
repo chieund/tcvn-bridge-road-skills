@@ -763,6 +763,15 @@ class Part6FatigueTorsionReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6GirderRulesReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-quy-dinh-ket-cau.md").read_text(encoding="utf-8")
+
+    def test_truss_rules(self):
+        for s in ["**một phần mười**", "Điều 7.4.4", "Điều 8.5.2 và 9.4.3.2",
+                  "C.7.2 Nhịp giàn chạy dưới", "Điều 14.2.8"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
