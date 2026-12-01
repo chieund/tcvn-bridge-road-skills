@@ -721,6 +721,15 @@ class Part6Batch39Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6FatigueReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-mo.md").read_text(encoding="utf-8")
+
+    def test_fatigue_criterion_and_category_a_b(self):
+        for s in ["`γ·(Δf) ≤ (ΔF)n` (pt 1)", "| A | 1.1", "| B | 1.2", "| 165 |", "| 110 |",
+                  "ADTT"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
