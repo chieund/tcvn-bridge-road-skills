@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 33 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 13.2.1.1 (phần liệt kê liên kết ma sát, tr.169), 13.2.1.2 (liên kết ép tựa, tr.169), 13.2.2 (sức kháng tính toán, pt 315–317, tr.169–170), 13.2.3 (bulông, đai ốc, vòng đệm, tr.170–171), 13.2.4.1 (lỗ tiêu chuẩn, rộng quá cỡ, ô van, tr.171).
+> Đợt 33 khóa (đã soi ảnh tr.168–171): Điều 13.2.1.1 (phần liệt kê liên kết ma sát, tr.169), 13.2.1.2 (liên kết ép tựa, tr.169), 13.2.2 (sức kháng tính toán, pt 315–317, tr.169–170), 13.2.3 (bulông, đai ốc, vòng đệm, tr.170–171), 13.2.4.1 (lỗ tiêu chuẩn, rộng quá cỡ, ô van, tr.171).
 > Đợt 1–32: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-32.md`.
 > CHƯA khóa: Điều 13.2.4.2 trở đi (lỗ dạng ô van, tr.172), Điều 13.2.5–13.2.11 (bulông chịu cắt, kéo, ép tựa, trượt, tr.172–180), Điều 13.3 (liên kết hàn, tr.180–183), Điều 13.4–13.7 (tr.183–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Cần soi tr.169–171 trước khi dùng cho hồ sơ.
+> Lưu ý: đã soi ảnh tr.168–171. Pt 315–317, 13.2.1.1–13.2.1.2, 13.2.3.2 và 13.2.4.1 khớp với ảnh.
 
 ## A. Liên kết ma sát — Điều 13.2.1.1 (tiếp, tr.168–169)
 
@@ -80,9 +80,9 @@ E.4 Lỗ ô van dài — Điều 13.2.4.1.4: chỉ dùng trong **một lớp** c
 
 ## F. Lỗi in và điểm cần lưu ý
 
-- **Pt (315)–(317) (tr.169–170):** chép từ text. Chưa soi ảnh.
+- **Pt (315)–(317) (tr.169):** đã soi ảnh, khớp: `Rr = Rn` (315), `Rr = φ·Rn` (316), `Tr = φ·Tn` (317).
 - **Điều 13.2.2 (tr.170):** "φy hoặc fu cho vật liệu liên kết ... chịu kéo" — ghi nguyên văn.
-- **Điều 13.2.3.2 (tr.170):** "AASHTO M253M (ASTM A490M)" và các ngưỡng 1:20, 345 MPa, 24 mm, 8,0 mm đọc từ text trích. Chưa soi ảnh tr.170–171.
+- **Điều 13.2.3.2 (tr.170–171):** đã soi ảnh. Ngưỡng 1:20, 345 MPa, 24 mm, 8,0 mm khớp với ảnh.
 
 ## G. Chưa khóa (đợt sau)
 
