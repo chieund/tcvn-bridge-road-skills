@@ -772,6 +772,18 @@ class Part6GirderRulesReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12GeneralReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-tong-quat.md").read_text(encoding="utf-8")
+
+    def test_resistance_factors_and_limits(self):
+        for s in ["`Rr = ϕ·Rn` (1)", "| Ống cống bê tông cốt thép, phương pháp thiết kế trực tiếp, lắp đặt loại 1 | Uốn | 0,9 |",
+                  "| Ống nhựa dẻo nóng (PE và PVC) | Lực đẩy ϕT | 1,00 |",
+                  "| Bản nhôm 230 × 64 | Vòm | 0,41 |", "`Cs ≥ 8,75` N/mm", "`Cs ≥ 19,5` N/mm",
+                  "| Ống kim loại gợn sóng | - | S/8 ≥ 300 mm |", "**450 MPa**", "**480 MPa**",
+                  "**một nửa** đường kính ống", "**600 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
