@@ -5,7 +5,7 @@
 > Đợt 20 khóa: Điều 10.10.1.3–10.10.1.4 (khoảng cách ngang, lớp bê tông phủ), Điều 10.10.2 (sức kháng mỏi neo, pt 163–168), Điều 10.10.3 (neo bổ sung tại điểm đổi dấu mô men, pt 169), Điều 10.10.4.1–10.10.4.3 (TTGH cường độ của neo, pt 170–181).
 > Đợt 1–19: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-19.md`.
 > CHƯA khóa: Điều 10.11 (sườn tăng cứng), Điều 10.12 (bản táp), Điều 11 (mặt cắt hộp), Điều 12, Điều 13, Điều 14, Điều 6.1 (mỏi, tr.36–59) và các phụ lục.
-> Đã soi ảnh: tr.124 (pt 163–168), tr.126 (pt 170–175), tr.127 (pt 176–181). Pt 169 và phần mô tả chép từ text trích PDF.
+> Đã soi ảnh: tr.124 (pt 163–168), tr.126 (pt 170–175), tr.127 (pt 176–181). Pt 169 (tr.125) đã soi ảnh và khớp. Phần mô tả Điều 10.10.1.3–10.10.1.4 chép từ text.
 
 ## A. Khoảng cách và lớp bê tông phủ — Điều 10.10.1.3–10.10.1.4 (tr.124). Đã soi ảnh.
 
@@ -138,7 +138,7 @@ Trong đó Asc là diện tích mặt cắt ngang của neo (mm²), Fu cường 
 - **Pt (179) (tr.127):** P2n = 0,45·f'c·bs·ts. Pt 173 dùng 0,85·f'c·bs·ts. Bản in không nêu lý do của hai hệ số khác nhau. Ghi nguyên văn.
 - **Pt (181) (tr.127):** ký hiệu Asc, Fu không được định nghĩa trong đoạn. Ghi nhận.
 - **Điều 10.10.4.2 (tr.126):** "điểm có mô men bằng không kề đó" ghi nguyên văn.
-- **Pt (169) (tr.125):** chép từ text trích PDF, chưa soi ảnh tr.125.
+- **Pt (169) (tr.125):** đã soi ảnh, khớp: `nAC = As·fsr / Zr`.
 
 ## F. Chưa khóa (đợt sau)
 
