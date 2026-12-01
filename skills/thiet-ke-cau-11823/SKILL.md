@@ -36,6 +36,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Câu hỏi về | File | Lệnh script |
 |---|---|---|
 | Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
+| Mặt cầu (Phần 9): chiều dày tối thiểu 175 mm, điều kiện thiết kế theo kinh nghiệm (7.2), cốt thép phụ `1750/√S` và `3840/√S`, ván khuôn để lại (7.4.1) | `references/phan-9-mat-cau.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Yêu cầu chung (Phần 1): pt (1)–(3), hệ số η = ηD·ηR·ηI theo tính dẻo, tính dư, tầm quan trọng, φ = 1,0 cho TTGH sử dụng và đặc biệt | `references/phan-1-yeu-cau-chung.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `combine`, `deflection` |
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` |
@@ -172,6 +173,7 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Hỏi tới đâu soi bản in tới đó.
 - **Phần 1** — TCVN 11823-1:2017 (`references/phan-1-yeu-cau-chung.md`). Đã khóa mục 4 (η, TTGH, tính dẻo, tính dư, tầm quan trọng). Ghi 4 mục chưa kiểm hoặc lỗi in.
 - **Phần 13** — TCVN 11823-13:2017 (`references/phan-13-lan-can.md`). Đã khóa 7.2, Bảng 1–2, Điều 8–11. Chưa khóa 7.3.4 lan can bê tông (pt 6 trở đi), 7.3.5 phần hẫng.
+- **Phần 9** — TCVN 11823-9:2017 (`references/phan-9-mat-cau.md`). Khóa một phần: 7.1–7.4.1. Chưa khóa: ván khuôn 7.4.2–7.4.3, bản đúc sẵn 7.5–7.6, Điều 8 bản thép.
 - **Phần 10** — TCVN 11823-10:2017 (đợt 1 và 2, `references/phan-10-nen-mong.md`).
   - φ theo đất nền: Bảng 8 móng nông (tr.32), Bảng 9 cọc đóng (tr.33–34), Bảng 10 cọc khoan nhồi (tr.36, giảm 20% cho móng một cọc), Bảng 11–12 cọc siêu nhỏ (tr.37).
   - TTGH đặc biệt (5.5.3, tr.37).

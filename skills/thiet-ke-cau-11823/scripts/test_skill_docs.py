@@ -132,6 +132,18 @@ class Part13Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part9Reference(unittest.TestCase):
+    TEXT = read_part("phan-9-")
+
+    def test_formulas_and_limits(self):
+        for s in ["`1750 / √S` (%)", "**≤ 50 %**", "`3840 / √S` (%)", "**≤ 67 %**",
+                  "**0,570 mm²/mm**", "**0,380 mm²/mm**", "**≤ 450 mm**", "**≥ 175 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_spot_check_section(self):
+        self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 
