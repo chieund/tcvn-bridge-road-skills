@@ -5,7 +5,7 @@
 > Đợt 24 khóa: Điều 11.1 phần cuối (ứng suất vênh, phân loại khống chế nứt gãy, tr.142), Điều 11.6 (TTGH cường độ: 11.6.1–11.6.4, pt 218), Điều 11.7.1–11.7.2.2 (uốn dương, pt 219–228), Điều 11.8.1 (uốn âm, tổng quát, pt 229–230).
 > Đợt 1–23: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-23.md`.
 > CHƯA khóa: Điều 11.8.2.2 từ pt 231 trở đi (tr.146–), Điều 11.8.2.3, 11.8.3, 11.9–11.11, Điều 12–14, Điều 6.1 (mỏi).
-> Đã soi ảnh: chưa soi ảnh đợt này. Tất cả pt chép từ text trích PDF. Trước khi dùng cho hồ sơ phải soi lại tr.142–146.
+> Đã soi ảnh: có, tr.143–145 cho pt 218–228. Khớp với nội dung bản ghi, trừ các chỗ ghi chú dưới đây.
 
 ## A. Ứng suất vênh và phân loại khống chế nứt gãy — Điều 11.1 (tr.141–142)
 
@@ -79,19 +79,19 @@ C.3 Mặt cắt không đặc chắc — Điều 11.7.2.1 (tr.144–145):
 
 - Ứng suất nén dọc lớn nhất trong bản bê tông ở TTGH cường độ, theo Điều 10.1.1.1.4, không vượt quá **0,6·f'c**.
 
-C.4 Sức kháng uốn danh định — Điều 11.7.2.2 (tr.145). Chép từ text, chưa soi ảnh:
+C.4 Sức kháng uốn danh định — Điều 11.7.2.2 (tr.145), đã soi ảnh:
 - Bản cánh chịu nén của mặt cắt hình chậu: `Fnc = Rb·Rh·Fyc` (pt 222).
-- Bản cánh chịu nén của mặt cắt hộp kín: `Fnc = Rb·Rh·Fyc·Δ` (pt 223), với `Δ = √(1 − 3·(fv / Fyc)²)` (pt 224). Đọc từ text trích, chưa soi ảnh tr.145. Xem mục D.
+- Bản cánh chịu nén của mặt cắt hộp kín: `Fnc = Rb·Rh·Fyc·Δ` (pt 223), với `Δ = √(1 − 3·(fv / Fyc)²)` (pt 224). Đã soi ảnh tr.145.
 - `fv = T / (2·Ao·tf)` (pt 225) (ứng suất tiếp do xoắn trong bản cánh, MPa). Trong đó: Ao diện tích kín trong lòng hộp (mm²); T nội lực xoắn tính toán (N·mm).
 - Bản mặt hộp chịu kéo trong mặt cắt hộp kín và mặt cắt hình chậu: `Fnt = Rh·Fyt·Δ` (pt 226), với Δ theo pt (227) và fv theo pt (228).
 
 ## D. Lỗi in và điểm cần lưu ý
 
 - **Giới hạn cường độ chảy của mặt cắt đặc chắc:** Điều 11.6.2.2 (tr.143) ghi **480 MPa**; Điều 10.6.2.2 (tr.111) ghi **485 MPa**. Hai giá trị khác nhau trong cùng Phần 6. Ghi nguyên văn cả hai. Cần xác nhận nguồn trước khi dùng.
-- **Pt (223)–(224) (tr.145):** chép từ text. Δ ở pt (224) có dạng giống pt 216 (đợt 23) nhưng dùng Fyc. Chưa soi ảnh.
-- **Pt (222)–(228):** chưa soi ảnh tr.145.
+- **Pt (223)–(224) (tr.145):** đã soi ảnh, khớp. Δ ở pt (224) dùng Fyc.
+- **Pt (222)–(228) (tr.145):** đã soi ảnh. Pt 227: `Δ = √(1 − 3·(fv / Ft)²)`, pt 228: `fv = T / (2·Ao·tft)`, khớp.
 - **Điều 11.6.2.2 (tr.143):** "Điều 11.7.2" trong câu mặt cắt cong. Ghi nguyên văn.
-- **Pt (218) (tr.143):** text ghi 3,76 và 2Dcp. Chưa soi ảnh tr.143.
+- **Pt (218) (tr.143):** đã soi ảnh, khớp: `2·Dcp / tw ≤ 3,76·√(E/Fyc)`.
 
 ## E. Chưa khóa (đợt sau)
 
