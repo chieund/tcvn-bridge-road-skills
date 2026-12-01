@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 28 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 12.2.2.2 (cấu kiện mặt cắt hộp HSS, pt 262–271), Điều 12.2.2.3 phần đầu (ống tròn không liên hợp, pt 272 và điều kiện D/t).
+> Đợt 28 khóa (đã soi ảnh tr.155–157 cho pt 262–272): Điều 12.2.2.2 (cấu kiện mặt cắt hộp HSS, pt 262–271), Điều 12.2.2.3 phần đầu (ống tròn không liên hợp, pt 272 và điều kiện D/t).
 > Đợt 1–27: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-27.md`.
 > CHƯA khóa: Điều 12.2.2.3 phần sau (pt 273 trở đi, tr.158), Điều 12.2.2.4 trở đi (tr.158–), Điều 12.2.3 (cấu kiện liên hợp chịu uốn, CFST), Điều 12.3 (cắt liên hợp, tr.166), Điều 13, Điều 14, Điều 6.1 (mỏi), phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Cần soi tr.155–158 trước khi dùng cho hồ sơ.
+> Lưu ý: pt 262–272 đã soi ảnh và đã chép đầy đủ các pt 264, 268, 269, 270, 271 (xem mục A và D).
 
 ## A. Cấu kiện mặt cắt hộp đối xứng đôi chịu uốn quanh các trục — Điều 12.2.2.2 (tr.155–157)
 
@@ -18,7 +18,9 @@ A.2 Theo giới hạn chảy, pt (263):
 Trong đó: Mp mô men dẻo (N·mm). Z mô men tĩnh dẻo của mặt cắt quanh trục chịu uốn (mm³).
 
 A.3 Oằn cục bộ bản cánh. Khi λf > λpf phải kiểm tra oằn cục bộ bản cánh.
-- Nếu `λf ≤ λrf`: pt (264). Dạng đầy đủ chưa khóa: text trích không đủ rõ để chép. Xem mục D.
+- Nếu `λf ≤ λrf`, đã soi ảnh tr.156:
+
+  `Mn = (Mp − Fy·S)·(3,57·(bft / tft)·√(Fy / E) − 4) ≤ Mp` (264)
 - Nếu `λf > λrf`: `Mn = Fy·Seff` (pt 265).
 
 A.4 Độ mảnh:
@@ -29,12 +31,16 @@ A.4 Độ mảnh:
 Trong đó:
 - bfc: chiều rộng tịnh của bản cánh hộp chịu nén giữa hai thành hộp, trừ bán kính góc lượn bên trong ở hai bên thành hộp (mm).
 - S: mô men tĩnh đàn hồi quanh trục chịu uốn (mm³).
-- Seff: mô men tĩnh đàn hồi có hiệu quanh trục chịu uốn, tính theo chiều rộng có hiệu của bản cánh chịu nén (mm³), pt (268), chưa khóa đầy đủ.
+- Seff: mô men tĩnh đàn hồi có hiệu quanh trục chịu uốn, tính theo chiều rộng có hiệu của bản cánh chịu nén (mm³), với chiều rộng có hiệu (268), đã soi ảnh tr.156:
+
+  `be = 1,92·tft·√(E / Fy)·[1 − (0,38 / (bft / tft))·√(E / Fy)] ≤ bft` (268)
 - tfc: chiều dày thiết kế của bản cánh hộp chịu nén, lấy bằng **0,93** lần chiều dày danh định đối với HSS hàn điện, và chiều dày danh định trong các trường hợp khác (mm).
 
 A.5 Điều kiện mỏi, sử dụng và thi công (tr.157). Khi λf của HSS vuông hoặc chữ nhật lớn hơn λrf, ứng suất bản cánh chịu nén phải thỏa, pt (269):
 
-Pt (269) có dạng ràng buộc `fc ≤ (…)/λf²`, dạng đầy đủ chưa khóa. Xem mục D.
+Pt (269), đã soi ảnh tr.157:
+
+`fc ≤ 1,96 / λf²` (269)
 
 Trong đó fc là ứng suất bản cánh chịu nén do:
 - Tải trọng tổ hợp TTGH sử dụng II.
@@ -43,7 +49,9 @@ Trong đó fc là ứng suất bản cánh chịu nén do:
 
 A.6 Oằn cục bộ bản bụng. Khi độ mảnh bản bụng D/tw của HSS vượt λpw, phải kiểm toán oằn cục bộ bản bụng. Sức kháng uốn danh định, pt (270):
 
-Pt (270) cho sức kháng uốn khi oằn cục bộ bản bụng, dạng đầy đủ chưa khóa.
+Pt (270), đã soi ảnh tr.157, sức kháng uốn khi oằn cục bộ bản bụng:
+
+`Mn = Mp − (Mp − Fy·S)·(0,305·(D / tw)·√(Fy / E) − 0,738) ≤ Mp` (270)
 
 Với `λpw = 2,42·√(E / Fy)` (pt 271). Bản in ghi "2,42".
 
@@ -51,7 +59,7 @@ Trong đó:
 - D: khoảng cách tịnh giữa các bản cánh trừ bán kính góc lượn bên trong ở hai mép thành hộp (mm).
 - tw: chiều dày thiết kế của bản thành hộp chịu nén, lấy bằng **0,93** lần chiều dày cánh danh định đối với HSS tổ hợp hàn điện, và chiều dày danh định trong các trường hợp khác.
 
-Ghi chú: pt 264, 268, 269, 270 có dạng phức tạp, chưa khóa đầy đủ. Xem mục D.
+Ghi chú: pt 264, 268, 269, 270 đã soi ảnh và khớp với các mục trên.
 
 ## B. Ống tròn không liên hợp — Điều 12.2.2.3 (tr.157–158)
 
@@ -66,19 +74,15 @@ B.3 Theo giới hạn chảy, pt (272):
 Trong đó: D đường kính ngoài (mm); t chiều dày thành ống (mm); Mp mô men dẻo (N·mm); Z mô men tĩnh mặt cắt (mm³).
 
 B.4 Với các mặt cắt có D/t vượt **0,07·E / Fy**, phải kiểm tra khả năng chịu oằn cục bộ. Theo điều kiện oằn cục bộ:
-- Nếu `D / t ≤ 0,31·E / Fy`: pt tiếp theo (tr.158). Chưa khóa đầy đủ. Xem mục D.
+- Nếu `D / t ≤ 0,31·E / Fy`: pt (273), xem Đợt 29 (mục A của đợt 29), đã soi ảnh tr.158.
 
 ## C. Lỗi in và điểm cần lưu ý
 
-- **Pt (264)–(270) (tr.156–157):** dạng công thức chưa khóa đầy đủ. Các pt này có biểu thức trừ và chia, text trích không đủ rõ.
-- **Pt (266)–(267) (tr.156):** bản in ghi "1,12" và "1,40" cho λpf và λrf (HSS). Pt 238 đợt 14 ghi λf = bfc/(2tfc). Hai định nghĩa khác nhau. Ghi nguyên văn.
-- **Pt (271) (tr.157):** bản in ghi 2,42, trong khi λpf của pt 266 dùng 1,12. Hai giới hạn khác nhau cho hai đại lượng khác nhau. Ghi nguyên văn.
+- **Pt (266)–(267) (tr.156):** bản in ghi `λpf = 1,12·√(E/Fy)` và `λrf = 1,40·√(E/Fy)` cho HSS. Đã soi ảnh, khớp. Đây là giới hạn cho cánh hộp chịu nén, khác với pt 238 của đợt 14 (`λf = bfc/(2tfc)`). Ghi nguyên văn.
+- **Pt (271) (tr.157):** `λpw = 2,42·√(E/Fy)` là giới hạn độ mảnh của bản bụng (không phải cánh). Đã soi ảnh, khớp.
 - **Điều 12.2.2.3 (tr.157):** "0.45E/Fy" dùng dấu chấm. Ghi nguyên văn.
-- **Điều 12.2.2.2 (tr.156):** "Khi xét đến oằn cục bộ bản cánh..." — ghi nguyên văn.
+- **Điều 12.2.2.2 (tr.156):** "Khi xét đến oằn cục bộ bản cánh..." Ghi nguyên văn.
 
 ## D. Chưa khóa (đợt sau)
 
-- Dạng đầy đủ pt (264), (268), (269), (270), (273) và các điều kiện tương ứng.
-- Điều 12.2.2.3 tiếp (tr.158), Điều 12.2.2.4 trở đi (tr.158–).
-- Điều 12.2.3 (cấu kiện liên hợp chịu uốn, CFST, tr.159–165), Điều 12.3 (cắt cấu kiện liên hợp, tr.166).
-- Điều 13 (tr.167–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
+- Điều 12.2.2.3 tiếp (tr.158) và Điều 12.2.2.4 trở đi: xem đợt 29.
