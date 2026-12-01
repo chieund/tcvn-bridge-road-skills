@@ -71,6 +71,29 @@ class Part11Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part10Batch2Reference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-10-nen-mong.md").read_text(encoding="utf-8")
+
+    def test_tables_present_with_page(self):
+        for t, page in [(13, 42), (14, 49), (17, 52), (18, 53), (19, 53),
+                        (20, 53), (21, 70)]:
+            self.assertRegex(self.TEXT, rf"Bảng {t}\b.*tr\.\s*{page}")
+
+    def test_table17_rows_locked_to_print(self):
+        # Bảng 17, tr.52 — đã soi ảnh trang 2026-12-01
+        for row in ["| 0 | 5,14 | 1,0 | 0,0 | 23 | 18,1 | 8,7 | 8,2 |",
+                    "| 7 | 7,2 | 1,9 | 0,7 | 30 | 30,1 | 18,4 | 22,4 |",
+                    "| 22 | 16,9 | 7,8 | 7,1 | 45 | 133,9 | 134,9 | 271,8 |"]:
+            self.assertIn(row, self.TEXT)
+
+    def test_table21_pm(self):
+        self.assertIn("| 3B | **0,8** | **0,4** | **0,3** |", self.TEXT)
+        self.assertIn("| 5B | **1,0** | **0,85** | **0,7** |", self.TEXT)
+
+    def test_no_tables_15_16_noted(self):
+        self.assertIn("không có Bảng 15 và Bảng 16", self.TEXT)
+
+
 class Part14Reference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-14-goi-khe.md").read_text(encoding="utf-8")
 

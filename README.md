@@ -7,7 +7,7 @@ Skill làm các việc sau:
 
 - Tra tải trọng HL-93, hệ số xung kích IM và hệ số làn.
 - Tra hệ số phân bố hoạt tải cho từng dầm.
-- Tra hệ số sức kháng của bê tông (Phần 5) và của nền móng (Phần 10).
+- Tra hệ số sức kháng của bê tông (Phần 5) và của nền móng (Phần 10). Tra sức kháng và lún móng nông (Phần 10).
 - Tra hệ số sức kháng và yêu cầu kiểm tra mố, trụ, tường chắn và tường đất có cốt (Phần 11).
 - Tra yêu cầu thiết kế khe co giãn và gối cầu: PTFE, gối chậu, gối cao su (Phần 14).
 - Chọn kích thước sơ bộ cho dầm và bản mặt cầu.
@@ -123,7 +123,7 @@ Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khu
 | [`phan-2-3-tai-trong.md`](skills/thiet-ke-cau-11823/references/phan-2-3-tai-trong.md) | HL-93 (35/145/145 kN), IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng |
 | [`phan-4-phan-bo.md`](skills/thiet-ke-cau-11823/references/phan-4-phan-bo.md) | Hệ số phân bố hoạt tải g cho dầm giữa và dầm biên, cầu chéo, dầm ngang, cầu bản, xe quá tải |
 | [`phan-5-betong.md`](skills/thiet-ke-cau-11823/references/phan-5-betong.md) | φ theo chế độ phá hoại, εcu và α1/β1, Ec/fr/Es, uốn BTCT và DƯL, lực cắt 4 phương pháp, Mcr, As,min, nứt, mỏi |
-| [`phan-10-nen-mong.md`](skills/thiet-ke-cau-11823/references/phan-10-nen-mong.md) | φ theo đất nền (Bảng 8–12), cọc đóng Điều 7.3.8, nhóm cọc và sức kháng nhổ, cọc khoan nhồi Điều 8.3.5 |
+| [`phan-10-nen-mong.md`](skills/thiet-ke-cau-11823/references/phan-10-nen-mong.md) | φ theo đất nền (Bảng 8–12), móng nông Điều 6 (sức kháng nén Bảng 17–20, lún, Bảng 13–14, trượt), cọc đóng Điều 7.3.8, nhóm cọc và sức kháng nhổ, Pm Bảng 21, cọc khoan nhồi Điều 8.3.5, Phụ lục B (IGM) |
 | [`phan-11-mo-tru.md`](skills/thiet-ke-cau-11823/references/phan-11-mo-tru.md) | φ tường chắn (Bảng 1) và TTGH đặc biệt, sức kháng ép, lệch tâm, xói ngầm, ổn định tổng thể, trụ, tường hẫng, tường neo, tường MSE (Bảng 2–4, ăn mòn, động đất), tường mô đun |
 | [`phan-14-goi-khe.md`](skills/thiet-ke-cau-11823/references/phan-14-goi-khe.md) | Khe co giãn (khe hở, răng lược, khe mô đun MBJS Bảng 2–3), gối cầu: Bảng 4 chọn gối, PTFE Bảng 5–6, mặt trượt cong, gối chậu, gối cao su phương pháp A và B (Bảng 7), đồng thiếc Bảng 8, gối đĩa, dẫn hướng |
 | [`nguon-chuan.md`](skills/thiet-ke-cau-11823/references/nguon-chuan.md) | Link tải 12 PDF gốc và trạng thái hiệu lực trên VSQI |
