@@ -796,7 +796,20 @@ class Part6AppendixMapReference(unittest.TestCase):
 
     def test_appendix_structure_and_limits(self):
         for s in ["Phụ lục A", "Phụ lục B", "Phụ lục C", "Phụ lục D",
-                  "0,85·f'c", "Bảng D1", "Bảng D2", "485 MPa", "10°", "20°"]:
+                  "485 MPa", "10°", "20°"]:
+            self.assertIn(s, self.TEXT)
+
+
+class Part6AppendixDReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-phu-luc-d.md").read_text(encoding="utf-8")
+
+    def test_table_d1_and_d2_rows(self):
+        for s in ["| I | Trên bản bụng |", "| VII | Bản bê tông, trên `Prt` |",
+                  "| I | Ở bản bụng |", "| II | Ở bản cánh trên |",
+                  "`Fyf = MD1/SNC + MD2/SLT + MAD/SST` (D1)", "`My = MD1 + MD2 + MAD` (D2)",
+                  "`Dc = [(−fc) / (|fc| + ft)] · d − tfc ≥ 0` (D3)",
+                  "(D22)", "(D23)", "(D24)", "(D8)", "(D12)", "(D16)", "(D17)", "(D18)",
+                  "(D19)", "(D20)", "(D21)"]:
             self.assertIn(s, self.TEXT)
 
 
