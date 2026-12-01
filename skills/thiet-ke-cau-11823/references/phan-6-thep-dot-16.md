@@ -5,7 +5,7 @@
 > Đợt 16 khóa: Điều 10.6.2.3 (phần cuối, pt 115), Điều 10.6.3–10.6.4 (chuyển tới Điều 10.9 và 10.10.4), Điều 10.7 (mặt cắt liên hợp chịu mô men uốn dương: đặc chắc pt 116–119, không đặc chắc pt 120–123, tính dẻo pt 124).
 > Đợt 1–15: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-15.md`.
 > CHƯA khóa: Điều 10.8 (mặt cắt liên hợp chịu mô men âm), Điều 10.9 (sức kháng cắt), Điều 10.10 (neo chống cắt), Điều 10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.112 (pt 115–116), tr.113 (pt 117–119). Pt 120–124 (tr.113–114) chép từ text.
+> Đã soi ảnh: tr.112 (pt 115–116), tr.113 (pt 117–119), tr.113–114 (pt 120–124). Khớp với bản ghi, trừ pt 124 đã sửa về `Dp ≤ 0,42·Dt`.
 
 ## A. Điều 10.6.2.3 — tiếp theo (tr.112)
 
@@ -59,7 +59,7 @@ Trong đó:
 
 Ngoại lệ của pt 119: khi nhịp đang xét và mọi mặt cắt gần trụ giữa thỏa Điều B2 Phụ lục B, **và** giá trị θRL phù hợp theo Điều B2 Phụ lục B vượt **0,009 rad** ở mọi mặt cắt gần trụ giữa, thì sức kháng uốn danh định không bị giới hạn theo pt 119.
 
-C.3 Mặt cắt không đặc chắc — Điều 10.7.2 (tr.113–114). Chép từ text, chưa soi ảnh tr.114.
+C.3 Mặt cắt không đặc chắc — Điều 10.7.2 (tr.113–114). Đã soi ảnh tr.113–114.
 
 C.3.1 Tổng quát — Điều 10.7.2.1:
 - Bản cánh chịu nén ở TTGH cường độ phải thỏa:
@@ -87,7 +87,7 @@ C.4 Yêu cầu về tính dẻo — Điều 10.7.3 (tr.114). Chép từ text.
 
 Mặt cắt đặc chắc và không đặc chắc phải thỏa:
 
-`Dp / Dt ≤ 0,42` (pt 124)
+`Dp ≤ 0,42·Dt` (pt 124)
 
 Trong đó: Dp là khoảng cách từ đỉnh bản bê tông tới trục trung hòa của mặt cắt liên hợp khi xuất hiện mô men dẻo (mm). Dt là tổng chiều cao mặt cắt liên hợp (mm).
 
@@ -98,7 +98,7 @@ Trong đó: Dp là khoảng cách từ đỉnh bản bê tông tới trục trun
 - **Pt (117)–(119) (tr.113, đã soi ảnh):** Dp, Dt, Mp được định nghĩa rõ. Không có lỗi ký hiệu.
 - **Pt (119) (tr.113):** ngoại lệ dùng θRL, chỉ tham chiếu Điều B2 Phụ lục B. Chưa khóa Phụ lục B.
 - **Điều 10.7.2.1 (tr.113–114):** ký hiệu fℓ trong pt (121) được ghi bằng chữ "λf" trong danh sách ký hiệu tr.114. Ghi nguyên văn.
-- **Pt (120)–(124), chép từ text (tr.113–114):** chưa soi ảnh. Trước khi dùng cho hồ sơ, soi lại.
+- **Pt (120)–(124) (tr.113–114):** đã soi ảnh. Pt 124 là `Dp ≤ 0,42·Dt`, bản ghi cũ ghi `Dp/Dt ≤ 0,42` đã sửa.
 
 ## E. Chưa khóa (đợt sau)
 
