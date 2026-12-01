@@ -743,6 +743,17 @@ class Part6FatigueTable3Reference(unittest.TestCase):
         self.assertIn("1,28 × 10¹¹", self.TEXT)
 
 
+class Part6FatigueTable3ContinuedReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-mo-bang3-tiep.md").read_text(encoding="utf-8")
+
+    def test_fatigue_constants_and_limits(self):
+        for s in ["| B′ | 20,0 |", "| E″ | 1,28 |", "| Bulông M164M (A325M) chịu kéo dọc trục | 5,61 |",
+                  "| B′ | 83 |", "| E′ | 18 |", "| Bulông M164M (A325M) chịu kéo dọc trục | 214 |",
+                  "`(ΔF)n = (A / N)^(1/3)` (pt 3)", "`N = (365)·(75)·n·(ADTT)SL` (pt 4)",
+                  "khe hở tối thiểu 25 mm", "| 1,0 (cả hai cột) | 1,0 (cả hai cột) |"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
