@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf` (83 trang). Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 1 (phạm vi), 2 (tài liệu viện dẫn, không số liệu), 3 (thuật ngữ), 4 (đất và vật liệu), 5 (trạng thái giới hạn và hệ số sức kháng, Bảng 1–2–3), 6 (qui định thiết kế chung, Bảng 4).
 > Trạng thái kiểm chứng: Bảng 1, 2, 3, 4, 5.6.4 và pt (1) đã soi ảnh tr.13–21. Các đoạn văn còn lại chép từ text trích PDF, chưa soi ảnh.
-> CHƯA khóa: Điều 6.8 trở đi (tr.22) và Điều 7–14 (tr.22–83), xem mục F.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 > Lưu ý: text trích PDF có lỗi chữ (ví dụ "Tng quát", "Chiu dc"). Số liệu dưới đây đối chiếu với ảnh trang.
 
 ## A. Phạm vi và thuật ngữ — Điều 1, 3 (tr.8, 10–11)
@@ -200,8 +200,8 @@ Ký hiệu: S đường kính ống cống (mm); Bc đường kính ngoài hoặ
 - Ống đường kính từ 600 mm đến 1800 mm: cự ly tối thiểu bằng **một nửa** đường kính ống.
 - Ống đường kính lớn hơn 1800 mm: cự ly nên là **900 mm**.
 
-### D.8 Các điều còn lại (chưa đọc ảnh)
-- 6.8 Xử lý đầu cống (6.8.1 tổng quát, 6.8.2 cống mềm xây chéo), 6.9 Các điều kiện gỉ và bào mòn: tr.22 trở đi, xem đợt sau.
+### D.8 Các điều còn lại
+- 6.8 Xử lý đầu cống và 6.9 Các điều kiện gỉ và bào mòn (tr.22) đã chép từ text, xem `phan-12-cong-kim-loai.md` mục A.
 
 ## E. Lỗi in và điểm cần lưu ý
 
@@ -211,6 +211,6 @@ Ký hiệu: S đường kính ống cống (mm); Bc đường kính ngoài hoặ
 - **Điều 6.2.2.2 (tr.18):** "Phần 26 và 27, Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD" là tham chiếu bản in.
 - **Điều 4.2.6 (tr.12):** giá trị 450 MPa và 480 MPa chép từ text trích, chưa soi ảnh tr.12.
 
-## F. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 6.8–6.9 (tr.22), Điều 7 (tr.22–26), Điều 8 (từ tr.26), Điều 9–14 (đến tr.83). Chưa soi ảnh và chưa đọc hết text.
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

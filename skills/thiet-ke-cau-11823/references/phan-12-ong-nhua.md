@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 12.1–12.3.4 (tổng quát, TTGH sử dụng, đặc trưng cơ học, lực nén pt 64–68, Bảng 21–22), 12.3.5 (sức kháng vách, pt 69–71, Bảng 23, ổn định cục bộ pt 72–77, ứng biến kết hợp pt 78–82, Bảng 24). Mục 12.3.6 trở đi chưa khóa.
 > Đợt trước: `phan-12-cong-hop-btct.md` (Điều 11).
 > Trạng thái kiểm chứng: Bảng 21–24, pt (64)–(82) và Hình 13 soi ảnh tr.62–69. Bảng 22 và 24 đã chép lại từ ảnh, không dùng text layer.
-> CHƯA khóa: Phụ lục A (tr.76–84+), xem `phan-12-ba-mat-ban.md` mục F. Điều 12.3.6 đã khóa ở mục G.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát và TTGH sử dụng — Điều 12.1–12.2 (tr.61)
 
@@ -306,8 +306,6 @@ Chú thích bảng:
 
 - Pt (83) ghi trong bản in dạng `FF = S²/EI`; ghi theo ảnh.
 
-## H. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 13 Tấm áo hầm bằng thép: xem `phan-12-tam-ao-ham-thep.md`.
-- Điều 14 Ba mặt bản bê tông đúc sẵn: xem `phan-12-ba-mat-ban.md`.
-- Phụ lục A (từ tr.76): xem mục F của `phan-12-ba-mat-ban.md`.
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

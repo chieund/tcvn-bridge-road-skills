@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 10.4.2.4.3 (cốt thép chịu uốn tối đa không có cốt đai, pt 32–35), 10.4.2.4.4 (cốt thép khống chế bề rộng vết nứt, pt 36–41, Bảng 17), 10.4.2.4.5 (lớp bê tông bảo vệ), 10.4.2.5 (sức kháng cắt không có cốt đai hướng tâm, pt 42–50), 10.4.2.6 (sức kháng cắt có cốt đai hướng tâm, pt 51–55), 10.4.2.7.1 (neo cốt đai chịu kéo hướng tâm, bắt đầu).
 > Đợt trước: `phan-12-cong-btct.md` (Điều 10.1–10.4.2.4.2).
 > Trạng thái kiểm chứng: pt (32)–(55), Bảng 17 soi ảnh tr.48–52. Văn xuôi tr.48–52 đã khớp ảnh.
-> CHƯA khóa: Điều 10.4.2.7.1 phần sau và 10.4.2.7.2 trở đi (tr.52–…), 10.4.3 (phương pháp gián tiếp), Điều 11–14 (đến tr.83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Cốt thép chịu uốn tối đa không có cốt đai — Điều 10.4.2.4.3 (tr.48)
 
@@ -160,6 +160,6 @@ Khi bố trí cốt đai chịu kéo hướng tâm, phải neo các cốt đai v
 - **Điều 10.4.2.5 (tr.50):** `Mn/(Vud) = 3,0` ghi theo bản in (ảnh ghi "Mn / (Vud) = 3,0").
 - **Điều 10.4.2.4.5 (tr.50):** văn xuôi chép từ text trích, đã khớp ảnh tr.50.
 
-## H. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 10.4.2.7.1 phần sau, 10.4.2.7.2 trở đi (tr.52–…), Điều 10.4.3 (gián tiếp), Điều 10.4.4 và sau (tr.52–…), Điều 11–14 (đến tr.83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

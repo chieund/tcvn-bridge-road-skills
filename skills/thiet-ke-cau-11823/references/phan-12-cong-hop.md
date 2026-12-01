@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 9.1 (tổng quát, sườn tăng cường), 9.2 (tải trọng), 9.3 (TTGH sử dụng), 9.4 (sức kháng: mô men tĩnh tải và hoạt tải, mô men dẻo, hệ số đất phủ, phản lực móng, bản giảm tải), 9.5 (thi công), Bảng 7–13, Hình 6–7.
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-cong-kim-loai.md` (Điều 6.8–7), `phan-12-ban-mong-nhip-lon.md` (Điều 8).
 > Trạng thái kiểm chứng: Bảng 7, 8, 9, 10, 11, 12, 13, pt (12)–(22) đã soi ảnh tr.35–40. Điều 9.1, 9.2–9.4.1 chép từ text, đã soi ảnh tr.35–36 (văn xuôi khớp). Hình 6, 7 là sơ đồ.
-> CHƯA khóa: Điều 10 (cống bê tông cốt thép, từ tr.40) trở đi.
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát và sườn tăng cường — Điều 9.1 (tr.34–35)
 
@@ -187,6 +187,6 @@ Hồ sơ thiết kế quy định thi công và lắp đặt theo đúng Phần 
 - **Pt (12) (tr.36):** ảnh ghi `(g × 10⁹)` trước `γS`. Ghi nguyên văn.
 - **Điều 9.4.4 (tr.38):** công thức `CH` là `1,15 − (H−420)/4200` theo ảnh; ghi nguyên văn.
 
-## F. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 10 cống bê tông cốt thép từ tr.40 (10.1, 10.2 Bảng 14–15 đã thấy text tr.41–42, chưa soi ảnh), Điều 11–14 (tr.42–83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.

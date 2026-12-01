@@ -5,7 +5,7 @@
 > Phạm vi file này: Điều 10.1 (tổng quát), 10.2 (tải trọng: lắp đặt chuẩn, trọng lượng chất lỏng, hoạt tải, pt 23–26, Bảng 16 và Hình 8), 10.3 (TTGH sử dụng, vết nứt), 10.4.1–10.4.2.4.2 (sức kháng, phân bố áp lực, hệ số chế tạo, cốt thép chịu uốn và cốt thép tối thiểu, pt 27–31).
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-cong-kim-loai.md` (Điều 6.8–7), `phan-12-ban-mong-nhip-lon.md` (Điều 8), `phan-12-cong-hop.md` (Điều 9).
 > Trạng thái kiểm chứng: pt (23)–(31) và Bảng 16 soi ảnh tr.43–47. Bảng 14–15 (chuẩn lắp đặt, tr.41–42), 10.2.2–10.4.1 và 10.4.2.1–10.4.2.3 chép từ text, chưa soi ảnh các trang đó.
-> CHƯA khóa: Điều 10.4.2.4.3 trở đi (pt 32, tr.48) và Điều 10.4.3 (phương pháp gián tiếp), Điều 11–14 (tr.48–83).
+> Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ## A. Tổng quát và TTGH sử dụng — Điều 10.1, 10.3 (tr.40, 45)
 
@@ -146,6 +146,6 @@ Ký hiệu: `Si` đường kính trong hoặc khẩu độ ngang của ống (mm
 - **Điều 10.4.2.4.3 (tr.48):** công thức `Frt` chép từ text trích, chưa đối chiếu ảnh. Không dùng cho đến khi soi ảnh tr.48.
 - **Bảng 14–15 (tr.41–42):** chép từ text trích, chưa soi ảnh.
 
-## E. Chưa khóa (đợt sau)
+## Trạng thái phần tiếp theo
 
-- Điều 10.4.2.4.3 phần còn lại (tr.48), 10.4.2.4.4 trở đi (tr.49–50), 10.4.3 phương pháp gián tiếp, Điều 10.4.4 đến hết Điều 10 (tr.49–…), Điều 11–14 (đến tr.83).
+- Các điều tiếp theo đã khóa ở file Phần 12 khác, xem `SKILL.md` mục 2 và 7.
