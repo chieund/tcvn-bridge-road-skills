@@ -814,6 +814,17 @@ class Part12BoxCulvertReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12ConcreteCulvertReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-btct.md").read_text(encoding="utf-8")
+
+    def test_concrete_culvert_equations_and_tables(self):
+        for s in ["`WE = g · Fe · γs · Bc · H × 10⁻⁹` (23)", "`h2 = (1,5·A2) / [(d)·(1 + v) + (2e)]` (26)",
+                  "| VAF (hiệu ứng vòm thẳng đứng) | 1,35 | 1,40 | 1,40 | 1,45 |",
+                  "`As ≥ 2,26×10⁻⁵ · (Si + h)² / fy ≥ 0,15` (29)", "`g = 0,85·f'c` (28)",
+                  "không ít hơn 1760 kg/m³", "**0,25 mm**", "**10°**", "**840 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
