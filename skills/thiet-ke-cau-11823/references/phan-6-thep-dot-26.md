@@ -2,14 +2,18 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 26 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 11.8.2.3 phần cuối (pt 246, tr.149), Điều 11.8.3 (sức kháng bản cánh chịu kéo, pt 247, tr.149), Điều 11.9 (sức kháng cắt thành hộp, pt 248, tr.150), Điều 11.10 (neo chống cắt của hộp, tr.150–151), Điều 11.11 (sườn tăng cứng thành hộp và bản cánh nén, pt 249–251, tr.151–152).
+> Đợt 26 khóa (đã soi ảnh tr.149–152 cho pt 246, 248–251): Điều 11.8.2.3 phần cuối (pt 246, tr.149), Điều 11.8.3 (sức kháng bản cánh chịu kéo, pt 247, tr.149), Điều 11.9 (sức kháng cắt thành hộp, pt 248, tr.150), Điều 11.10 (neo chống cắt của hộp, tr.150–151), Điều 11.11 (sườn tăng cứng thành hộp và bản cánh nén, pt 249–251, tr.151–152).
 > Đợt 1–25: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-25.md`.
 > CHƯA khóa: Điều 12 (tr.152–166), Điều 13 (tr.167–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), các phụ lục. Đợt này chưa soi ảnh.
-> Lưu ý: toàn bộ đợt này dựa trên text trích PDF. Cần soi tr.149–152 trước khi dùng cho hồ sơ.
+> Lưu ý: pt 246, 248, 249, 250, 251 đã soi ảnh (xem mục A, B đã sửa). Các mục khác vẫn cần đối chiếu theo mục G.
 
 ## A. Sườn tăng cứng dọc, pt (246) — Điều 11.8.2.3 phần cuối (tr.149)
 
-Pt (246) xác định ks, hệ số ổn định cắt của tấm có sườn tăng cứng dọc. Dạng đầy đủ chưa khóa: text trích không đủ rõ để chép công thức. Có ràng buộc `ks ≤ 5,34`. Cần soi ảnh tr.149.
+Pt (246) xác định ks, hệ số ổn định cắt của tấm có sườn tăng cứng dọc, đã soi ảnh tr.149:
+
+`ks = [5,34 + 2,84·(Is / (w·t³fc))^(1/3)] / (n + 1)² ≤ 5,34` (246)
+
+Ký hiệu `w` trong pt (246) không được định nghĩa trong trang 149 của bản in. Cần đối chiếu với pt 244–245 trước khi dùng.
 
 - Is: mô men quán tính của một sườn tăng cứng dọc lấy với trục song song bản cánh và đi qua chân sườn tăng cứng (mm⁴).
 - n: số sườn tăng cứng dọc cách đều.
@@ -43,7 +47,7 @@ Pt (246) xác định ks, hệ số ổn định cắt của tấm có sườn t
 - Khi kiểm tra số lượng neo theo TTGH cường độ: diện tích mặt cắt ngang phần thép của mặt cắt hộp và diện tích có hiệu của bản bê tông liên hợp dùng để xác định P theo pt 173, 174, 178, 179 (đợt 20).
 - Neo trên bản mặt hộp liên hợp phân bố đều trên bề rộng bản cánh mặt hộp. Khoảng cách lớn nhất theo phương ngang St giữa các neo, pt (249):
 
-  `St ≤ (k·E) / (R1·Fyf)` (pt 249, dạng đọc từ text, chưa soi ảnh)
+  `(st / tf)·√(Fyf / (k·E)) ≤ R1` (249), đã soi ảnh tr.151.
 
   Trong đó: k hệ số ổn định của tấm chịu ứng suất pháp phân bố đều theo Điều 11.8.2. R1 tỷ số độ mảnh giới hạn của bản cánh mặt hộp theo pt 238.
 
@@ -69,7 +73,7 @@ E.2 Sườn tăng cứng dọc cho bản cánh chịu nén — Điều 11.11.2 (
 
 - Mô men quán tính Iι của mỗi sườn tăng cứng quanh trục song song bản mặt hộp và đi qua chân sườn phải thỏa, pt (251):
 
-  Pt (251) chưa khóa: text trích không đủ rõ để chép công thức. Có dạng ràng buộc liên quan ψ, λ và wt³. Xem mục F.
+  Pt (251), đã soi ảnh tr.152: `Iλ ≥ ψ·W·t³fc` (251), với `ψ = 0,125·k³` khi n = 1 và `ψ = 1,120·k³` khi n = 2. Biến `k` theo pt 244–245, `1,0 ≤ k ≤ 4,0`.
 
   Trong đó:
   - ψ = 0,125·k³ khi n = 1.
@@ -80,11 +84,11 @@ E.2 Sườn tăng cứng dọc cho bản cánh chịu nén — Điều 11.11.2 (
 
 ## F. Lỗi in và điểm cần lưu ý
 
-- **Pt (246), (249), (251) (tr.149, 151–152):** dạng đọc từ text, chưa soi ảnh. Không dùng cho hồ sơ trước khi soi lại.
-- **Điều 11.11.2 (tr.152):** ψ có hai giá trị (0,125·k³ và 1,120·k³). Có thể là lỗi in (1,120 hay 0,120). Ghi nguyên văn, xem thêm khi soi ảnh.
+- **Pt (246), (249), (251) (tr.149, 151–152):** đã soi ảnh. Pt 249 đã sửa theo ảnh (căn và ký hiệu k, E, Fyf nằm trong căn, không phải phân số trực tiếp như bản ghi cũ).
+- **Điều 11.11.2 (tr.152):** ảnh ghi ψ = 1,120·k³ cho n = 2. Phù hợp với pt 245 (0,894 ≈ 1/1,12). Ghi nguyên văn.
 - **Điều 11.9 (tr.150):** "bfc hoặc bft" và "18·tf" chép từ text.
 - **Điều 11.10 (tr.151):** "Biên độ lực cắt mỏi hướng tâm ... Ffat1 ... có thể bỏ qua" — chép từ text.
-- **Mục D (Điều 11.10):** pt 249 dùng R1 (không phải R1 trong pt 238) — chép từ text; cần xác nhận ký hiệu.
+- **Mục D (Điều 11.10):** pt 249 dùng R1 theo định nghĩa "tỷ số độ mảnh giới hạn của bản cánh mặt hộp, theo pt 238" (ảnh tr.151). Đã đối chiếu.
 
 ## G. Chưa khóa (đợt sau)
 
