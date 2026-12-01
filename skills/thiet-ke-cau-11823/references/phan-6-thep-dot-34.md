@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 34 khóa (chép từ text trích PDF, chưa soi ảnh đợt này): Điều 13.2.4.2 (kích thước lỗ, Bảng 13, tr.172), 13.2.5 (quy cách bulông, tr.172), 13.2.6 (khoảng cách bulông, pt 318–320, Bảng 14, tr.173–174), 13.2.7 (sức kháng cắt bulông, pt 321–322, tr.174–175), 13.2.8 (sức kháng trượt, pt 323, Bảng 15–17, tr.175–176).
+> Đợt 34 khóa (đã soi ảnh tr.172–176 cho pt 318–323 và Bảng 13–17): Điều 13.2.4.2 (kích thước lỗ, Bảng 13, tr.172), 13.2.5 (quy cách bulông, tr.172), 13.2.6 (khoảng cách bulông, pt 318–320, Bảng 14, tr.173–174), 13.2.7 (sức kháng cắt bulông, pt 321–322, tr.174–175), 13.2.8 (sức kháng trượt, pt 323, Bảng 15–17, tr.175–176).
 > Đợt 1–33: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-33.md`.
 > CHƯA khóa: Điều 13.2.9 trở đi (tr.177–180): ép tựa, kéo, kéo và cắt; Điều 13.3 (hàn, tr.180–183); 13.4–13.7 (tr.183–191); Điều 14 (tr.192–202); Điều 6.1 (mỏi, tr.36–59); phụ lục.
-> Lưu ý: toàn bộ đợt này chưa soi ảnh. Bảng 13–17 là bảng số, cần soi tr.172–176 trước khi dùng cho hồ sơ.
+> Lưu ý: đã soi ảnh Bảng 14, 15, 16, 17 và pt 318, 321–323. Pt 319 và 320 đã đọc từ ảnh nhưng cấu trúc phân số cần đối chiếu (xem mục F).
 
 ## A. Kích thước lỗ lớn nhất — Điều 13.2.4.2, Bảng 13 (tr.172)
 
@@ -46,7 +46,11 @@ C.2 Cự ly tối đa của bulông chống thấm mối nối — Điều 13.2.
 
 - Nếu có tuyến trục thứ hai bố trí so le đều đặn với tuyến tim kề mép tự do, khoảng cách không nhỏ hơn `38 + 4,0·t`, cự ly tính so le S giữa hai tuyến tim phải thỏa, pt (319):
 
-  Pt (319): ràng buộc cự ly so le S theo g và t. Dạng đầy đủ chưa khóa: text trích không đủ rõ. Cự ly tính so le không nhỏ hơn một nửa yêu cầu tuyến tim đơn.
+  Pt (319), đã soi ảnh tr.173:
+
+  `S ≤ 100 + 40·t·(3,0·g / 4,0) ≤ 175` (319)
+
+  ⚠ Ảnh ghi "40·t" trước nhóm `(3,0g/4,0)`. Cấu trúc này có thể là in thiếu nhân tử. Đối chiếu trước khi dùng. Cự ly tính so le không nhỏ hơn một nửa yêu cầu tuyến tim đơn.
 
 - Trong đó: t chiều dày tấm ốp ngoài hoặc thép hình, lấy giá trị nhỏ hơn (mm). g khoảng cách giữa các bulông (mm).
 
@@ -54,7 +58,11 @@ C.3 Cự ly tối đa bulông liên kết - ghép mặt cắt tổ hợp — Đi
 - Bulông ghép dùng trong cấu kiện có mặt cắt ghép nối tổ hợp cơ khí, mặt cắt có hai tấm hoặc thép hình kẹp với nhau trở lên.
 - Cự ly giữa các bulông ghép trong cấu kiện chịu nén không vượt **12·t**.
 - Khoảng cách g giữa tuyến tim bulông liền kề không vượt **24,0·t**.
-- Bố trí so le hai tuyến trục lỗ bulông liền kề, pt (320): ràng buộc bước p theo g và t. Dạng đầy đủ chưa khóa: text trích không đủ rõ. Xem mục F.
+- Bố trí so le hai tuyến trục lỗ bulông liền kề, pt (320), đã soi ảnh tr.173:
+
+  `p ≤ 15,0·t − (3,0·g / 8,0) ≤ 12,0·t` (320)
+
+  Bước `p` là bước các lỗ so le giữa hai tuyến tim liền kề (mm).
 - Cự ly giữa các bulông trong thanh chịu kéo không vượt **2 lần** quy định của thanh chịu nén. Khoảng cách giữa các tuyến tim của thanh chịu kéo không vượt **24,0·t**.
 - Bước cự ly tối đa của đinh liên kết cho cấu kiện mặt cắt tổ hợp cơ khí không vượt trị số nhỏ nhất giữa hai yêu cầu chống ẩm và ghép tổ hợp.
 
@@ -157,9 +165,9 @@ E.5 Quy định bổ sung (tr.176):
 
 ## F. Lỗi in và điểm cần lưu ý
 
-- **Bảng 13–17 (tr.172–176):** chép từ text trích PDF. Chưa soi ảnh. Cần soi trước khi dùng.
-- **Pt (318)–(320) (tr.173–174):** pt 318 đã chép. Pt 319 và 320 chưa khóa đầy đủ vì text trích không đủ rõ. Cần soi ảnh tr.173.
-- **Điều 13.2.7 (tr.174):** "1270 mm" và "0,80" đọc từ text. Chưa soi.
+- **Bảng 13–17 (tr.172–176):** đã soi ảnh Bảng 14–17, khớp. Bảng 13 (tr.172) chưa soi lại trong đợt này.
+- **Pt (318)–(320) (tr.173):** đã soi ảnh. Pt 319 có nhân tử "40·t" cần đối chiếu (xem ⚠ ở mục C.2).
+- **Điều 13.2.7 (tr.174–175):** "1270 mm" và "0,80" đã soi ảnh, khớp.
 - **Điều 13.2.8 (tr.175):** Bảng 15 có ký hiệu "M164 (A325M)" và "M253 (A490M)" trong bản in. Ghi nguyên văn.
 - **Điều 13.2.8 (tr.176):** "vảy rỉ" và "vết sơn" là cách viết bản in. Ghi nguyên văn.
 
