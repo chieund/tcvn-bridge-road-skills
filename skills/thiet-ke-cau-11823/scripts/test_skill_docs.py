@@ -716,7 +716,7 @@ class Part6Batch39Reference(unittest.TestCase):
     TEXT = read_part("phan-6-")
 
     def test_flange_splice_and_fillers(self):
-        for s in ["`Fs = fs / Rh` (pt 348)", "`R = (1 + γ) / (1 + 2γ)` (pt 349, đọc từ text trích, chưa soi ảnh)", "**6,0 mm**",
+        for s in ["`Fs = fs / Rh` (pt 348)", "`R = (1 + γ) / (1 + 2γ)` (pt 349, đã soi ảnh tr.190)", "**6,0 mm**",
                   "**2,0 mm**", "không lớn hơn 1:2,5", "**TCVN 10309:2014**"]:
             self.assertIn(s, self.TEXT)
 
