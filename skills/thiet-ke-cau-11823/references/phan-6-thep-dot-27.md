@@ -5,7 +5,7 @@
 > Đợt 27 khóa (phần chắc chắn; các công thức đánh dấu "chưa khóa" xem mục E): Điều 12.1 (phạm vi, 12.1.2 TTGH cường độ: pt 252–253, 12.1.2.3.2), Điều 12.2.1–12.2.2.1 (cấu kiện chữ I và H: pt 257–261).
 > Đợt 1–26: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-26.md`.
 > CHƯA khóa: pt 254–256 (sức kháng cắt ống tròn, tr.154), pt 258 đầy đủ, Điều 12.2.2.2 trở đi (tr.155–), Điều 12.2.3 (CFST và cột liên hợp chịu uốn), Điều 12.3, Điều 13, Điều 14, Điều 6.1 (mỏi), phụ lục.
-> Đã soi ảnh: chưa soi ảnh đợt này. Phần text dựa trên text trích PDF. Cần soi tr.153–155 trước khi dùng cho hồ sơ.
+> Đã soi ảnh: có, tr.153–155 cho pt 252–261. Mục E ghi các chỗ còn lại.
 
 ## A. Điều 12.1 — Điều kiện áp dụng (tr.152–153)
 
@@ -46,7 +46,13 @@ B.5 Thép ống tròn — Điều 12.1.2.3.3 (tr.153–154): sức kháng cắt 
 
 `Vn = 0,5·Fcr·Ag` (pt 254)
 
-Pt (255) và (256) xác định Fcr theo D/t và Lv. Chưa khóa: text trích không đủ rõ để chép. Cần soi ảnh tr.154.
+Đã soi ảnh tr.154, pt (255) và (256):
+
+`Fcr1 = 1,6·E / √[(Lv/D)·(D/t)^(5/4)] ≤ 0,58·Fy` (255)
+
+`Fcr2 = 0,78·E / (D/t)^(3/2) ≤ 0,58·Fy` (256)
+
+Trong đó `Lv` = khoảng cách giữa các điểm lực cắt lớn nhất và bằng không (mm); `D` đường kính ngoài (mm); `t` chiều dày thiết kế thành ống (mm), lấy bằng 0,93 lần chiều dày danh định của thép mặt cắt rỗng tròn HSS hàn điện, các loại khác lấy bằng chiều dày danh định; `Ag` diện tích nguyên của mặt cắt theo chiều dày ống thiết kế (mm²).
 
 Trong đó:
 - Ag: diện tích nguyên của mặt cắt theo chiều dày ống thiết kế (mm²).
@@ -65,8 +71,11 @@ C.2 Cấu kiện hình I và H — Điều 12.2.2.1 (tr.154–155):
 Sức kháng uốn danh định đối với uốn quanh trục song song với bản bụng:
 
 - Nếu `λf ≤ λpf`: `Mn = Mp` (pt 257).
-- Nếu `λpf < λf ≤ λrf`: pt (258), dạng đầy đủ chưa khóa. Xem mục E.
-- Nếu `λf > λrf`: chưa đọc. Xem mục E.
+- Nếu `λpf < λf ≤ λrf`: pt (258), đã soi ảnh tr.155:
+
+  `Mn = [1 − (1 − Sy/Zy)·((λf − λpf) / (0,45·√(E / Fyf)))]·Fyf·Zy` (258)
+
+- Nhánh `λf > λrf` không xuất hiện trong trang 155 của bản in. ⚠ Cần soi lại trang liền kề trước khi dùng.
 
 Ký hiệu:
 - `λf = bf / (2·tf)` (pt 259).
@@ -81,22 +90,22 @@ Trong đó:
 
 Lưu ý: pt (261) λrf dùng hệ số 0,83. Pt 240 (đợt 25, mặt hộp) dùng 0,95. Hai điều khác nhau, không mâu thuẫn.
 
-Pt (258) có dạng ràng buộc theo λf, λpf, λrf, Fyf, E, Mp, Sy, Zy. Dạng đầy đủ chưa khóa: text trích không đủ rõ để chép công thức. Xem mục E.
+Pt (258), đã soi ảnh. Các biến: `Sy` mô đun mặt cắt đàn hồi quanh trục song song với bản bụng (mm³); `Zy` mô đun mặt cắt dẻo quanh trục song song với bản bụng (mm³); `Fyf` cường độ chảy nhỏ nhất của bản cánh có cường độ nhỏ hơn (MPa).
 
 Điều 12.2.2.2 (cấu kiện hình hộp): bắt đầu tr.155, chưa khóa.
 
 ## D. Lỗi in và điểm cần lưu ý
 
-- **Pt (252) (tr.153):** ký hiệu Mr vế trái và Mn vế phải. Đọc theo văn bản là Mr = φf Mn. Ghi nguyên văn.
+- **Pt (252) (tr.153):** ảnh ghi `Mn = φf·Mn` (vế trái ký hiệu Mn). Văn bản gọi vế trái là Mr. Ghi nguyên văn, cần đối chiếu ký hiệu.
 - **Pt (253) (tr.153):** Vn tham chiếu "Điều 12.3" cho bản bụng liên hợp. Chưa khóa Điều 12.3.
-- **Pt (257)–(261) (tr.154–155):** chép từ text. Cần soi ảnh tr.154–155.
+- **Pt (257)–(261) (tr.155):** đã soi ảnh, khớp.
 - **Điều 12.2.1 (tr.154):** "các quy định về oằn xoắn nằm ngang" — câu gốc. Ghi nguyên văn.
-- **Pt (254) (tr.154):** dạng Vn = 0,5·Fcr·Ag. Pt (255)–(256) chưa khóa.
+- **Pt (254)–(256) (tr.154):** đã soi ảnh, khớp.
 
 ## E. Chưa khóa (đợt sau)
 
-- Pt (255), (256) (Fcr của ống tròn, tr.154).
-- Pt (258) đầy đủ và phần λf > λrf của Điều 12.2.2.1 (tr.155).
+- Nhánh λf > λrf (Điều 12.2.2.1): chưa thấy trong bản in trang 155, cần soi lại trang liền kề.
+- Xem nhánh λf > λrf nêu trên.
 - Điều 12.2.2.2 (cấu kiện hộp, tr.155–).
 - Điều 12.2.2.3 trở đi (thép hình và ống tròn không liên hợp), Điều 12.2.3 (cấu kiện liên hợp chịu uốn, CFST), Điều 12.3 (cắt cấu kiện liên hợp, tr.166).
 - Điều 13 (tr.167–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
