@@ -5,7 +5,7 @@
 > Đợt 18 khóa: Điều 10.8.2.3 (phần cuối: f1, f2, pt 142–143, dạng không lăng trụ), Điều 10.8.3 (sức kháng bản cánh chịu kéo, pt 144), Điều 10.9.1–10.9.3.2 (sức kháng cắt bản bụng, pt 145–150).
 > Đợt 1–17: `phan-6-thep-dot-1.md` … `phan-6-thep-dot-17.md`.
 > CHƯA khóa: Điều 10.9.3.3 trở đi (khoang đầu dầm, tr.121–), phần C (pt 151–153), Điều 10.10, Điều 10.11, Điều 6.1 (mỏi), Điều 11–14.
-> Đã soi ảnh: tr.120 (pt 148–150). Pt 142–147 và phần mô tả chép từ text trích PDF.
+> Đã soi ảnh: tr.118 (pt 142–144), tr.119 (pt 145–147), tr.120 (pt 148–150). Khớp với bản ghi.
 
 ## A. Ổn định xoắn ngang — hoàn thành Điều 10.8.2.3 (tr.117–118)
 
@@ -98,8 +98,8 @@ Ghi chú: pt 149 dùng D (tổng chiều cao bản bụng) theo cùng ký hiệu
 - **Pt (146)–(147) (tr.119):** tham chiếu "pt 151, 152 hoặc 153" để tính C. Phần C (pt 151–153) chưa khóa.
 - **Điều 10.9.2 (tr.119):** "k = 5,0" trong bản in được ghi là hệ số oằn cắt, khác k của Điều 10.1.9 (bản bụng chịu nén). Ghi nguyên văn.
 - **Điều 10.9.3.1 (tr.120):** câu dài về sức kháng sau mất ổn định. Ghi nguyên văn.
-- **Pt (142)–(143) (tr.118):** chép từ text, chưa soi ảnh tr.118.
-- **Pt (145)–(147) (tr.119):** chép từ text, chưa soi ảnh tr.119.
+- **Pt (142)–(143) (tr.118):** đã soi ảnh, khớp.
+- **Pt (145)–(147) (tr.119):** đã soi ảnh, khớp.
 
 ## G. Chưa khóa (đợt sau)
 
