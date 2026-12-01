@@ -84,7 +84,7 @@ Trong đó:
 
   `2·Dcp / tw = √(E / Fyc) / (0,54·(Mp / (Rh·My)) − 0,09)²  ≤  λrw·(Dcp / Dc)` (A8)
 
-  ⚠ Dạng pt (A8) đọc từ ảnh: vế trái là `2·Dcp/tw`, vế phải là phân số có bình phương trong mẫu, và điều kiện `≤ λrw(Dcp/Dc)`. Bản in ghi theo cấu trúc này. Cần soi lại ở độ phân giải cao.
+  Đã soi lại ở 220 dpi (tr.208): ảnh ghi đúng cấu trúc trên, gồm `2·Dcp/tw` đứng trước dấu bằng, mẫu có bình phương, và điều kiện `≤ λrw(Dcp/Dc)`. Ký hiệu `λpw(Dcp)` là vế phải của phân số. Giữ nguyên bản in.
 - `λrw` = tỷ số độ mảnh giới hạn cho bản bụng không đặc chắc (A9):
 
   `λrw = 5,7·√(E / Fyc)` (A9)
@@ -193,7 +193,7 @@ Trong đó:
   `Lr = 1,95·rt·(E / Fyr)·√(J / (Sxc·h))·√(1 + √(1 + 6,76·(Fyr·Sxc·h / (E·J))²))` (A28)
 
 - `Cb` = hệ số điều chỉnh gradient mô men. Có thể tính như sau:
-  - Đối với các cấu kiện hẵng không giằng và các cấu kiện mà `Mmid/M2 > 1` hoặc `M2 = 0`: `Cb = 0` (A29). ⚠ Ảnh đọc được "0". Cần soi lại: giá trị này thường là 1,0 trong bản gốc AASHTO. Không dùng trước khi soi lại.
+  - Đối với các cấu kiện hẵng không giằng và các cấu kiện mà `Mmid/M2 > 1` hoặc `M2 = 0`: `Cb = 0` (A29). Đã soi lại ở 220 dpi (tr.211): ảnh ghi `Cb = 0`. Giữ nguyên bản in. ⚠ Giá trị khác 1,0 thường gặp, cần đối chiếu nguồn khác trước khi dùng.
   - Đối với tất cả các trường hợp khác:
 
     `Cb = 1,75 − 1,05·(M1/M2) + 0,3·(M1/M2)² ≤ 2,3` (A30)
@@ -206,7 +206,7 @@ Trong đó:
 
   `J = D·tw³/3 + (bft·tft³/3)·(1 − 0,63·tft/bft) + (bfc·tfc³/3)·(1 − 0,63·tfc/bfc)` (A32)
 
-  ⚠ Ảnh đọc hai số hạng cánh đều với `bft`, `tft`. Dạng chuẩn thường có cánh chịu nén dùng `bfc`, `tfc`. Cần soi lại ở độ phân giải cao.
+  Đã soi lại ở 220 dpi (tr.211): ảnh ghi cả hai số hạng cánh đều dùng `bft`, `tft`. Giữ nguyên bản in. ⚠ Có thể in lỗi, vì cánh chịu nén thường dùng `bfc`, `tfc`.
 
 - `rt` = bán kính quán tính có hiệu khi xét oằn do xoắn ngang (mm):
 
@@ -241,14 +241,14 @@ Trong đó:
 
 - **Tr.206, A1 (A1):** ngưỡng `5,7`. Bản ghi cũ (7,5) là sai. Đã sửa.
 - **Tr.208, A9 và A14:** `λrw = 5,7·√(E/Fyc)`. Bản ghi cũ (7,5) là sai. Đã sửa.
-- **Tr.207–208, A8:** dạng phân số đọc từ ảnh. ⚠ Soi lại.
+- **Tr.207–208, A8:** đã soi lại ở 220 dpi, khớp với ảnh.
 - **Tr.208, A10–A11:** "Điều D6.2" ghi cho `Myc`. ⚠ Có thể là in nhầm thay cho D2.
-- **Tr.211, A29:** `Cb = 0`. ⚠ Soi lại, khả năng cao là 1,0.
-- **Tr.211, A32:** hai số hạng cánh đều dùng `bft, tft`. ⚠ Soi lại.
+- **Tr.211, A29:** `Cb = 0` theo ảnh đã soi lại. ⚠ Khác giá trị thường gặp (1,0), cần đối chiếu.
+- **Tr.211, A32:** hai số hạng cánh đều dùng `bft, tft` theo ảnh đã soi lại. ⚠ Có thể in lỗi.
 - **Tr.206:** "Đối với mặt cắt liên hợp, Dc được xác định theo quy định trong Điều D6.3.1 Phụ lục D" (bản in ghi D6.3.1 ở A1, D3.1 ở A2.1 và A2.2). ⚠ Ghi nhận cả hai cách viết; tham chiếu đúng là D3.1.
 - **Tr.212, A3.3:** "Đối với chiều dài giữa hai điểm giằng … 20% chiều dài đoạn không giằng". Ghi nguyên văn.
 
 ## C. Chưa khóa (đợt sau)
 
-- Các pt có ⚠ ở trên (A8, A29, A32, tham chiếu D6.2/D6.3.1): cần soi lại ở độ phân giải cao hơn.
+- Đã soi lại A8, A29, A32 ở 220 dpi. Còn ⚠ do nghi in lỗi: A29 (Cb), A32 (bfc/bft), A10–A11 (D6.2). Cần đối chiếu nguồn khác trước khi dùng các chỗ này.
 - Không còn phần nào của Phụ lục A chưa đọc. Trang in 206–212 đã đọc hết.
