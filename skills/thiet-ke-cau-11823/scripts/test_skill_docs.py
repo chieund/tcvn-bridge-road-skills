@@ -1079,6 +1079,25 @@ class Part10SettlementGroupReference(unittest.TestCase):
         self.assertIn("không áp dụng chiết giảm kích thước", self.TEXT)
 
 
+class Part10PileMicroReference(unittest.TestCase):
+    # Điều 9 cọc siêu nhỏ (tr.116–127) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_formulas_locked(self):
+        for s in ["`RR = φ·Rn = φqp·Rp + φqs·Rs` (103)", "`Rs = π·db·αb·Lb` (106)",
+                  "`Pt = φ[π·db·αb·Lp]` (116)", "`Pu = Q − Pt` (117)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_limits_and_table_locked(self):
+        for s in ["**750 mm**", "**3,0 lần**", "**3000 mm**", "**0,29–1,00 MPa**",
+                  "**15–25 phút**", "| Cuội sỏi (lẫn cát) (chặt vừa đến rất chặt) | 0,096–0,263 |",
+                  "**5 %**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_missing_table_13_14_flagged(self):
+        self.assertIn("Bản in không có bảng số 13/14 nào trong Điều 9", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 

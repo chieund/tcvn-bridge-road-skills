@@ -250,7 +250,8 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Sức kháng ngang 7.2.4, 7.3.12, Bảng 21 Pm (tr.70). Phụ lục B tham khảo: IGM pt B1–B40.
   - Đã ghi 19 sai lệch và lỗi in (mục H). Đáng chú ý: 8.3.5 dẫn nhầm "Bảng 12"; pt (16)–(18) thiếu Ccε/log; pt (28) in Cwq thay Cwγ; Phụ lục B (B3)–(B5) nghi sai đơn vị.
   - Đợt 3: lún nhóm cọc 7.2.3.1–7.2.3.2 (pt 52–54, Hình 15–16 mô tả, mục G).
-  - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). CHƯA khóa: Phụ lục A, C, Điều 9 (cọc siêu nhỏ).
+  - Đợt 4: Điều 9 cọc siêu nhỏ (pt 103–117, Bảng 10.9.3.5.2-1 αb). Hệ số sức kháng Bảng 13–14 của Điều 9 không có trong bản in: không dùng (mục G2.6).
+  - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). CHƯA khóa: Phụ lục A (động đất), Phụ lục C (RMR).
 - **Phần 11** — TCVN 11823-11:2017 (`references/phan-11-mo-tru.md`, `phan-11-tuong-mse.md`, `phan-11-tuong-mo-dun.md`). Đã khóa Điều 1–11:
   - TTGH và φ: Bảng 1 tường vĩnh cửu (tr.14–15), TTGH đặc biệt 5.8 (tr.16).
   - Mố và tường thông thường (Điều 6): sức kháng ép, lệch tâm 2/3 và 9/10, xói ngầm 0,20/0,30, ổn định tổng thể, động đất.
