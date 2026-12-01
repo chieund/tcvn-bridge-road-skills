@@ -869,6 +869,17 @@ class Part12BoxBTCTReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12PlasticPipeReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-ong-nhua.md").read_text(encoding="utf-8")
+
+    def test_plastic_pipe_equations_and_tables(self):
+        for s in ["`TL = PF · (Do / 2)`", "`fcr = 9,24 · (R / Aeff) · √[ B′ · Rw · φs · Ms · (EI / (0,149·R³)) ]` (71)",
+                  "`λ = (w / t) · √(εyc / k) ≥ 0,673` (76)", "| 0,287 | 51,708 | 29,301 | 14,478 | 5,688 |",
+                  "| 0,496 | 3,3 | 3,8 | 3,5 | 4,5 |", "| ống PVC vách đặc, AASHTO M278 / ASTM F679 | ASTM D1784, 12364C | 3,5 | 2,6 | 41,4 | 3030 | 17,9 | 1090 | 17,2 | 1075 |",
+                  "`γB` = **1,5**"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
