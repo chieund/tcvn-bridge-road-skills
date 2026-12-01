@@ -1063,6 +1063,22 @@ class Part9ContinuationReference(unittest.TestCase):
         self.assertIn("f_lss = 1,5·f_0,5 − 0,5·f_1,5", self.TEXT)
 
 
+class Part10SettlementGroupReference(unittest.TestCase):
+    # 7.2.3.1–7.2.3.2 (tr.65–69) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-10-nen-mong")
+
+    def test_settlement_formulas_locked(self):
+        for s in ["`ρ = 30·q·I·√B / N1₆₀` (52)", "`ρ = q·B·I / (24·qc)` (53)",
+                  "`I = 1 − 0,125·(D′/B) ≥ 0,5` (54)"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_figures_and_clause_refs(self):
+        self.assertIn("Hình 15", self.TEXT)
+        self.assertIn("Hình 16", self.TEXT)
+        self.assertIn("Điều 4.6.2.4", self.TEXT)
+        self.assertIn("không áp dụng chiết giảm kích thước", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 

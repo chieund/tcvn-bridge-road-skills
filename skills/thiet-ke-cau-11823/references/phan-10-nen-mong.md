@@ -15,7 +15,8 @@
 > Đã khóa (đợt 2): **móng nông Điều 6** (tr.38–63): kích thước có hiệu, lún đàn hồi, Hough,
 > lún cố kết và thứ cấp, lún trên đá, Bảng 13, 14, 17–20, sức kháng nén pt 27–49, lệch tâm, trượt;
 > **7.2.4 và 7.3.12** sức kháng ngang, P–y, **Bảng 21** Pm; **Phụ lục B** (IGM, pt B1–B40).
-> **CHƯA khóa:** Phụ lục A (động đất), Phụ lục C (RMR), Điều 9 cọc siêu nhỏ, 7.2.3 lún nhóm cọc pt 52–53.
+> Đợt 3 (mục G): 7.2.3.1–7.2.3.2 lún nhóm cọc (pt 52–54, Hình 15–16 mô tả), tr.65–69.
+> **CHƯA khóa:** Phụ lục A (động đất), Phụ lục C (RMR), Điều 9 cọc siêu nhỏ.
 >
 > ⚠ Nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác AASHTO LRFD ấn bản khác.
 > Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in. Các biểu đồ (Hình 4–14, 18–31, B1, B3)
@@ -362,6 +363,40 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 - Hướng tải và khoảng cách: Hình 17. Tải vuông góc với một hàng: chỉ dùng hệ số < 1 khi khoảng cách **≤ 5B**;
   `Pm = 0,8` khi khoảng cách **3B**.
 - Bảng không nêu cách lấy cho khoảng cách trung gian 3B–5B. Bản in không ghi nội suy.
+
+## G. Lún nhóm cọc — Điều 7.2.3 (tr.65–69), đợt 3
+
+### G.1 Móng tương đương — 7.2.3.1 (tr.66–67)
+
+- Lún của nhóm cọc tính với giả thiết tải trọng tác dụng trên một **móng tương đương** theo độ sâu cọc đóng vào trong đất chịu lực như qui định trong **Hình 15** và **Hình 16**.
+- Lún của nhóm cọc được đánh giá cho cọc trong đất dính, đất gồm các lớp đất dính và cọc trong đất hạt rời tới xốp. Tải trọng dùng để tính lún là tĩnh tải thường xuyên tác dụng trên móng.
+- Khi dùng móng tương đương cho móng cọc **không áp dụng chiết giảm kích thước** của móng tương đương B′ và L′ như khi dùng thiết kế móng nông.
+- **Hình 15** (tr.67): phân bố ứng suất bên dưới móng tương đương đối với nhóm cọc theo Hannigan và cộng sự (2006), gồm bốn trường hợp: (a) cọc chống trong sét cứng hoặc cát trên lớp sét mềm, tại độ sâu D; (b) cọc ma sát trong sét, tại độ sâu 2/3·D; (c) cọc ma sát trong cát rắn trên các lớp sét, tại độ sâu 8/9·D, có sức kháng ép giới hạn nᴄᵤ của lớp sét; (d) cọc chịu lực ma sát và lực chống đầu cọc trong đất nhiều lớp khác nhau, tại độ sâu 2/3·D. Độ lún của nhóm cọc = độ nén của các lớp H₁, H₂, H₃ dưới áp lực phân bố biểu diễn trên hình vẽ.
+  - Chú dẫn: diện tích mặt bằng hình bao của nhóm cọc = (B)(Y); diện tích mặt bằng (B₁)(Y₁) = hình chiếu của diện tích (B)(Y) ở độ sâu phân bố áp lực. Với bệ cọc tương đối cứng, phân bố áp lực giả định thay đổi theo chiều sâu như trên; với bệ cọc mềm hoặc nhóm các bệ cọc nhỏ riêng lẻ, tính áp lực theo lý thuyết đàn hồi.
+- **Hình 16** (tr.68): vị trí móng tương đương theo Duncan và Buchignani (1976): lớp yếu phía trên, lớp tốt phía dưới; móng tương đương đặt tại độ sâu D_b (ranh giới 2D_b/3 và D_b/3) với độ dốc 1 : 2.
+
+### G.2 Tính độ lún của nhóm cọc trong đất dính — 7.2.3.2 (tr.68–69)
+
+- Dùng phương pháp xác định độ lún của móng nông để tính độ lún của nhóm cọc trong đất dính theo mô hình qui đổi ra móng tương đương như mô tả ở Hình 15 và 16.
+- Độ lún của nhóm cọc trong đất rời có thể tính như sau:
+  - khi có số liệu SPT: `ρ = 30·q·I·√B / N1₆₀` (52);
+  - khi có số liệu CPT: `ρ = q·B·I / (24·qc)` (53);
+  - hệ số ảnh hưởng sự chôn sâu có hiệu: `I = 1 − 0,125·(D′/B) ≥ 0,5` (54).
+- Ký hiệu:
+  - `ρ` độ lún của nhóm cọc (mm);
+  - `q` áp lực tịnh của móng ở tại độ sâu 2D_b/3 như chỉ trên Hình 15, áp lực này bằng tải trọng đặt ở đỉnh nhóm cọc không bao gồm trọng lượng cọc và đất ở giữa các cọc chia cho diện tích của móng tương đương (MPa);
+  - `B` bề rộng của kích thước nhỏ nhất của nhóm cọc (mm);
+  - `I` hệ số ảnh hưởng của sự chôn sâu có hiệu của nhóm cọc;
+  - `D′` chiều sâu có hiệu lấy bằng 2D_b/3 (mm);
+  - `D_b` chiều sâu cọc ngập trong lớp đất tạo ra sức kháng cọc, như minh họa trên Hình 15 (mm);
+  - `N1₆₀` số nhát búa điều chỉnh theo cả hai yếu tố áp lực chiều sâu và hiệu ứng có hiệu của búa (số nhát búa/300 mm) như qui định ở Điều 4.6.2.4;
+  - `qc` sức kháng mũi côn tĩnh (MPa).
+- Các phương pháp khác dùng để tính lún trong đất rời như phương pháp Hough nêu trong Điều 6.2.4.2 cũng có thể dùng với phương pháp móng tương đương.
+- Trị số N1₆₀ điều chỉnh hay sức kháng mũi côn phải lấy trị số trung bình trên chiều sâu bằng chiều rộng B của nhóm cọc phía dưới móng tương đương. Các pt (52) hoặc (53) chỉ dùng sự phân bố áp lực như biểu thị trên Hình 15b và Hình 16.
+
+**Ghi nhận lỗi in và điểm cần lưu ý (KHÔNG tự sửa):**
+- **Văn bản tr.68–69:** nhắc "Hình 15 b" trong khi Hình 15 có bốn phần a–d (phần b là cọc ma sát trong sét, tại 2/3·D). Ghi theo bản in, chưa đối chiếu nguồn khác.
+- **Pt (52)–(54):** công thức đọc từ ảnh; ký hiệu N1₆₀ và qc theo chú giải ngay sau pt. Không tự điền trị số khi thiếu.
 
 ## H. Sai lệch / lỗi in ấn phát hiện (ghi để đối chiếu, KHÔNG tự sửa bản in)
 
