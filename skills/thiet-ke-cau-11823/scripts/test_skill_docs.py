@@ -1037,6 +1037,23 @@ class Part9Reference(unittest.TestCase):
         self.assertIn("Đề nghị kiểm tra ngẫu nhiên", self.TEXT)
 
 
+class Part9ContinuationReference(unittest.TestCase):
+    # Điều 7.4.2–7.6 (tr.18–20) — đã soi ảnh 2026-12-01
+    TEXT = read_part("phan-9-")
+
+    def test_formulas_and_limits_locked(self):
+        for s in ["**55%**", "**90 mm**", "**20 mm**", "**175 mm**",
+                  "**1,7 MPa**", "**35 MPa**", "**24 giờ**", "**300 mm**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_section_headings(self):
+        for h in ["7.4.3.3", "7.4.3.4", "7.5.2", "7.5.3", "7.6.2"]:
+            self.assertIn(h, self.TEXT)
+
+    def test_no_pending_chua_khoa_for_74_76(self):
+        self.assertNotIn("ván khuôn 7.4.2–7.4.3, bản đúc sẵn 7.5–7.6", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 
