@@ -53,19 +53,9 @@ Tiêu đề: sức kháng uốn của dầm liên hợp thẳng mặt cắt I tr
   - C. Thiết kế bản mặt cầu bê tông cốt thép thường.
 - **C4 Sơ đồ các bước thiết kế mặt cắt I chịu uốn:** C4.2 biểu đồ cho Điều 10.4; C4.3 cho Điều 10.5; C4.4 cho Điều 10.6; C4.5 cho Điều 10.7; C4.6 cho Điều 10.8; C4.7 cho Phụ lục A; C4.10 điều chỉnh gradient mô men Cb (trường hợp mẫu). Các biểu đồ là hình minh họa; chưa số hóa.
 
-## D. Phụ lục D — Quy định (tr.237–243): tính toán cơ bản cho cấu kiện chịu uốn
+## D. Phụ lục D — chuyển sang file riêng
 
-- **D1 Mô men dẻo, Mp:** mô men do lực dẻo quay quanh trục trung hòa dẻo gây ra. Lực dẻo trong phần thép tính với cường độ chảy của bản cánh, bản bụng và cốt thép tương ứng. Lực dẻo trong phần bê tông chịu nén tính theo khối ứng suất chữ nhật với ứng suất nén **0,85·f'c**. Bỏ qua bê tông chịu kéo. Vị trí trục trung hòa dẻo xác định theo điều kiện cân bằng không có lực dọc trục phân bố giữa bản cánh và bản bụng.
-  - Mặt cắt liên hợp vùng mô men dương: tính các lực thành phần để xác định trục trung hòa dẻo đi qua bản bụng, bản cánh trên hay bản bê tông, rồi tính Mp. Các phương trình cho các vị trí trục trung hòa dẻo (PNA) trình bày trong **Bảng D1**. Có thể bỏ qua lực dọc cốt thép dọc (đặt Prb và Prt bằng 0).
-  - Mặt cắt liên hợp vùng mô men âm: tương tự, các phương trình gần như giống, trong **Bảng D2**.
-  - Mặt cắt không liên hợp: bỏ các số hạng liên quan bản bê tông và cốt thép dọc trong Bảng D1 và D2.
-  - Các lực thành phần đặt tại (a) giữa chiều dày bản cánh và bản bê tông, (b) tim giữa chiều cao bản bụng, (c) tim cốt thép. Các lực và khoảng cách lấy dấu dương. Điều kiện kiểm toán theo thứ tự liệt kê trong Bảng D1 và D2.
-- **D2 Mô men chảy, My / Myc / Myt:** D2.1 mặt cắt không liên hợp; D2.2 mặt cắt liên hợp vùng mô men dương; D2.3 mặt cắt liên hợp vùng mô men âm; D2.4 mặt cắt bản cánh có tấm ốp ngoài. Chưa đọc công thức.
-- **D3 Chiều cao bản bụng trong vùng chịu nén:** D3.1 trong phạm vi đàn hồi (Dc); D3.2 ở trạng thái mô men dẻo (Dcp). Chưa đọc công thức.
-- **D4 Các phương trình oằn xoắn ngang cho Cb > 1,0 với các yêu cầu chiều dài:** D4.1 theo Điều 10.8.2.3; D4.2 theo Điều A3.3.
-- **D5 Các lực tập trung đặt vào bản bụng không có sườn tăng cứng gối:** D5.1 tổng quát; D5.2 chảy cục bộ bản bụng; các mục tiếp theo (oằn cục bộ, xem tr.239–243). Chưa đọc công thức.
-- **D6 Chiều cao và mô men chảy cho mặt cắt liên hợp:** D6.2 (Myc), D6.3.1 (Dc). Chưa đọc công thức.
-- **D10.1.6 (ứng suất uốn ngang, tham chiếu từ A1.1):** chưa đọc.
+Phụ lục D (tr.237–244) đã chép đầy đủ trong `phan-6-phu-luc-d.md`: Bảng D1, D2, các pt D1–D24.
 
 ## E. Lỗi in và điểm cần lưu ý
 
@@ -78,4 +68,4 @@ Tiêu đề: sức kháng uốn của dầm liên hợp thẳng mặt cắt I tr
 - Phụ lục A: A3.2 phần sau (λrf và công thức nội suy), A3.3 (oằn xoắn ngang), A4 (sức kháng chịu kéo), các pt A12–A17 đầy đủ (tr.207–212).
 - Phụ lục B: B2.1–B2.6 đầy đủ, B3–B6 công thức (tr.214–220).
 - Phụ lục C: các biểu đồ C4.x (hình, không số hóa), tham khảo.
-- Phụ lục D: Bảng D1 và D2 (công thức PNA), D2–D6 đầy đủ, D10.1.6 (tr.237–243).
+- Phụ lục D: đã chuyển sang `phan-6-phu-luc-d.md` (còn các pt ⚠ cần soi lại).
