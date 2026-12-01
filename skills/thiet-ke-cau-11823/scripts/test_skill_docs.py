@@ -620,6 +620,15 @@ class Part6Batch29Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch30Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_u_channel_and_bar_pt293_297(self):
+        for s in ["`λpf = 0,38·√(E / Fy)` (pt 294)", "`λpw = 3,76·√(E / Fy)` (pt 296)",
+                  "`Mn = Mp = Fy·Z ≤ 1,6·My` (pt 297)", "`Mn = Fcr·Sx ≤ Mp` (pt 299)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
