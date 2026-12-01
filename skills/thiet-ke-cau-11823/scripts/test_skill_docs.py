@@ -825,6 +825,18 @@ class Part12ConcreteCulvertReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part12ConcreteCulvertShearReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-12-cong-btct-tiep.md").read_text(encoding="utf-8")
+
+    def test_crack_shear_and_stirrup_equations(self):
+        for s in ["`Frt = (3660 − Si)² / (16,77×10⁶) + 0,80`", "`Fcr = [1,9×10⁻⁴·B1·φ / (d·As)]",
+                  "`Vn = 5,23·d·Fvp·√f'c · (0,0175 + ρ) · [Fd·Fn / Fc]` (43)",
+                  "`Fd = 0,8 + 41/d ≤ 1,3` (45)", "`Fd = 0,8 + 41/d ≤ 1,4` (46)",
+                  "`Vc = 4·Vr / (Mnu/(Vu·d) + 1) ≤ 0,166·φv·d·√f'c` (55)", "**49 MPa**",
+                  "| 3 | Thanh có gờ hoặc thanh cốt thép bất kỳ có cốt đai vòng móc neo vào đó | 1,9 |"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part6GussetReference(unittest.TestCase):
     TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
 
