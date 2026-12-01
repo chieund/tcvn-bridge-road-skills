@@ -130,6 +130,29 @@ class Part6Batch1Reference(unittest.TestCase):
         self.assertIn("Cột A668 hạng F có giới hạn đường kính 250 mm", self.TEXT)
 
 
+class Part6Batch2Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_bolt_strengths_and_galvanizing(self):
+        # Điều 4.3.1, tr.30 — đã soi ảnh
+        self.assertIn("725 MPa", self.TEXT)
+        self.assertIn("830 MPa", self.TEXT)
+        self.assertIn("không được mạ kẽm", self.TEXT)
+
+    def test_nut_hardness_and_anchor_bolt_standards(self):
+        self.assertIn("89 HRB", self.TEXT)
+        self.assertIn("ASTM F1554", self.TEXT)
+
+    def test_shear_stud_and_hardness_limits(self):
+        self.assertIn("345 MPa", self.TEXT)
+        self.assertIn("415 MPa", self.TEXT)
+        self.assertIn("không thấp hơn 241 MPa", self.TEXT)
+
+    def test_limit_states_clauses(self):
+        for c in ["Điều 5.2.6 Phần 2", "Điều 10.6", "Điều 13.2.10.3", "Điều 6.6.2"]:
+            self.assertIn(c, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
