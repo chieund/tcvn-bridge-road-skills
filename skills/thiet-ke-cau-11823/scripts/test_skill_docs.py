@@ -633,7 +633,7 @@ class Part6Batch31Reference(unittest.TestCase):
     TEXT = read_part("phan-6-")
 
     def test_composite_pt300_304(self):
-        for s in ["`Mn = Mps` (pt 300)", "`Mn = Myc` (pt 301)", "pt (302)", "0,3", "8,8·E/Fy"]:
+        for s in ["`Mn = Mps` (pt 300)", "`Mn = Myc` (pt 301)", "(302)", "0,3", "8,8·√(E / Fy)"]:
             self.assertIn(s, self.TEXT)
 
     def test_psdm_introduction(self):
