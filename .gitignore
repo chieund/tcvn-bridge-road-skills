@@ -15,3 +15,5 @@ __pycache__/
 standards/
 *.pdf
 docs
+# Ghi chu tien do ca nhan (giu o may, khong commit)
+TIEN-DO.md
