@@ -105,6 +105,17 @@ class Part4EffectiveWidth(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part1Reference(unittest.TestCase):
+    TEXT = read_part("phan-1-")
+
+    def test_equations_and_eta(self):
+        for s in ["ηi = 1 / (ηD·ηR·ηI) ≤ 1,0", "ηi = ηD·ηR·ηI ≥ 0,95", "`ηI ≥ 1,05`"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_phi_one_for_sls_and_extreme(self):
+        self.assertIn("`φ = 1,0`", self.TEXT)
+
+
 class Part10Batch2Reference(unittest.TestCase):
     TEXT = read_part("phan-10-")
 
