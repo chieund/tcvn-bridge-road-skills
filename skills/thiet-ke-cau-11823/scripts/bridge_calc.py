@@ -246,7 +246,45 @@ def live_load_deflection(L, EI, g=1.0, im=None, axle_factor=1.0, n_sections=100)
 # ---------------------------------------------------------------------------
 # Các lệnh CLI — văn bản báo cáo in ra bằng tiếng Việt
 # ---------------------------------------------------------------------------
+def hl93_envelope(L, axle_factor=1.0, n_points=100):
+    """Đường bao mô men HL-93 (một làn, chưa nhân m) dọc nhịp, và lực cắt gối.
+
+    Trả về dict: x_m, M_kNm (mỗi điểm = max(xe tải·(1+IM), tandem·(1+IM)) + làn),
+    cùng các giá trị lực cắt gối từ hl93_simple_span. Không nội suy, không làm tròn.
+    """
+    truck, tandem = truck_configs(axle_factor), tandem_configs(axle_factor)
+    im = IM["normal"]
+    xs, ms = [], []
+    for i in range(n_points + 1):
+        x = L * i / n_points
+        mt, _ = vehicle_moment(L, x, truck)
+        md, _ = vehicle_moment(L, x, tandem)
+        xs.append(x)
+        ms.append(max(mt, md) * (1 + im / 100) + lane_moment(L, x))
+    r = hl93_simple_span(L, axle_factor)
+    return {
+        "x_m": xs,
+        "M_kNm": ms,
+        "V_gối": {"xe_tải_kN": r["v_truck"], "tandem_kN": r["v_tandem"], "làn_kN": r["v_lane"]},
+        "im_pct": im,
+        "ghi_chú": "Một làn, chưa nhân m và hệ số phân bố g. Lực cắt chỉ tính tại gối.",
+    }
+
+
 def cmd_hl93(a):
+    if getattr(a, "json", None):
+        import json as _json
+        env = hl93_envelope(a.L, a.axle_factor)
+        doc = {
+            "geometry": {"L": a.L},
+            "moment": {"x_m": env["x_m"], "M_kNm": env["M_kNm"], "nguồn": "Điều 6.1.2 TCVN 11823-3:2017"},
+            "shear": {"V_gối": env["V_gối"], "nguồn": "Điều 6.1.2 TCVN 11823-3:2017"},
+            "ghi_chú": env["ghi_chú"],
+        }
+        with open(a.json, "w", encoding="utf-8") as f:
+            _json.dump(doc, f, ensure_ascii=False, indent=2)
+        print(f"Đã ghi {a.json}")
+        return
     L, k = a.L, a.axle_factor
     r = hl93_simple_span(L, k)
     print(f"HL-93 — dầm giản đơn L = {short(L)} m, MỘT làn, chưa nhân IM / m / hệ số phân bố")
@@ -519,6 +557,7 @@ def main(argv=None):
     h.add_argument("--L", type=float, required=True, help="nhịp dầm (m)")
     h.add_argument("--axle-factor", type=float, default=1.0, choices=[1.0, 0.65, 0.5],
                    help="giảm tải trọng trục cho đường cấp IV trở xuống")
+    h.add_argument("--json", help="ghi đường bao M(x) và V gối ra file JSON cho sketch.py --from")
     h.set_defaults(func=cmd_hl93)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")

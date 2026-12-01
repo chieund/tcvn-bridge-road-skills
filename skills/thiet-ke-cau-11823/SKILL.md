@@ -88,7 +88,13 @@ python3 scripts/bridge_calc.py shear --method simple --fc 35 --bv 300 --dv 700 \
         --Av 400 --s 150 --fy 420 --Vu 400        # Vr = φVn — Điều 8.3 (simple|general-a|general-b|simplified)
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
+# Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
+python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 --ts 200 \
+        --as-bars 8D25 --stirrup D12@150 --flex ĐẠT --shear KHÔNG\ ĐẠT --out cau.png
 ```
+
+- Luồng đề xuất: `hl93 --L 30 --json out/calc.json` ghi đường bao M(x) và lực cắt gối; `sketch --from out/calc.json --B 9 ... --out cau.png` vẽ từ file đó, tham số dòng lệnh ghi đè JSON.
+- `sketch`: sơ đồ mặt đứng và mặt cắt ngang, mỗi kích thước ghi "(đầu vào)" hoặc nguồn điều khoản. `--out` nhận `.png` (cần rsvg-convert, cairosvg hoặc ImageMagick) hoặc `.svg`. Thiếu `--L` hoặc `--B` thì không vẽ (exit 2). Không có công cụ PNG thì vẫn ghi SVG và báo cài đặt (exit 3).
 
 - `--limit-state`: `str1` Cường độ I; `ser1`, `ser3` Sử dụng I, III; `fat1`, `fat2` Mỏi I, II.
 - `--truck`: nội lực do xe chưa nhân IM. Script tự nhân IM cho xe. Script không nhân cho làn.
