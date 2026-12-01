@@ -463,6 +463,22 @@ class Part6Batch18Reference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6Batch19Reference(unittest.TestCase):
+    TEXT = read_part("phan-6-")
+
+    def test_shear_stability_factor_pt151_155(self):
+        # Pt (151)–(155), tr.121 — đã soi ảnh
+        for s in ["`C = [1,12 / (D / tw)]·√(E·k / Fyw)` (pt 152)",
+                  "`k = 5 + 5 / (d0 / D)²` (pt 154)",
+                  "`Vn = Vp · [ C + 0,87·(1 − C) / √(1 + (d0 / D)² + d0 / D) ]` (pt 155)",
+                  "`Vn = Vcr = C·Vp` (pt 156)", "**1,5 D**"]:
+            self.assertIn(s, self.TEXT)
+
+    def test_stud_spacing_and_geometry(self):
+        for s in ["**4,0**", "**5 mm**", "`p ≤ nZr / Vsr` (pt 158)"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
