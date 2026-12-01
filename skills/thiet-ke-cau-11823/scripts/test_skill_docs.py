@@ -772,6 +772,15 @@ class Part6GirderRulesReference(unittest.TestCase):
             self.assertIn(s, self.TEXT)
 
 
+class Part6GussetReference(unittest.TestCase):
+    TEXT = (REFERENCE_DIR / "phan-6-ban-tiep-diem.md").read_text(encoding="utf-8")
+
+    def test_gusset_plate_resistances(self):
+        for s in ["`Vr = φvy · 0,58 · Fy · Avg · Ω` (pt 353)", "**0,88**", "`Pr = φcg · Pn` (pt 354)",
+                  "**30°**", "Điều 7.3"]:
+            self.assertIn(s, self.TEXT)
+
+
 class Part1Reference(unittest.TestCase):
     TEXT = read_part("phan-1-")
 
