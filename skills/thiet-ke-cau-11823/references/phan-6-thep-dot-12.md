@@ -22,7 +22,7 @@ A.2 Ứng suất trong mặt cắt vùng mô men dương (10.1.1.1.2, tr.96):
 - Khi mô men tức thời và dài hạn ngược dấu ở TTGH cường độ: mỗi mô men dùng mặt cắt liên hợp tương ứng, nếu ứng suất thực trong bản bê tông do tổng mô men danh định là nén.
 - Ứng suất trong mặt cắt thép: theo Điều 10.1.1.1.3. Ứng suất trong bản bê tông: theo Điều 10.1.1.1.4.
 
-Tỷ số mô đun đàn hồi, pt (74):
+Tỷ số mô đun đàn hồi, pt (74), đã soi ảnh tr.96:
 
 `n = Es / Ec` (pt 74)
 
