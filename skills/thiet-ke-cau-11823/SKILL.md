@@ -1,6 +1,6 @@
 ---
 name: thiet-ke-cau-11823
-description: "Trợ lý thiết kế sơ bộ và tra cứu TCVN 11823:2017 (cầu đường bộ Việt Nam). Số liệu khóa theo bản in của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ, Sử dụng, Đặc biệt, Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng của bê tông (Phần 5), hệ số sức kháng theo đất nền và sức kháng cọc đóng, cọc khoan nhồi, cọc siêu nhỏ (Phần 10), chọn kích thước sơ bộ dầm và bản mặt cầu, kiểm tra độ võng, hoặc soạn thuyết minh tính toán cầu đường bộ theo TCVN. Từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, nền móng, cọc khoan nhồi, cọc đóng, sức kháng cọc, 22TCN 272."
+description: "Trợ lý thiết kế sơ bộ và tra cứu TCVN 11823:2017 (cầu đường bộ Việt Nam). Số liệu khóa theo bản in của chuẩn. Dùng khi người dùng hỏi về tải trọng HL-93, hệ số xung kích IM, hệ số làn m, tổ hợp tải trọng (Cường độ, Sử dụng, Đặc biệt, Mỏi), hệ số phân bố hoạt tải cho từng dầm (dầm giữa, dầm biên, cầu chéo), hệ số sức kháng φ và giới hạn biến dạng của bê tông (Phần 5), hệ số sức kháng theo đất nền và sức kháng cọc đóng, cọc khoan nhồi, cọc siêu nhỏ (Phần 10), hệ số sức kháng mố trụ tường chắn, sức kháng ép nền, lệch tâm, xói ngầm, tường đất có cốt MSE, tường neo, tường mô đun (Phần 11), chọn kích thước sơ bộ dầm và bản mặt cầu, kiểm tra độ võng, hoặc soạn thuyết minh tính toán cầu đường bộ theo TCVN. Từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, dầm biên, cầu chéo, hệ số sức kháng, φ, bê tông dự ứng lực, nền móng, cọc khoan nhồi, cọc đóng, sức kháng cọc, mố, trụ, tường chắn, tường chắn đất có cốt, MSE, tường neo, 22TCN 272."
 ---
 
 # Thiết kế cầu đường bộ theo TCVN 11823:2017
@@ -39,6 +39,7 @@ Xác định nhóm câu hỏi. Đọc file tham chiếu tương ứng trước k
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải | `references/phan-4-phan-bo.md` | `dist`, `special` |
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` |
 | Nền móng (Phần 10): φ theo đất nền (Bảng 8–12), TTGH đặc biệt, sức kháng cọc đóng, nhóm cọc, sức kháng nhổ, cọc khoan nhồi trong đất dính, đất rời và đá | `references/phan-10-nen-mong.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
+| Mố, trụ, tường chắn (Phần 11): φ theo Bảng 1 và TTGH đặc biệt, sức kháng ép nền, lệch tâm, xói ngầm, ổn định tổng thể, tường hẫng, tường neo, tường đất có cốt MSE (kích thước, ổn định trong–ngoài, ăn mòn, động đất), tường mô đun | `references/phan-11-mo-tru.md` | chưa có lệnh. Tra số và tính tay theo pt đã dẫn. |
 | Soạn và định dạng thuyết minh, văn phong hồ sơ | `references/thuyet-minh.md` | chạy lệnh tính trước, dán kết quả vào khuôn 4 dòng |
 | Link nguồn gốc, tình trạng hiệu lực, PDF chết link | `references/nguon-chuan.md` | dẫn bảng A (PDF) và bảng B (VSQI). Nói rõ bản đã xác minh sống. |
 
@@ -170,7 +171,14 @@ Số liệu từng Phần nằm trong file tham chiếu riêng. Bảng định t
   - Đã ghi 6 sai lệch và lỗi in (mục E). Đáng chú ý: 8.3.5 dẫn nhầm "Bảng 12", đúng là Bảng 10.
   - CHƯA khóa: móng nông Điều 6, lún Điều 10, ổn định Điều 11, P–y 7.3.12 và Bảng 21, Phụ lục B (IGM).
   - Chưa số hóa Hình 18–31.
-- **Phần 11 và 14** — mố trụ, tường chắn, khe co giãn và gối cầu.
+- **Phần 11** — TCVN 11823-11:2017 (`references/phan-11-mo-tru.md`). Đã khóa Điều 1–11:
+  - TTGH và φ: Bảng 1 tường vĩnh cửu (tr.14–15), TTGH đặc biệt 5.8 (tr.16).
+  - Mố và tường thông thường (Điều 6): sức kháng ép, lệch tâm 2/3 và 9/10, xói ngầm 0,20/0,30, ổn định tổng thể, động đất.
+  - Trụ (Điều 7), tường hẫng (Điều 8), tường neo (Điều 9, pt 6).
+  - Tường MSE (Điều 10): kích thước, ổn định ngoài và trong, ăn mòn, Bảng 2–4, động đất pt 17–34.
+  - Tường mô đun (Điều 11).
+  - Đã ghi 13 lỗi in (mục I). Chưa số hóa Hình 1–19. Chưa có lệnh script.
+- **Phần 14** — khe co giãn và gối cầu.
   Chưa đưa hệ số vào bản nháp này. Hỏi tới đâu trả lời thật tới đó.
 - **Phần 1, 6, 9, 12, 13** — yêu cầu chung, kết cấu thép, mặt cầu và hệ mặt cầu, kết cấu vùi và ảo hầm, lan can.
   PDF đã có trong `standards/`. Chưa khóa số liệu. Hỏi tới đâu trả lời thật tới đó, không suy diễn.
