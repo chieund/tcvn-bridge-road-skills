@@ -144,6 +144,43 @@ class HeSoKhopFileThamChieu(unittest.TestCase):
         self.assertIn("đoạn đường ảnh hưởng cùng", self.TEXT)
 
 
+class Moi(unittest.TestCase):
+    """Điều 6.1.4.1: một xe tải, trục 145 kN cách 9 000 mm, IM 15%, không làn, không m."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.one = ct.hl93_continuous([30.0])
+        cls.two = ct.hl93_continuous([30.0, 30.0])
+
+    def test_single_span_matches_hl93_fatigue_truck(self):
+        mid = next(s for s in self.one["sections"] if abs(s["x"] - 15.0) < 1e-9)
+        ref = bc.vehicle_moment(30.0, 15.0, bc.truck_configs(1.0, bc.TRUCK_REAR_SPACING_FATIGUE))[0]
+        self.assertAlmostEqual(mid["fatigue"]["pos"], ref, places=6)
+        self.assertEqual(mid["fatigue"]["neg"], 0.0)
+
+    def test_support_range_brute_force(self):
+        L = 30.0
+
+        def m_b(a):
+            if a < 0 or a > 2 * L:
+                return 0.0
+            a = a if a <= L else 2 * L - a
+            return -a * (L * L - a * a) / (4 * L * L)
+
+        worst = 0.0
+        for axles in ([(0.0, 35), (4.3, 145), (13.3, 145)], [(0.0, 145), (9.0, 145), (13.3, 35)]):
+            for k in range(-200, 700):
+                worst = min(worst, sum(p * min(m_b(k * 0.1 + o), 0.0) for o, p in axles))
+        sup = next(s for s in self.two["sections"] if abs(s["x"] - 30.0) < 1e-9)
+        self.assertAlmostEqual(sup["fatigue"]["neg"], worst, delta=0.05)
+        self.assertEqual(sup["fatigue"]["pos"], 0.0)
+
+    def test_range_with_im(self):
+        for s in self.two["sections"]:
+            f = s["fatigue"]
+            self.assertAlmostEqual(f["range_im"], (f["pos"] - f["neg"]) * 1.15, places=6)
+
+
 class CLI(unittest.TestCase):
     def test_json(self):
         import json
@@ -165,6 +202,8 @@ class CLI(unittest.TestCase):
         self.assertIn("Điều 6.1.3.1", text)
         self.assertIn("90%", text)
         self.assertIn("EI không đổi", text)
+        self.assertIn("Điều 6.1.4", text)
+        self.assertIn("biên độ", text)
 
     def test_off_grid_span_exits_2(self):
         with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as e:

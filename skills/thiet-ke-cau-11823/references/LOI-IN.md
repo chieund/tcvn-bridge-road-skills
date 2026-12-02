@@ -39,17 +39,31 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 1. **Bảng 1, tr.14:** cả khối 6 dòng của nhóm "Các tường hẫng không trọng lực và tường neo" **in lặp hai lần** trên cùng trang. Giá trị giống nhau. Khác duy nhất: dòng cuối lần hai in "Thép thanh cường độ cao)" thiếu ví dụ ASTM A72. Dùng một lần.
 2. **Mục lục, tr.3–6:** mục 6.1.1 in thành "**1.1** Tổng quát" (thiếu số 6). Mục lục **bỏ sót** 10.2.2, 10.2.3, 10.2.3.1. Ba dòng mục lục của 5.7, 6.3, 8.4 bị mất phần đầu tên, chỉ còn "ĐỘ …", "HẠN CƯỜNG ĐỘ …".
-3. **10.6.3.2, tr.43, pt (9):** công thức in bị đảo thứ tự phân số (`L_e ≥ ...` xếp ngược). Đọc theo định nghĩa ký hiệu: `L_e ≥ T_max/(φ F* α σ_v C R_C)`.
+3. ~~**10.6.3.2, tr.43, pt (9):** đảo thứ tự phân số~~ — **rút lại** (đã soi ảnh 2026-12-02): ảnh in phân số bình thường `L_e ≥ T_max/(φ F* α σ_v C R_C)`; chỗ đảo là lỗi của text trích PDF.
 4. **10.7.1, tr.56, pt (19) và (20):** bản in ghi **cả hai** là `P_AE`. Câu dẫn ngay trên nói "các trị số P_AE và P_IR … xác định bằng … phương trình đơn giản hóa sau", nên pt (20) phải là `P_IR`. Ghi nhận, không tự sửa.
 5. **10.5.3, tr.36:** câu "ρ = 2/3φ_f **hoặc 2/3φ_f**" — vế sau in lặp `φ_f`; theo ngữ cảnh phải là `2/3φ_r`. Ghi nhận.
 6. **10.6.4.4.2, tr.54:** "chiều dài xếp chồng phải **nhỏ hơn 900 mm**" — thiếu chữ "không" (nghĩa đúng là không nhỏ hơn 900 mm). Ghi nhận; khi dùng phải hỏi lại chủ trì.
-7. **10.10.2, tr.65:** in `P_H = 4,45×10¹⁰ N` cho chiều dài 1500 mm, nhưng cùng trang in `P_H = 4,45×10⁴ N` cho chiều dài 6000 mm. Số mũ 10 mâu thuẫn với `P_H1 = 29,2 N/mm` (≈ 4,45×10⁴/1524). Ghi nhận lỗi số mũ; không tự sửa.
+7. **10.10.2, tr.65 (đã soi ảnh):** bản in là "P_H = 4,45x10⁴10 N" (thừa cụm "10" sau 10⁴), không phải 10¹⁰ như bản ghi cũ từ text trích. Đọc là 4,45×10⁴ N, khớp `P_H1 = 29,2 N/mm` (≈ 4,45×10⁴/1524).
 8. **7.2.2, tr.24:** "nằm trong phạm vi **cách đường sắt 7,5 m**" — bản in không nêu chiều so sánh (nhỏ hơn hay lớn hơn). Ghi nhận; hỏi lại khi áp dụng.
 9. **9.4.2, tr.27:** phần định nghĩa ký hiệu ghi `τn`, nhưng pt (6) in `τa`. Cùng một đại lượng: ứng suất dính kết danh định.
 10. **10.6.4.2.1, tr.49:** "**Sun phat** ≤ 200 ppm" — lỗi chính tả của "Sun phát". Ghi nhận.
 11. **10.10.2, tr.66:** "**P_H1 = 4,38 N** trên mỗi mm dài của tường" — thiếu đơn vị N/mm trong câu, nhưng đơn vị đúng là N/mm theo ngữ cảnh "trên mỗi mm dài".
-12. **10.2.3.1, tr.32:** tiêu đề in lỗi font thành "T m m t t ng c ngb ng bê tông và thép"; đọc là "Tấm mặt tường cứng bằng bê tông và thép".
+12. **10.2.3.1, tr.32 (đã soi ảnh):** ảnh in rõ "Tấm mặt tường cứngbằng bê tông và thép", chỉ dính chữ "cứngbằng". Chữ vỡ font trong bản ghi cũ là lỗi của text trích.
 13. **10.6.2.1, tr.41, pt (8):** công thức in dính `Tmax = σHSV(8)`; đọc là `T_max = σ_H S_V`, số (8) là số phương trình.
+
+## `phan-11-tuong-mse.md`
+
+Các mục 3–7, 12–13 của `phan-11-mo-tru.md` ở trên cũng thuộc tường MSE. Mục dưới đây bổ sung khi soi ảnh tr.29–69 (2026-12-02).
+
+1. **10.6.3.1 Hình 10(a), tr.42:** hình vẽ ghi khoảng cách đường biên tới mặt tường là `0,3H₁`, chú dẫn lại ghi `0,3H`.
+2. **10.6.4.1 pt (10), tr.45:** định nghĩa T_max "theo Phương trình 11"; T_max được định nghĩa ở pt (8).
+3. **10.6.4.3.2 pt (15), tr.52:** in `RF = RF_ID × RF_CR × R_FD`; danh sách ký hiệu chỉ có `RF_D`.
+4. **10.6.4.4.2 pt (17), Hình 14, tr.55:** `i_b` không có trong danh sách ký hiệu; hình chỉ ghi "Cao độ đáy, i_b = 0".
+5. **10.7.2, tr.58:** lời văn gọi lực quán tính trong là `P_is`, nhưng pt (25), (26) và Hình 16 dùng `P_i`.
+6. **10.7.2 pt (25), tr.59:** cận trên của tổng là `m`, không định nghĩa; danh sách ký hiệu chỉ có `n`.
+7. **10.7.2 pt (29), tr.61:** in `S_rs ≥ T_max RF_ID RF_D/(φ R_c)` cho thành phần động; nghi đúng là `S_rt` và `T_md`.
+8. **10.7.2 pt (31), tr.61:** T_total "tính theo Phương trình 26"; T_total được định nghĩa ở pt (27).
+9. **10.7.3 pt (33), tr.62:** vế trái in `S_rs` cho thành phần động; phải là `S_rt`.
 
 ## `phan-12-btct.md`
 
@@ -57,48 +71,29 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **Điều 14.5.4 (tr.74):** ký hiệu viện dẫn "Điều 6.2.10.4 Phần 4" ghi theo ảnh.
 - **Điều 14.5.8 (tr.75):** văn bản "Không được áp dụng" là quy định loại trừ; ghi nguyên văn.
 - **Pt (86) và (87) (tr.74):** ảnh ghi `S/28` và `(S+3000)/30`, khớp với danh mục biến.
-
-## `phan-12-kim-loai.md`
-
-- **Pt (7) (tr.29):** ảnh ghi `Δ ≤ 0,01 S²/R`. Khớp với biến số.
-- **Pt (8)–(9) (tr.29):** ảnh ghi RV và RH với VDL, VLL như trên. Khớp.
-- **Pt (10) (tr.30):** ảnh ghi `P1 = T/(Rc + d1)`. Khớp.
-- **Pt (11) (tr.31):** ảnh ghi `d = 300T/PBrg − Rc`. Khớp.
-- **Điều 8.4.2 (tr.29):** `VDL` ghi `2×10⁹` trong mẫu số. Ghi nguyên văn.
-- **Điều 8.6.2 (tr.33):** bậc dưới cùng "ít nhất 150 mm" và dốc "hơn 3:1" chép từ text, chưa soi ảnh tr.33.
-
-## `phan-12-btct.md`
-
+- **Bảng 15, loại 2, cột thành bên phía dưới (tr.42), đã soi ảnh:** in "85% SW, 95% ML, 95%CL". Bảng 14 loại 2 và Bảng 15 loại 3, 4 đều ghi 90% ML; nghi in nhầm 90% thành 95%.
+- **Ghi chú Bảng 16 / Hình 8 (tr.43–44), đã soi ảnh:** ghi chú bảng ghi điểm khống chế "uh2", Hình 8 ghi "vh2". Theo pt (26), vùng h2 dùng hệ số `v`, nên "vh2" hợp lý hơn.
+- **Điều 10.4.2.4.3, 300 mm ≤ Si ≤ 1830 mm (tr.48), đã soi ảnh:** in "Fn = 1 + 0,000328(1830 − Si)". pt (32) và hai khoảng còn lại dùng `Frt`; `Fn` là hệ số lực dọc trục của pt (47)–(48). Nghi in nhầm ký hiệu `Frt`.
+- **pt (41) và điều kiện dưới Bảng 17 (tr.49–50), đã soi ảnh:** pt (41) ghi `Sl`, phần ký hiệu và điều kiện dưới Bảng 17 ghi `Si` ("cự ly cốt thép tròn"), trong khi `Si` ở 10.4.2.4.2 là đường kính trong của ống. Nghi đúng là `Sl`.
+- **Điều 10.4.3.1, ký hiệu của pt (56) (tr.53), đã soi ảnh:** `WF` dẫn "Điều 10.2.3" (trọng lượng chất lỏng ở 10.2.2); `WL` dẫn "Điều 10.2.4" (không có; hoạt tải ở 10.2.3).
 - **Điều 10.4.4.2 (tr.56):** bản in ghi "qui định cuẩ Điều 11.2.5" (lỗi gõ). Ghi theo nội dung.
 - **Điều 10.4.4.3 (tr.56):** tiêu đề in "lưới cốt sợi trơn hàn". Ghi theo ảnh.
 - **Pt (58) và (59) (tr.54–55):** hệ số 0,23 (pt 58) và 0,48 (pt 59) và các số 0,35, 0,73 ghi theo ảnh.
 - **Bảng 19 (tr.55):** dòng "Ellip đứng" dùng CA 1,021; các dòng P ghi theo cặp (0,9; 0,7) cho loại 2 và (0,5; 0,3) cho loại 3 theo bố cục ảnh.
-
-## `phan-12-btct.md`
-
 - **Điều 10.4.3.1 (tr.53):** ký hiệu trong pt (56) và danh mục biến đã soi ảnh; bản text trích đảo cấu trúc phân số, không dùng.
 - **Điều 10.4.3.1 (tr.53):** chữ "quy địnhtại" in liền nhau (lỗi gõ). Ghi theo nội dung, không ảnh hưởng số liệu.
 - **Điều 10.4.2.7.1 (tr.52):** văn xuôi đã soi ảnh tr.52. Bản in ghi "lồng ngoài" và "vùng chịu nén", khớp với bản text.
 - **Điều 10.4.3.2.1 (tr.54):** đoạn thứ hai ghi "Bảng18" liền (lỗi khoảng trắng), đoạn đầu ghi "Bảng 18". Không ảnh hưởng số liệu.
-
-## `phan-12-btct.md`
-
 - **Pt (32) (tr.48):** ảnh ghi `Fn = 1 + 0,000328(1830 − Si)` trong nhánh 300–1830 mm, trong khi `Frt` là ký hiệu của cùng pt. ⚠ Có thể là lỗi ký hiệu (Frt), chưa đối chiếu nguồn khác. Ghi theo ảnh.
 - **Pt (43) (tr.50):** ảnh có `Fc` ở mẫu số và `FdFn` ở tử số trong ngoặc. Ghi theo ảnh.
 - **Pt (51)–(53):** ký hiệu `φr` và `φv` trong công thức khớp với danh mục biến, ghi theo ảnh.
 - **Điều 10.4.2.5 (tr.50):** `Mn/(Vud) = 3,0` ghi theo bản in (ảnh ghi "Mn / (Vud) = 3,0").
 - **Điều 10.4.2.4.5 (tr.50):** văn xuôi chép từ text trích, đã khớp ảnh tr.50.
-
-## `phan-12-btct.md`
-
 - **Pt (26) (tr.45):** ảnh ghi `h2 = 1,5A2 / [(d)(1+v) + (2e)]`. Khớp với danh mục biến.
 - **Pt (27) (tr.47):** đã soi ảnh; cấu trúc căn thức khớp với ký hiệu g, φ, d, Nu, h, Mu.
 - **Pt (29)–(31) (tr.47):** ảnh có "≥ 0,15" ở vế phải. Ghi theo ảnh.
-- **Điều 10.4.2.4.3 (tr.48):** công thức `Frt` chép từ text trích, chưa đối chiếu ảnh. Không dùng cho đến khi soi ảnh tr.48.
-- **Bảng 14–15 (tr.41–42):** chép từ text trích, chưa soi ảnh.
-
-## `phan-12-btct.md`
-
+- **Điều 10.4.2.4.3 (tr.48):** công thức `Frt` đã soi ảnh 2026-12-02; xem mục "Fn" ở trên.
+- **Bảng 14–15 (tr.41–42):** đã soi ảnh 2026-12-02; xem mục Bảng 15 loại 2 ở trên.
 - **Pt (60)–(63) (tr.57–58):** ký hiệu Fe, Ft, Cd và điều kiện giới hạn ghi theo ảnh.
 - **Điều 11.2.2.1 (tr.57):** bản text trích lỗi font ("trưng h p"); tiêu đề đúng theo ảnh là "Trường hợp thi công theo phương pháp lắp đặt trước đắp nền và đào hào".
 - **Điều 11.4.2 (tr.60):** ảnh ghi góc vát **45°** (ký hiệu độ), không phải 450.
@@ -108,18 +103,27 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-12-kim-loai.md`
 
+- **Pt (7) (tr.29):** ảnh ghi `Δ ≤ 0,01 S²/R`. Khớp với biến số.
+- **Pt (8)–(9) (tr.29):** ảnh ghi RV và RH với VDL, VLL như trên. Khớp.
+- **Pt (10) (tr.30):** ảnh ghi `P1 = T/(Rc + d1)`. Khớp.
+- **Pt (11) (tr.31):** ảnh ghi `d = 300T/PBrg − Rc`. Khớp.
+- **Điều 8.4.2 (tr.29):** `VDL` ghi `2×10⁹` trong mẫu số. Ghi nguyên văn.
+- **Điều 8.6.2 (tr.33):** bậc dưới cùng "ít nhất 150 mm" và dốc "hơn 3:1": đã soi ảnh 2026-12-02, khớp.
+- **Điều 8.5.2 / Hình 2 (tr.30–31), đã soi ảnh:** lời văn ghi chiều rộng lấp đất kết cấu nhỏ nhất trong nền đắp là 1800 mm, Hình 2 ghi "2400 mm MIN." cho đất lấp mỗi bên. Hai trị số không khớp; file giữ cả hai như bản in.
 - **Pt (21) (tr.38):** ảnh ghi `Hs` trong số hạng thứ nhất, danh mục biến ghi `H`. ⚠ Có thể là lỗi ký hiệu; không tự sửa, cần đối chiếu.
 - **Bảng 12 (tr.39):** thứ tự tải trọng trục không đơn điệu: 142 000 N → 1,00 nhưng 128 000 N → 1,05. ⚠ Ghi nguyên văn theo bản in, cần đối chiếu với nguồn gốc (Duncan và cộng sự 1985).
 - **Pt (12) (tr.36):** ảnh ghi `(g × 10⁹)` trước `γS`. Ghi nguyên văn.
 - **Điều 9.4.4 (tr.38):** công thức `CH` là `1,15 − (H−420)/4200` theo ảnh; ghi nguyên văn.
-
-## `phan-12-kim-loai.md`
-
 - **Pt (4)–(5) (tr.24):** ký hiệu điều kiện "S <" và "S >" theo ảnh có căn bậc hai bao cả `24·Em/Fu`. Ghi theo ảnh.
 - **Pt (6) (tr.24):** ảnh ghi `FF = S²/(Em·I)`. Bản text trích bị đảo chữ, không dùng.
 - **Điều 7.2.4 (tr.24):** "Nếu fcr < Fy thì A phải được tính lại theo fcr thay cho Fy" — ghi nguyên văn.
 - **Điều 7.2.2 (tr.23):** "PL áp lực tính toán ở đỉnh (MPa)" ghi nguyên văn.
-- **Điều 7.1 (tr.22):** tỷ lệ "không nhỏ hơn 0,3" chép từ text, chưa soi ảnh tr.22.
+- **Điều 7.1 (tr.22):** tỷ lệ "không nhỏ hơn 0,3": đã soi ảnh 2026-12-02, khớp.
+- **Điều 13.2.3 (tr.71):** hai mục cùng đánh số 13.2.3 (Hoạt tải và Áp lực phun vữa). Ghi theo bản in.
+- **Điều 13.3.3 (tr.71):** viện dẫn "Điều 13.2.2" không tồn tại trong bản in (Điều 13.2 chỉ có 13.2.1–13.2.3). ⚠ nghi lỗi viện dẫn; chưa đối chiếu nguồn khác.
+- **Pt (83) (tr.70):** ảnh ghi `FF = S²/(EI)`, danh mục biến có `I`, `E`, `S`. Ghi theo ảnh.
+- **Bảng 26 (tr.73):** các ô "-" nghĩa là không có bu lông hoặc cường độ tương ứng trong bản in.
+- **Bảng 27 (tr.73):** tiêu đề "bàng" trong text layer là lỗi gõ; ảnh ghi "bằng". Ghi theo ảnh.
 
 ## `phan-12-ong-nhua.md`
 
@@ -141,21 +145,13 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **Bảng A11 (tr.83):** "6,21 M Pa,." (lỗi gõ).
 - **Bảng A12–A13 (tr.84):** các dòng có "Min. I" tách hai loại hạt; ghi theo tên cột in.
 
-## `phan-12-kim-loai.md`
-
-- **Điều 13.2.3 (tr.71):** hai mục cùng đánh số 13.2.3 (Hoạt tải và Áp lực phun vữa). Ghi theo bản in.
-- **Điều 13.3.3 (tr.71):** viện dẫn "Điều 13.2.2" không tồn tại trong bản in (Điều 13.2 chỉ có 13.2.1–13.2.3). ⚠ nghi lỗi viện dẫn; chưa đối chiếu nguồn khác.
-- **Pt (83) (tr.70):** ảnh ghi `FF = S²/(EI)`, danh mục biến có `I`, `E`, `S`. Ghi theo ảnh.
-- **Bảng 26 (tr.73):** các ô "-" nghĩa là không có bu lông hoặc cường độ tương ứng trong bản in.
-- **Bảng 27 (tr.73):** tiêu đề "bàng" trong text layer là lỗi gõ; ảnh ghi "bằng". Ghi theo ảnh.
-
 ## `phan-12-tong-quat.md`
 
 - **Điều 5.1 (tr.13):** text ghi "Sức kháng tính toán Rr'" nhưng công thức ghi `Rr`. Ghi theo công thức (1).
 - **Bảng 1 (tr.15):** cột "Hệ số sức kháng" có các ô ghi "Theo qui định Phần 10" cho hạng mục móng. Không có số cụ thể trong Phần 12.
 - **Điều 5.4 (tr.14):** câu "kết cấu vùi phải được xem là không dư dưới tải trọng đất đắp và dư dưới hoạt tải và lực xung kích" ghi đúng như bản in.
 - **Điều 6.2.2.2 (tr.18):** "Phần 26 và 27, Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD" là tham chiếu bản in.
-- **Điều 4.2.6 (tr.12):** giá trị 450 MPa và 480 MPa chép từ text trích, chưa soi ảnh tr.12.
+- **Điều 4.2.6 (tr.12):** giá trị 450 MPa và 480 MPa: đã soi ảnh 2026-12-02, khớp.
 
 ## `phan-13-lan-can-tiep.md`
 
@@ -164,8 +160,6 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **`db` (tr.25):** ký hiệu có trong danh mục nhưng không xuất hiện trong pt (26)–(29). Ghi theo bản in.
 - **Điều 7.3.5.1 (tr.23):** trường hợp thiết kế 3 ghi "trạng thái giới hạn cường độ I". Ghi theo ảnh.
 - **Hình 7 và 8:** chú thích chữ trong ảnh có "Tay vịn", "Cột", "Tường", "Bản mặt cầu"; số liệu không có trong ảnh.
-
-## F. Lỗi in liên quan đến file trước
 
 - **Điều 8.2 (tr.27):** `7,2×10⁻⁴ MPa` đã soi lại ảnh tr.27; bản in ghi đúng như vậy. Vẫn nghi thiếu ký tự, chưa đối chiếu nguồn khác. Không dùng khi chưa kiểm chứng.
 
@@ -201,6 +195,19 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 13. **Bảng 6, tr.40:** chỉ in hàng 20 °C. Bản in không có hệ số ma sát cho nhiệt độ thấp.
 14. **Mục lục, tr.3–6:** tiêu đề 4.2.2.1, 5.6.9.x, 7.2.3.2, 7.4.5.x, 7.5.3.x, 7.6.3.x in lỗi font (mất dấu). Nội dung trang không ảnh hưởng.
 15. **5.6.9.7.2, tr.30:** danh sách ký hiệu in `SWbo` (thiếu "t") cho `S_Wbot`, và `Dsb` cho `d_sb`.
+
+## `phan-14-khe.md`
+
+Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký hiệu 5.6.9.7.2 đã có ở `phan-14-goi.md` mục 9, 10, 15.
+
+1. **Điều 5.6.9.4 (tr.25–26):** IM của mối nối bản mặt cầu dẫn "Bảng 3 Phần 3"; IM nằm ở Bảng 10 Phần 3. Đoạn TTGH mỏi (tr.26) cũng dẫn "Bảng 3".
+2. **Điều 5.6.9.6 (tr.27):** φ của neo điều kiện A/B bị gọi là "hệ số tải trọng"; đúng là hệ số sức kháng.
+3. **Điều 5.6.9.7.2 (tr.28–30):** ký hiệu không thống nhất `S_xcb`/`S_Xcb`, `d_sb`/`D_sb`, `S_Wbot`/`S_Wbo`.
+
+## `phan-2-3-tai-trong.md`
+
+1. **Bảng 3 Phần 3, dòng Đặc biệt I (tr.16), đã soi ảnh:** cột DC/DW/EH… ghi "1,0" thay vì γp như AASHTO LRFD. Giữ nguyên bản in.
+2. **Điều 6.1.6 Phần 3 (tr.27), đã soi ảnh:** "đường bộ hành rộng hơn 600m"; theo ngữ cảnh phải là 600 mm.
 
 ## `phan-6-ban-tiep-diem.md`
 
@@ -290,6 +297,9 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **Tr.243, D4.2:** "(D17) Mnc = Fcr·Sxc ≤ Rpc·Myc". Ghi nguyên văn.
 - **Tr.243–244:** chữ "d" trong D5.3 (chiều cao cắt thép) và "d/2" dùng lẫn với `d` trong D5.2. Ghi nguyên văn.
 
+- **Bảng D1 (tr.238), đã soi ảnh 200 dpi:** điều kiện TH I in `Pt + Pw ≥ Pc + Prb + Prt`, **thiếu Ps**. Pt Ȳ của chính TH I có Ps; Ȳ ≥ 0 tương đương `Pt + Pw ≥ Pc + Ps + Prb + Prt`. Lệnh `steel-flexure` dùng điều kiện có Ps (kết quả khớp tính dải thớ độc lập trong test).
+- **D3.2 (tr.241), đã soi ảnh 170 dpi:** câu dẫn D4 ghi "vùng mô men **âm** ... theo Bảng **D1**". Bảng D1 là mô men dương, D4 có bê tông chịu nén, câu sau ghi "mọi mặt cắt liên hợp khác trong vùng mô men dương: Dcp = 0" → nghi in nhầm "âm" thay "dương". Skill dùng D4 cho mô men dương.
+
 ## `phan-6-phu-luc.md`
 
 - **Phụ lục A, pt (A1) (tr.206):** bản in ghi `Dc` là chiều cao bản bụng chịu nén. Đã đọc.
@@ -339,6 +349,8 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-13-hieu-ung-oan-ban-bung.md`
 
+- **pt (89) (tr.102), đã soi ảnh 130 dpi:** tử số in `a/(1200 + 300·awc)`; ký hiệu `a` không được định nghĩa (awc định nghĩa ở tr.103, pt 91–92) → đọc là `awc/(1200 + 300·awc)`. Lệnh `steel-negative` dùng awc.
+
 - **Pt (84) (tr.101):** mẫu số ghi "(Dc − dc)²", ký hiệu dc không được định nghĩa trong bản in (ds được định nghĩa). Có thể là lỗi, lẽ ra là ds hoặc tỉ số ds/Dc. Chưa sửa. Cần soi tr.101 và đối chiếu nguồn trước khi dùng pt 84.
 - **Pt (83) và (84):** điều kiện ds/Dc ≥ 0,4 và ds/Dc < 0,4 là đúng theo bản in. Không có mâu thuẫn.
 - **Pt (80) (tr.100):** ký hiệu Fyt không được định nghĩa rõ. Ghi nhận.
@@ -348,7 +360,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-14-chieu-day-vach-khong-that.md`
 
-- **Pt (97) (tr.104):** bản in ghi "tf ≥ 1,lt_w" (có vẻ là "1,1·tw"). Đọc theo ngữ cảnh là 1,1·tw. Chưa soi ảnh chi tiết để xác nhận. Nên xác nhận trước khi dùng.
+- **Pt (97) (tr.104):** text trích ra "1,lt_w"; đã soi ảnh 2026-12-02, bản in ghi rõ `tf ≥ 1,1·tw`. Không phải lỗi in.
 - **Pt (92) (tr.103):** bản in liệt kê k dưới pt nhưng pt không dùng k. Ghi nguyên văn.
 - **Pt (103) (tr.106):** đã soi ảnh, khớp: `fbu ≤ φf·Rh·Fyf` (khác dạng pt 99 và 102 có fℓ).
 - **Điều 10.3.1 (tr.104):** bản in ghi "giới hạn chảy danh định hoặc dựa vào sức kháng sau oằn" — câu dài, ghi nguyên văn.
@@ -378,8 +390,9 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 - **Mục 10.8.1.1 (tr.115):** mô tả Fnc là "sức kháng uốn danh định của bản cánh chịu kéo" trong khi pt 125 áp dụng cho bản cánh chịu nén. Ghi nguyên văn. Đọc theo ngữ cảnh là bản cánh chịu nén.
 - **Pt (127) (tr.115):** đã soi ảnh, khớp.
-- **Pt (131)–(132) (tr.116):** dùng Fyt trong khi λf dùng cho bản cánh chịu nén. Ghi nguyên văn.
-- **Pt (141) (tr.117, đã soi ảnh):** ảnh ghi "Dt" trong thành phần thứ hai của căn. Ký hiệu Dt là tổng chiều cao mặt cắt liên hợp ở Điều 10.7, còn chú thích của pt 141 không định nghĩa Dt. Chưa rõ có phải lỗi in không. Cần soi lại nguồn trước khi dùng pt 141.
+- **Pt (131)–(132) (tr.116):** dùng Fyt trong khi λf dùng cho bản cánh chịu nén. Ghi nguyên văn. Lệnh `steel-negative` tính với cả Fyt và Fyc, lấy Fnc nhỏ hơn (trùng nhau khi Fyt = Fyc).
+- **Pt (141) (tr.117, đã soi lại ảnh 130 dpi):** ảnh ghi `Dt/(bfc·tfc)` — sai thứ nguyên (mm/mm²). Danh sách "Trong đó" ngay dưới pt 141 định nghĩa **Dc**, không định nghĩa Dt → đọc là `Dc·tw/(bfc·tfc)`. Lệnh `steel-negative` dùng Dc·tw; test kiểm Fnc liên tục tại Lb = Lr (pt 134 = pt 140 = Fyr).
+- **pt (135) (tr.116, đã soi ảnh):** in "Nếu Lb **> Lp** thì Fnc = Fcr", chồng lên pt 134 (Lp < Lb < Lr). pt 133–134 đã phủ Lb < Lr nên pt 135 chỉ có nghĩa khi **Lb ≥ Lr**. Lệnh `steel-negative` dùng Lb ≥ Lr.
 - **Pt (139) (tr.117):** f1 và f2 không được định nghĩa đầy đủ trong đoạn này. Cần soi thêm tr.117–118 hoặc Phụ lục A3.3 để đủ định nghĩa.
 
 ## `phan-6-thep-18-ban-bung-cat-truong-hop.md`
@@ -393,11 +406,11 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-19-he-so-cat-c-k.md`
 
-- **Pt (153) (tr.121, đã soi ảnh):** căn bậc hai bao phủ toàn bộ Ek/Fyw. Đọc theo ảnh. Có thể khác dạng trong nguồn AASHTO. Ghi nhận.
 - **Pt (155) (tr.121, đã soi ảnh):** căn có số hạng d0/D thêm vào (khác pt 149). Ghi nguyên văn.
 - **Pt (158) (tr.122):** đã soi ảnh, khớp.
 - **Điều 10.10.1.1 (tr.122):** "Tỷ lệ của chiều cao với đường kính của neo đinh chịu cắt không được nhỏ hơn 4,0" — ghi nguyên văn.
 - **Pt (159)–(162) (tr.123):** đã soi ảnh (xem C.4). Chi tiết ký hiệu `Ffat` (max) cần đối chiếu với bản in để chắc chắn.
+- **Pt (153) (tr.121), đã soi ảnh 2026-12-02:** in `C = [1,57/(D/tw)²]·√(Ek/Fyw)`, có căn. Tại ngưỡng D/tw = 1,40√(Ek/Fyw), pt 152 cho C = 0,80 còn dạng in cho 0,80/√(Ek/Fyw) ≈ 0,015 — C không liên tục. Đọc là `C = [1,57/(D/tw)²]·(Ek/Fyw)` (không căn, AASHTO 6.10.9.3.2-6); lệnh `steel-shear` tính theo dạng này và in kèm trị theo bản in.
 
 ## `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`
 
@@ -408,6 +421,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-20-neo-chong-cat.md`
 
+- **Điều 10.10.2 (tr.125), đã soi ảnh 2026-12-02:** "Bước neo phải được xác định từ Phương trình163"; pt 163 là Zr, công thức bước neo là pt 158 (Điều 10.10.1.2).
 - **Pt (163)–(168) (tr.124):** ghi "Zr" và "Zr = α d²". Ký hiệu d trong bản in là đường kính neo đinh, không phải d0 (đợt 19).
 - **Pt (165):** dùng log N (logarit thập phân). Bản in ghi "LogN". Ghi nhận.
 - **Pt (176) (tr.127):** bản in ghi "PT" cho tổng lực cắt dọc giữa điểm mô men dương lớn nhất và tim gối trung gian. Ký hiệu khác với Pp (điểm đầu dầm). Ghi nguyên văn.
@@ -418,7 +432,8 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-21-suon-tang-cung-ngang.md`
 
-- **Pt (189) (tr.129, đã soi ảnh):** bản in ghi d/D trong J. Danh sách ký hiệu có do (bề rộng khoang liền kề). Chưa rõ d là d0 hay ký hiệu khác. Ghi nhận.
+- **Pt (191)–(192) (tr.130), đã soi ảnh 2026-12-02:** "Nếu khác: It ≥ It2" không nêu điều kiện. Theo AASHTO 6.10.11.1.3: pt 191 khi It2 > It1, pt 192 khi It2 ≤ It1. Lệnh `steel-stiffener` đọc như vậy.
+- **Pt (189) (tr.129), đã soi ảnh:** in `(d/D)`; danh sách ký hiệu chỉ có `do`. Đọc là `do/D`.
 - **Pt (191) (tr.130, đã soi ảnh):** viết ρw trong công thức, còn danh sách ghi Pw trong nhánh "Nếu không". Đây là hai ký hiệu cho hai trường hợp. Ghi nguyên văn.
 - **Pt (188) (tr.129, đã soi ảnh):** ρt^1,3 và (Fyw/E)^1,5. Ghi nguyên văn.
 - **Pt (196), (197), (198):** đã soi ảnh tr.131–132, khớp.
@@ -463,8 +478,9 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 - **Pt (246), (249), (251) (tr.149, 151–152):** đã soi ảnh. Pt 249 đã sửa theo ảnh (căn và ký hiệu k, E, Fyf nằm trong căn, không phải phân số trực tiếp như bản ghi cũ).
 - **Điều 11.11.2 (tr.152):** ảnh ghi ψ = 1,120·k³ cho n = 2. Phù hợp với pt 245 (0,894 ≈ 1/1,12). Ghi nguyên văn.
-- **Điều 11.9 (tr.150):** "bfc hoặc bft" và "18·tf" chép từ text.
-- **Điều 11.10 (tr.151):** "Biên độ lực cắt mỏi hướng tâm ... Ffat1 ... có thể bỏ qua" — chép từ text.
+- **Điều 11.9 (tr.150) và 11.10 (tr.151):** "bfc hoặc bft", "18·tf", câu bỏ qua Ffat1: đã soi ảnh 2026-12-02, khớp.
+- **Điều 11.8.2.3, pt 244–246 (tr.148–149), đã soi ảnh:** tr.148 ghi "w là chiều rộng mặt hộp giữa hai thành hộp"; tr.149 có dòng định nghĩa không in ký hiệu ("= giá trị lớn hơn giữa khoảng cách hai sườn tăng cứng dọc kề nhau và khoảng cách từ thành hộp đến sườn kề đó"), theo ngữ cảnh cũng là w. Hai định nghĩa mâu thuẫn; AASHTO 6.11.8.2.3 theo dòng tr.149.
+- **Điều 11.11.2, pt 251 (tr.152), đã soi ảnh:** công thức in `W` hoa, pt 244–246 in `w`; dòng định nghĩa khoảng cách cuối trang bỏ trống ký hiệu. Lời văn in `bι`, `Iι`, công thức in `bλ`, `Iλ`.
 - **Mục D (Điều 11.10):** pt 249 dùng R1 theo định nghĩa "tỷ số độ mảnh giới hạn của bản cánh mặt hộp, theo pt 238" (ảnh tr.151). Đã đối chiếu.
 
 ## `phan-6-thep-27-uon-cat-cuong-do-ong.md`
@@ -502,8 +518,9 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 
 ## `phan-6-thep-30-thep-hinh-u-goc.md`
 
-- **Pt (290) (tr.160):** text trích `Lp = 1,78·ry·√(E / Fy)`. Ký hiệu hệ số không chắc. Chưa soi ảnh.
-- **Pt (285)–(292) (tr.160):** text trích không đủ rõ cho nhiều hệ số. Chưa khóa đầy đủ.
+- **Pt (290) (tr.160):** `Lp = 1,78·ry·√(E / Fy)`, đã soi ảnh 2026-12-02, khớp.
+- **Pt (285) (tr.160), đã soi ảnh:** bản in `Mn = Cb[(Mp − 0,7FySx)((Lb − Lp)/(Lr − Lp))] ≤ Mp`, thiếu số hạng `Mp −` đầu ngoặc vuông (AASHTO: `Cb[Mp − (Mp − 0,7FySx)(…)]`); dạng in cho Mn = 0 khi Lb = Lp. Điều kiện in "Lb ≤ Lf", Lf không định nghĩa, nghi là Lr.
+- **Pt (287) (tr.160), đã soi ảnh:** mẫu số in `rls`, trong căn in `rLS`; cả hai không có trong danh sách ký hiệu (chỉ có Rts), nghi là `rts` theo pt 292.
 - **Pt (296) (tr.161):** `λpw = 3,76·√(E/Fy)`, đã soi ảnh. Pt (295) đọc `D/tw ≤ λpw`. Bản in khác với Điều 10.6.2.2 (đợt 15) ghi `2·Dcp/tw ≤ 3,76·√(E/Fyc)`. Hai biến thể. Ghi nguyên văn.
 - **Pt (297)–(299) (tr.161–162):** đã soi ảnh. Pt 298 đã sửa (`(Fy/E)`, không có căn). Ngưỡng 298–299 đã khớp với ảnh.
 - **Điều 12.2.2.7 (tr.161):** "chữ nhật" và "tròn đặc" trong bản in. Ghi nguyên văn.

@@ -5,7 +5,7 @@
 > Đợt 20 khóa: Điều 10.10.1.3–10.10.1.4 (khoảng cách ngang, lớp bê tông phủ), Điều 10.10.2 (sức kháng mỏi neo, pt 163–168), Điều 10.10.3 (neo bổ sung tại điểm đổi dấu mô men, pt 169), Điều 10.10.4.1–10.10.4.3 (TTGH cường độ của neo, pt 170–181).
 > Đợt 1–19: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-19-he-so-cat-c-k.md`.
 > CHƯA khóa: Điều 10.11 (sườn tăng cứng), Điều 10.12 (bản táp), Điều 11 (mặt cắt hộp), Điều 12, Điều 13, Điều 14, Điều 6.1 (mỏi, tr.36–59) và các phụ lục.
-> Đã soi ảnh: tr.124 (pt 163–168), tr.126 (pt 170–175), tr.127 (pt 176–181). Pt 169 (tr.125) đã soi ảnh và khớp. Phần mô tả Điều 10.10.1.3–10.10.1.4 chép từ text.
+> Đã soi ảnh: tr.124 (pt 163–168), tr.126 (pt 170–175), tr.127 (pt 176–181). Tr.124–125 (Điều 10.10.1.3–10.10.3, pt 169) soi lại ảnh ngày 2026-12-02, khớp.
 
 ## A. Khoảng cách và lớp bê tông phủ — Điều 10.10.1.3–10.10.1.4 (tr.124). Đã soi ảnh.
 
@@ -47,13 +47,13 @@ B.2 Thép hình U:
 Ký hiệu:
 - (ADTT)SL: lưu lượng ngày trên làn xe đơn theo Điều 6.1.4.2 Phần 3.
 - d: đường kính neo đinh (mm).
-- N: số chu kỳ quy định theo Điều 6.1.2.5 (chưa khóa, Điều 6.1 trong đợt sau).
+- N: số chu kỳ quy định theo Điều 6.1.2.5, `N = 365·75·n·(ADTT)SL` (pt 4, xem `phan-6-mo-bang3-tiep.md`).
 - W: chiều dài của thép hình U đo vuông góc hướng bản cánh dầm (mm).
 - w: không định nghĩa trong đoạn này. Xem đợt 19 (pt 161–162) cho chiều dài có hiệu của bản (1220 mm, hoặc 600 mm tại đỉnh trụ). Chưa khóa.
 
-Bước neo phải xác định từ pt (158) (đợt 19), sử dụng Zr và phạm vi lực cắt Vsr. Xét ảnh hưởng của neo chống cắt lên sức kháng mỏi của bản cánh theo Điều 6.1.2.
+Bước neo phải xác định từ pt (158) (đợt 19), sử dụng Zr và phạm vi lực cắt Vsr. ⚠ Bản in (tr.125) ghi "xác định từ Phương trình163"; pt 163 là Zr, công thức bước neo là pt 158. Xem `LOI-IN.md`. Xét ảnh hưởng của neo chống cắt lên sức kháng mỏi của bản cánh theo Điều 6.1.2.
 
-## C. Neo chống cắt bổ sung tại điểm đổi dấu mô men — Điều 10.10.3 (tr.125). Chép từ text.
+## C. Neo chống cắt bổ sung tại điểm đổi dấu mô men — Điều 10.10.3 (tr.125). Đã soi ảnh.
 
 - Với cấu kiện không liên hợp trong vùng mô men âm ở điều kiện khai thác: phải làm neo chịu cắt bổ sung trong vùng các điểm đổi dấu mô men uốn do tĩnh tải.
 - Số lượng neo bổ sung nAC, pt (169):

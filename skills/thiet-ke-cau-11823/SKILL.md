@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -98,6 +98,18 @@ python3 scripts/bridge_calc.py flexure --fc 35 --bw 200 --b 1200 --hf 150 \
         --ds 900 --As 15000 --fy 420                       # Mr = φMn — Phần 5, Điều 7.3.2
 python3 scripts/bridge_calc.py shear --method simple --fc 35 --bv 300 --dv 700 \
         --Av 400 --s 150 --fy 420 --Vu 400        # Vr = φVn — Điều 8.3 (simple|general-a|general-b|simplified)
+python3 scripts/bridge_calc.py steel-flexure --bs 2400 --ts 200 --fc 30 --bc 400 --tc 20 \
+        --D 1500 --tw 14 --bt 500 --tt 30 --Fyc 345 --Mu 12000   # dầm thép I liên hợp, M dương — Phần 6, Điều 10.7
+python3 scripts/bridge_calc.py steel-negative --btop 400 --ttop 25 --D 1500 --tw 14 --bbot 500 --tbot 40 \
+        --Fyc 345 --Ar 4000 --yr 100 --Lb 6000 --MD1 3000 --MD2 1500 --MLL 4000   # M âm — Điều 10.8
+python3 scripts/bridge_calc.py steel-shear --D 1600 --tw 14 --Fyw 345 --d0 3000 \
+        --bfc 400 --tfc 25 --bft 450 --tft 30 --Vu 1800   # cắt bản bụng — Điều 10.9
+python3 scripts/bridge_calc.py steel-fatigue --category C\' --delta-f 25 --adtt 2000 --lanes 2 \
+        --member simple --length 40                     # mỏi γ·Δf ≤ (ΔF)n — Điều 6.1.2
+python3 scripts/bridge_calc.py steel-stud --d 22 --h 150 --n-row 3 --fc 30 --bs 2400 --ts 200 \
+        --steel-force 1.6e7 --Vf 300 --Q 1.2e7 --I 6e10 --adtt-sl 1500   # neo đinh — Điều 10.10
+python3 scripts/bridge_calc.py steel-stiffener --kind bearing --D 1600 --tw 14 --Fyw 345 \
+        --bt 180 --tp 20 --Fys 345 --Ru 2500 --clip 25    # sườn gối — Điều 10.11.2
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -127,8 +139,28 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - Mô men âm trong vùng giữa các điểm uốn ngược chiều và phản lực gối giữa: tự xét thêm 90% hai xe tải cách 15 m + 90% làn (Điều 6.1.3.1, tr.24).
   - Trục ngược dấu bỏ qua, tải làn chỉ đặt trên đoạn đường ảnh hưởng cùng dấu (tr.25).
   - Giả thiết EI không đổi, gối cứng. Phải ghi giả thiết này trong thuyết minh. Tiết diện thay đổi hoặc gối lún: dùng FEM.
+  - Mỏi (Điều 6.1.4.1): một xe tải, trục sau 9 m, IM 15%, không làn. In biên độ ΔM = M+ − M− tại mặt cắt bất lợi từng nhịp và tại gối giữa; chưa nhân γ Mỏi và g.
   - Kết quả "tổng" đã nhân IM cho phần xe. Khi chuyển sang `combine`, truyền phần xe (chưa IM) và phần làn của trường hợp khống chế.
-- Ngoài phạm vi script: dầm liên tục có EI thay đổi, mỏi trên dầm liên tục, gió, động đất.
+- `steel-flexure`: dầm thép I liên hợp chịu mô men dương, cầu thẳng. Mp theo Bảng D1 (bỏ cốt thép dọc), đặc chắc pt 93 và 113, Mn pt 117–119, độ dẻo pt 124, Mu ≤ φf·Mn với fℓ = 0.
+  - Không đặc chắc: in "NGOÀI PHẠM VI" (exit 1), tính tay theo pt 120–123.
+  - Nhịp liên tục: thêm `--continuous` và `--n --MD1 --MD2` để script tính My theo Phụ lục D2.2 (hoặc `--My` nếu đã có).
+- `steel-negative`: dầm thép I liên hợp chịu mô men âm theo Điều 10.8 (không dùng Phụ lục A). Ứng suất fbu theo giai đoạn (thép; thép + cốt thép dọc), Rb pt 88–91, oằn cục bộ pt 128–132, oằn xoắn ngang pt 133–141, kiểm tra pt 125, 126, 144.
+  - Mô men nhập trị tuyệt đối, đã nhân hệ số. `--Cb` mặc định 1,0 (pt 138); pt 139 cần f1, f2 tính tay.
+  - Lệnh dùng 3 cách đọc lỗi in đã ghi trong `references/LOI-IN.md`: pt 89 (awc), pt 135 (Lb ≥ Lr), pt 141 (Dc·tw). Ghi trong thuyết minh.
+  - Mặt cắt lai (Fyw < Fy cánh): "NGOÀI PHẠM VI" (exit 1).
+- `steel-shear`: sức kháng cắt bản bụng dầm I, Điều 10.9. Không `--d0`: bản bụng không tăng cứng, k = 5 (pt 146). Có `--d0` ≤ 3D (≤ 1,5D khi `--longitudinal`): k pt 154, khoang trong pt 149 hoặc 155 theo pt 148 (cần `--bfc --tfc --bft --tft`), khoang biên `--end-panel` pt 156.
+  - pt 153 bản in có căn trên Ek/Fyw, làm C không liên tục. Lệnh dùng dạng không căn và in kèm trị theo bản in (⚠, `LOI-IN.md`). Ghi cách đọc này trong thuyết minh.
+  - Chưa thiết kế sườn tăng cứng (Điều 10.11).
+- `steel-fatigue`: γ·Δf ≤ (ΔF)n cho một chi tiết. Loại chi tiết tra Bảng 3 (`phan-6-mo-bang3*.md`); A, (ΔF)TH, ADTT tương đương tuổi thọ vĩnh cửu theo Bảng 4, 5, 7; n theo Bảng 6 (`--member --length` hoặc `--n`).
+  - Tự chọn Mỏi I (γ 1,50, vô hạn) khi ADTT_SL vượt Bảng 4, ngược lại Mỏi II (γ 0,75, hữu hạn pt 3–4). `--combo` để ép.
+  - Δf nhập vào là biên độ ứng suất do xe tải mỏi đã gồm IM 15%, chưa nhân γ. Lấy ΔM mỏi từ `hl93`/`continuous`, nhân g một làn (chia 1,20), chia mô đun mặt cắt liên hợp ngắn hạn.
+  - Cấu kiện FCM (Mỏi I + tuổi thọ hữu hạn) và chi tiết pt 5 (loại C điều chỉnh): tính tay.
+- `steel-stud`: neo đinh trên cầu thẳng (Ffat = Fp = FT = 0). Mỏi: Zr pt 163–165 (ngưỡng ADTT_SL 960), bước neo p ≤ n·Zr/Vsr (pt 158), 6d ≤ p ≤ 600 mm. Cường độ: Qn pt 181 (Fu 415 MPa), Qr = 0,85·Qn, số neo n = P/Qr (pt 171–174); `--continuous` thêm PT = Pp + Pn (pt 176–179).
+  - `--Vf` là biên độ lực cắt đứng do tổ hợp mỏi, đã nhân γ và IM. Q, I của mặt cắt liên hợp ngắn hạn.
+  - Ec mặc định theo pt (8) Phần 5 (K1 = 1, wc 2400); nhập `--Ec` nếu có số liệu.
+- `steel-stiffener --kind transverse`: sườn trung gian pt 183–192. Không có `--Vu`: coi khoang không dùng trường kéo, It ≥ min(It1, It2). Có `--Vu` (kèm kích thước cánh): tính Vcr, Vn của khoang; Vu > φv·Vcr thì dùng pt 191 hoặc 192 (đọc theo AASHTO, ⚠ `LOI-IN.md`).
+- `steel-stiffener --kind bearing`: sườn gối kép hàn. pt 196, tựa pt 197–198 (`--clip` trừ vát góc), cột KL = 0,75D với dải bụng 9tw mỗi bên (pt 23–25, Q = 1). Fyw < Fys: dải bụng giảm theo Fyw/Fys.
+- Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 
 ## 5. Định dạng thuyết minh

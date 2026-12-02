@@ -1,6 +1,8 @@
 # Phần 14 — Khe co giãn (TCVN 11823-14:2017)
 
 > Điều 4 (chuyển vị, góc quay) và Điều 5 (khe co giãn, khe mô đun MBJS). Gối: `phan-14-goi.md`.
+> Đã soi ảnh tr.12–31 (2026-12-02): đối chiếu từng số, công thức (1)–(11), Bảng 1–3 với ảnh trang in
+> TCVN 11823-14:2017 (PDF trang = trang in − 1). Chỗ bản in có vẻ sai đánh dấu ⚠ tại chỗ, giữ nguyên văn.
 
 ## A. Chuyển vị và tải trọng — Điều 4 (tr.12–15)
 
@@ -15,7 +17,7 @@
 - Xét độ cong, chéo, quay, kiềm chế của gối. Xét hiệu ứng dự ứng lực ngang hoặc dọc của bản hoặc dầm.
 - Lập bảng tổ hợp bất lợi nhất cho gối theo dạng Bảng 1.
 
-### A.2 Bảng 1 — Bản liệt kê hạng mục thiết kế và lựa chọn gối (tr.14)
+### A.2 Bảng 1 — Bản liệt kê hạng mục thiết kế và lựa chọn gối cầu điển hình (tr.14)
 
 Bảng 1 là mẫu biểu. Các mục phải điền:
 
@@ -30,7 +32,7 @@ Bảng 1 là mẫu biểu. Các mục phải điền:
 | Chuyển vị cho phép dưới tải nhất thời (mm) | Thẳng đứng, ngang, dọc |
 | Sức kháng cho phép chống tịnh tiến (N) | Ngang, dọc |
 | Sức kháng cho phép chống quay (N/mm) | Ngang, dọc |
-| Kiểu gắn với kết cấu phần trên và dưới | Ngang, dọc |
+| Kiểu gắn với kết cấu và kết cấu phần dưới (nguyên văn bản in) | Ngang, dọc |
 
 ### A.3 Yêu cầu thiết kế (4.2, tr.15)
 
@@ -136,11 +138,14 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
   Tải bánh lên mỗi cấu kiện: tải đường thẳng tại tâm bề mặt cấu kiện, trên bề rộng **510 mm**.
 - **TTGH cường độ:** dùng **xe hai trục thiết kế** (Điều 6.1.2.3 Phần 3). **Không** dùng xe tải thiết kế.
   Xét cả hai trục khi khe rộng **hơn 1,2 m**.
-  Tải bánh đứng có xung kích của **mối nối bản mặt cầu** (IM = 75%, Bảng 10 Phần 3).
+  Tải bánh đứng có xung kích của **mối nối bản mặt cầu** (IM = 75%).
+  ⚠ Bản in (tr.25) dẫn "qui định trong **Bảng 3** Phần 3"; nhưng IM nằm ở **Bảng 10** Phần 3 (Bảng 3 là tổ hợp tải trọng) — nghi dẫn chiếu sai.
+  ⚠ Cùng đoạn TTGH cường độ (tr.25), bản in ghi: "Các hệ số tải trọng xem xét phải theo quy định tại Bảng 3 Phần 3 … cho Trường hợp **Mỏi I**" — câu về Mỏi I nằm lẫn trong đoạn cường độ, có vẻ đặt nhầm chỗ; TTGH cường độ dùng Cường độ I (5.6.9.6).
 - **Tải ngang TTGH cường độ:** **20%** tải trục đứng `(LL + IM)`, cùng đường tác dụng.
   Cầu dốc dọc **> 5%**: cộng thêm thành phần do dốc.
 - **TTGH mỏi:** dùng **xe tải thiết kế ba trục** (Điều 6.1.2.2 Phần 3). Tổng tải ba trục coi như **một xe hai trục**:
   chia thành hai trục **cách nhau 1,2 m**. Xét cả hai trục khi khe rộng hơn 1,2 m.
+  Tải đứng tính với xung kích "như qui định trong Bảng 3 Phần 3" (tr.26; ⚠ như trên, IM thực ở Bảng 10 Phần 3).
   Tải ngang **≥ 20%** tải trục đứng `(LL + IM)`. Dốc dọc > 5%: cộng thêm.
 - Mỏi: trục vuông góc hướng xe chạy. Cầu chéo **> 14°**: hai bánh một trục có thể không cùng lúc trên một dầm giữa.
 
@@ -156,14 +161,14 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 | 120 mm | **80%** |
 
 - Nội suy cho bề rộng trung gian. Phần còn lại chia đều cho hai dầm giữa liền kề hoặc dầm biên.
-- ⚠ Bản in ghi "trong mọi trường hợp hệ số phân bố sẽ được lấy **nhỏ hơn 50%**" — mâu thuẫn với bảng (mục H).
+- ⚠ Bản in (tr.26) ghi "trong mọi trường hợp hệ số phân bố sẽ được lấy **nhỏ hơn 50%**" — mâu thuẫn với bảng (mọi giá trị trong bảng ≥ 50%); nghĩa hợp lý là "không nhỏ hơn 50%".
 
 **TTGH cường độ (5.6.9.6, tr.26–27):**
 
 - Khoảng cách dầm giữa: vị trí **mở hoàn toàn**, thường **75 mm**.
 - Thiết kế theo Điều 6.5.4, 12, 13 Phần 6. Mọi mặt cắt phải **đặc chắc**.
 - Tổ hợp **Cường độ I**, tải đứng và ngang đồng thời. **Không cần tính tĩnh tải.**
-- Neo: kiểm tải bánh đứng (không tải ngang) theo Điều 10.10.4.3 Phần 6; kiểm riêng tải ngang. Sức kháng nhổ theo Phần 5 với φ:
+- Neo: kiểm tải bánh đứng (không tải ngang) theo Điều 10.10.4.3 Phần 6; kiểm riêng tải ngang. Sức kháng nhổ theo Phần 5 với φ (tr.27):
 
 | Trường hợp neo | φ kéo | φ cắt |
 |---|---|---|
@@ -171,17 +176,19 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 | Khống chế bởi bê tông, điều kiện A (có cốt thép bổ sung vùng phá hoại) | **0,85** | **0,85** |
 | Khống chế bởi bê tông, điều kiện B (không cốt thép bổ sung) | **0,75** | **0,75** |
 
-**TTGH mỏi (5.6.9.7, tr.27–30):**
+⚠ Bản in (tr.27) gọi φ của điều kiện A và B là "hệ số **tải trọng**"; đây là hệ số **sức kháng** (câu dẫn ghi "sử dụng các hệ số sức kháng sau"). Số liệu không đổi.
+
+**TTGH mỏi (5.6.9.7, tr.27–31):**
 
 - Độ bền dẻo chống nứt: Điều 6.2 Phần 6. Bu lông kéo mỏi: Điều 13.2.10.3 Phần 6.
-- Mỗi chi tiết thỏa: `Δf ≤ ΔF_TH` **pt (3)**, với `ΔF_TH` lấy theo **Bảng 7 Phần 6**.
+- Thiết kế mỏi theo Điều 6.6.1.2 Phần 6 và điều chỉnh của điều này. Mỗi chi tiết thỏa: `Δf ≤ (ΔF)_TH` **pt (3)**, với `(ΔF)_TH` (hằng số ngưỡng biên độ mỏi, MPa) lấy theo **Bảng 7 Phần 6**.
 - Phân loại chi tiết mỏi của liên kết dầm giữa–thanh đỡ và mối nối: bằng **thí nghiệm mỏi**. Chi tiết không nứt khi thử: coi là không khống chế mỏi, phân loại theo Bảng 3 Phần 6.
-- Neo chịu cắt: mỏi theo Điều 10.10.2 Phần 6, trường hợp Mỏi I.
+- Neo chịu cắt: mỏi theo Điều 10.10.2 Phần 6, trường hợp Mỏi I (Điều 4.1 Phần 3). Không cần xét hiệu ứng lực ngang của tải bánh với đầu neo hàn theo tiêu chuẩn.
 - **Dầm biên dày ≥ 9 mm.** Dầm biên có đầu neo hàn cách khoảng **300 mm**: không cần kiểm mỏi uốn trong mặt phẳng.
-- Biên độ ứng suất (5.6.9.7.2): tính với khoảng mở **không nhỏ hơn định dạng trung bình** và **không nhỏ hơn 1/2 khoảng mở tối đa**.
+- Biên độ ứng suất (5.6.9.7.2, tr.28): tính với khoảng mở **không nhỏ hơn định dạng trung bình** và **không nhỏ hơn 1/2 khoảng mở tối đa**.
 - Hệ thanh gối đỡ đơn: dầm giữa = tổng biên độ uốn dọc và ngang tại mặt cắt sát mối nối thanh đai U (liên kết bu lông: mặt cắt giảm yếu).
   Đai/gông: tính theo biên độ phản lực đứng; tải trong đai **≥ 30%** tổng biên độ phản lực đứng; bỏ qua tải ngang.
-- Hệ đa thanh đỡ tổ hợp hàn (WMSB):
+- Hệ đa thanh đỡ tổ hợp hàn (WMSB), tr.28–30 (Hình 1–3 tr.29–31):
 
 | Dạng nứt | Công thức | pt |
 |---|---|---|
@@ -192,5 +199,6 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 Ký hiệu: `M_V, M_H` biên độ mô men uốn dọc/ngang (N·mm); `S_Xcb, S_Ycb` mô đun chống uốn dọc/ngang dầm giữa (mm³);
 `R_V, R_H` biên độ phản lực đứng/ngang trong mối nối (N); `d_cb` chiều cao dầm giữa; `d_sb` chiều cao thanh đỡ;
 `h_w` chiều cao mối hàn (mm); `S_Wtop, S_Wbot, S_Wmid` mô đun chống uốn mối hàn mặt trên/mặt dưới/mặt cắt hẹp nhất (mm³);
-`A_Wtop, A_Wbot, A_Wmid` diện tích tương ứng (mm²).
+`A_Wtop, A_Wbot, A_Wmid` diện tích tương ứng (mm²); `S_Xsb` mô đun chống uốn dọc thanh đỡ tới mặt trên (mm³).
+Bản in viết lẫn `S_xcb`/`S_Xcb` (pt 5), `d_sb`/`D_sb`, `S_Wbot`/`S_Wbo` (tr.28–30) — cùng một đại lượng, lỗi chính tả ký hiệu.
 

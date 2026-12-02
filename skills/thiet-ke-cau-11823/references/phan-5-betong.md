@@ -155,7 +155,7 @@ sử dụng Bảng 3 Phần 3. Khoảng cách lớp thép gần mặt chịu ké
 
 - **Ec — pt (8) tr.24**: `Ec = 0,0017·K₁·wc²·(f'c)^0,33` (MPa; wc kg/m³ 1440–2500,
   f'c tới 105 MPa; K₁ = 1,0 trừ khi thí nghiệm cốt liệu được duyệt). Vd: f'c 35, wc 2400
-  → Ec ≈ 36 200 MPa (lệnh `material` chưa có — tính tay theo pt).
+  → Ec ≈ 31 650 MPa (lệnh `steel-stud` tính Ec theo pt này khi không nhập `--Ec`).
 - **4.2.2**: không có số đo → `f'ci = 0,80·f'c` tại tuổi đặt tải ban đầu (tr.24).
 - **Hệ số Poisson 4.2.5**: 0,20 — bê tông nhẹ tới 70 MPa, thường tới 105 MPa; kết cấu
   nứt: không xét Poisson (tr.24).
