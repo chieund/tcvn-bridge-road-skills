@@ -83,8 +83,8 @@ class KhopFileThamChieu(unittest.TestCase):
         sec = _section("### A.1 Móng nông", "### A.2")
         for key, (phi, desc) in list(ft.PHI_BEARING.items()) + list(ft.PHI_SLIDING.items()):
             # "Đất trên đất" in "0.90" là lỗi in — code giữ 0,90
-            self.assertIn(f"| {desc} | **{phi:.2f}**".replace(".", ","), sec, key)
-        self.assertIn(f"(φep) | **{ft.PHI_EP:.2f}**".replace(".", ","), sec)
+            self.assertIn(f"| {desc} | **" + f"{phi:.2f}".replace(".", ",") + "**", sec, key)
+        self.assertIn("(φep) | **" + f"{ft.PHI_EP:.2f}".replace(".", ",") + "**", sec)
 
     def test_hang_so_cong_thuc(self):
         for s in ("`B' = B − 2·eB`; `L' = L − 2·eL`",
@@ -275,11 +275,11 @@ class SucKhangNen(unittest.TestCase):
         self.assertIn("pt 33–35, tr.51", _labels(r))
 
     def test_cat_cuc_bo_pt37_38(self):
-        # c* = 0,67×0,03 = 0,0201; φ* = atan(0,67×tan30) = atan(0,386825) = 21,150°
+        # c* = 0,67×0,03 = 0,0201; φ* = atan(0,67×tan30) = atan(0,386825) = 21,148°
         r = ft.bearing_resistance(2000, 2000, 1000, c=0.03, phi=30, local_shear=True)
         self.assertAlmostEqual(r["c_used"], 0.0201)
         self.assertAlmostEqual(r["phi_used"], math.degrees(math.atan(0.67 * math.tan(math.radians(30)))))
-        self.assertAlmostEqual(r["phi_used"], 21.150, places=3)
+        self.assertAlmostEqual(r["phi_used"], 21.148, places=3)
         self.assertIn("pt 37, tr.54", _labels(r))
 
     def test_lech_tam_dung_B_hieu(self):

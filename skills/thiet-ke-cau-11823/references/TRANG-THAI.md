@@ -89,12 +89,13 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
   - Đợt 4 (`references/phan-5-betong.md`, mục L): Bảng 5 trọn ô (lệnh `shear --method general-b --sxe`), xoắn 8.3.6 pt 92–94, ma sát cắt 8.4 pt 95–104, giả thiết 7.2.1.
   - Bản in không có đường cong σ–ε bằng số (7.2.1).
   - Đợt 5 (2026-12-02), đã soi ảnh toàn bộ tr.15–193: vật liệu, TTGH, chống-và-giằng (`phan-5-vat-lieu-ttgh.md`); cốt thép vỏ, cột, ép mặt, ngưỡng xoắn (`phan-5-nen-keo-cat-chung.md`); 8.5–9.5 phân đoạn và mất mát DƯL (`phan-5-du-ung-luc.md`); Điều 10 chi tiết cốt thép (`phan-5-chi-tiet-cot-thep.md`); Điều 11–13 triển khai, nối, lớp bảo vệ, dầm cao, đế móng, cọc (`phan-5-trien-khai-dac-biet.md`); Điều 14 và Phụ lục A (`phan-5-loai-ket-cau.md`). Phần 5 đã chép đủ pt 1–219.
+  - Lệnh `ps-loss`: mất mát dự ứng suất Điều 9.5 (ma sát, co ngắn đàn hồi, gần đúng pt 127, chính xác pt 130–140).
   - Mục J `phan-5-betong.md` đã sửa theo ảnh: pt 68–69 và pt 73 không có căn (0,125·f'c, 0,25·f'c), pt 71 dùng Aps·fps, pt 75 có sinα.
 
 ### Phần 6 — TCVN 11823-6:2017
 
 Đã chép đủ Điều 4–15 và Phụ lục A, B, D (đã soi ảnh). Bản in không có Điều 13.7.3 (Điều 13.7 chỉ gồm 13.7.1–13.7.2). Phụ lục C: các sơ đồ khối C4 chỉ ghi tên, trang và Điều được minh họa, chưa số hóa nội dung từng ô.
-Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `steel-negative` (Điều 10.8). Các trang dùng cho hai lệnh này đã soi lại ảnh; cách đọc lỗi in ghi ở `LOI-IN.md`.
+Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `steel-negative` (Điều 10.8), `steel-shear` (10.9), `steel-fatigue` (6.1.2), `steel-stud` (10.10, neo đinh và neo U), `steel-stiffener` (10.11). Các trang dùng cho hai lệnh này đã soi lại ảnh; cách đọc lỗi in ghi ở `LOI-IN.md`.
 
 | Đợt | Điều khoản | File | Đối chiếu | ⚠ |
 |---|---|---|---|---|
@@ -168,6 +169,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Đợt 3: lún nhóm cọc 7.2.3.1–7.2.3.2 (pt 52–54, Hình 15–16 mô tả, `references/phan-10-nen-mong.md`, mục G).
   - Đợt 6: Phụ lục A (tham khảo, động đất: pt A1, Hình A1–A9). Đợt 5: Phụ lục C phân loại RMR (Bảng C1–C3). Đợt 4: Điều 9 cọc siêu nhỏ (pt 103–117, Bảng 10.9.3.5.2-1 αb). Hệ số sức kháng Bảng 13–14 của Điều 9 không có trong bản in: không dùng (`references/phan-10-nen-mong.md`, mục G2.6).
   - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). Phần 10 đã khóa đủ Điều 4–9 và Phụ lục A–C; Phụ lục A chỉ có mục tham khảo.
+  - Lệnh: `pile` (cọc đơn, Điều 7.3.8.6 và 8.3.5), `footing` (móng nông, Điều 6).
   - Đợt 7 (2026-12-02): đã lấp đủ mục lục, soi ảnh. Điều 4–5 (khảo sát, Bảng 1–7, pt 1–7) ở `phan-10-khao-sat-tong-quat.md`; Điều 7.1–7.7 và 8.1–8.4 ở `phan-10-coc.md`. Sửa theo ảnh: pt (55) `B/2,5` (bản ghi cũ 5,2·B), Bảng 9 lệch dòng (⚠), pt (96)–(97) `qs/pa`.
 
 ### Phần 11
@@ -196,7 +198,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Gối: φ = 1,0, Bảng 4, lực ngang và mô men pt 12–17.
   - PTFE Bảng 5–6, mặt trượt cong pt 20–25, gối chậu pt 26–37.
   - Gối cao su phương pháp B pt 38–68 và phương pháp A pt 69–84, Bảng 7. Đồng thiếc Bảng 8, gối đĩa, dẫn hướng, tấm đệm.
-  - Lỗi in ghi ở `LOI-IN.md`. Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
+  - Lỗi in ghi ở `LOI-IN.md`. Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Lệnh `bearing-elastomer` (gối cao su cốt thép, phương pháp A/B).
   - Đợt 7 (2026-12-02): đã lấp đủ mục lục Điều 5–7, soi ảnh.
 
 ### Phủ mục lục
