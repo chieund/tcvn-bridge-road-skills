@@ -36,6 +36,10 @@ Lệnh:
                Điều 7.5–7.6 (pt 38–68, 75–78)
   pile         Sức kháng dọc trục cọc đơn: cọc đóng (pt 62–73, Bảng 9), cọc khoan
                nhồi (pt 85–100, Bảng 10) — Phần 10, Điều 7.3.8.6, 8.3.5
+  ps-loss      Mất mát dự ứng suất: ma sát (Bảng 10), co ngắn đàn hồi, gần đúng
+               pt 127 hoặc chính xác pt 130–140, kiểm Bảng 6 — Phần 5, Điều 9.5
+  footing      Móng nông: B', L', lệch tâm, sức kháng nén qR (pt 27–49), trượt
+               (pt 50–51), lún (pt 9–26) — Phần 10, Điều 6
   flexure      Sức kháng uốn danh định/dùng φMn cho mặt cắt BTCT-DƯL —
                Phần 5, Điều 7.3.2 (phương trình 31-32)
 
@@ -847,6 +851,132 @@ def cmd_pile(a):
     print("Cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ.")
 
 
+def cmd_ps_loss(a):
+    import ps_loss as psl
+    """Mất mát dự ứng suất — Phần 5, Điều 9.5 (tr.89–96); Bảng 6 tr.85."""
+    try:
+        st = psl.steel_props(a.grade)
+        Ep = a.Ep or st["Ep"]
+        Eci = a.Eci or psl.ec(a.fci, a.wc)
+        parts, warns = [], []
+        if a.post:
+            fr = psl.friction_loss(a.fpj, a.x, a.alpha, duct=a.duct, mu=a.mu,
+                                   deviator=a.deviator)
+            if a.fcgp is None:
+                raise psl.ValueRange("kéo sau cần --fcgp (pt 126)")
+            es = psl.es_posttensioned(Ep, Eci, a.fcgp, a.N, slab=a.slab)
+            parts += [fr, es]
+            fpi = a.fpj
+        else:
+            es = psl.es_pretensioned(Ep, Eci, a.fcgp, fpbt=a.fpbt, Aps=a.Aps, Ag=a.Ag,
+                                     Ig=a.Ig, e=a.e, Mg=(a.Mg or 0.0) * 1e6)
+            parts.append(es)
+            fpi = a.fpbt
+        if a.method == "approx":
+            lt = psl.lt_approximate(fpi, a.Aps, a.Ag, a.H, a.fci, composite=not a.noncomposite)
+            if a.post:
+                lt["warnings"].append("⚠ pt (127) phiên cho cấu kiện căng trước (9.5.3); với kéo sau "
+                                      "chỉ là ước lượng sơ bộ, fpi lấy = fpj.")
+        else:
+            if a.post:
+                raise psl.ValueRange("refined trong script chỉ phiên cho dầm kéo trước (9.5.4.2–9.5.4.4)")
+            Ec = a.Ec or psl.ec(a.fc, a.wc)
+            lt = psl.refined_pretensioned(
+                ti=a.ti, td=a.td, tf=a.tf, H=a.H, VS=a.VS, fci=a.fci,
+                Ep=Ep, Eci=Eci, Ec=Ec, Aps=a.Aps, Ag=a.Ag, Ig=a.Ig, epg=a.e,
+                Ac=a.Ac or a.Ag, Ic=a.Ic or a.Ig, epc=a.epc if a.epc is not None else a.e,
+                fcgp=es["fcgp"], fpt=es["fpt"], fpy=st["fpy"], dfcd=a.dfcd,
+                Ad=a.Ad, Ecdeck=a.Ecdeck or 0.0, ed=a.ed, eps_ddf=a.eps_ddf,
+                psi_d_fd=a.psi_d)
+        parts.append(lt)
+        tot = psl.total_loss(es["dfpES"], lt["dfpLT"],
+                             dfpF=parts[0]["dfpF"] if a.post else 0.0,
+                             dfpA=a.dfpA, post=a.post)
+        parts.append(tot)
+        fpe = fpi - tot["dfpT"]
+        chk = psl.stress_limits("post" if a.post else "pre", st["fpu"], st["fpy"],
+                                kind=st["kind"], fpbt=None if a.post else a.fpbt,
+                                fpj=a.fpj if a.post else None, fpe=fpe)
+        parts.append(chk)
+    except psl.ValueRange as err:
+        print(f"THIẾU / NGOÀI PHẠM VI: {err}")
+        sys.exit(2)
+    print(f"Mất mát dự ứng suất — {'kéo sau' if a.post else 'kéo trước'}, "
+          f"ΔfpLT {'gần đúng 9.5.3' if a.method == 'approx' else 'chính xác 9.5.4'} (Phần 5)")
+    print(f"Thép {a.grade}: fpu = {num(st['fpu'], 0)} ; fpy = {num(st['fpy'], 0)} ; "
+          f"Ep = {num(Ep, 0)} ; Eci = {num(Eci, 0)} MPa")
+    for r in parts:
+        for s in r["steps"]:
+            v = s["value"]
+            vs = f"{v:.3e}" if abs(v) < 1e-2 and v != 0 else num(v, 3 if abs(v) < 10 else 2)
+            print(f"  {s['name']:<24} = {vs:>12}   {s['expr'][:60]}  [{s['ref']}]")
+        warns += r["warnings"]
+    print(f"Kết quả:  ΔfpT = {num(tot['dfpT'])} MPa ; fpe = {num(fpi)} − {num(tot['dfpT'])} "
+          f"= {num(fpe)} MPa")
+    for c in chk["checks"]:
+        print(f"Bảng 6:   {c['item']} = {num(c['f'])} ≤ {num(c['limit'])} MPa → "
+              f"{'ĐẠT' if c['ok'] else 'KHÔNG ĐẠT'}")
+    for w in dict.fromkeys(warns):
+        print(f"Lưu ý:    {w}")
+    print("Bản nháp kỹ thuật — cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ.")
+
+
+def _print_steps(title, r):
+    print(title)
+    for s in r["buoc"]:
+        v = s["gia_tri"]
+        tail = f" = {v:.5g}" if isinstance(v, float) else ""
+        print(f"   [{s['nhan']}] {s['noi_dung']}{tail}")
+    if r["ket_luan"]:
+        print(f"   → {r['ket_luan'].upper()}")
+    print()
+
+
+def cmd_footing(a):
+    import footing as fd
+    B, L, Df = a.B * 1e3, a.L * 1e3, a.Df * 1e3                      # m -> mm
+    Dw = None if a.Dw is None else a.Dw * 1e3
+    V, H, Vu, Hu = (None if x is None else x * 1e3 for x in (a.V, a.H, a.Vu, a.Hu))   # kN -> N
+    # e (mm) = M (kN·m) / Vu (kN) × 1000, hoặc nhập trực tiếp --eB/--eL (m)
+    eB = a.MB / a.Vu * 1e3 if (a.MB is not None and a.Vu) else (a.eB or 0.0) * 1e3
+    eL = a.ML / a.Vu * 1e3 if (a.ML is not None and a.Vu) else (a.eL or 0.0) * 1e3
+    print(f"Móng nông — TCVN 11823-10:2017 Điều 6. B = {a.B:g} m, L = {a.L:g} m, Df = {a.Df:g} m,"
+          f" eB = {eB:.0f} mm, eL = {eL:.0f} mm")
+    print()
+    warns = []
+    r = fd.eccentricity_check(B, L, eB, eL, ground=a.ground)
+    _print_steps("1. Lệch tâm (Điều 6.3.3, tr.61)", r)
+    if a.ground == "rock":
+        print("Nền đá: sức kháng nén theo 6.3.2 (RMR/thử tải) — script không tính.")
+        return
+    if a.method_q in ("spt", "cpt"):
+        r = fd.bearing_semi_empirical(B, L, Df, a.N160 if a.method_q == "spt" else a.qc, a.method_q,
+                                      Dw=Dw, eB=eB, eL=eL, method=a.phi_b or "meyerhof", Vu=Vu)
+    else:
+        r = fd.bearing_resistance(B, L, Df, c=a.c, phi=a.phi, rho=a.rho, Dw=Dw, eB=eB, eL=eL,
+                                  H=H or 0.0, V=V, theta_deg=a.theta, use_dq=a.use_dq,
+                                  local_shear=a.local_shear, method=a.phi_b, Vu=Vu)
+    _print_steps("2. Sức kháng nén (pt 27–49)", r)
+    warns += r["canh_bao"]
+    if Hu is not None:
+        Vs = (a.V_slide * 1e3) if a.V_slide is not None else (V if V is not None else Vu)
+        rs = fd.sliding_resistance(Vs, Hu, soil=a.soil, phi_f=a.phi if a.soil == "sand" else None,
+                                   precast=a.precast, Su=a.c if a.soil == "clay" else None,
+                                   A_eff=r["A_eff"], pad=a.pad, Rep=(a.Rep or 0.0) * 1e3)
+        _print_steps("3. Trượt (pt 50–51)", rs)
+        warns += rs["canh_bao"]
+    if a.Es is not None:
+        q0 = (a.q0 if a.q0 is not None else (V / r["A_eff"] if V else None))
+        if q0 is None:
+            print("THIẾU SỐ LIỆU: lún cần --q0 (MPa) hoặc --V (kN, Sử dụng I).")
+            sys.exit(2)
+        rl = fd.elastic_settlement(q0, B, L, a.Es, a.nu, rigid=a.rigid, eB=eB, eL=eL, S_allow=a.S_allow)
+        _print_steps("4. Lún đàn hồi đất rời (pt 10, Bảng 13)", rl)
+        warns += rl["canh_bao"]
+    for w in dict.fromkeys(warns):
+        print(f"⚠ {w}")
+
+
 def cmd_combine(a):
     r = combine(a.limit_state, a.dc, a.dw, a.truck, a.lane, a.m, a.eta, a.use_min, a.deck_joint)
     S, unit = a.symbol, a.unit
@@ -1263,6 +1393,96 @@ def main(argv=None):
     pp.add_argument("--single", action="store_true", help="cọc khoan: móng một cọc đỡ trụ (φ × 0,8)")
     pp.add_argument("--Pu", type=float, help="lực nén tính toán (kN) để kiểm")
     pp.set_defaults(func=cmd_pile)
+
+    import ps_loss as psl
+    pl_ = sub.add_parser("ps-loss",
+                         help="Mất mát dự ứng suất — Phần 5, Điều 9.5 (pt 121–140, Bảng 6, 10)")
+    pl_.add_argument("--grade", default="strand-1860", choices=list(psl.STEEL),
+                     help="loại thép DƯL Bảng 1 (tr.26)")
+    pl_.add_argument("--post", action="store_true", help="kéo sau (mặc định kéo trước)")
+    pl_.add_argument("--method", default="approx", choices=["approx", "refined"],
+                     help="ΔfpLT: approx = pt 127 ; refined = pt 130–140 (chỉ kéo trước)")
+    pl_.add_argument("--fpbt", type=float, help="kéo trước: ứng suất ngay trước truyền lực (MPa)")
+    pl_.add_argument("--fpj", type=float, help="kéo sau: ứng suất khi kích (MPa)")
+    pl_.add_argument("--Aps", type=float, required=True, help="diện tích thép DƯL (mm²)")
+    pl_.add_argument("--Ag", type=float, required=True, help="diện tích mặt cắt nguyên dầm (mm²)")
+    pl_.add_argument("--Ig", type=float, help="mô men quán tính dầm (mm⁴)")
+    pl_.add_argument("--e", type=float, help="độ lệch tâm cáp so với trọng tâm dầm, dương phía dưới (mm)")
+    pl_.add_argument("--Mg", type=float, default=0.0, help="mô men trọng lượng bản thân tại Mmax (kN·m)")
+    pl_.add_argument("--fcgp", type=float, help="nhập trực tiếp fcgp (MPa); kéo trước bỏ trống để lặp")
+    pl_.add_argument("--fci", type=float, required=True, help="f'ci (MPa); chưa biết lấy 0,80f'c")
+    pl_.add_argument("--fc", type=float, help="f'c dầm (MPa) — refined, tính Ec pt 8")
+    pl_.add_argument("--wc", type=float, default=2400.0, help="tỷ trọng bê tông (kg/m³) cho pt 8")
+    pl_.add_argument("--Ep", type=float, help="ghi đè Ep (MPa)")
+    pl_.add_argument("--Eci", type=float, help="ghi đè Eci (MPa)")
+    pl_.add_argument("--Ec", type=float, help="ghi đè Ec dầm (MPa) — refined")
+    pl_.add_argument("--H", type=float, required=True, help="độ ẩm tương đối trung bình năm (%)")
+    pl_.add_argument("--noncomposite", action="store_true",
+                     help="dầm không bản liên hợp (pt 127 không áp dụng → cảnh báo)")
+    # ma sát / kéo sau
+    pl_.add_argument("--x", type=float, default=0.0, help="chiều dài từ đầu kích (mm)")
+    pl_.add_argument("--alpha", type=float, default=0.0, help="tổng góc đổi hướng (rad)")
+    pl_.add_argument("--duct", default="strand-galvanized", choices=list(psl.FRICTION),
+                     help="loại ống Bảng 10 (tr.90)")
+    pl_.add_argument("--mu", type=float, help="μ (mặc định Bảng 10; khoảng → cận trên)")
+    pl_.add_argument("--deviator", action="store_true", help="cáp ngoài qua ống chuyển hướng, pt 124")
+    pl_.add_argument("--N", type=int, default=1, help="số bó giống nhau, pt 126")
+    pl_.add_argument("--slab", action="store_true", help="kết cấu bản: ΔfpES = 25% pt 126")
+    pl_.add_argument("--dfpA", type=float, default=0.0,
+                     help="mất mát tụt neo ΔfpA (MPa) — nhập, reference không có công thức")
+    # refined
+    pl_.add_argument("--ti", type=float, default=1.0, help="tuổi lúc truyền lực (ngày)")
+    pl_.add_argument("--td", type=float, default=90.0, help="tuổi lúc đổ bản (ngày)")
+    pl_.add_argument("--tf", type=float, default=20000.0, help="tuổi thời điểm cuối (ngày)")
+    pl_.add_argument("--VS", type=float, default=90.0, help="tỷ lệ V/S (mm), pt 2")
+    pl_.add_argument("--Ac", type=float, help="diện tích liên hợp nguyên (mm²); mặc định Ag")
+    pl_.add_argument("--Ic", type=float, help="I liên hợp (mm⁴); mặc định Ig")
+    pl_.add_argument("--epc", type=float, help="lệch tâm cáp so với TT liên hợp (mm); mặc định e")
+    pl_.add_argument("--dfcd", type=float, default=0.0,
+                     help="Δfcd pt 137 (MPa), âm khi giảm nén tại trọng tâm cáp")
+    pl_.add_argument("--Ad", type=float, default=0.0, help="diện tích bản liên hợp (mm²); 0 = 9.5.4.4")
+    pl_.add_argument("--Ecdeck", type=float, help="Ec bản (MPa)")
+    pl_.add_argument("--ed", type=float, default=0.0, help="lệch tâm bản so với TT liên hợp (mm)")
+    pl_.add_argument("--eps-ddf", dest="eps_ddf", type=float, default=0.0, help="εddf co ngót bản, pt 6")
+    pl_.add_argument("--psi-d", dest="psi_d", type=float, help="ψd(tf,td) từ biến bản, pt 1")
+    pl_.set_defaults(func=cmd_ps_loss)
+
+    fp = sub.add_parser("footing", help="Móng nông — Phần 10, Điều 6: B', lệch tâm, qR, trượt, lún")
+    for name, h in (("B", "bề rộng móng (m)"), ("L", "chiều dài móng (m)"), ("Df", "chiều sâu đặt móng (m)")):
+        fp.add_argument(f"--{name}", type=float, required=True, help=h)
+    fp.add_argument("--ground", choices=["soil", "rock"], default="soil")
+    fp.add_argument("--method-q", choices=["theory", "spt", "cpt"], default="theory",
+                    help="theory: pt 28–36; spt: pt 48; cpt: pt 49")
+    fp.add_argument("--c", type=float, default=0.0, help="lực dính / Su (MPa)")
+    fp.add_argument("--phi", type=float, default=0.0, help="Φf (độ)")
+    fp.add_argument("--rho", type=float, default=1900.0, help="khối lượng riêng đất (kg/m³)")
+    fp.add_argument("--Dw", type=float, help="độ sâu mực nước ngầm từ mặt đất (m)")
+    fp.add_argument("--N160", type=float, help="N̄160 trung bình đến 1,5B dưới đáy (pt 48)")
+    fp.add_argument("--qc", type=float, help="q̄c trung bình trong chiều sâu B (MPa, pt 49)")
+    fp.add_argument("--eB", type=float, help="lệch tâm theo B (m)")
+    fp.add_argument("--eL", type=float, help="lệch tâm theo L (m)")
+    fp.add_argument("--MB", type=float, help="mô men quanh trục song song L (kN·m); eB = MB/Vu")
+    fp.add_argument("--ML", type=float, help="mô men quanh trục song song B (kN·m); eL = ML/Vu")
+    fp.add_argument("--Vu", type=float, help="lực đứng có hệ số, TTGH cường độ (kN)")
+    fp.add_argument("--Hu", type=float, help="lực ngang có hệ số (kN) — kiểm trượt")
+    fp.add_argument("--V", type=float, help="lực đứng KHÔNG hệ số (kN) cho iq, iγ (pt 34–35)")
+    fp.add_argument("--H", type=float, help="lực ngang KHÔNG hệ số (kN) cho ic, iq, iγ")
+    fp.add_argument("--theta", type=float, default=0.0, help="θ pt 36 (độ); 0 → n = (2+L/B)/(1+L/B)")
+    fp.add_argument("--use-dq", action="store_true", help="dùng dq Bảng 20 (đất trên đáy rắn chắc như lớp dưới)")
+    fp.add_argument("--local-shear", action="store_true", help="cắt cục bộ/chọc thủng pt 37–38")
+    fp.add_argument("--phi-b", choices=["clay", "sand_cpt", "sand_spt", "meyerhof", "rock", "plate"],
+                    help="khóa φb Bảng 8 (mặc định: clay nếu Φf = 0, meyerhof nếu Φf > 0)")
+    fp.add_argument("--soil", choices=["sand", "clay"], default="sand", help="loại đất cho trượt")
+    fp.add_argument("--precast", action="store_true", help="bê tông lắp ghép (tanδ = 0,8·tanφf)")
+    fp.add_argument("--pad", action="store_true", help="sét có lớp đệm hạt đầm chặt ≥ 150 mm")
+    fp.add_argument("--Rep", type=float, help="sức kháng bị động Rep (kN)")
+    fp.add_argument("--V-slide", type=float, help="lực đứng dùng cho trượt (kN), mặc định V rồi Vu")
+    fp.add_argument("--Es", type=float, help="Es (MPa) → tính lún đàn hồi pt 10")
+    fp.add_argument("--nu", type=float, default=0.3, help="hệ số Poisson")
+    fp.add_argument("--q0", type=float, help="áp lực Sử dụng I (MPa); mặc định V/A'")
+    fp.add_argument("--rigid", action="store_true", help="βz cột cứng Bảng 13")
+    fp.add_argument("--S-allow", type=float, help="lún cho phép (mm)")
+    fp.set_defaults(func=cmd_footing)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)

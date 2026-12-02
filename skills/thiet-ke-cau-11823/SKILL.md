@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -116,6 +116,10 @@ python3 scripts/bridge_calc.py pile --kind driven --D 400 --shape vuong \
 python3 scripts/bridge_calc.py bearing-elastomer --method B --L 350 --W 450 --hri 12 --n-inner 4 \
         --cover 6 --hs 3 --G 0.9 --P-st 700 --P-cy 300 --theta-st 0.005 --theta-cy 0.003 \
         --delta-st 20 --delta-cy 2 --pt59 W                # gối cao su — Phần 14, Điều 7.5
+python3 scripts/bridge_calc.py ps-loss --fpbt 1395 --Aps 4200 --Ag 500000 --Ig 1.5e11 --e 500 \
+        --Mg 1500 --fci 35 --H 75                         # mất mát DƯL — Phần 5, Điều 9.5
+python3 scripts/bridge_calc.py footing --B 3 --L 6 --Df 1.5 --phi 32 --rho 1900 --Dw 2 --Vu 6000 \
+        --MB 900 --V 4200 --H 300 --Hu 450 --Es 40 --S-allow 25   # móng nông — Phần 10, Điều 6
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -173,6 +177,11 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
 - `bearing-elastomer`: gối chất dẻo cốt bản thép, `--method B` (Điều 7.5, pt 38–64, 68) hoặc `A` (Điều 7.6, pt 75–78).
   - Si dùng (L + W) thay chữ in (L − W) ở pt 38 (`--si-ban-in` để tính theo chữ in). Ổn định PP B (pt 59 mất mẫu số) chỉ kiểm khi `--pt59 W`; không thì báo "Chưa kiểm".
   - γs pt 50 dùng hrt (bản in Δs/hri). hs ≥ 15 mm (tr.52, nghi lỗi in) chỉ in làm thông tin.
+- `ps-loss`: mất mát dự ứng suất Điều 9.5. Căng trước: ΔfpES pt 125 (tự lặp fcgp) + gần đúng pt 127–129 hoặc `--method refined` (pt 130–140, dầm giản đơn). Căng sau `--post`: ma sát pt 123–124 (Bảng 10, μ ống thép mạ mặc định cận trên 0,25), ΔfpES pt 126, ΔfpA nhập tay. Kiểm Bảng 6.
+  - ⚠ pt 134 (fpt "không quá 0,55fpy" hiểu là ≥), pt 137 ψb(tf,td), pt 139–140 ký hiệu: theo `LOI-IN.md`. Cách gán tuổi t cho pt 1/6 từng giai đoạn là giả thiết của script, in trong cảnh báo.
+- `footing`: móng nông Điều 6. Kích thước m, lực kN (`--Vu`, `--Hu`, `--MB/--ML` có hệ số; `--V`, `--H` không hệ số cho hệ số nghiêng). B', L' pt 8; lệch tâm e ≤ B/3 (đất), 0,45B (đá); qR theo lý thuyết pt 27–38 (Bảng 17–20) hoặc SPT/CPT pt 48–49; trượt pt 50–51; lún pt 9–26 khi có `--Es`.
+  - ⚠ pt 28 số hạng thứ ba dùng Cwγ (bản in Cwq); nội suy Bảng 13, 17, 18, 20 là cách hiểu của script. φb mặc định theo Bảng 8 cần chọn lại theo phương pháp xác định thông số đất (`--phi-b`).
+  - Chưa làm: móng gần mái dốc, nền hai lớp (pt 42–47), sức kháng nén nền đá 6.3.2, ổn định tổng thể.
 - Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 
