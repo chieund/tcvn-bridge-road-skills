@@ -53,24 +53,30 @@ Bảng 1 là mẫu biểu. Các mục phải điền:
 
 ### B.1 Yêu cầu chung (5.1, tr.16–17)
 
-- Khe phải cho phép tịnh tiến và xoay của kết cấu phần trên tại vị trí khe.
-- Khe phải an toàn cho xe máy, xe đạp, người đi bộ. Khe phải ngăn hư hỏng do nước và mảnh vụn.
-- Khe dọc mặt cầu: chỉ làm khi cần điều chỉnh chênh lệch chuyển vị ngang hoặc đứng.
+- **Điều 5.1.1 Tổng quát (tr.16):** khe phải cho phép tịnh tiến và xoay của kết cấu phần trên tại vị trí khe.
+- Khe phải an toàn cho xe máy, xe đạp, người đi bộ, không làm giảm nhiều chỉ tiêu chạy xe, không gây hư hỏng xe. Khe phải ngăn hư hỏng do nước và mảnh vụn.
+- Khe dọc mặt cầu: chỉ làm khi cần điều chỉnh chênh lệch chuyển vị ngang và/hoặc đứng giữa kết cấu phần trên và phần dưới.
+- Khe và neo của kết cấu phần trên mặt cầu bản trực hướng, dạng lưới: cần cấu tạo đặc biệt.
 - Hệ số sức kháng và điều chỉnh: theo Phần 1, 5 và 6.
 - Yếu tố phải xét khi tính ứng lực và chuyển vị (5.1.2): đặc tính vật liệu (giãn nở nhiệt, mô đun đàn hồi, Poisson); nhiệt độ, từ biến, co ngót; kích thước; dung sai thi công; phương pháp và trình tự thi công; chéo và cong; sức kháng của khe; áp lực ngang của lớp mặt đường liền kề; chuyển vị kết cấu phần dưới do đắp nền; chuyển vị móng do cố kết và ổn định; kiềm chế; đáp ứng tĩnh và động.
 - **Chiều dài tính chuyển vị** (tr.17): từ khe đang xét đến **điểm trung hòa** của kết cấu.
   Kết cấu cong không kiềm chế ngang: phương chuyển vị dọc song song với dây cung tim mặt cầu từ khe tới điểm trung hòa.
+  Xét chuyển vị dọc không thẳng tim và chuyển vị quay khi thiết kế khe đứng ở bó vỉa, rào chắn và vị trí mối hợp long/tấm liên kết.
+- **Điều 5.1.3 Kích thước hình học (tr.17):** bề mặt di chuyển của khe phải làm việc hài hòa với gối, tránh bó giữ khe và gây hiệu ứng lực có hại lên gối.
 - **Tuổi thọ vật liệu** (5.1.4): vật liệu trừ chất dẻo **≥ 100 năm**; chất dẻo cho mối bịt và máng **≥ 25 năm**.
 - Khe chịu tải giao thông: xử lý bề mặt chống trượt.
 - Bảo dưỡng (5.1.5): tiếp cận được từ dưới mặt cầu; bộ phận cơ khí và chất dẻo dễ thay; nâng được cao độ khi thảm lại.
 
 ### B.2 Số lượng và vị trí (5.2, tr.17–18)
 
-- Giảm số khe đến tối thiểu. Ưu tiên mặt cầu liên tục nhiệt, kết cấu liên tục, cầu tích hợp.
+- **Điều 5.2.1 Số lượng khe (tr.17–18):** giảm số khe đến tối thiểu. Ưu tiên mặt cầu liên tục nhiệt, kết cấu liên tục, cầu tích hợp (không khe).
 - Cầu tích hợp: nghiên cứu khe khống chế theo chu kỳ trên bản quá độ.
-- Tránh đặt khe phía trên đường ô tô, đường sắt, đường người đi, khu công cộng, và tại điểm thấp của đường cong lõm.
+- Cầu nhịp giản đơn có chênh lệch lún lớn: có thể đặt khe di động ở mố. Cầu nhiều nhịp mà lún lệch gây vượt ứng suất đáng kể: xét khe trung gian.
+- **Điều 5.2.2 Vị trí khe (tr.18):** tránh đặt khe phía trên đường ô tô, đường sắt, đường người đi, khu công cộng, và tại điểm thấp của đường cong lõm.
+- Định vị khe gắn với tường sau mố và tường cánh để nước từ khe không chảy xuống bệ gối.
 - Khe hở: chỉ đặt nơi nước được dẫn tránh gối và xả thẳng dưới khe.
-- Cầu thẳng: cấu kiện dọc của khe song song trục dọc cầu.
+- Khe kín nước/phòng nước: đặt ngay trên bộ phận kết cấu và gối dễ bị hại do tích tụ rác vụn.
+- Cầu thẳng: cấu kiện dọc của khe (tấm răng lược, tấm bó vỉa, tấm barie, dầm đỡ khe mô đun) song song trục dọc cầu. Cầu cong, chéo: chừa lượng dư cho chuyển vị mép mặt cầu phù hợp chuyển vị gối.
 - Khe mô đun: không đặt giữa cầu cong; không đặt gần cột tín hiệu giao thông hoặc trạm thu phí (lực phanh lớn).
 
 ### B.3 Chuyển vị thiết kế và khe hở (5.3.2, tr.18–19)
@@ -98,6 +104,7 @@ Chuyển vị lấy theo **tổ hợp tải trọng cường độ** (Bảng 3 P
 - Bu lông neo (5.3.7): **cường độ cao, căng đủ lực**. Neo chôn trong bê tông mới. Công trình mới: không dùng neo giãn nở, bu lông lỗ khoét loe, neo trám vữa.
 - Chế tạo (5.4): lắp ráp hoàn toàn ở xưởng; chở đến hiện trường ở trạng thái lắp ráp hoàn toàn; chiều dài tới **18 000 mm** không có mối nối trung gian hiện trường.
 - Lắp đặt (5.5.1): nhiệt độ lắp đặt = **nhiệt độ không khí trung bình 24 h** ngay trước khi lắp.
+- **Điều 5.5.2 Thanh định cữ, chống đỡ tạm (tr.21):** khe phải có thanh định cữ giữ các bộ phận đúng vị trí đến khi liên kết vĩnh cửu xong hoặc bê tông bọc đông cứng ban đầu; thiết bị phải cho phép chỉnh chiều rộng khe theo thay đổi nhiệt độ khi lắp.
 - Mối nối hiện trường (5.5.3): cần cho thi công phân đoạn và khe dài **> 18 000 mm**. Đặt ngoài vệt bánh xe và khu vực máng nước.
 
 ### B.5 Từng loại khe (5.6.1–5.6.8, tr.22–24)
@@ -105,20 +112,24 @@ Chuyển vị lấy theo **tổ hợp tải trọng cường độ** (Bảng 3 P
 - Khe hở (5.6.1): trụ, mố tại khe thỏa Điều 5.2 Phần 2.
 - Khe kín nước (5.6.2): bịt kín cả đá vỉa, lề, dải phân cách, và lan can khi cần. Không xả nước lên bệ gối.
 - Máng thoát nước khe phòng nước (5.6.3): **độ dốc máng không nhỏ hơn 1 mm / 12 mm**.
+- **Điều 5.6.4 Mối bịt kín nước (tr.23):** phải điều tiết mọi chuyển vị dự kiến. Nên chọn mối bịt: tạo hình khi lắp hoặc chế tạo sẵn; thay được không sửa lớn khe; không chịu tải bánh xe; đặt liền một bộ phận; thụt dưới mặt bọc thép; neo cơ học; theo được thay đổi chiều rộng khe không phát sinh ứng lực phụ. Vật liệu chất dẻo: bền lâu, neopren nguyên chất hoặc cao su tự nhiên tăng cường lá thép mỏng/vải dệt; lưu hóa; thử nghiệm chu kỳ dài hạn; dính kết bằng chất dính xử lý hóa học.
 - Rót vật liệu bịt (5.6.5): chiều rộng rãnh **≥ 6,0 lần** chuyển vị dự kiến (tổ hợp cường độ), trừ khi có số liệu chứng minh nhỏ hơn.
 - Ống hoặc thanh hộp chất dẻo chịu nén (5.6.6):
   - Gờ lộ khi co giãn hết phạm vi: khe **không chéo quá 20°**.
   - Chiều rộng mối bịt: **≥ 64 mm** khi chịu nén; **≤ 150 mm** khi không chịu nén.
   - Chiều rộng quy định theo bội số **12,0 mm**.
   - Không cắt nối mối bịt chính trong phạm vi phần xe chạy.
+- **Điều 5.6.7 Mối bịt bằng tấm và dải chất dẻo (tr.24):** miếng chất dẻo và neo không trực tiếp chịu tải xe; khe làm việc kín hoàn toàn không hại tấm bịt; tấm kéo thẳng tới mép mặt cầu, không uốn ở bó vỉa/rào chắn; mặt cầu có mui luyện hoặc siêu cao để thoát nước ngang; tấm tạo hình đẩy được mảnh vụn; không đổi hướng đột ngột ngang hoặc đứng. Tấm/dải có mối ghép nối chỉ dùng trường hợp đặc biệt.
 - Tấm ván chất dẻo (5.6.8): chỉ cho cầu đường cấp thấp, xe tải nhẹ, khe không chéo hoặc chéo ít.
 - Đơn dải (thuật ngữ 3.41, tr.12): thường cho tổng chuyển vị **40–100 mm**, có thể tới **125 mm**.
 - Hệ WMSB (thuật ngữ 3.45, tr.12): thường không thực tế khi **> 9 khe kín nước** hoặc chuyển vị **> 675 mm**.
 
 ### B.6 Khe co giãn mô đun MBJS (5.6.9, tr.24–31)
 
-**Bảng 2 — Gia số cho biên độ chuyển vị tối thiểu của MBJS (tr.25).**
-Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường độ:
+**Điều 5.6.9.1 Tổng quát (tr.24):** yêu cầu thiết kế cường độ và mỏi cho MBJS; áp dụng chủ yếu cho hai loại phổ biến: hệ đa thanh gối đỡ và hệ thanh gối đỡ đơn (kể cả thanh gối đơn xoay).
+
+**Điều 5.6.9.2 Yêu cầu công năng — Bảng 2 — Gia số cho biên độ chuyển vị tối thiểu của MBJS (tr.25).**
+Biên độ theo sáu bậc tự do; cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường độ:
 
 | Loại chuyển vị | Biên độ chuyển vị thiết kế tối thiểu (*) |
 |---|---|
@@ -130,6 +141,9 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 | Quay quanh trục thẳng đứng | **0,5°** |
 
 (*) Tổng biên độ trong bảng là **hai lần** cộng hoặc trừ chuyển vị.
+Bản in (tr.25) ghi góc quay dạng "1⁰", "0,5⁰" (text trích ra "10", "0,50" là lỗi trích chữ, không phải số).
+
+**Điều 5.6.9.3 Yêu cầu kiểm tra và tính toán (tr.25):** MBJS phải đáp ứng mọi quy định kiểm tra trong phụ lục A của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD; mỗi hệ thiết kế cho TTGH cường độ, mỏi và nứt gãy theo 5.6.9.6 và 5.6.9.7.
 
 **Tải trọng (5.6.9.4, tr.25–26):**
 
@@ -180,8 +194,8 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 
 **TTGH mỏi (5.6.9.7, tr.27–31):**
 
-- Độ bền dẻo chống nứt: Điều 6.2 Phần 6. Bu lông kéo mỏi: Điều 13.2.10.3 Phần 6.
-- Thiết kế mỏi theo Điều 6.6.1.2 Phần 6 và điều chỉnh của điều này. Mỗi chi tiết thỏa: `Δf ≤ (ΔF)_TH` **pt (3)**, với `(ΔF)_TH` (hằng số ngưỡng biên độ mỏi, MPa) lấy theo **Bảng 7 Phần 6**.
+- **Điều 5.6.9.7.1 Tổng quát (tr.27):** độ bền dẻo chống nứt: Điều 6.2 Phần 6. Bu lông kéo mỏi: Điều 13.2.10.3 Phần 6.
+- Thiết kế mỏi theo Điều 6.6.1.2 Phần 6 và điều chỉnh của điều này. Mỗi chi tiết thỏa: `Δf ≤ (ΔF)_TH` **pt (3)**, với `(ΔF)_TH` (hằng số ngưỡng biên độ mỏi, MPa) lấy theo **Bảng 7 Phần 6**. Phần định nghĩa ký hiệu (tr.27) in là `ΔfTH`, pt (3) in `(ΔF)TH` — cùng một đại lượng.
 - Phân loại chi tiết mỏi của liên kết dầm giữa–thanh đỡ và mối nối: bằng **thí nghiệm mỏi**. Chi tiết không nứt khi thử: coi là không khống chế mỏi, phân loại theo Bảng 3 Phần 6.
 - Neo chịu cắt: mỏi theo Điều 10.10.2 Phần 6, trường hợp Mỏi I (Điều 4.1 Phần 3). Không cần xét hiệu ứng lực ngang của tải bánh với đầu neo hàn theo tiêu chuẩn.
 - **Dầm biên dày ≥ 9 mm.** Dầm biên có đầu neo hàn cách khoảng **300 mm**: không cần kiểm mỏi uốn trong mặt phẳng.

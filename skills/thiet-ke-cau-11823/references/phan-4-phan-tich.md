@@ -1,9 +1,9 @@
-# Phần 4 — Phân tích kết cấu: khuếch đại mô men, dải bản mặt cầu, cống hộp, cáp văng, động đất (Điều 5.3.2.2, 6.2.1, 6.2.10, 6.3.7, 7.4) (TCVN 11823-4:2017)
+# Phần 4 — Phân tích kết cấu: mô hình toán học, khuếch đại mô men, kết cấu cong, dải bản mặt cầu, gió/động đất ngang, cầu phân đoạn, cống hộp, phân tích chính xác, động lực học, động đất (Điều 4–8) (TCVN 11823-4:2017)
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf`. Link: `nguon-chuan.md`.
-> Phạm vi: Điều 5.3.2.2 (phương pháp khuếch đại mô men, pt 1–6, Bảng 2, tr.25–27); Điều 6.2.1 (mặt cầu — dải tương đương, Bảng 3, pt 7–13, tr.32–36); Điều 6.2.10 (bề rộng tương đương cống hộp, pt 21–22, tr.66–67); Điều 6.3.7 (cầu dây văng, pt 23–24, tr.69–70); Điều 7.4 (phân tích động đất, Bảng 14–16, pt 25, tr.73–77).
-> Đã soi ảnh toàn bộ tr.25–27, 32–36, 66, 70, 74–77 ngày 2026-12-02. Chỗ bản in đáng ngờ đánh dấu ⚠.
+> Phạm vi: Điều 4–5 (phương pháp phân tích, mô hình toán học, vật liệu, hình học, tr.22–28); Điều 5.3.2.2 (khuếch đại mô men, pt 1–6, Bảng 2, tr.25–27); Điều 6.1 (kết cấu cong trong mặt bằng, tr.28–32); Điều 6.2.1 (mặt cầu — dải tương đương, Bảng 3, pt 7–13, tr.32–36); Điều 6.2.7–6.2.9 (gió ngang, động đất ngang, cầu bê tông phân đoạn, tr.62–66); Điều 6.2.10 (cống hộp, pt 21–22, tr.66–67); Điều 6.3 (phân tích chính xác, cáp văng pt 23–24, tr.67–70); Điều 6.4–6.6 (phân bố lại mô men âm, ổn định, gradient nhiệt, tr.70–71); Điều 7.1–7.3 (động lực học, tr.71–73); Điều 7.4 (động đất, Bảng 14–16, pt 25, tr.73–77); Điều 8 (mô hình vật lý, tr.78).
+> Đã soi ảnh toàn bộ tr.22–36, 55, 62–78 ngày 2026-12-02. Chỗ bản in đáng ngờ đánh dấu ⚠.
 > Pt 14–20 (Kg, n, tải trọng đặc biệt, dải tương đương cầu bản, cầu chéo, gờ chắn) và Điều 6.2.2, 6.2.3, 6.2.6: xem `phan-4-phan-bo.md`.
 > Đơn vị: N, mm, MPa, độ — đúng như bản in.
 
@@ -234,6 +234,7 @@ Cầu thỏa Bảng 15 coi là "bình thường"; không thỏa là "bất thư�
 
 ### E.3 Các phương pháp (Điều 7.4.3.2–7.4.3.4, tr.75–76)
 
+- **Phương pháp dạng đơn — tổng quát (Điều 7.4.3.2.1, tr.75):** được dùng một trong hai phương pháp dạng đơn dưới đây khi thích hợp.
 - **Phổ dạng đơn (7.4.3.2.2):** dựa trên dạng dao động cơ bản dọc hoặc ngang (tìm bằng tải ngang rải đều); chu kỳ từ cân bằng thế năng và động năng cực đại; biên độ từ hệ số ứng xử đàn hồi Csm (Điều 9.6 Phần 3).
 - **Tải trọng rải đều (7.4.3.2.3):** chu kỳ = chu kỳ hệ khối–lò xo đơn tương đương; độ cứng lò xo từ chuyển vị cực đại dưới tải ngang rải đều; tải tương đương từ Csm.
 - **Phổ dạng phức (7.4.3.3):** mô hình không gian 3 chiều, tuyến tính; số dạng dao động **≥ 3 lần số nhịp**; tổ hợp theo **CQC**.
@@ -266,9 +267,128 @@ Bề rộng đỡ dầm (chiều dài chồng lấn giữa mặt mố/trụ và 
 
 Va tàu (Điều 7.5, tr.77): trong phạm vi Phần 3 cho phép, có thể thay phân tích động bằng phân tích đàn hồi tĩnh tương đương.
 
+## F. Phương pháp phân tích được chấp nhận và mô hình toán học (Điều 4, 5.1–5.5, tr.22–28)
+
+- **Điều 4 (tr.22–23):** được dùng mọi phương pháp thỏa điều kiện cân bằng, tương hợp và quan hệ ứng suất–biến dạng của vật liệu: chuyển vị/lực cổ điển, sai phân hữu hạn, phần tử hữu hạn, bản gấp khúc, dải băng hữu hạn, tương tự mạng dầm, chuỗi/điều hòa, chốt dẻo, đường chảy dẻo. Phần mềm phải có bản quyền; tài liệu tính toán ghi rõ **tên, phiên bản và ngày** phần mềm đưa vào sử dụng.
+- **Điều 5.1 (tr.23):** mô hình gồm tải trọng, hình học, vật liệu và (khi thích hợp) ứng xử móng. Làm việc liên hợp của lan can/rào chắn **liên tục** chỉ xét ở TTGH sử dụng, mỏi và đánh giá kết cấu; **không** xét độ cứng của lan can, dải phân cách, lan can không liên tục. Thiết kế động đất: xét chuyển động tổng thể và hóa lỏng đất. Gối bị nâng: mô tả bậc tự do thẳng đứng tại gối.
+
+### F.1 Sự làm việc của vật liệu (Điều 5.2, tr.23–24)
+
+- **Điều 5.2.1 Đàn hồi và không đàn hồi (tr.23–24):** vật liệu làm việc tuyến tính đến giới hạn đàn hồi rồi không đàn hồi. Tác động ở TTGH đặc biệt: xét được cả miền đàn hồi và không đàn hồi.
+- **Điều 5.2.2 Sự làm việc đàn hồi (tr.24):** đặc tính vật liệu theo Phần 5 và 6; đưa vào mô hình sự thay đổi do phát triển cường độ bê tông theo tuổi và tác động môi trường. Độ cứng bê tông và bộ phận liên hợp dựa trên mặt cắt **nứt và/hoặc không nứt** tùy trạng thái làm việc dự kiến. Độ cứng cầu dầm–bản: được dựa trên sự tham gia **toàn phần** của bản mặt cầu bê tông.
+- **Điều 5.2.3 Sự làm việc không đàn hồi (tr.24):**
+  - Mặt cắt có khả năng biến dạng không đàn hồi phải được chỉ rõ là dẻo được (bằng cốt đai bao hoặc cách khác).
+  - Phân tích không đàn hồi: xác định trước cơ cấu phá hủy và vị trí khớp; xác nhận phá hủy do cắt, mất ổn định uốn dọc, mất dính kết chỉ xảy ra **sau** khi hình thành cơ cấu không đàn hồi khi uốn; xét quá tải dự kiến ở cấu kiện có khớp dẻo; xét mất nguyên vẹn hình học do biến dạng lớn.
+  - Mô hình không đàn hồi dựa trên thử nghiệm vật lý hoặc quan hệ tải trọng–biến dạng từ thí nghiệm; mẫu thử gồm cả phần tử tạo hạn chế (cốt đai); nội lực cực trị lặp lại → thí nghiệm phản ánh tính chu kỳ.
+  - Ứng suất/biến dạng theo phân bố ứng biến **tuyến tính** trên mặt cắt cấu kiện lăng trụ (trừ chỗ có ghi chú); xét biến dạng cắt của cấu kiện cao; không vượt giới hạn ứng biến bê tông của Phần 5; xét làm việc không đàn hồi của cấu kiện chịu nén ở chỗ thích hợp.
+
+### F.2 Hình học (Điều 5.3.1, 5.3.2.1, tr.24)
+
+- **Điều 5.3.1 Lý thuyết biến dạng nhỏ:** nếu biến dạng không làm thay đổi đáng kể nội lực do tăng độ lệch tâm của lực kéo/nén thì được bỏ qua nội lực phụ thêm này.
+- **Điều 5.3.2.1 Lý thuyết biến dạng lớn — tổng quát:** biến dạng gây thay đổi đáng kể hiệu ứng lực → đưa biến dạng vào phương trình cân bằng (phương pháp gần đúng: mục A; chính xác: 5.3.2.3).
+
+### F.3 Điều kiện biên và cấu kiện tương đương (Điều 5.4–5.5, tr.27–28)
+
+- **5.4:** điều kiện biên thể hiện đặc tính gối và tính liên tục; mô hình móng thể hiện đất dưới móng, tương tác cọc–đất và tính đàn hồi của cọc.
+- **5.5:** cấu kiện không lăng trụ chia thành nhiều phần tử thanh; cấu kiện/nhóm cấu kiện (kể cả mặt cắt thay đổi) được mô hình như cấu kiện đơn tương đương nếu thể hiện đủ độ cứng (nghiệm đóng, tích phân số, mô hình con, chuỗi…).
+
+## G. Ảnh hưởng hình học — kết cấu cong trong mặt bằng (Điều 6.1, tr.28–32)
+
+- **Điều 6.1.1 Tỷ số mặt cắt phẳng (tr.28):** kết cấu nhịp mặt cắt kín cứng chịu xoắn có chiều dài nhịp **> 2,5 lần** bề rộng → được lý tưởng hóa như dầm giản đơn. Bề rộng = bề rộng lõi bản mặt cầu liền khối hoặc khoảng cách trung bình giữa mặt ngoài các bản bụng ngoài; chiều dài cầu giản đơn chữ nhật = khoảng cách giữa các khe nối bản mặt cầu; cầu liên tục/chéo = cạnh dài nhất của hình chữ nhật vẽ được trong mặt bằng bề rộng nhịp bé nhất. Giới hạn này **không áp dụng** cho dầm hộp nhiều ngăn đúc tại chỗ.
+- **Điều 6.1.2.1 Tổng quát (tr.28–29):** phân tích toàn bộ kết cấu nhịp (kể cả gối) như một đơn vị thống nhất; mặt cắt không đối xứng xét vị trí trọng tâm và tâm xoắn; mố cầu tích hợp, trụ, trụ khung đưa vào mô hình tổng thể. Được dùng lý thuyết đàn hồi biến dạng nhỏ. Xét định hướng và neo giữ gối; hiệu ứng tải dùng cho thiết kế gối, khung giằng ngang, vách ngăn, thanh giằng, bản mặt cầu. **Không cần** xét vặn mặt cắt ngang. Lực ly tâm theo Điều 6.3 Phần 3.
+- **Điều 6.1.2.2 Kết cấu nhịp dầm đơn cứng chịu xoắn (tr.29):** trừ cầu dầm hộp BTCT, dầm đơn cong cứng chịu xoắn thỏa 6.1.1 được phân tích theo mô hình **dầm đốt sống cong**; đường tim qua trọng tâm mặt cắt; độ lệch tâm tải bản thân tính theo thể tích.
+- **Điều 6.1.2.3 Cầu dầm hộp bê tông (tr.29–30):**
+  - Được thiết kế với các phân đoạn thẳng có góc ở tâm **tới 12°** trong một nhịp (trừ khi lo ngại hiệu ứng khác).
+  - Thi công **không phân đoạn**: mô hình dầm đốt sống trục đơn gồm các phân khúc thẳng, góc ở tâm **tới 34°** trong một nhịp (Hình 1); tim dầm tại trọng tâm; lệch tâm tĩnh tải theo thể tích; kết cấu phần dưới liền khối phải đưa vào mô hình; xét mất mát dự ứng lực do ma sát đường cong bằng/cáp chuyển hướng.
+  - Thi công **phân đoạn**, thỏa 6.1.1, góc ở tâm một nhịp **giữa 12° và 34°**: mô hình dầm đốt sống trục đơn gồm các phân khúc thẳng, **không phân khúc nào có góc ở tâm > 3,5°** (Hình 2, tr.30); phần dưới liền khối dùng mô hình ba chiều; tính phân phối lại lực do đặc tính thay đổi theo thời gian của bê tông.
+  - Cả hai loại: góc ở tâm **> 34°** trong một nhịp, hoặc cầu có góc ở tâm **> 12°** → mô hình **ba chiều 6 bậc tự do**.
+  - (Bản in ghi các góc dạng "12⁰", "34⁰", "3,5⁰" — số mũ 0 là ký hiệu độ.)
+- **Điều 6.1.2.4.1 Kết cấu nhiều dầm thép — tổng quát (tr.31):** phân tích như lưới hoặc miền liên tục, phân đoạn dầm dọc thẳng giữa các nút; độ lệch tâm thực tế giữa các phân khúc **≤ 2,5 %** chiều dài phân khúc.
+- **Điều 6.1.2.4.2 Dầm I (tr.31):** luôn xét ảnh hưởng độ cong tới ổn định. Được bỏ qua độ cong khi tính mô men uốn trục chính và lực cắt dọc nếu thỏa đủ **4 điều kiện**:
+  1. các dầm đồng tâm;
+  2. đường nối tim gối lệch **không quá 10°** so với đường xuyên tâm;
+  3. độ cứng các dầm như nhau;
+  4. với mọi nhịp, `Las / bán kính dầm` (cùng đơn vị mm) **< 0,06** — ⚠ bản in (tr.31) ghi "nhịp cong được chia bởi các bán kính dầm bằng đơn vị mm nhỏ hơn 0,06 bán kính": cụm "0,06 bán kính" vô nghĩa về thứ nguyên; hiểu hợp lý là tỉ số Las/R < 0,06 (rad), tương tự cách ghi "0,3 radian" ở Điều 6.1.2.4.3.
+
+  Chiều dài nhịp cong Las: nhịp giản đơn **Las = chiều dài cung dầm**; nhịp cuối dầm liên tục **Las = 0,9 lần** chiều dài cung; nhịp trong dầm liên tục **Las = 0,8 lần** chiều dài cung (mm). Thỏa các tiêu chí → phân tích như dầm thẳng với nhịp = chiều dài cung; uốn ngang bản cánh tính gần đúng và xét trong thiết kế. Khung ngang/vách ngăn thiết kế theo Điều 7.4 và 13 Phần 6; bố trí khung ngang để hạn chế uốn bản cánh.
+- **Điều 6.1.2.4.3 Dầm hộp kín và dầm mặt cắt hình chậu (tr.31–32):** luôn xét ảnh hưởng độ cong tới cường độ và ổn định. Được bỏ qua độ cong khi tính mô men uốn trục chính và lực kéo uốn nếu thỏa **3 điều kiện**: các dầm đồng tâm; gối **không chéo**; mọi nhịp có `Las / bán kính dầm` **< 0,3 radian** và chiều cao dầm **nhỏ hơn bề rộng hộp** tại giữa chiều cao (Las theo 6.1.2.4.2). Khi thỏa: phân tích như dầm thẳng, nhịp = chiều dài cung; uốn ngang bản cánh tính gần đúng. Khung ngang/vách ngăn theo Điều 7.4 và 13 Phần 6; giằng ngang theo Điều 7.5 và 13 Phần 6.
+
+## H. Phân tích gần đúng — gió ngang, động đất ngang, cầu bê tông phân đoạn (Điều 6.2.7–6.2.9, tr.62–66)
+
+### H.1 Phân bố tải trọng gió ngang trong hệ dầm (Điều 6.2.7, tr.62–63)
+
+- **Điều 6.2.7.1 Dầm mặt cắt I (tr.62):** kết cấu nhịp làm việc như **tấm cứng nằm ngang** (liên hợp, không liên hợp có bản bê tông có nách…): gió lên **nửa trên** dầm biên, mặt sàn, xe, lan can, phụ kiện truyền trực tiếp vào kết cấu nhịp (tấm cứng) rồi xuống gối; gió lên **nửa dưới** dầm biên tác dụng ngang vào **bản cánh dưới**. Kết cấu nhịp không làm việc như tấm cứng: dùng **quy tắc đòn bẩy** phân gió cho bản cánh trên và dưới. Bản cánh chịu gió truyền lực tới các điểm giằng kề (nút giằng gió, khung ngang, vách ngăn) bằng uốn; từ đó tới gối qua một trong ba đường: giàn giằng gió trong mặt phẳng bản cánh; khung ngang/vách ngang truyền lên mặt cầu hoặc giằng gió bản cánh kia rồi qua tác dụng vách ngăn của mặt cầu/giàn giằng gió; uốn ngang của bản cánh truyền về đầu nhịp (khi mặt cầu không là tấm cứng và không có giằng gió ở cả hai bản cánh).
+- **Điều 6.2.7.2 Mặt cắt hình hộp (tr.62–63):** **1/4** lực gió lên mặt cắt hộp tác dụng lên bản cánh dưới của hộp ngoài (mặt cắt chống gió = đáy hộp + một phần thành theo Phần 5, 6); **3/4** còn lại cộng gió lên xe, barie, chi tiết phụ truyền về gối qua vách ngang. Mặt cắt không đủ chịu gió → phải có giằng ngang giữa các hộp.
+- **Điều 6.2.7.3 Thi công (tr.63):** phải lắp giằng gió tạm trong quá trình xây dựng cho cầu mặt cắt I hoặc hộp.
+
+### H.2 Phân phối tải trọng ngang do động đất (Điều 6.2.8, tr.63–64)
+
+- **Điều 6.2.8.1 Tổng quát:** áp dụng cho vách ngang, khung giằng, hệ giằng ngang thuộc hệ chịu lực ngang động đất của cầu bản–trên–dầm ở **vùng động đất cấp 2 và 3**; vùng cấp 1 áp dụng Điều 9.9.2 Phần 3.
+- **Điều 6.2.8.2 Tiêu chí thiết kế:** chứng minh có đường truyền tải rõ ràng, trực tiếp xuống kết cấu phần dưới; mọi thành phần và liên kết trên đường truyền (bản cánh, vách đứng dầm/giàn chủ, khung giằng ngang, liên kết, mặt phân giới dầm–bản, hệ gối, bu lông neo…) đủ khả năng. Độ mảnh và liên kết của cấu kiện giằng theo quy định cho cấu kiện chính. Vách ngang và khung giằng thuộc đường truyền động đất phải **giữ đàn hồi** (theo diện tích mặt cắt nguyên) dưới mọi trận động đất thiết kế, bất kể loại gối.
+- **Điều 6.2.8.3 Phân bố tải trọng (tr.64):** nếu không phân tích kỹ hơn:
+  - Mặt cầu bê tông làm việc như tấm cứng nằm ngang **hoặc** có hệ giằng ngang trong mặt phẳng bản cánh trên → tải ngang truyền trực tiếp tới gối qua vách ngăn đầu dầm/khung giằng; tính như với tải gió.
+  - Mặt cầu không đủ làm tấm cứng **và** không có giằng ngang bản cánh trên → tải ngang qua vách ngăn và khung giằng trung gian tới hệ giằng ngang dưới, rồi tới gối qua vách ngang đầu dầm, theo tỉ lệ độ cứng tương đối và khối lượng mặt cầu tương ứng.
+  - Không có giằng ngang dưới và bản cánh dưới không đủ chịu → dùng giải pháp thứ nhất, thiết kế mặt cầu làm tấm cứng nằm ngang.
+
+### H.3 Cầu bê tông thi công phân đoạn (Điều 6.2.9, tr.64–66)
+
+- **Điều 6.2.9.1 Tổng quát (tr.64):** được dùng phân tích đàn hồi và lý thuyết dầm cho mô men, lực cắt, độ võng; xét co ngót, từ biến, nhiệt độ, cắt trễ (theo 6.2.9.3). Nhịp **> 75000 mm**: đánh giá kết quả đàn hồi phải xét biến đổi mô đun đàn hồi, co ngót, từ biến của bê tông và ảnh hưởng của các bước thi công.
+- **Điều 6.2.9.2 Mô hình giàn ảo (chống–giằng) (tr.64):** được dùng trong vùng đặt tải hoặc vùng hình học thay đổi đột ngột.
+- **Điều 6.2.9.3 Chiều rộng có hiệu của bản cánh (tr.65):** ứng suất tổ hợp khai thác: bề rộng có hiệu theo Điều 6.2.6.2 (`phan-4-phan-bo.md` mục N); lực pháp tuyến: Hình 6 hoặc phân tích chính xác hơn. Khả năng chịu tải TTGH cường độ: được giả thiết **toàn bộ bề rộng bản cánh chịu nén**.
+- **Điều 6.2.9.4 Phân tích theo phương ngang (tr.65):** đốt dầm hộp như khung hộp cứng; bản mặt có chiều dày thay đổi, kể vút góc; bánh xe đặt cho mô men cực đại, phân bố dọc theo phân tích đàn hồi; được dùng mặt ảnh hưởng (Hemberg 1968, Pucher 1964) theo 6.2.1, 6.3.2; xét co ngắn đàn hồi, từ biến ngang do DƯL, co ngót; mô men thứ cấp do DƯL ở TTGH sử dụng và thi công; TTGH cường độ: lực thứ cấp DƯL với hệ số tải **1,0** cộng đại số.
+- **Điều 6.2.9.5 Phân tích theo phương dọc (tr.65–66):**
+  - **6.2.9.5.1 Tổng quát:** xét biện pháp, trình tự thi công, co ngót, từ biến, mất mát DƯL; mô men thứ cấp DƯL trong ứng suất TTGH sử dụng; TTGH cường độ: lực thứ cấp DƯL hệ số **1,0** cộng đại số.
+  - **6.2.9.5.2 Khi xây lắp:** xét tổ hợp tải, ứng suất, ổn định thi công theo Điều 14.2.3 Phần 5.
+  - **6.2.9.5.3 Trạng thái đã hoàn thành:** theo Điều 14.2.2.3 Phần 5.
+
+## I. Phương pháp phân tích chính xác (Điều 6.3.1–6.3.6, 6.3.8, tr.67–70)
+
+- **Điều 6.3.1 Tổng quát (tr.67):** dùng các phương pháp ở Điều 4; xét tỷ lệ hình học phần tử, vị trí và số nút. Lan can, rào chắn, dải phân cách **liên tục** liên hợp được coi tham gia ở TTGH sử dụng và mỏi. Khi dùng phân tích chính xác phải đưa vào hồ sơ thiết kế **bảng hệ số phân bố hoạt tải** cho nội lực cực trị mỗi nhịp (phục vụ cấp phép tải và đánh giá cầu).
+- **Điều 6.3.2 Mặt cầu (tr.67–68):**
+  - **6.3.2.1 Tổng quát:** xét biến dạng xoắn và uốn; được bỏ qua biến dạng cắt thẳng đứng. Chỗ mô men thay đổi đột biến mà lực cắt truyền qua → mô hình như khớp. Mặt cầu có thể nứt/tách dọc biên cấu kiện → được bỏ qua hệ số Poisson. Bánh xe = vệt tải phân bố theo Điều 6.1.2.5 Phần 3 tại mặt tiếp xúc, được mở rộng theo bề dày lớp phủ trên cả bốn phía (trừ phần mài mòn tại thời điểm xét); diện tích mở rộng khác cần Chủ đầu tư cho phép.
+  - **6.3.2.2 Mô hình bản đẳng hướng:** kết cấu nhịp đặc, chiều cao (gần) không đổi, độ cứng gần tương đương hai hướng.
+  - **6.3.2.3 Mô hình bản trực hướng (tr.68):** độ cứng uốn phân bố đều theo mặt cắt ngang; độ cứng xoắn không chỉ do bản đặc dày đều → xác định bằng thí nghiệm, phân tích không gian, hoặc phương pháp gần đúng đã được kiểm chứng.
+  - **6.3.2.4 Mô hình chính xác bản trực hướng (thép) (tr.68):** phần tử hữu hạn 3 chiều (tấm hoặc khối), gồm mọi bộ phận, liên kết, ứng suất cục bộ tại chi tiết chịu mỏi (Bảng 3 Phần 6). Giả thiết đơn giản được phép: vật liệu đàn hồi tuyến tính; biến dạng nhỏ; mặt cắt phẳng; bỏ qua ứng suất dư; bỏ qua sai số thi công và hình học mối hàn. Lưới đủ mịn để tính ứng suất chân mối hàn và áp lực vệt bánh.
+- **Điều 6.3.3 Cầu dầm–bản (tr.68):**
+  - **6.3.3.1 Tổng quát:** tỉ số cạnh của phần tử hữu hạn và khoang hệ mạng **không vượt quá 5,0**; tránh thay đổi đột ngột kích thước/dạng phần tử; tải nút tương đương tĩnh học với tải thực.
+  - **6.3.3.2 Cầu thép cong:** nên dùng phân tích chính xác, trừ khi có cơ sở khẳng định phương pháp gần đúng theo Điều 6.2.2.4 là thích hợp.
+- **Điều 6.3.4 Cầu hình hộp và mặt cắt nhiều ngăn (tr.68):** phương pháp bất kỳ của Điều 4 **trừ đường chảy dẻo**; xét hai chiều mặt bằng và điều kiện biên; tính vênh xoắn và tác động khung ngang → mô hình **ba chiều**. Hộp đơn: được phân tích như dầm đốt sống cho cả xoắn và uốn. Hộp thép **không** coi là cứng xoắn trừ khi có giằng trong đủ giữ hình dạng; mô hình hóa vị trí ngang của gối.
+- **Điều 6.3.5 Cầu giàn (tr.69):** khung không gian/phẳng chính xác phải xét: tác động liên hợp với mặt cầu/hệ mặt cầu; tính liên tục giữa cấu kiện; hiệu ứng do trọng lượng bản thân cấu kiện, thay đổi hình học do biến dạng, dịch chuyển dọc trục của nút; oằn trong và ngoài mặt phẳng kể cả độ vênh ban đầu và lực dọc. Giàn thấp không có giằng gió trên: nghiên cứu chi tiết oằn ngoài mặt phẳng của mạ thượng; nếu ổn định ngang bằng khung ngang có dầm ngang → xét biến dạng dầm ngang do tải xe.
+- **Điều 6.3.6 Cầu vòm (tr.69):** áp dụng 6.3.5 khi thích hợp; xét giãn dài cáp treo ở vòm có thanh căng; xét co ngắn sườn vòm nếu không khống chế bằng cấu tạo; vòm nhịp lớn dùng phân tích biến dạng lớn thay khuếch đại mô men (5.3.2.2.3); nếu phân bố ứng suất mạ thượng/hạ phụ thuộc cách lắp dựng → ghi rõ trong hồ sơ.
+- **Điều 6.3.8 Cầu treo dây võng (tr.70):** lý thuyết biến dạng lớn cho tải thẳng đứng; gió: xét tăng độ cứng do kéo căng dây cáp; được bỏ qua độ cứng chống xoắn dầm khi đặt lực lên cáp, thanh treo, giàn tăng cứng.
+
+## J. Phân bố lại mô men âm, ổn định, gradient nhiệt (Điều 6.4–6.6, tr.70–71)
+
+- **Điều 6.4.1 Tổng quát (tr.70):** cho phép phân bố lại nội lực trong kết cấu nhịp dầm nhiều nhịp. Làm việc không đàn hồi **chỉ** xét cho uốn của dầm; **không** xét không đàn hồi do cắt hoặc oằn không kiểm soát; **không** phân bố lại theo phương ngang. Giảm mô men âm trên gối giữa phải kèm tăng tương ứng mô men dương trong nhịp.
+- **Điều 6.4.2 Phương pháp chính xác (tr.70–71):** mô men âm từ phân tích đàn hồi tuyến tính được giảm theo đặc tính mô men–góc quay của mặt cắt hoặc phương pháp cơ học được công nhận; quan hệ mô men–góc quay từ đặc tính vật liệu của bộ tiêu chuẩn và/hoặc thí nghiệm.
+- **Điều 6.4.3 Phương pháp gần đúng (tr.71):** được dùng phương pháp phân bố lại đơn giản cho dầm thép và bê tông theo Phần 5 và 6.
+- **Điều 6.5 Ổn định (tr.71):** tính ổn định phải dùng **lý thuyết biến dạng lớn**.
+- **Điều 6.6 Gradient nhiệt (tr.71):** xét giãn dài dọc trục, biến dạng uốn và nội ứng suất; gradient theo Điều 11.3 Phần 3.
+
+## K. Phân tích động lực học (Điều 7.1–7.3, tr.71–73)
+
+- **Điều 7.1.1 Tổng quát (tr.71–72):** mô hình hóa độ cứng, khối lượng, giảm chấn. Số bậc tự do tối thiểu dựa trên số tần số riêng cần nhận và độ tin cậy dạng dao động giả thiết; mô hình tương thích độ chính xác của phương pháp giải. Đặc trưng kết cấu: phân bố khối lượng, phân bố độ cứng, giảm chấn; đặc trưng kích rung: tần số hàm lực, thời gian đặt tải, hướng đặt tải.
+- **Điều 7.1.2 Phân bố khối lượng (tr.72):** xét mức rời rạc hóa và chuyển động dự kiến.
+- **Điều 7.1.3 Độ cứng (tr.72):** nhất quán với số bậc tự do chọn để đại diện các dạng và tần số riêng.
+- **Điều 7.1.4 Giảm chấn (tr.72):** được dùng giảm chấn nhớt tương đương.
+- **Điều 7.1.5 Tần số dao động riêng (tr.72):** cho Điều 7.2: dùng dạng và tần số riêng **không giảm chấn** đàn hồi; cho Điều 7.4 và 7.5: xét mọi dạng dao động và tần số **có giảm chấn** thích hợp.
+- **Điều 7.2 Ứng xử động học đàn hồi (tr.72–73):**
+  - **7.2.1 Dao động do xe:** số liệu độ nhám mặt đường, vận tốc, đặc tính động của xe phải có luận cứ và được chấp thuận. Hệ số xung kích = hiệu ứng lực động cực trị / hiệu ứng lực tĩnh tương ứng. Lực xung kích dùng trong thiết kế **không nhỏ hơn 50 %** giá trị ở Bảng 10 Phần 3; **không** được giảm cho khe nối mặt cầu.
+  - **7.2.2.1 Vận tốc gió:** kết cấu quan trọng nhạy gió → áp lực cực trị và sức hút xác định bằng thí nghiệm hầm gió.
+  - **7.2.2.2 Hiệu ứng động:** phân tích lắc do gió xoáy/gió giật, rung giật (flutter), chao đảo; kết cấu mảnh/dễ xoắn: oằn ngang, đẩy nâng quá mức, rung lệch tăng dần.
+  - **7.2.2.3 Giải pháp cấu tạo:** bảo vệ mặt cầu, cáp văng, cáp treo khỏi gió xoáy và dao động do mưa–gió; xét dùng bộ giảm chấn; không được thì thay đổi hệ kết cấu.
+- **Điều 7.3.1 Ứng xử động không đàn hồi — tổng quát (tr.73):** khi động đất hoặc va tàu, năng lượng tiêu tán bằng: biến dạng đàn hồi và không đàn hồi của vật va chạm; biến dạng không đàn hồi của kết cấu và vật gắn liền; chuyển vị không hồi phục của khối lượng; biến dạng không đàn hồi của bộ tiêu năng cơ học chuyên dụng.
+- **Điều 7.3.2 Khớp dẻo và đường chảy dẻo (tr.73):** năng lượng hấp thụ được giả thiết tập trung tại khớp/đường chảy dẻo; vị trí xác định bằng xấp xỉ liên tiếp; đường cong mô men–góc quay từ mô hình vật liệu đã kiểm chứng.
+
+## L. Phân tích theo mô hình vật lý (Điều 8, tr.78)
+
+- **Điều 8.1 Thí nghiệm mô hình tỷ lệ thu nhỏ:** được yêu cầu làm để thiết lập/kiểm tra sự làm việc; mô hình hóa kích thước, vật liệu, điều kiện biên, tải trọng càng chính xác càng tốt; phân tích động: dùng hợp lý tỷ lệ quán tính, hàm tải/kích thích và giảm chấn; thí nghiệm TTGH cường độ: dụng cụ đo không được ảnh hưởng đáng kể tới kết quả.
+- **Điều 8.2 Thử cầu:** cầu hiện có được thử bằng dụng cụ đo dưới tải giao thông, tải môi trường hoặc tải thí nghiệm bằng xe chuyên dùng để xác định hiệu ứng lực và khả năng chịu tải.
+
 ## Ngoài phạm vi file
 
-- Điều 1–4, 5.1–5.3.2.1, 5.4–5.5, 6.1 (kết cấu cong), 6.2.4–6.2.5, 6.2.7–6.2.9, 6.3.1–6.3.6, 6.3.8, 6.4–6.6, 7.1–7.3, 8 (tr.23–78): văn bản định tính, không có phương trình đánh số; không chép.
-- Điều 6.2.2, 6.2.3, 6.2.6 và pt 14–20: đã có ở `phan-4-phan-bo.md`.
-- Hình 1, Hình 2 (góc ở tâm, mô hình dầm hộp cong, tr.30): hình vẽ thuần.
+- Điều 1–3 (phạm vi, tài liệu viện dẫn, thuật ngữ — thuật ngữ không có số liệu).
+- Điều 6.2.2, 6.2.3, 6.2.6 và pt 14–20, kể cả Điều 6.2.2.4 (cầu thép cong): ở `phan-4-phan-bo.md`.
+- Điều 6.2.4–6.2.5 (cầu giàn/vòm gần đúng, hệ số chiều dài có hiệu K): không chép trong file này (ngoài danh sách lấp mục lục đợt 2026-12-02).
+- Hình 1, Hình 2 (góc ở tâm, mô hình dầm hộp cong, tr.30): hình vẽ thuần; các trị số góc đã ghi ở mục G.
 - Phụ lục A, Bảng A1 (mô men bản mặt cầu, tr.79–80).

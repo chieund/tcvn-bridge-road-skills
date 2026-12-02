@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 33 khóa (đã soi ảnh tr.168–171): Điều 13.2.1.1 (phần liệt kê liên kết ma sát, tr.169), 13.2.1.2 (liên kết ép tựa, tr.169), 13.2.2 (sức kháng tính toán, pt 315–317, tr.169–170), 13.2.3 (bulông, đai ốc, vòng đệm, tr.170–171), 13.2.4.1 (lỗ tiêu chuẩn, rộng quá cỡ, ô van, tr.171).
 > Đợt 1–32: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
-> CHƯA khóa: Điều 13.2.4.2 trở đi (lỗ dạng ô van, tr.172), Điều 13.2.5–13.2.11 (bulông chịu cắt, kéo, ép tựa, trượt, tr.172–180), Điều 13.3 (liên kết hàn, tr.180–183), Điều 13.4–13.7 (tr.183–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
+> Phần tiếp theo: Điều 13.2.4.2–13.2.8 ở `phan-6-thep-34-lo-bulong-khoang-cach.md`. Các Điều khác: xem bản đồ Phần 6 ở mục G.
 > Lưu ý: đã soi ảnh tr.168–171. Pt 315–317, 13.2.1.1–13.2.1.2, 13.2.3.2 và 13.2.4.1 khớp với ảnh.
 
 ## A. Liên kết ma sát — Điều 13.2.1.1 (tiếp, tr.168–169)
@@ -55,7 +55,7 @@ Trong đó:
 
 ## D. Bulông, đai ốc và vòng đệm — Điều 13.2.3 (tr.170–171)
 
-D.1 Bulông và đai ốc: áp dụng Điều 4.3.
+D.1 Bulông và đai ốc (Điều 13.2.3.1): áp dụng Điều 4.3.
 
 D.2 Vòng đệm: đáp ứng Điều 4.3. Yêu cầu **vòng đệm tôi cứng** cho liên kết bulông cường độ cao khi:
 - Mặt ngoài của các phần được bắt bulông có độ dốc lớn hơn **1:20** đối với mặt phẳng trực giao với trục bulông.
@@ -78,9 +78,17 @@ E.3 Lỗ ô van ngắn — Điều 13.2.4.1.3: dùng được ở bất kỳ l�
 
 E.4 Lỗ ô van dài — Điều 13.2.4.1.4: chỉ dùng trong **một lớp** của liên kết ma sát hoặc ép tựa. Với liên kết ma sát, dùng mà không chú ý đến phương tải. Với liên kết bulông chịu ép tựa, phải vuông góc với phương tải.
 
-## G. Chưa khóa (đợt sau)
+## G. Phần tiếp theo
 
-- Điều 13.2.4.2 trở đi (lỗ dạng ô van, tr.172).
-- Điều 13.2.5–13.2.11 (tr.172–180): bulông chịu cắt, kéo, ép tựa, trượt (13.2.8), sức kháng cắt (13.2.7), kéo (13.2.10), kéo và cắt (13.2.11).
-- Điều 13.3 (liên kết hàn, tr.180–183), 13.4 (cắt khuôn, tr.183), 13.5 (chi tiết liên kết, tr.184), 13.6 (mối nối, tr.185–191), 13.7 (liên kết khung cứng, tr.191).
-- Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
+- Điều 13.2.4.2–13.2.8 ở `phan-6-thep-34-lo-bulong-khoang-cach.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

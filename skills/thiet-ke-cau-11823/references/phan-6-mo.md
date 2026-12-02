@@ -2,9 +2,9 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 40 khóa (đã soi ảnh tr.36–37, khớp với bản ghi): Điều 6.1.1, 6.1.2.1, 6.1.2.2, 6.1.2.3 phần mở đầu (tr.36–37), Bảng 3 (các loại chi tiết mỏi do tải trọng gây ra) phần 1.1–1.2 (tr.37). Các phần còn lại của Bảng 3 chưa khóa.
+> Đợt 40 khóa (đã soi ảnh tr.36–37, khớp với bản ghi): Điều 6.1.1, 6.1.2.1, 6.1.2.2, 6.1.2.3 phần mở đầu (tr.36–37), Bảng 3 (các loại chi tiết mỏi do tải trọng gây ra) phần 1.1–1.2 (tr.37). Các phần còn lại của Bảng 3 ở `phan-6-mo-bang3.md` và `phan-6-mo-bang3-tiep.md`.
 > Đợt 1–39: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-39-moi-noi-ban-canh.md`.
-> CHƯA khóa: Bảng 3 từ mục 1.3 trở đi (tr.37–55), Điều 6.1.2.4 (cấu tạo giảm chịu lực cưỡng bức, tr.55), Điều 6.1.2.5 (sức kháng mỏi, tr.55–57), Điều 6.1.3 (mỏi do xoắn vặn, tr.57–59), Điều 6.2 (phá hủy nứt gãy, đã khóa ở đợt 3), Điều 11–14 và phụ lục còn lại.
+> Phần tiếp theo: Bảng 3 từ mục 1.3 đến hết phần 3 ở `phan-6-mo-bang3.md`; Bảng 3 phần 4–9, Bảng 4–7, Điều 6.1.2.4–6.1.2.5 ở `phan-6-mo-bang3-tiep.md`; Điều 6.1.3 ở `phan-6-mo-xoan.md`; Điều 6.2 ở `phan-6-thep-03-tiet-dien-vach-khung-giang.md`. Các Điều khác: xem bản đồ Phần 6 ở mục E.
 > Lưu ý: tr.36–37 đã soi ảnh. Bảng 3 từ tr.38 trở đi đã soi ảnh ở `phan-6-mo-bang3*.md`.
 
 ## A. Tổng quát — Điều 6.1.1 (tr.36)
@@ -53,13 +53,19 @@ Phần 1 — Vật liệu thép thường ở xa mối hàn bất kỳ:
 
 Ghi chú: số liệu hằng số A đã soi ảnh tr.37 (1.1: 8,19 × 10¹², 1.2: 3,93 × 10¹¹). Chi tiết mục 1.3–3.7 xem `phan-6-mo-bang3.md`.
 
-Các mục 1.3 trở đi của Bảng 3 và các phần 2–7 chưa khóa. Xem mục E.
+Các mục 1.3 trở đi của Bảng 3: xem `phan-6-mo-bang3.md` (mục 1.3 đến hết phần 3) và `phan-6-mo-bang3-tiep.md` (phần 4–9).
 
-## E. Chưa khóa (đợt sau)
+## E. Phần tiếp theo
 
-- Bảng 3 mục 1.3 đến hết (tr.37–55), các phần 2–7 của Bảng 3.
-- Bảng 4 (giới hạn ADTT cho FCM, tr.37–38 hoặc sau).
-- Điều 6.1.2.4 (cấu tạo giảm chịu lực cưỡng bức, tr.55).
-- Điều 6.1.2.5 (sức kháng mỏi, tr.55–57).
-- Điều 6.1.3 (mỏi do xoắn vặn, tr.57–59).
-- Điều 11–14 và phụ lục còn lại.
+- Bảng 3 từ mục 1.3 đến hết phần 3 ở `phan-6-mo-bang3.md`; Bảng 3 phần 4–9, Bảng 4–7, Điều 6.1.2.4–6.1.2.5 ở `phan-6-mo-bang3-tiep.md`; Điều 6.1.3 ở `phan-6-mo-xoan.md`; Điều 6.2 ở `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

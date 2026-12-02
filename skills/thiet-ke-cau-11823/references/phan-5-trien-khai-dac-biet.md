@@ -317,10 +317,10 @@ Mọi thiết bị cơ khí phát huy được cường độ cốt thép mà kh
   - Mặt cắt đều hoặc thon; cọc thon không dùng làm giá đỡ thi công trừ đoạn dưới đất hoặc đoạn làm việc như cột.
   - Không tiếp xúc nước muối: diện tích mặt cắt (trên đoạn thon) **≥ 90 000 mm²**; trong nước muối **≥ 142 000 mm²**. Góc mặt cắt chữ nhật phải vát.
   - Cọc thon: đường kính (kích thước nhỏ nhất qua tim) tại điểm cách mũi 600 mm **≥ 200 mm**.
-  - Cốt thép: **≥ 4 thanh** dọc rải đều chu vi; **As ≥ 1,5% Ag** (đo trên điểm thon); toàn chiều dài bao bằng cốt xoắn/đai tương đương, bố trí theo 13.4.4.3.
+  - Cốt thép (Điều 13.4.3.2): **≥ 4 thanh** dọc rải đều chu vi; **As ≥ 1,5% Ag** (đo trên điểm thon); toàn chiều dài bao bằng cốt xoắn/đai tương đương, bố trí theo 13.4.4.3.
 - **13.4.4 Cọc DƯL đúc sẵn** (tr.156–157):
-  - Bát giác, vuông hoặc tròn; kích thước tối thiểu như 13.4.3.1. Đặc hoặc rỗng; cọc rỗng phải có biện pháp (lỗ thoát hơi…) chống vỡ do áp lực nước khi đóng hoặc áp lực khí phân hủy. **Thành cọc tròn rỗng ≥ 125 mm.**
-  - **f'c khi đóng ≥ 35 MPa**; môi trường biển dùng bê tông thích hợp.
+  - Kích thước (Điều 13.4.4.1): bát giác, vuông hoặc tròn; kích thước tối thiểu như 13.4.3.1. Đặc hoặc rỗng; cọc rỗng phải có biện pháp (lỗ thoát hơi…) chống vỡ do áp lực nước khi đóng hoặc áp lực khí phân hủy. **Thành cọc tròn rỗng ≥ 125 mm.**
+  - Chất lượng bê tông (Điều 13.4.4.2): **f'c khi đóng ≥ 35 MPa**; môi trường biển dùng bê tông thích hợp.
   - Tao DƯL bố trí cho ứng suất nén đều trên mặt cắt; **ứng suất nén sau mất mát ≥ 5 MPa**.
   - Cốt xoắn bao toàn chiều dài tao:
 
@@ -333,8 +333,8 @@ Mọi thiết bị cơ khí phát huy được cường độ cốt thép mà kh
 
 - **13.4.5 Cọc đúc tại chỗ** (tr.157–158):
   - Dùng khi điều kiện đất cho phép. Vỏ thép đủ dày và bền để giữ hình dạng, không cong vênh nghiêm trọng khi đóng, khi đóng vỏ cọc kề bên hoặc khi rút lõi.
-  - Kích thước: mặt cắt đều, hoặc thon trên đoạn bất kỳ nếu đúc trong vỏ thép, hoặc mở rộng chân nếu đúc trong lỗ khoan. "Diện tích chân cọc nhỏ nhất phải là **64 500 mm²**. Diện tích mặt cắt ngang ở mũi cọc ít nhất phải là **32 300 mm²**" ⚠ ("chân cọc" ở đây hiểu là đầu trên cọc — butt — vì tách biệt với "mũi cọc"). Đoạn kéo dài phía trên: kích thước tối thiểu như cọc đúc sẵn (13.4.3).
-  - Cốt thép: **As dọc ≥ 0,8% Ag**; cốt xoắn **Ø ≥ 5,6 mm, bước 150 mm**; cốt thép kéo dài thêm **3000 mm** dưới mặt phẳng đất tạo ngàm đầy đủ.
+  - Kích thước (Điều 13.4.5.1): mặt cắt đều, hoặc thon trên đoạn bất kỳ nếu đúc trong vỏ thép, hoặc mở rộng chân nếu đúc trong lỗ khoan. "Diện tích chân cọc nhỏ nhất phải là **64 500 mm²**. Diện tích mặt cắt ngang ở mũi cọc ít nhất phải là **32 300 mm²**" ⚠ ("chân cọc" ở đây hiểu là đầu trên cọc — butt — vì tách biệt với "mũi cọc"). Đoạn kéo dài phía trên: kích thước tối thiểu như cọc đúc sẵn (13.4.3).
+  - Cốt thép (Điều 13.4.5.2): **As dọc ≥ 0,8% Ag**; cốt xoắn **Ø ≥ 5,6 mm, bước 150 mm**; cốt thép kéo dài thêm **3000 mm** dưới mặt phẳng đất tạo ngàm đầy đủ.
   - Vỏ ống thép dày **> 3 mm** được coi là một phần cốt thép; môi trường xâm thực: giảm chiều dày vỏ **ít nhất 1,5 mm** khi tính sức kháng.
   - Cự ly tịnh giữa các thanh dọc song song và giữa các thanh ngang song song **≤ 5 lần cỡ cốt liệu lớn nhất trung bình hoặc 125 mm** (nguyên văn "không quá"), trừ yêu cầu kháng chấn 13.4.6.
 
@@ -346,7 +346,7 @@ Mọi thiết bị cơ khí phát huy được cường độ cốt thép mà kh
   - 13.4.6.2.2 Cọc đúc tại chỗ (tr.158): cốt dọc ở đầu trên trong đoạn ≥ max(1/3 chiều dài cọc; 2400 mm), **tỷ lệ ≥ 0,005, ≥ 4 thanh**. Cốt xoắn/đai **Ø ≥ 10 mm, bước ≤ 225 mm**; trong đoạn dưới cốt thép bệ cọc dài ≥ max(600 mm; 1,5 D) bước đai **≤ 100 mm**. Theo Điều 10.11.3 và 10.11.4.
   - 13.4.6.2.3 Cọc BTCT thường đúc sẵn (tr.158): cốt dọc **≥ 1% diện tích mặt cắt, ≥ 4 thanh**; cốt xoắn/đai **Ø ≥ 10 mm, bước ≤ 225 mm**, và **bước 75 mm** trong vùng bó tăng cường dài ≥ max(600 mm; 1,5 D) tính từ dưới cốt thép bệ cọc.
   - 13.4.6.2.4 Cọc DƯL đúc sẵn (tr.159): cốt đai theo 13.4.6.2.3.
-- **Vùng 3** (13.4.6.3, tr.159): tuân thủ vùng 2 và thêm:
+- **Vùng 3** (13.4.6.3, tr.159): theo Điều 13.4.6.3.1 (Tổng quát), ngoài quy định vùng 2 còn phải tuân thủ các mục sau:
   - 13.4.6.3.2: đầu trên mỗi cọc bó đai tăng cường như vùng khớp dẻo (trừ khi đảm bảo không có chuyển vị ngang đáng kể); vùng khớp dẻo kéo dài từ mặt dưới bệ cọc **≥ max(2 D; 600 mm)**; nếu phân tích thấy khớp dẻo hình thành thấp hơn thì kéo dài vùng bó tới đó (theo 13.4.6.2).
   - 13.4.6.3.3: tỷ lệ thể tích cốt đai vùng bó lấy như cột, Điều 10.11.4.1.4.
   - 13.4.6.3.4 Cọc đúc tại chỗ: cốt dọc suốt chiều dài cọc; 2/3 đầu trên **tỷ lệ cốt dọc ≥ 0,75%, ≥ 4 thanh**. Cọc **D < 610 mm**: cốt xoắn/đai không nhỏ hơn "thanh số.10" (nguyên văn), bước **≤ 255 mm**; riêng đoạn từ cốt thép dưới bệ cọc dài **≥ 1200 mm** thì tỷ lệ thể tích và chi tiết mối nối theo Điều 10.11.4.1.4, 10.11.4.1.5, 10.11.4.1.6.

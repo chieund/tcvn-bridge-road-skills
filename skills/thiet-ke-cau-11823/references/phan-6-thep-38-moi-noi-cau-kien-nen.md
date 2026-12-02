@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 38 khóa (đã soi ảnh tr.186–188 để xác nhận pt 341–346): Điều 13.6.1.3 (mối nối cấu kiện chịu nén, tr.186), Điều 13.6.1.4 (mối nối cấu kiện chịu uốn: tổng quát, mối nối bản bụng pt 341–342, mối nối bản cánh pt 343–346, tr.186–188).
 > Đợt 1–37: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-37-han-goc-cat-khuon.md`.
-> Đã soi ảnh toàn bộ tr.186–188 ngày 2026-12-02: pt 341–346 dạng đầy đủ, mọi định nghĩa ký hiệu và các mục A, B.1, B.2, B.3 khớp ảnh. Chỗ bản in đáng ngờ đánh dấu ⚠.
+> Đã soi ảnh toàn bộ tr.186–188 ngày 2026-12-02: pt 341–346 dạng đầy đủ, mọi định nghĩa ký hiệu và các mục A, B.1, B.2, B.3 khớp ảnh. Chỗ bản in đáng ngờ ghi chú tại chỗ ở mục B.3–B.4.
 > Phần tiếp theo: Điều 13.6.1.4.3 phần cuối (pt 347–348), 13.6.1.5 (bản đệm), 13.6.2 (mối nối hàn), 13.7.1–13.7.2 (liên kết khung cứng, pt 350) ở `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối (pt 351–352) và Điều 14.1–14.2.7 ở `phan-6-quy-dinh-ket-cau.md`; Điều 14.2.8 trở đi và Điều 15 ở `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`; Điều 6.1 (mỏi) ở `phan-6-mo*.md`; phụ lục ở `phan-6-phu-luc-a.md` … `phan-6-phu-luc-d.md`.
 
 ## A. Mối nối cấu kiện chịu nén — Điều 13.6.1.3 (tr.186)

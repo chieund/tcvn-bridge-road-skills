@@ -4,10 +4,12 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 4 khóa: Điều 7.6.2–7.6.4 (chốt), Điều 7.7 (dầm uốn cong bằng nhiệt), Điều 8.1 và 8.2.1 (kéo, pt 15–16).
 > Đợt 1: `phan-6-thep-01-vat-lieu-chot-phi.md`. Đợt 2: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`. Đợt 3: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
-> CHƯA khóa: Điều 6.1 (mỏi), Điều 8.2.2 và Bảng 9 (hệ số U), Điều 8.3–8.7, Điều 9–14.
+> Phần tiếp theo: Điều 8.2.2–8.7 và Bảng 9 ở `phan-6-thep-05-uon-cat-tru-keo-bulong.md`. Các Điều khác: xem bản đồ Phần 6 ở mục E.
 > Các công thức đã soi ảnh tr.66, 67, 68.
 
 ## A. Chốt — Điều 7.6.2 đến 7.6.4 (tr.65–67)
+
+A.0 Vị trí — Điều 7.6.1 (tr.65, đã soi ảnh): phải bố trí các chốt sao cho giảm thiểu được tác dụng của lực do lệch tâm.
 
 A.1 Uốn và cắt kết hợp (7.6.2.1, tr.65–66). Pt (7):
 
@@ -117,8 +119,17 @@ Trong đó:
 - φy: hệ số sức kháng chảy theo Điều 5.4.2 (0,95).
 - φu: hệ số sức kháng nứt gãy theo Điều 5.4.2 (0,80).
 
-## E. Chưa khóa (đợt sau)
+## E. Phần tiếp theo
 
-- Điều 8.2.2 và Bảng 9 (hệ số cắt trễ U, tr.69–70).
-- Điều 8.2.3 (kéo và uốn kết hợp), 8.3 (diện tích thực, tr.72), 8.4 (tỷ số độ mảnh, tr.73), 8.5 (cấu kiện tổ hợp, tr.73), 8.6 (thanh đầu có lỗ chốt, tr.74), 8.7 (bản ốp liên kết chốt, tr.75).
-- Điều 6.1 (mỏi), Điều 9–14.
+- Điều 8.2.2–8.7 và Bảng 9 ở `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

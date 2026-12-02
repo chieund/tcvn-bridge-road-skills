@@ -209,7 +209,7 @@ Với chiều dài không giằng mà cấu kiện có dạng lăng trụ, sức
   - `tf` = chiều dày cánh chịu tải trọng tập trung hoặc phản lực gối (mm).
 - Đã soi lại ở 220 dpi (tr.244): D22–D24 khớp với ảnh, điều kiện "lớn hơn d/2" ở D22 đúng như bản in.
 
-## F. Chưa khóa (đợt sau)
+## F. Ghi chú còn lại
 
 - Đã soi lại D5/D7, D10/D11, D15, D16, D22–D24 ở 220 dpi. Còn ⚠ do nghi in lỗi: D5/D7 (trùng nhau) và D15 (thiếu dấu trừ).
 - Không có phần nào của Phụ lục D còn lại chưa đọc. Trang in 237–244 đã đọc hết.

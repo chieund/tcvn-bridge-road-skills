@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 20 khóa: Điều 10.10.1.3–10.10.1.4 (khoảng cách ngang, lớp bê tông phủ), Điều 10.10.2 (sức kháng mỏi neo, pt 163–168), Điều 10.10.3 (neo bổ sung tại điểm đổi dấu mô men, pt 169), Điều 10.10.4.1–10.10.4.3 (TTGH cường độ của neo, pt 170–181).
 > Đợt 1–19: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-19-he-so-cat-c-k.md`.
-> CHƯA khóa: Điều 10.11 (sườn tăng cứng), Điều 10.12 (bản táp), Điều 11 (mặt cắt hộp), Điều 12, Điều 13, Điều 14, Điều 6.1 (mỏi, tr.36–59) và các phụ lục.
+> Phần tiếp theo: Điều 10.11.1–10.11.2.4.2 ở `phan-6-thep-21-suon-tang-cung-ngang.md`; Điều 10.11.3 và 10.12 ở `phan-6-thep-22-suon-tang-cung-doc.md`. Các Điều khác: xem bản đồ Phần 6 ở mục F.
 > Đã soi ảnh: tr.124 (pt 163–168), tr.126 (pt 170–175), tr.127 (pt 176–181). Tr.124–125 (Điều 10.10.1.3–10.10.3, pt 169) soi lại ảnh ngày 2026-12-02, khớp.
 
 ## A. Khoảng cách và lớp bê tông phủ — Điều 10.10.1.3–10.10.1.4 (tr.124). Đã soi ảnh.
@@ -49,7 +49,7 @@ Ký hiệu:
 - d: đường kính neo đinh (mm).
 - N: số chu kỳ quy định theo Điều 6.1.2.5, `N = 365·75·n·(ADTT)SL` (pt 4, xem `phan-6-mo-bang3-tiep.md`).
 - W: chiều dài của thép hình U đo vuông góc hướng bản cánh dầm (mm).
-- w: không định nghĩa trong đoạn này. Xem đợt 19 (pt 161–162) cho chiều dài có hiệu của bản (1220 mm, hoặc 600 mm tại đỉnh trụ). Chưa khóa.
+- w: chiều dài có hiệu của bản (mm), lấy bằng 1220 mm, trừ vị trí trên đỉnh trụ w có thể lấy 600 mm. Định nghĩa ở tr.123 (`phan-6-thep-19-he-so-cat-c-k.md` mục C.4, đã soi ảnh).
 
 Bước neo phải xác định từ pt (158) (đợt 19), sử dụng Zr và phạm vi lực cắt Vsr. ⚠ Bản in (tr.125) ghi "xác định từ Phương trình163"; pt 163 là Zr, công thức bước neo là pt 158. Xem `LOI-IN.md`. Xét ảnh hưởng của neo chống cắt lên sức kháng mỏi của bản cánh theo Điều 6.1.2.
 
@@ -130,10 +130,17 @@ D.3 Sức kháng cắt danh định của neo đinh chịu cắt được ngàm 
 
 Trong đó Asc là diện tích mặt cắt ngang của neo (mm²), Fu cường độ chịu kéo của neo (MPa), f'c và Ec của bê tông (MPa). Bản in không giải thích thêm ký hiệu Asc, Fu trong đoạn này. Ghi nhận.
 
-## F. Chưa khóa (đợt sau)
+## F. Phần tiếp theo
 
-- Điều 10.11 (sườn tăng cứng ngang, gối, dọc, tr.128–133).
-- Điều 10.12 (bản táp, tr.134–135).
-- Điều 11 (mặt cắt hộp chịu uốn, tr.136–151), Điều 12 (cấu kiện chịu uốn khác, tr.152–166), Điều 13 (liên kết và mối nối, tr.167–191), Điều 14 (quy định cho loại kết cấu, tr.192–202).
-- Điều 6.1 (mỏi, tr.36–59) để xác định N và các chi tiết mỏi.
-- Phụ lục A, B, C, D (nếu có trong phạm vi Phần 6).
+- Điều 10.11.1–10.11.2.4.2 ở `phan-6-thep-21-suon-tang-cung-ngang.md`; Điều 10.11.3 và 10.12 ở `phan-6-thep-22-suon-tang-cung-doc.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

@@ -11,8 +11,9 @@
 > 8.2.7/8.2.9 + 8.3.3/8.3.4/8.3.5 (tr.60–72) kèm Bảng 4 chép nguyên văn, **7 điểm đối chiếu
 > ngẫu nhiên đã soi xong** (kết quả ở mục K cuối file); **đợt 4 (2026-12-01):** Bảng 5 trọn ô,
 > xoắn 8.3.6, ma sát cắt 8.4, giả thiết 7.2.1 (mục L).
-> Các Điều khác của Phần 5 CHƯA khóa —
-> hỏi tới đâu tra bản gốc tới đó, không suy diễn.
+> Các Điều khác của Phần 5 nằm ở `phan-5-vat-lieu-ttgh.md` (Điều 1–7.1), `phan-5-nen-keo-cat-chung.md`
+> (7.3.4–8.3.2), `phan-5-du-ung-luc.md` (8.5–9.5), `phan-5-chi-tiet-cot-thep.md` (Điều 10),
+> `phan-5-trien-khai-dac-biet.md` (Điều 11–13), `phan-5-loai-ket-cau.md` (Điều 14, Phụ lục A).
 > ⚠ Lưu ý nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác trí nhớ về
 > AASHTO LRFD các ấn bản khác. Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in.
 
@@ -28,8 +29,8 @@
 | Chịu cắt và xoắn — bê tông nhẹ | **0,80** ⚠ |
 | Mặt cắt **khống chế nén** có cốt thép xoắn hoặc cốt đai móc theo Điều 7.2.1 (trừ quy định Điều 10.11.3, 10.11.4.1.2 cho động đất vùng 2, 3 ở TTGH đặc biệt) | **0,75** |
 | Ép tựa trên bê tông (bearing) | **0,70** |
-| Nén trong mô hình chống và giàn (strut-and-tie) | **0,70** |
-| Nén trong thiết bị neo — bê tông thường / bê tông nhẹ | **0,80 / 0,65** |
+| Nén trong mô hình chống và giằng (strut-and-tie) | **0,70** |
+| Chịu nén trong vùng neo — bê tông thường / bê tông nhẹ | **0,80 / 0,65** |
 | Thép chịu kéo trong vùng neo | **1,00** |
 | Sức kháng khi đóng cọc | **1,00** |
 
@@ -78,8 +79,8 @@ Biên độ ứng suất không đổi **(ΔF)TH khi số chu kỳ lớn hơn 1.
 
 | Loại mối nối | (ΔF)TH |
 |---|---|
-| Măng sông nhồi vữa, cốt thép phủ ép ôxy hoặc không | **126 MPa** |
-| Măng sông ghép ép nguội không có ren ở đầu, cốt thép phủ hoặc không phủ ép ôxy; bộ nối ren nguyên khối có ren thô (NC) chôn đầu; măng sông thép có nem; bộ nối ống ren đầu vát (taper-threaded); mối hàn đối đầu trực tiếp rãnh hình V đơn | **84 MPa** |
+| Măng sông nhồi vữa, cốt thép phủ epôxy hoặc không | **126 MPa** |
+| Măng sông ghép ép nguội không có ren ở đầu, cốt thép phủ có hoặc không phủ epôxy; bộ nối được rèn nguyên khối có ren thô (NC) chồn đầu; măng sông thép có nêm; bộ nối ống ren đầu vát (taper-threaded); mối hàn đối đầu trực tiếp rãnh hình V đơn | **84 MPa** |
 | Các loại mối nối khác | **28 MPa** |
 
 CHÚ THÍCH (bản in): "mối nối cơ khí" là tên chung cho các loại măng sông ren (TCVN 8163:2009),
@@ -88,7 +89,7 @@ và các chốt kẹp đầu ép chặt cho thanh nén.
 
 ## F. Sức kháng uốn — Điều 7.3.1–7.3.2 (tr.40–45)
 
-- Lực kháng tính toán: **Mr = φ·Mn** — pt (31), tr.43 (Mn đơn vị N.mm; φ theo Điều 5.4.2.1 — mục A).
+- Lực kháng tính toán (Điều 7.3.2.1): **Mr = φ·Mn** — pt (31), tr.43 (Mn đơn vị N.mm; φ theo Điều 5.4.2.1 — mục A).
 - **DƯL dính bám** (7.3.1.1; áp dụng khi mặt cắt hình chữ nhật/T uốn một trục, phân bố ứng suất
   theo 7.2.2 và **fpe ≥ 0,5·fpu**, tr.40):
   - `fps = fpu·(1 − k·c/dp)` — pt (23);  `k = 2·(1,04 − fpy/fpu)` — pt (24) (tr.41).
@@ -99,9 +100,13 @@ và các chốt kẹp đầu ép chặt cho thanh nén.
   c theo pt (29)/(30) như (25)/(26) nhưng tử số dùng Aps·fps, mẫu không có số hạng k
   (`α1·f'c·β1·bw` / `α1·f'c·β1·b`).
   λi = chiều dài bó tao giữa các neo; Ns = số gối đỡ bó đi qua nằm giữa các neo/điểm dính bám rời rạc.
-- **Hỗn hợp dính bám + không dính bám** (7.3.1.3.2 tr.43): thay Aps·fpu trong pt (25)/(26) bằng
+- **Hỗn hợp dính bám + không dính bám — phân tích chi tiết** (Điều 7.3.1.3.1, tr.42–43): mặc định
+  phải phân tích chi tiết, xét tương thích ứng biến giữa mặt cắt và thép DƯL dính bám; ứng suất cáp
+  không dính bám xét theo tương thích chuyển vị tổng thể giữa các mặt cắt dính bám của bó cáp trong
+  nhịp (điểm neo, yên chuyển hướng...); Mn tính trực tiếp từ ứng suất của phân tích này.
+- **Hỗn hợp dính bám + không dính bám — đơn giản hóa** (7.3.1.3.2 tr.43): ứng suất cáp không dính bám lấy bằng fpe; thay Aps·fpu trong pt (25)/(26) bằng
   `Apsb·fpu + Apsu·fpe`; khi dùng pt (32) lấy fps trung bình quân phần của hai loại và tổng diện tích.
-- **Mn mặt cắt chữ T** khi bề dày cánh chịu nén NHỎ HƠN a = β1·c — pt (32), tr.43:
+- **Mn mặt cắt chữ T** (Điều 7.3.2.2) khi bề dày cánh chịu nén NHỎ HƠN a = β1·c — pt (32), tr.43:
   `Mn = Aps·fps·(dp − a/2) + As·fs·(ds − a/2) − A's·f's·(d's − a/2)
        + α1·f'c·(b − bw)·hf·(a/2 − hf/2)`
 - **Mặt cắt chữ nhật** (7.3.2.3 tr.44): khi bề dày cánh chịu nén không nhỏ hơn a → dùng
@@ -156,7 +161,7 @@ sử dụng Bảng 3 Phần 3. Khoảng cách lớp thép gần mặt chịu ké
 - **Ec — pt (8) tr.24**: `Ec = 0,0017·K₁·wc²·(f'c)^0,33` (MPa; wc kg/m³ 1440–2500,
   f'c tới 105 MPa; K₁ = 1,0 trừ khi thí nghiệm cốt liệu được duyệt). Vd: f'c 35, wc 2400
   → Ec ≈ 31 650 MPa (lệnh `steel-stud` tính Ec theo pt này khi không nhập `--Ec`).
-- **4.2.2**: không có số đo → `f'ci = 0,80·f'c` tại tuổi đặt tải ban đầu (tr.24).
+- **4.2.3.2**: không có số đo → `f'ci = 0,80·f'c` tại tuổi đặt tải ban đầu (tr.24).
 - **Hệ số Poisson 4.2.5**: 0,20 — bê tông nhẹ tới 70 MPa, thường tới 105 MPa; kết cấu
   nứt: không xét Poisson (tr.24).
 - **fr — Điều 4.2.6 tr.25** (tới 105 MPa, khi chưa có thí nghiệm AASHTO T 97):
@@ -178,13 +183,13 @@ sử dụng Bảng 3 Phần 3. Khoảng cách lớp thép gần mặt chịu ké
 
 - **8.2.5 Av,min**: `Av ≥ 0,083·(√f'c/fy)·bv·s` — pt (66) (fy ≤ 690). Hộp DƯL phân đoạn:
   `Av ≥ 0,35·bw·s/fy` — pt (67) (tr.60).
-- **8.2.7 smax**: νu < 0,125√f'c → `s ≤ 0,8dv ≤ 600`; νu ≥ → `s ≤ 0,4dv ≤ 300` — pt (68)(69).
+- **8.2.7 smax**: νu < 0,125·f'c (không căn) → `s ≤ 0,8dv ≤ 600`; νu ≥ → `s ≤ 0,4dv ≤ 300` — pt (68)(69).
   Hộp phân đoạn: đai kín chịu xoắn ≤ 1/2 kích thước ngắn nhất mặt cắt và ≤ 300 mm (tr.60).
-- **νu — pt (70) tr.62**: `νu = (Vu/φ − Vp)/(bv·dv)`; **dv ≥ max(0,9de; 0,72h)**;
-  de = (As·fy·ds + Ap·fpy·dp)/(As·fy + Ap·fpy) — pt (71). trừ ống bọc: −1/2 D ống không
+- **νu — pt (70) tr.62**: `νu = |Vu − φ·Vp|/(φ·bv·dv)`; **dv ≥ max(0,9de; 0,72h)**;
+  de = (Aps·fps·dp + As·fy·ds)/(Aps·fps + As·fy) — pt (71). trừ ống bọc: −1/2 D ống không
   bơm vữa, −1/4 D ống bơm vữa (tr.62).
-- **8.3.3**: `Vn = Vc + Vs + Vp` pt (72); **trần** `Vn ≤ 0,25·√f'c·bv·dv + Vp` pt (73);
-  `Vc = 0,083·β·√f'c·bv·dv` pt (74); `Vs = Av·fy·(cotθ + cotα)·dv/s` pt (75);
+- **8.3.3**: `Vn = Vc + Vs + Vp` pt (72); **trần** `Vn ≤ 0,25·f'c·bv·dv + Vp` pt (73) (không căn);
+  `Vc = 0,083·β·√f'c·bv·dv` pt (74); `Vs = Av·fy·dv·(cotθ + cotα)·sinα/s` pt (75);
   thép dọc uốn chờm: `Vs = Av·fy·sinα ≤ 0,25√f'c·bv·dv` pt (76) (tr.64–65).
 - **8.3.4.1 đơn giản** (không DƯL, không kéo dọc, đủ đai min, hoặc h < 400 mm):
   β = 2,0; θ = 45° (tr.65).
@@ -226,7 +231,7 @@ sử dụng Bảng 3 Phần 3. Khoảng cách lớp thép gần mặt chịu ké
 | 1 | φ DƯL tr.30–31 | φ=**1,00** đúng; **sửa thuật ngữ**: bản in ghi "mặt cắt **khống chế kéo**" (không phải "không khống chế kéo" như chép đợt 1) — mục A đã sửa theo in; cận trên pt (12)=1,0 khớp |
 | 2 | φ cắt 0,90 / nhẹ 0,80 (tr.31) | ✅ khớp text trích |
 | 3 | εcl 0,002 / εtl 0,005 (tr.39) | ✅ khớp ảnh in (kể cả dùng lẫn εd/εtl); εtl 690 MPa=0,008 ✅ |
-| 4 | Bảng 2 dòng 84 MPa (tr.30) | ✅ đủ 4 nhóm (ép nguội không ren; ren thô NC chôn đầu + măng sông thép có nêm; ống ren đầu vát taper; hàn đối đầu V đơn); ghi chú TCVN 8163:2009 ✅ |
+| 4 | Bảng 2 dòng 84 MPa (tr.30) | ✅ đủ 4 nhóm (ép nguội không ren; ren thô NC chồn đầu + măng sông thép có nêm; ống ren đầu vát taper; hàn đối đầu V đơn); ghi chú TCVN 8163:2009 ✅ |
 | 5 | pt (24) k=2(1,04−fpy/fpu); mẫu pt (25) (tr.41) | ✅ cả hai, đọc từ ảnh 200 dpi |
 | 6 | pt (32) dấu (tr.43) | ✅ `− A's·f's(d's − a/2)` và `+ α1f'c(b−bw)hf(a/2 − hf/2)` — file ghi đúng |
 | 7 | γ3 0,67/0,75/1,0; βs mẫu 0,7(h−dc) (tr.46) | ✅ text trích khớp |

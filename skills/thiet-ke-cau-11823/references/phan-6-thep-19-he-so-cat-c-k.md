@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 19 khóa: Điều 10.9.3.2 (hệ số C, pt 151–155, hệ số ổn định cắt k), Điều 10.9.3.3 (khoang biên đầu dầm, pt 156–157), Điều 10.10.1 (tổng quát neo chống cắt, các kiểu neo), Điều 10.10.1.2 (bước neo, pt 158).
 > Đợt 1–18: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-18-ban-bung-cat-truong-hop.md`.
-> CHƯA khóa: Điều 10.10.2–10.10.4 (neo chống cắt, đợt 20–21), Điều 10.11 (đợt 21–22), Điều 6.1 (mỏi), Điều 11–14.
+> Phần tiếp theo: Điều 10.10.1.3–10.10.4.3 ở `phan-6-thep-20-neo-chong-cat.md`. Các Điều khác: xem bản đồ Phần 6 ở mục F.
 > Đã soi ảnh: tr.121 (pt 151–157), tr.122 (pt 158), tr.123 (pt 159–162). Khớp với bản ghi, trừ chỗ pt 155 đã sửa.
 
 ## A. Hệ số C và ổn định cắt — Điều 10.9.3.2 (tr.121). Đã soi ảnh.
@@ -84,12 +84,19 @@ Với nhịp thẳng hoặc đoạn thẳng, biên độ lực cắt mỏi hư�
 
 - Ký hiệu k trong Điều 10.9.3.2 (pt 151–155) là hệ số ổn định chịu cắt theo pt 154, không phải k của Điều 10.9.2 (đợt 18, k = 5,0 là hệ số oằn cắt cho bản không tăng cứng).
 - Ký hiệu C trong pt 151–157 là cùng một đại lượng.
-- Ký hiệu w trong pt 161–162 (chiều dài có hiệu của bản, 1220 mm, hoặc 600 mm tại đỉnh trụ) chỉ xuất hiện trong phần 10.10 chưa khóa.
+- Ký hiệu w (chiều dài có hiệu của bản, 1220 mm, hoặc 600 mm tại đỉnh trụ) định nghĩa ngay ở tr.123 (mục C.4, đã soi ảnh ngày 2026-12-02); pt (162) in chữ hoa `W`, danh mục in chữ thường `w`, cùng một đại lượng.
 
-## F. Chưa khóa (đợt sau)
+## F. Phần tiếp theo
 
-- Pt (159)–(162) và phần còn lại của Điều 10.10.1.2 (tr.123).
-- Điều 10.10.2 (mỏi cho neo), 10.10.3 (neo bổ sung trong vùng mô men âm), 10.10.4 (sức kháng cường độ của neo).
-- Điều 10.11 (sườn tăng cứng).
-- Điều 6.1 (mỏi, tr.36–59).
-- Điều 11–14.
+- Điều 10.10.1.3–10.10.4.3 ở `phan-6-thep-20-neo-chong-cat.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

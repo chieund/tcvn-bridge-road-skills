@@ -4,7 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 22 khóa: Điều 10.11.2.4.2 (phần cuối: sườn gối khi cường độ bản bụng và sườn khác nhau), Điều 10.11.3 (sườn tăng cứng dọc: tổng quát pt 199, chiều rộng nhô ra pt 200, mô men quán tính pt 201–205), Điều 10.12.1–10.12.2.3 (bản táp: chiều dài tối thiểu pt 206, điểm dừng, đầu nối bulông).
 > Đợt 1–21: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-21-suon-tang-cung-ngang.md`.
-> CHƯA khóa: Điều 10.12.2.3 phần sau (tr.135–136), Điều 11–14, Điều 6.1 (mỏi, tr.36–59).
+> Đã soi ảnh tr.135–136 ngày 2026-12-02: Điều 10.12.1 phần cuối, 10.12.2.1–10.12.2.3 trọn điều (kể cả trình tự lắp ráp đầu bản táp bắt bulông).
+> Phần tiếp theo: Điều 11 ở `phan-6-thep-23-mat-cat-hop.md`; các Điều khác xem mục E.
 > Đã soi ảnh: tr.133–134 (pt 199–206). Khớp với bản ghi, trừ chỗ ghi chú về ký hiệu.
 
 ## A. Sườn gối khi thép bản bụng và thép sườn khác nhau — Điều 10.11.2.4.2 (tr.132–133)
@@ -81,10 +82,16 @@ C.2 Yêu cầu về đầu nối bản táp — Điều 10.12.2 (tr.135):
 - Bulông trong mối nối ma sát của bản táp vào bản cánh, giữa điểm dừng tính toán và đầu bản táp thực tế, đầy đủ để chịu lực do tải trọng tính toán trong bản táp tại điểm dừng lý thuyết.
 - Sức kháng trượt của mối nối đầu bản táp bắt bulông xác định theo Điều 13.2.8.
 - Đường hàn dọc liên kết bản táp vào bản cánh phải liên tục và dừng ở khoảng cách bằng cự ly một hàng bulông trước hàng bulông thứ nhất của phần đầu bản táp bắt bulông.
-- Khi đầu bản táp bắt bulông, hồ sơ thiết kế phải quy định trình tự lắp ráp (bắt đầu bằng khoan các lỗ, ...). Chưa khóa đầy đủ trình tự (tr.136).
+- Khi đầu bản táp bắt bulông, hồ sơ thiết kế phải quy định rằng chúng được lắp ráp theo trình tự sau (tr.135–136, đã soi ảnh):
+  1. Khoan các lỗ;
+  2. Làm sạch các bề mặt sẽ ghép kín;
+  3. Lắp đặt các bulông;
+  4. Hàn các tấm.
 
-## E. Chưa khóa (đợt sau)
+Điều 10.12.2.3 kết thúc ở đầu tr.136; tiếp theo là Điều 11 (mặt cắt hộp).
 
-- Điều 10.12.2.3 phần trình tự lắp ráp (tr.136).
-- Điều 11 (mặt cắt hộp, tr.136–151), Điều 12 (tr.152–166), Điều 13 (tr.167–191), Điều 14 (tr.192–202).
-- Điều 6.1 (mỏi, tr.36–59).
+## E. Phần tiếp theo
+
+- Điều 11 (mặt cắt hộp, tr.136–152): `phan-6-thep-23-mat-cat-hop.md` … `phan-6-thep-26-hop-ban-keo-neo.md`.
+- Điều 12 (tr.152–167): `phan-6-thep-27-uon-cat-cuong-do-ong.md` … `phan-6-thep-32-lien-ket-cat-lien-hop.md`. Điều 13 (tr.167–192): `phan-6-thep-32-…` … `phan-6-thep-39-moi-noi-ban-canh.md`. Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+- Điều 6.1 (mỏi): `phan-6-mo*.md`. Phụ lục: `phan-6-phu-luc-a.md` … `phan-6-phu-luc-d.md`.

@@ -213,6 +213,12 @@ chạy ra cùng một số):
   chính là m của một làn → khi dùng cho **mỏi** (m không nhân, Phần 3 mục G) phải
   `g_mỏi = g(1 làn)/1,20`.
 
+## K2. Cầu thép cong (Điều 6.2.2.4, tr.55)
+
+- Được dùng phương pháp phân tích gần đúng cho cầu thép cong; phương pháp chọn phải đáp ứng Điều 4 (các phương pháp phân tích được chấp nhận).
+- Hệ cong: lan can, vỉa hè, rào chắn và các dòng tải trọng nặng khác đặt **tại vị trí thực tế** trên cầu. Lớp phủ mặt cầu và tải phân bố khác **được giả định phân bố đều** cho các dầm trên mặt cắt ngang.
+- Đối chiếu: Điều 6.3.3.2 (tr.68) khuyến nghị dùng phân tích chính xác cho cầu thép cong, trừ khi có cơ sở khẳng định phương pháp gần đúng theo 6.2.2.4 là thích hợp (xem `phan-4-phan-tich.md` mục I). Điều kiện bỏ qua độ cong của cầu dầm I / dầm hộp: Điều 6.1.2.4.2–6.1.2.4.3 (`phan-4-phan-tich.md` mục G).
+
 ## L. Tải trọng đặc biệt (Điều 6.2.2.5, tr.55)
 
 Tổng hợp ứng suất từ xe hạng nặng trong một làn + lưu lượng thường xuyên các làn cạnh

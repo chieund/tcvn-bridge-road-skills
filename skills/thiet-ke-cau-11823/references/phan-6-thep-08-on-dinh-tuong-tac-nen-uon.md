@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 8 khóa: Bảng 10 (xác định Pn theo mặt cắt và dạng mất ổn định, tr.79–80), Điều 9.4.2.1 (pt 35–37, tr.82), pt 38–40 (tr.83).
 > Đợt 1–7: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-07-on-dinh-xoan.md`.
-> CHƯA khóa: Bảng 11 (hệ số ổn định k, tr.84), Điều 9.4.2.2 (chi tiết mảnh, tiêu đề và pt sau tr.83), Điều 9.4.3–9.4.4, Điều 9.5–9.6, Điều 6.1 (mỏi), Điều 10–14.
+> Phần tiếp theo: Bảng 11 và Điều 9.4.2.2 ở `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. Các Điều khác: xem bản đồ Phần 6 ở mục E.
 > Đã soi ảnh: tr.79, tr.80 (Bảng 10), tr.82 (pt 35–37), tr.83 (pt 38–40).
 
 ## A. Bảng 10 — Xác định sức kháng nén danh định Pn (tr.79–80)
@@ -74,7 +74,7 @@ B.1 Độ mảnh bản thông thường, pt (35):
 
 `b / t ≤ k·√(E / Fy)` (pt 35)
 
-- k: hệ số ổn định của bản theo Bảng 11 (chưa khóa).
+- k: hệ số ổn định của bản theo Bảng 11 (xem `phan-6-thep-09-be-rong-ban-hieu-k-b.md`).
 - b: chiều rộng của bản theo Bảng 11 (mm).
 - t: chiều dày bản (mm).
 
@@ -118,10 +118,17 @@ C.3 Cấu kiện chịu nén và uốn đồng thời. Pt (40), đã soi ảnh:
 
 Lỗi in: bản in ghi "Mry = sức kháng uốn tính toán quanh trục x" và dùng ký hiệu Mry cho trục x, trong khi Mrx là ký hiệu đúng cho trục x. Đây là lỗi ký hiệu đã kiểm trên ảnh tr.83. Xem mục D.
 
-## E. Chưa khóa (đợt sau)
+## E. Phần tiếp theo
 
-- Bảng 11 (hệ số k và b cho từng bản, tr.84). Cần để dùng pt 35.
-- Điều 9.4.2.2 (chi tiết mảnh, các pt 41–52 cho FLB, WLB, SLB, LLB, LB; tr.84–87).
-- Điều 9.4.3 (cấu kiện tổ hợp, tr.87–90), 9.4.4 (thép góc, tr.90).
-- Điều 9.5 (cấu kiện liên hợp, tr.90–92), 9.6 (ống thép nhồi bê tông CFST, tr.92–95).
-- Điều 6.1 (mỏi), Điều 10–14.
+- Bảng 11 và Điều 9.4.2.2 ở `phan-6-thep-09-be-rong-ban-hieu-k-b.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

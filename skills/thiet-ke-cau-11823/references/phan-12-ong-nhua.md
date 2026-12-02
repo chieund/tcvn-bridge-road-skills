@@ -1,8 +1,8 @@
-# Phần 12 — Ống nhựa dẻo nóng vùi, Điều 12.1–12.3.5 (tr.61–69)
+# Phần 12 — Ống nhựa dẻo nóng vùi, Điều 12.1–12.3.6 (tr.61–70)
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
-> Phạm vi file này: Điều 12.1–12.3.4 (tổng quát, TTGH sử dụng, đặc trưng cơ học, lực nén pt 64–68, Bảng 21–22), 12.3.5 (sức kháng vách, pt 69–71, Bảng 23, ổn định cục bộ pt 72–77, ứng biến kết hợp pt 78–82, Bảng 24). Mục 12.3.6 trở đi chưa khóa.
+> Phạm vi file này: Điều 12.1–12.3.4 (tổng quát, TTGH sử dụng, đặc trưng cơ học, lực nén pt 64–68, Bảng 21–22), 12.3.5 (sức kháng vách, pt 69–71, Bảng 23, ổn định cục bộ pt 72–77, ứng biến kết hợp pt 78–82, Bảng 24), 12.3.6 (vận chuyển và lắp đặt, pt 83, mục G). Điều 12 kết thúc ở 12.3.6; Điều 13 (tấm áo hầm thép) ở `phan-12-kim-loai.md`.
 > Đợt trước: `phan-12-btct.md` (Điều 11).
 > Trạng thái kiểm chứng: Bảng 21–24, pt (64)–(82) và Hình 13 soi ảnh tr.62–69. Bảng 22 và 24 đã chép lại từ ảnh, không dùng text layer.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
@@ -190,8 +190,8 @@ Ký hiệu:
 
 ### E.3 Sức kháng oằn cục bộ của vách — Điều 12.3.5.3 (tr.66–67)
 
-- Các chi tiết của vách ống cống có gờ tăng cứng bao ngoài được thiết kế để chống oằn cục bộ theo quy định sau.
-- Để xác định sức kháng oằn, vách ống được mô hình hóa thành các chi tiết thẳng. Mỗi chi tiết có bề rộng dựa trên khoảng cách tịnh giữa các chi tiết liền kề và bề dày dựa trên bề dày ở tim của chi tiết. Xem **Hình 13**.
+- Tổng quát (Điều 12.3.5.3.1): các chi tiết của vách ống cống có gờ tăng cứng bao ngoài được thiết kế để chống oằn cục bộ theo quy định sau.
+- Mô hình tính vách của ống định dạng (Điều 12.3.5.3.2): để xác định sức kháng oằn, vách ống được mô hình hóa thành các chi tiết thẳng. Mỗi chi tiết có bề rộng dựa trên khoảng cách tịnh giữa các chi tiết liền kề và bề dày dựa trên bề dày ở tim của chi tiết. Xem **Hình 13**.
 
 **Hình 13** (tr.67): mặt cắt ngang thực tế (đỉnh, vách, đáy, khe lõm, mặt trong của ống) và mô hình tính (w đỉnh, w vách, w đáy, w khe lõm). Ghi theo ảnh; không có số liệu.
 

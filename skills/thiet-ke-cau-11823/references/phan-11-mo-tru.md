@@ -9,7 +9,7 @@
 > (Điều 6) gồm sức kháng ép, lệch tâm, xói ngầm, ổn định tổng thể, động đất; trụ cầu (Điều 7);
 > tường hẫng (Điều 8); tường neo (Điều 9); tường đất có cốt MSE (Điều 10) gồm kích thước,
 > ổn định ngoài, ổn định trong, ăn mòn, Bảng 2–4 và động đất; tường mô đun (Điều 11).
-> **CHƯA khóa:** không có. Điều 1–11 đã đọc hết. Các **hình** (Hình 1–19) chưa số hóa.
+> Điều 1–11 đã đọc hết và gắn số Điều theo mục lục (đối chiếu lại 2026-12-02). Các **hình** (Hình 1–19) không số hóa.
 >
 > ⚠ Nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác AASHTO LRFD ấn bản khác.
 > Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in. Lỗi in ghi ở mục I, không tự sửa.
@@ -35,6 +35,8 @@ Bốn loại tường chắn thuộc phạm vi:
 | 3.5 | Trụ | Điểm đỡ trung gian. Gồm thân tường đặc, tường đôi, nạng chống, cột đơn, dạng ống |
 | 3.6 | Tường mô đun chế sẵn | Khối bê tông chèn đất hoặc kết cấu thép, làm việc như tường trọng lực |
 | 3.7 | Tường trọng lực và bán trọng lực | Ổn định nhờ trọng lượng bản thân và đất trên bệ |
+
+**Điều 4 Tính chất của đất và vật liệu (tr.11):** 4.1 — vật liệu đắp nên là hạt rời, thoát nước tốt; tường chắn đất dính phải có thoát nước giảm áp lực thủy tĩnh. **Điều 4.2 Xác định tính chất của đất:** theo Điều 4 Phần 2 và Điều 4 Phần 10.
 
 ## B. Các TTGH và hệ số sức kháng — Điều 5
 
@@ -156,7 +158,7 @@ Miễn trừ **không áp dụng** cho tường chắn làm việc như **trụ 
 
 ### C.1 Yêu cầu tổng thể (6.1, tr.16–18)
 
-- **Tường ngàm trọng lực và bán trọng lực:** dùng được cho kết cấu phần dưới cầu, nút giao thông và công trình vĩnh cửu khác.
+- **Điều 6.1.1 Tổng quát (tr.16)** — ⚠ bản in đánh số đề mục là "**1.1** Tổng quát" (đã soi ảnh tr.16), nằm ngay sau 6.1 và trước 6.1.2; hiểu là 6.1.1. **Tường ngàm trọng lực và bán trọng lực:** dùng được cho kết cấu phần dưới cầu, nút giao thông và công trình vĩnh cửu khác.
 - **Không dùng** loại này khi không có móng đỡ đặt sâu tới đất tốt hoặc đá (dễ hư do lún tổng thể hoặc lún lệch lớn).
 - **Tải trọng (6.1.2):** áp lực ngang của đất và nước (kể cả gia tải hoạt tải và tĩnh tải khác); trọng lượng bản thân; tải từ kết cấu phần trên; biến dạng do nhiệt độ và co ngót; động đất.
 - Với ổn định: hệ số tải trọng đất lấy **lớn nhất và/hoặc nhỏ nhất** theo Bảng 3 Phần 3.
@@ -164,8 +166,8 @@ Miễn trừ **không áp dụng** cho tường chắn làm việc như **trụ 
   Bản quá độ nối **trực tiếp vào mố**, không nối vào tường cánh. Có biện pháp thoát nước đọng.
 - **Tường cánh (6.1.4):** liền khối với mố, hoặc tách riêng bằng khe co giãn và thiết kế riêng.
   Chiều dài theo mái dốc nền đường đầu cầu; đủ dài để chắn đất đắp và chống xói.
-- **Cốt thép (6.1.5):** chống nứt do nhiệt độ và co ngót theo Điều 8 Phần 5.
-  Tường cánh: bố trí thanh/thép hình giằng với thân mố, neo đủ chiều dài phát triển; nếu không bố trí thì làm khe co giãn và khóa vào thân mố.
+- **Cốt thép (6.1.5, tr.17–18):** **Điều 6.1.5.1 Tường thông thường và mố** — cốt thép chống nứt do nhiệt độ và co ngót theo Điều 8 Phần 5.
+  **Điều 6.1.5.2 Tường cánh** — bố trí thanh/thép hình giằng với thân mố, neo đủ chiều dài phát triển; nếu không bố trí thì làm khe co giãn và khóa vào thân mố.
 - **Khe co giãn và khe phòng nứt (6.1.6):**
   - Khe phòng nứt: khoảng cách **không quá 9000 mm**.
   - Khe co giãn: khoảng cách **không quá 27 000 mm**.
@@ -173,7 +175,7 @@ Miễn trừ **không áp dụng** cho tường chắn làm việc như **trụ 
 
 ### C.2 Chuyển vị và ổn định — TTGH sử dụng (6.2, tr.18)
 
-- Mố và tường thông thường: theo Điều 6.2.4, 6.2.5, 7.2.3–7.2.5, 8.2.2–8.2.4 Phần 10.
+- **Điều 6.2.1 Mố** và **6.2.2 Tường chắn thông thường** (tr.18): theo Điều 6.2.4, 6.2.5, 7.2.3–7.2.5, 8.2.2–8.2.4 Phần 10 và Điều 5.2 tiêu chuẩn này khi thích hợp.
 - **Ổn định tổng thể (6.2.3):** đánh giá tường, mái dốc, nền đất/đá bằng **cân bằng giới hạn**.
   Tính với tổ hợp **Sử dụng 1**. Hệ số sức kháng:
 
@@ -270,18 +272,19 @@ Nếu hợp lực nằm ngoài đoạn 1/3 giữa:
 
 - **8.1** Dùng đỡ tạm thời hoặc vĩnh cửu khối đất/đá ổn định và không ổn định. Chọn theo điều kiện đất/đá tại vùng chôn phần đứng.
 - **8.2** Tải trọng theo 6.1.2; dùng hệ số tải trọng cho áp lực ngang của đất (**EH**).
-- **8.3** Chuyển vị theo 7.2.2 và 8.2.1 Phần 10; ổn định tổng thể theo 6.2.3.
+- **8.3** (tr.24) — **Điều 8.3.1 Chuyển vị:** theo 7.2.2 và 8.2.1 Phần 10; xét ảnh hưởng chuyển vị tường tới công trình tiện ích gần kề khi chọn áp lực đất thiết kế (Điều 10.1 Phần 3). **Điều 8.3.2 Ổn định tổng thể:** theo 6.2.3.
 - **8.4** Thân tường đứng chịu toàn bộ áp lực đất thiết kế, áp lực tải chất thêm, áp lực nước.
   Khi định độ chôn sâu để huy động áp lực bị động: xét mặt phẳng đất yếu nhất (mặt trượt, mặt phẳng nền, khe nứt đá).
   Chiều sâu ngàm trong đá: dựa trên cường độ chịu cắt của khối đá.
-- **8.5** Bộ phận đứng chịu áp lực ngang đất, tải chất thêm, nước, động đất. Khoảng cách tối đa giữa các đơn nguyên đứng tách rời phụ thuộc độ cứng tương đối, loại đất, tình trạng đất sau tường.
-- **8.6** Động đất theo 6.5. **8.7** Bảo vệ chống ăn mòn. **8.8** Thoát nước.
+- **8.5** (tr.25) — **Điều 8.5.1 Đơn nguyên tường đứng:** chịu mọi tải: áp lực ngang đất, tải chất thêm, nước, động đất. **8.5.2 Tấm mặt tường:** khoảng cách tối đa giữa các đơn nguyên đứng tách rời phụ thuộc độ cứng tương đối, loại đất, tình trạng đất sau tường.
+- Tấm mặt tường (8.5.2): giả thiết dầm giản đơn giữa các đơn nguyên đứng (có hoặc không hiệu ứng vòm) hoặc dầm liên tục.
+- **8.6** Động đất: TTGH Đặc biệt I (Bảng 3 Phần 3), φ = 1,0, γp = 1,0. **8.7** Bảo vệ chống ăn mòn. **8.8** Thoát nước.
 
 ## F. Tường có neo — Điều 9 (tr.26–29)
 
 - **9.1** Tường neo gồm neo bơm vữa, đơn nguyên tường đứng, tấm mặt tường.
 - **9.2** Tải trọng theo 6.1.2, **trừ** co ngót và nhiệt độ (không cần xét).
-- **9.3** Chuyển vị theo 6.2.2, 7.2.2, 8.2.1 Phần 10; ổn định tổng thể theo 6.2.3.
+- **9.3** (tr.27) — 9.3.1 Chuyển vị theo 6.2.2, 7.2.2, 8.2.1 Phần 10, xét ảnh hưởng tới tiện ích liền kề; **Điều 9.3.2 Ổn định tổng thể:** theo 6.2.3.
 - **9.4.1** Sức kháng ép: theo 6.3, 7.3, 8.3 Phần 10. Giả định **toàn bộ** thành phần đứng truyền tới mặt cắt chân bộ phận tường đứng.
 
 ### F.1 Sức kháng nhổ của neo (9.4.2, tr.27)
@@ -307,10 +310,10 @@ Nếu hợp lực nằm ngoài đoạn 1/3 giữa:
 
 ### F.2 Thiết kế kết cấu tường (9.5–9.9, tr.28–29)
 
-- Thành phần ngang của lực neo thiết kế: theo 9.2 và Điều 10 Phần 3. Tổng lực neo theo độ nghiêng neo.
-- Bộ phận đứng chịu toàn bộ áp lực đất ngang, tải chất thêm, nước, tải neo, động đất, và thành phần đứng của tải neo.
-- Điểm đỡ ngang: tại mỗi vị trí neo và tại đáy hố đào, nếu cấu kiện đứng đủ chôn sâu dưới đáy hố đào.
-- Tấm mặt tường theo 8.5.2. Động đất theo 8.6.
+- **Điều 9.5.1 Neo (tr.28):** thành phần ngang của lực neo thiết kế theo 9.2 và Điều 10 Phần 3. Tổng lực neo theo độ nghiêng neo; chọn khoảng cách ngang và khả năng chịu lực neo thỏa tổng lực neo thiết kế.
+- **Điều 9.5.2 Đơn nguyên tường đứng (tr.28–29):** chịu toàn bộ áp lực đất ngang, tải chất thêm, nước, tải neo, động đất, và thành phần đứng của tải neo cùng tải đứng khác.
+  Điểm đỡ ngang: tại mỗi vị trí neo và tại đáy hố đào, nếu cấu kiện đứng đủ chôn sâu dưới đáy hố đào.
+- **Điều 9.5.3 Tấm mặt tường (tr.29):** theo 8.5.2. **Điều 9.6 Động đất (tr.29):** theo 8.6. 9.9 Thoát nước: theo 8.8.
 - **Bảo vệ chống ăn mòn (9.7):** theo tình trạng đất và nước ngầm; áp dụng Phần 6 "Các neo đất" của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD.
 - **Thi công (9.8):** mọi neo phải thử tải và căng dự ứng lực theo Điều 6.5.5 AASHTO LRFD. Khóa neo sau thử để giảm biến dạng tường sau thi công. Tải khóa neo theo Điều 6.5.5.6 AASHTO LRFD.
 

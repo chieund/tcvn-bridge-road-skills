@@ -17,22 +17,31 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
 | Hệ số Phần 2–3: HL-93, IM, hệ số làn m, γ tổ hợp, lực hãm BR, lực ly tâm CE, gió, giới hạn võng | `references/phan-2-3-tai-trong.md` | `hl93`, `continuous` (dầm liên tục), `combine`, `deflection` | Đã soi ảnh |
+| Tổng thể và vị trí cầu (Phần 2, Điều 2–6): khổ thông thuyền Bảng 1, tịnh không đường bộ/đường sắt Hình 1–2, khoảng cách lan can/rào chắn, chiều cao dầm tối thiểu Bảng 2 (Las/D dầm cong pt 1), độ dốc đỉnh mố trụ, lũ thiết kế 100/500 năm, tĩnh không dưới cầu, xói móng, thoát nước mặt cầu | `references/phan-2-3-tong-the-vi-tri.md` | — | Đã soi ảnh |
 | Tĩnh tải và khối lượng riêng (Phần 3, Điều 5.1, Bảng 6), va xe và tàu mố trụ (Điều 6.5), tải trọng nước: áp lực tĩnh, đẩy nổi, dòng chảy pt (14)–(15), Bảng 11–12 (Điều 7) | `references/phan-3-tinh-tai-nuoc-va-va.md` | — | Đã soi ảnh |
 | Gió lên công trình và hoạt tải (Phần 3, Điều 8): V = V_B·S (Bảng 13–14), gió ngang pt (17), gió dọc, WL Bảng 15, gió thẳng đứng pt (18), khí động 8.3 | `references/phan-3-gio.md` | chưa có lệnh. Hình 4 (C_d) chưa số hóa; tra bản in tr.34. | Đã soi ảnh |
 | Vận dụng tải trọng (Phần 3): phân bố hoạt tải qua đất đắp cống (6.1.2.6, LLDF Bảng 8, pt 3–10), bản mặt cầu và bản hẫng (6.1.3.3–6.1.3.4), tải mỏi (6.1.4, Bảng 9, pt 11), đường sắt, bộ hành (6.1.5–6.1.6) | `references/phan-3-van-dung-tai-trong.md` | — | Đã soi ảnh |
-| Động đất (Phần 3, Điều 9.1–9.8): hệ số gia tốc A, vùng động đất (Bảng 16), đất loại I–IV và S (Bảng 17), C_sm pt (19)–(21), R cho kết cấu phần dưới và liên kết (Bảng 18–19), tổ hợp 100%/30% | `references/phan-3-dong-dat.md` | — | Đã soi ảnh |
+| Động đất (Phần 3, Điều 9.1–9.10): hệ số gia tốc A, vùng động đất (Bảng 16), đất loại I–IV và S (Bảng 17), C_sm pt (19)–(21), R cho kết cấu phần dưới và liên kết (Bảng 18–19), tổ hợp 100%/30% | `references/phan-3-dong-dat.md` | — | Đã soi ảnh |
+| Áp lực đất EH (ko, ka Coulomb, kp, Bảng 20 góc ma sát, chất lỏng tương đương, tường hẫng, tường neo, MSE), tải chất thêm ES/LS, lực kéo xuống DD, nhiệt độ TU/TG (Bảng 24–25), co ngót, từ biến, lún, ma sát FR, va tàu/sà lan CV (AF, PA, PG, PC, năng lượng, lực va), sức kháng vượt cường độ Phụ lục B (Phần 3, Điều 10–13, pt 22–72) | `references/phan-3-ap-luc-dat-va-khac.md` | — | Đã soi ảnh |
 
 ## Phần 4 — Phân tích, phân bố hoạt tải
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
 | Phân bố hoạt tải: g mô men và g lực cắt, dầm giữa, dầm biên, cầu chéo, dầm ngang, dải tương đương cầu bản, xe quá tải; bề rộng bản cánh có hiệu (Điều 6.2.6) | `references/phan-4-phan-bo.md` | `dist`, `special` | Đã soi ảnh |
+| Phân tích kết cấu (Phần 4, Điều 4–8): phương pháp và mô hình, đàn hồi/không đàn hồi, cầu cong (điều kiện bỏ qua độ cong), gió/động đất ngang, cầu phân đoạn, phân tích chính xác, phân bố lại mô men âm, động lực học, thử cầu; khuếch đại mô men cột/vòm (δb, δs, Cm, K sườn vòm), dải tương đương bản mặt cầu (Bảng 3, mép bản, mạng bản thép), cống hộp đắp < 600 mm, E_MOD cáp văng, phương pháp phân tích động đất (Bảng 14–15), bề rộng đỡ dầm N (Bảng 16) — Phần 4 | `references/phan-4-phan-tich.md` | — | Đã soi ảnh |
 
 ## Phần 5 — Bê tông
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` | Đã soi ảnh |
+| Vật liệu, trạng thái giới hạn và chống-và-giằng (Phần 5, Điều 1–7.1): thuật ngữ, giãn nở nhiệt, từ biến/co ngót pt 1–7, giới hạn f'c, Bảng 1 fpu/fpy, Ep, ống bọc, mỏi bê tông pt 9–11, Bảng 3 φ phân đoạn, chống-và-giằng pt 14–21, tỷ lệ n | `references/phan-5-vat-lieu-ttgh.md` | — | Đã soi ảnh |
+| Cốt thép vỏ, phân bố lại mô men, độ võng Ie, cột BTCT (hàm lượng, độ mảnh, EI, Pn, uốn hai chiều, đai xoắn, cột rỗng), ép mặt, cấu kiện chịu kéo, ngưỡng xoắn Tcr, loại cốt ngang và fy, mặt cắt nguy hiểm cạnh gối (Phần 5, Điều 7.3.4–8.3.2, pt 35–65) | `references/phan-5-nen-keo-cat-chung.md` | — | Đã soi ảnh |
+| Ứng suất kéo chính dầm phân đoạn, cắt-xoắn dầm hộp phân đoạn, giới hạn ứng suất thép DƯL và bê tông (Bảng 6–9), mất mát dự ứng suất: ma sát (Bảng 10), co ngắn đàn hồi, gần đúng pt 127, chính xác pt 130–140 (Phần 5, Điều 8.5–9.5) | `references/phan-5-du-ung-luc.md` | — | Đã soi ảnh |
+| Chi tiết cốt thép (Phần 5, Điều 10): móc tiêu chuẩn và móc động đất, đường kính uốn, cự ly thanh, tao và ống DƯL, kiềm chế bó cáp cong (pt 141–151), thép co ngót nhiệt độ, vùng neo kéo sau và kéo trước (Tburst, dburst, fca, ép tựa), cốt bó cột và trụ động đất, mặt cắt rỗng (pt 141–175) | `references/phan-5-chi-tiet-cot-thep.md` | — | Đã soi ảnh |
+| Chiều dài triển khai/neo cốt thép (λd, móc, lưới sợi hàn, tao DƯL), mối nối chồng loại A/B, nối nén, lớp bê tông bảo vệ Bảng 13, dầm cao, dầm hẫng ngắn, đầu dầm khấc, cốt treo, đế móng (cắt hai hướng), cọc bê tông và động đất cho cọc (Phần 5, Điều 11–13, pt 176–212) | `references/phan-5-trien-khai-dac-biet.md` | — | Đã soi ảnh |
+| Loại kết cấu (Phần 5, Điều 14): kích thước tối thiểu dầm, hộp, bản rỗng; mối nối ướt; dầm giản đơn nối liên tục (1,2Mcr, pt 213–214); tải và tổ hợp thi công phân đoạn (Bảng 14, pt 215–216); đúc hẫng, đúc đẩy; vòm; cốt thép phân bố cầu bản (pt 217–218); cắt bản cống hộp (pt 219); Phụ lục A | `references/phan-5-loai-ket-cau.md` | — | Đã soi ảnh |
 
 ## Phần 6 — Kết cấu thép
 
@@ -68,7 +77,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Kết cấu thép (Phần 6), đợt 28: uốn hộp HSS vuông và chữ nhật (pt 263–271), uốn ống tròn không liên hợp (pt 272) | `references/phan-6-thep-28-ong-tron-khong-lien-hop.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 29: ống tròn không liên hợp phần cuối (pt 273–275), thép T và thép góc kép (pt 276–283), thép hình U (đầu) | `references/phan-6-thep-29-ong-tron-thep-tgoc.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 30: oằn xoắn ngang thép hình I (pt 285–292), thép hình U (pt 293–296), thép góc đơn, thanh chữ nhật và thép tròn đặc (pt 297–299) | `references/phan-6-thep-30-thep-hinh-u-goc.md` | — | Đã soi ảnh |
-| Kết cấu thép (Phần 6), đợt 31: thép hình bọc bê tông uốn (pt 300–302), ống nhồi bê tông trong lòng (pt 303–304), CFST PSDM (giới thiệu, pt 305–312 chưa khóa) | `references/phan-6-thep-31-thep-boc-be-tong-cfst.md` | — | Đã soi ảnh |
+| Kết cấu thép (Phần 6), đợt 31: thép hình bọc bê tông uốn (pt 300–302), ống nhồi bê tông trong lòng (pt 303–304), CFST PSDM: đường cong tương tác P–M pt 305–312, cách dựng, M0 | `references/phan-6-thep-31-thep-boc-be-tong-cfst.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 32: cắt cấu kiện liên hợp (pt 313–314), tổng quát liên kết và mối nối 75 % (Điều 13.1), liên kết bulông ma sát và ép tựa (Điều 13.2.1) | `references/phan-6-thep-32-lien-ket-cat-lien-hop.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 33: liên kết bulông ma sát và ép tựa (13.2.1), sức kháng tính toán bulông (pt 315–317), vòng đệm tôi cứng, lỗ tiêu chuẩn, rộng, ô van (13.2.3–13.2.4.1) | `references/phan-6-thep-33-bulong-ma-sat.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 34: kích thước lỗ (Bảng 13), quy cách và khoảng cách bulông (13.2.5–13.2.6), sức kháng cắt và trượt bulông (pt 321–323, Bảng 14–17) | `references/phan-6-thep-34-lo-bulong-khoang-cach.md` | — | Đã soi ảnh |
@@ -88,19 +97,20 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Phụ lục C Phần 6 (tham khảo: dàn ý các bước thiết kế C2–C3, danh mục sơ đồ C4.1–C4.10; tr.220–236) | `references/phan-6-phu-luc-c.md` | chưa có lệnh. Sơ đồ C4 chưa số hóa. | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 37: đường hàn góc tối thiểu và vòng đầu (13.3.5–13.3.7), cắt khuôn (pt 338), chi tiết liên kết kéo và cắt (pt 339–340), mối nối bulông cấu kiện chịu kéo | `references/phan-6-thep-37-han-goc-cat-khuon.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 39: mối nối bản cánh bulông ma sát (pt 348), bản đệm dày 6 mm và hệ số giảm R (pt 349), mối nối hàn đối đầu và độ dốc 1:2,5 (13.6.2), liên kết khung cứng và chiều dày bản bụng (pt 350) | `references/phan-6-thep-39-moi-noi-ban-canh.md` | — | Đã soi ảnh |
-| Kết cấu thép (Phần 6), đợt 38: mối nối cấu kiện nén (13.6.1.3), mối nối bản bụng với lực cắt thiết kế tối thiểu (pt 341–342), mối nối bản cánh (pt 343–346, chưa khóa đầy đủ) | `references/phan-6-thep-38-moi-noi-cau-kien-nen.md` | — | Đã soi ảnh |
+| Kết cấu thép (Phần 6), đợt 38: mối nối cấu kiện nén (13.6.1.3), mối nối bản bụng với lực cắt thiết kế tối thiểu (pt 341–342), mối nối bản cánh (pt 343–346), bản nối chịu kéo/nén (13.6.1.4.3) | `references/phan-6-thep-38-moi-noi-cau-kien-nen.md` | — | Đã soi ảnh |
 
 ## Phần 9 — Mặt cầu
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Mặt cầu (Phần 9): chiều dày tối thiểu 175 mm, điều kiện thiết kế theo kinh nghiệm (7.2), cốt thép phụ `1750/√S` và `3840/√S`, ván khuôn để lại và ván khuôn thép/bê tông (7.4), bản đúc sẵn và bản phân đoạn (7.5–7.6) | `references/phan-9-mat-cau.md` | — | Đã soi ảnh |
+| Mặt cầu (Phần 9): yêu cầu chung Điều 4–6 (liên hợp, thoát nước, đỡ mép bản, võng L/800, L/1000, L/1200, miễn mỏi mặt cầu bê tông), chiều dày tối thiểu 175 mm, điều kiện thiết kế theo kinh nghiệm (7.2), cốt thép phụ `1750/√S` và `3840/√S`, ván khuôn để lại và ván khuôn thép/bê tông (7.4), bản đúc sẵn và bản phân đoạn (7.5–7.6) | `references/phan-9-mat-cau.md` | — | Đã soi ảnh |
 
 ## Phần 10 — Nền móng
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
 | Móng nông, φ theo đất nền, TTGH đặc biệt (Phần 10): φ (Bảng 8–12), móng nông (sức kháng nén Bảng 17–20, lún, Bảng 13–14, lệch tâm, trượt) | `references/phan-10-nen-mong.md` | — | Đã soi ảnh |
+| Khảo sát địa chất (Phần 10, Điều 4–5): số điểm và chiều sâu khoan Bảng 1, hiệu chỉnh SPT N1/N60/N160 (pt 1–7), góc ma sát theo SPT, đất trương nở, Hoek–Brown/GSI/mi, mô đun Em và Poisson của đá Bảng 2–7, TTGH và nguyên tắc φ | `references/phan-10-khao-sat-tong-quat.md` | — | Đã soi ảnh |
 | Cọc (Phần 10): cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-coc.md` | — | Đã soi ảnh |
 
 ## Phần 11 — Mố, trụ, tường chắn
@@ -122,9 +132,9 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Cống bê tông cốt thép đúc sẵn (Phần 12), Điều 10.1–10.4.2.4.2: tải đất WE (pt 23), hệ số Bảng 16 theo Hình 8 (VAF, HAF, A1–A6), pt 24–26, vết nứt 0,25 mm, cốt thép chịu uốn pt 27–28, cốt thép tối thiểu pt 29–31 | `references/phan-12-btct.md` | — Bảng 15 loại 2 có ô 95% ML nghi lỗi in (⚠). | Đã soi ảnh |
 | Cống bê tông cốt thép (Phần 12), Điều 10.4.2.4.3–10.4.2.6: cốt thép tối đa và Frt (pt 32–35), bề rộng vết nứt Fcr và Bảng 17 (pt 36–41), cắt không có cốt đai Vn (pt 42–50), cắt có cốt đai (pt 51–55) | `references/phan-12-btct.md` | — Khoảng đầu của Frt in ký hiệu 'Fn', nghi lỗi in (⚠). | Đã soi ảnh |
 | Neo cốt đai và phương pháp gián tiếp (Phần 12), Điều 10.4.2.7–10.4.3.2.1: neo cốt đai (10.4.2.7.1–3), sức kháng ép D (pt 56), Bảng 18 hệ số nền ống tròn BFE | `references/phan-12-btct.md` | — | Đã soi ảnh |
-| Hệ số nền vòm và ống ellip (Phần 12), Điều 10.4.3.2.2–10.4.3.2.3: BFE pt (57)–(59) và Bảng 19, BFLL Bảng 20; khai triển lưới cốt thép vòng bổ sung (10.4.4), thi công (10.5) | `references/phan-12-btct.md` | — Điều 11 trở đi chưa khóa. | Đã soi ảnh |
+| Hệ số nền vòm và ống ellip (Phần 12), Điều 10.4.3.2.2–10.4.3.2.3: BFE pt (57)–(59) và Bảng 19, BFLL Bảng 20; khai triển lưới cốt thép vòng bổ sung (10.4.4), thi công (10.5) | `references/phan-12-btct.md` | — | Đã soi ảnh |
 | Cống hộp BTCT đúc tại chỗ và đúc sẵn, vòm BTCT (Phần 12), Điều 11: tải đất WE pt (60)–(63), Fe ≤ 1,15/1,40, Hình 12 Cd (Kμ' 0,110–0,1924), phân bố làn, cốt thép tối thiểu 0,002 và 0,06 mm²/mm | `references/phan-12-btct.md` | — Hình 12 là đồ thị, chỉ chép công thức và Kμ'. | Đã soi ảnh |
-| Ống nhựa dẻo nóng vùi PE, PP, PVC (Phần 12), Điều 12.1–12.3.5: Bảng 21 cơ học (Fu, E theo 50/75 năm), lực nén pt (64)–(68), Ms đất Bảng 22–23, sức kháng kéo và nén pt (69)–(70), oằn pt (71)–(73), oằn cục bộ pt (74)–(77), ứng biến pt (78)–(82), Bảng 24 Df | `references/phan-12-ong-nhua.md` | — Pt (65), (68) có ký hiệu γW/γEV nghi lỗi in. Điều 12.3.6 trở đi chưa khóa. | Đã soi ảnh |
+| Ống nhựa dẻo nóng vùi PE, PP, PVC (Phần 12), Điều 12.1–12.3.6: Bảng 21 cơ học (Fu, E theo 50/75 năm), lực nén pt (64)–(68), Ms đất Bảng 22–23, sức kháng kéo và nén pt (69)–(70), oằn pt (71)–(73), oằn cục bộ pt (74)–(77), ứng biến pt (78)–(82), Bảng 24 Df, vận chuyển và lắp đặt FF pt (83) | `references/phan-12-ong-nhua.md` | — Pt (65), (68) có ký hiệu γW/γEV nghi lỗi in. | Đã soi ảnh |
 | Tấm áo hầm bằng thép (Phần 12), Điều 13: tải đất WE pt (84), Hình 14 Cdt, oằn k 0,22–0,44, độ cứng thi công Cs pt (85), Bảng 25 đặc trưng mặt cắt, Bảng 26 mối nối, Bảng 27 cơ học thép | `references/phan-12-kim-loai.md` | — Hình 14 là đồ thị, chỉ ghi đường cong. Điều 13.3.3 viện dẫn "Điều 13.2.2" không có trong bản in. | Đã soi ảnh |
 | Kết cấu ba mặt bản bê tông đúc sẵn (Phần 12), Điều 14: cốt thép 450 MPa, lớp bảo vệ 3d (≥ 25 mm; 50 mm khi đất < 600 mm), vách tối thiểu 200/250 mm, nách 45°, pt (86)–(87) truyền lực cắt, lấp đất 90% Proctor | `references/phan-12-btct.md` | — | Đã soi ảnh |
 | Phụ lục A Phần 12 (quy định): đặc trưng mặt cắt ống thép, nhôm, bản mỏng (Bảng A1–A6), cường độ mối nối đinh tán và bu lông (A7–A8), Fu/Fy/Em (A9–A10), ống nhựa PE và PVC (A11–A13) | `references/phan-12-phu-luc-a.md` | — Nhiều lỗi in nghi ở Bảng A5, A7, A9, A11 ghi ⚠. | Đã soi ảnh |
@@ -133,7 +143,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | — | Đã soi ảnh |
+| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), chiều cao 685/810/1070 mm, chiều dày phần hẫng, phân cách thanh lan can 7.3.2.2 (ΣA ≥ 25%H, Hình 4–5), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | — | Đã soi ảnh |
 | Lan can bê tông đường chảy (Phần 13), Điều 7.3.4: Rw và Lc pt (6)–(9), lan can cột–dầm pt (10)–(12), tổ hợp tường và thanh kim loại pt (13)–(17), phần hẫng mặt cầu pt (18)–(29): Mđ, T, sức kháng cắt xuyên thủng φ = 1,0 | `references/phan-13-lan-can-tiep.md` | — Hình 7–10 chỉ minh họa. | Đã soi ảnh |
 
 ## Phần 14 — Khe co giãn, gối cầu

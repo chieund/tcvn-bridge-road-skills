@@ -40,7 +40,7 @@ Cơ sở xếp loại: yêu cầu xã hội/sự sống còn và an ninh/quốc 
 
 ## E. Ảnh hưởng vị trí — Điều 9.5 (tr.39–40)
 
-### E.1 Hệ số thực địa S — Bảng 17
+### E.1 Tổng quát, hệ số thực địa S — Điều 9.5.1, Bảng 17 (tr.39)
 
 | Loại đất | I | II | III | IV |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Không đủ thông tin để xác định loại đất, hoặc đất không k
 
 ## F. Hệ số đáp ứng đàn hồi C_sm — Điều 9.6 (tr.40–41)
 
-### F.1 Tổng quát — pt (19)
+### F.1 Tổng quát — Điều 9.6.1, pt (19) (tr.40)
 
     C_sm = 1,2 · A · S / T_m^(2/3)  ≤ 2,5 · A
 
@@ -194,4 +194,5 @@ Khi lực liên kết cột và/hoặc móng xác định từ khớp dẻo tron
 
 - Đã khóa: 9.1–9.10 (trừ Hình 5).
 - Điều 10 (áp lực đất, kể cả hiệu ứng động đất lên áp lực đất ở 10.4) trở đi: `phan-3-ap-luc-dat-va-khac.md`.
+- Phụ lục A (sơ đồ thiết kế động đất) và Phụ lục B (sức kháng vượt cường độ, Bảng B1, dùng cho khớp dẻo Điều 9.9.4.3): `phan-3-ap-luc-dat-va-khac.md`.
 - Chưa đối chiếu với `phan-10-*.md` và `phan-11-*.md` về móng và mố trụ khi động đất.
