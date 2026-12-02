@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -87,6 +87,7 @@ Dán nguyên phần in ra vào thuyết minh.
 
 ```bash
 python3 scripts/bridge_calc.py hl93 --L 30                       # M, V do HL-93, dầm giản đơn, 1 làn
+python3 scripts/bridge_calc.py continuous --spans 30 40 30      # dầm liên tục: M+, M− gối, phản lực, V mép gối
 python3 scripts/bridge_calc.py combine --limit-state str1 \
         --dc 420 --dw 180 --truck 250 --lane 80 --m 0.6 --resistance 2050
 python3 scripts/bridge_calc.py deflection --L 30 --EI 2.5e7 --g 0.5   # võng so với L/800
@@ -122,7 +123,12 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - Theo pt (16), Điều 6.2.2.5 (tr.55).
   - Dùng `--lever` khi g1 dùng đòn bẩy (Z = 1,0).
   - Đứng tên TTGH Cường độ II.
-- Ngoài phạm vi script: dầm liên tục, phản lực gom gối, gió, động đất.
+- `continuous`: HL-93 một làn trên dầm liên tục, nhịp nhập theo bội 0,1 m.
+  - Mô men âm trong vùng giữa các điểm uốn ngược chiều và phản lực gối giữa: tự xét thêm 90% hai xe tải cách 15 m + 90% làn (Điều 6.1.3.1, tr.24).
+  - Trục ngược dấu bỏ qua, tải làn chỉ đặt trên đoạn đường ảnh hưởng cùng dấu (tr.25).
+  - Giả thiết EI không đổi, gối cứng. Phải ghi giả thiết này trong thuyết minh. Tiết diện thay đổi hoặc gối lún: dùng FEM.
+  - Kết quả "tổng" đã nhân IM cho phần xe. Khi chuyển sang `combine`, truyền phần xe (chưa IM) và phần làn của trường hợp khống chế.
+- Ngoài phạm vi script: dầm liên tục có EI thay đổi, mỏi trên dầm liên tục, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 
 ## 5. Định dạng thuyết minh
