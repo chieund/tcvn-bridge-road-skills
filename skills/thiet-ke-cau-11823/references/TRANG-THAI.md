@@ -35,7 +35,7 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
 | `references/phan-5-trien-khai-dac-biet.md` | Đã soi ảnh | 15 |
 | `references/phan-5-vat-lieu-ttgh.md` | Đã soi ảnh | 4 |
 | `references/phan-9-mat-cau.md` | Đã soi ảnh | 1 |
-| `references/phan-10-coc.md` | Đã soi ảnh | 10 |
+| `references/phan-10-coc.md` | Đã soi ảnh | 11 |
 | `references/phan-10-khao-sat-tong-quat.md` | Đã soi ảnh | 6 |
 | `references/phan-10-nen-mong.md` | Đã soi ảnh | 8 |
 | `references/phan-11-mo-tru.md` | Đã soi ảnh | 2 |
@@ -117,7 +117,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 | 17 | Điều 10.8.1–10.8.2.3 (pt 125–141) | `references/phan-6-thep-17-oan-canh-nen.md` | Đã soi ảnh | 2 |
 | 18 | Điều 10.8.3, 10.9.1–10.9.3.2 (pt 142–150) | `references/phan-6-thep-18-ban-bung-cat-truong-hop.md` | Đã soi ảnh |  |
 | 19 | Điều 10.9.3.2–10.9.3.3 (pt 151–157), 10.10.1–10.10.1.2 (pt 158) | `references/phan-6-thep-19-he-so-cat-c-k.md` | Đã soi ảnh | 1 |
-| 20 | Điều 10.10.1.3–10.10.4.3 (pt 163–181) | `references/phan-6-thep-20-neo-chong-cat.md` | Đã soi ảnh | 1 |
+| 20 | Điều 10.10.1.3–10.10.4.3 (pt 163–181) | `references/phan-6-thep-20-neo-chong-cat.md` | Đã soi ảnh | 2 |
 | 21 | Điều 10.11.1–10.11.2.4.2 (pt 183–192, 196–198) | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | Đã soi ảnh | 1 |
 | 22 | Điều 10.11.3, 10.12.1–10.12.2.3 (pt 199–206) | `references/phan-6-thep-22-suon-tang-cung-doc.md` | Đã soi ảnh |  |
 | 23 | Điều 11.1–11.5 (pt 207–217) | `references/phan-6-thep-23-mat-cat-hop.md` | Đã soi ảnh |  |

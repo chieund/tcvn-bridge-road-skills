@@ -5,7 +5,7 @@
 > Đợt 34 khóa (đã soi ảnh tr.172–176 cho pt 318–323 và Bảng 13–17): Điều 13.2.4.2 (kích thước lỗ, Bảng 13, tr.172), 13.2.5 (quy cách bulông, tr.172), 13.2.6 (khoảng cách bulông, pt 318–320, Bảng 14, tr.173–174), 13.2.7 (sức kháng cắt bulông, pt 321–322, tr.174–175), 13.2.8 (sức kháng trượt, pt 323, Bảng 15–17, tr.175–176).
 > Đợt 1–33: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-33-bulong-ma-sat.md`.
 > Phần tiếp theo: Điều 13.2.8 phần cuối, 13.2.9–13.2.11 ở `phan-6-thep-35-ep-mat-bulong-keo-cat.md`. Các Điều khác: xem bản đồ Phần 6 ở mục G.
-> Lưu ý: đã soi ảnh Bảng 14, 15, 16, 17 và pt 318, 321–323. Pt 319 và 320 đã đọc từ ảnh nhưng cấu trúc phân số cần đối chiếu (xem mục F).
+> Lưu ý: đã soi ảnh Bảng 13, 14, 15, 16, 17 và pt 318, 321–323. Pt 319 và 320 đã đọc từ ảnh nhưng cấu trúc phân số cần đối chiếu (xem mục F).
 
 ## A. Kích thước lỗ lớn nhất — Điều 13.2.4.2, Bảng 13 (tr.172)
 

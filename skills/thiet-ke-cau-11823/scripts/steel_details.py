@@ -1,7 +1,8 @@
 """Neo đinh chống cắt và sườn tăng cứng của dầm thép I liên hợp — TCVN 11823-6:2017.
 
 Nguồn (đã soi ảnh trang in):
-  - Neo đinh: Điều 10.10.1.2–10.10.1.4 (pt 158–162, tr.122–124), 10.10.2 (pt 163–165, tr.124),
+  - Neo đinh và neo thép U: Điều 10.10.1.2–10.10.1.4 (pt 158–162, tr.122–124), 10.10.2 (pt 163–168,
+    tr.124), 10.10.3 neo bổ sung (pt 169, tr.125), Qn neo U (pt 182, tr.128),
     10.10.4 (pt 170–181, tr.126–127). Vật liệu neo Fu = 415 MPa (Điều 4.4, tr.32), φsc = 0,85
     (Điều 5.4.2). N theo pt 4 Điều 6.1.2.5.
   - Sườn tăng cứng ngang trung gian: Điều 10.11.1 (pt 183–194, tr.128–130).
@@ -21,6 +22,7 @@ PHI_C = 0.90
 FU_STUD = 415.0
 PITCH_MAX = 600.0
 ADTT_STUD_INFINITE = 960          # Điều 10.10.2: (ADTT)SL ≥ 960 -> Mỏi I, vô hạn
+ADTT_CHANNEL_INFINITE = 1850      # Điều 10.10.2: thép U, (ADTT)SL ≥ 1850 -> Mỏi I, vô hạn
 
 
 # ---------------------------------------------------------------------------
@@ -33,6 +35,29 @@ def stud_fatigue_Zr(d, adtt_sl, n_cycles):
     N = 365 * 75 * n_cycles * adtt_sl                     # pt 4, Điều 6.1.2.5
     alpha = 238.0 - 29.5 * math.log10(N)                    # pt 165
     return alpha * d * d, "II", N, alpha
+
+
+def channel_fatigue_Zr(W, adtt_sl, n_cycles):
+    """Zr (N) của neo thép U theo pt 166–168 (tr.124). W: chiều dài thép U vuông góc bản cánh (mm).
+
+    pt 167 in `Zr = B w`; danh sách ký hiệu Điều 10.10.2 chỉ có W → lấy w = W (xem LOI-IN).
+    Trả (Zr, combo, N, B).
+    """
+    if adtt_sl >= ADTT_CHANNEL_INFINITE:
+        return 368.0 * W, "I", None, 368.0                    # pt 166
+    N = 365 * 75 * n_cycles * adtt_sl                     # pt 4, Điều 6.1.2.5
+    B = 1641.0 - 189.0 * math.log10(N)                      # pt 168
+    return B * W, "II", N, B                                # pt 167
+
+
+def channel_Qn(tf, tw, Lc, fc, Ec):
+    """Qn (N) của neo thép U theo pt 182 (tr.128): 0,3·(tf + 0,5·tw)·Lc·√(f'c·Ec)."""
+    return 0.3 * (tf + 0.5 * tw) * Lc * math.sqrt(fc * Ec)
+
+
+def additional_connectors(As, fsr, Zr):
+    """Số neo bổ sung tại điểm đổi dấu mô men do tĩnh tải, pt 169 (tr.125): nAC = As·fsr/Zr."""
+    return As * fsr / Zr
 
 
 def stud_Qn(d, fc, Ec, Fu=FU_STUD):
@@ -48,27 +73,38 @@ def concrete_Ec(fc, wc=2400.0, K1=1.0):
 
 
 def check_studs(d, h, n_row, fc, Ec, bs, ts, steel_force, Vf_N, Q, I, adtt_sl, n_cycles,
-                pitch=None, Fu=FU_STUD, Pn_force=None, row_spacing=None, bf=None):
+                pitch=None, Fu=FU_STUD, Pn_force=None, row_spacing=None, bf=None,
+                channel=None, nac=None):
     """Neo đinh trên cầu thẳng.
 
     steel_force: Fyw·D·tw + Fyt·bft·tft + Fyc·bfc·tfc (N, pt 174/178).
     Vf_N: biên độ lực cắt đứng do tổ hợp mỏi (đã nhân γ mỏi, N). Q (mm³), I (mm⁴) liên hợp ngắn hạn.
     Pn_force: None -> nhịp giản đơn / không liên hợp ở M âm (pt 172–174);
               True -> nhịp liên tục liên hợp ở M âm, thêm Pn (pt 176–179) cho đoạn tới gối giữa.
+    channel: dict(tf, tw, Lc) -> neo thép U thay neo đinh (Zr pt 166–168 với W = Lc, Qn pt 182);
+             khi đó d, h, Fu bị bỏ qua.
+    nac: dict(As, fsr) -> thêm số neo bổ sung tại điểm đổi dấu mô men (pt 169).
     """
-    r = dict(notes=[])
-    r["h_d_ok"] = h / d >= 4.0                                           # 10.10.1.1
-    Zr, combo, N, alpha = stud_fatigue_Zr(d, adtt_sl, n_cycles)
+    r = dict(notes=[], kind="channel" if channel else "stud")
+    if channel:
+        Zr, combo, N, alpha = channel_fatigue_Zr(channel["Lc"], adtt_sl, n_cycles)
+    else:
+        r["h_d_ok"] = h / d >= 4.0                                       # 10.10.1.1
+        Zr, combo, N, alpha = stud_fatigue_Zr(d, adtt_sl, n_cycles)
     Vsr = Vf_N * Q / I                                                    # pt 159–160, Ffat = 0
     p_req = n_row * Zr / Vsr if Vsr > 0 else float("inf")                 # pt 158
     p_max = min(p_req, PITCH_MAX)
-    p_min = 6 * d
+    p_min = 0.0 if channel else 6 * d                                     # 6d chỉ cho neo đinh
     r.update(Zr=Zr, combo=combo, N=N, alpha=alpha, Vsr=Vsr, p_req=p_req, p_max=p_max, p_min=p_min)
     if pitch is not None:
         r["pitch_ok"] = p_min <= pitch <= p_max
-    if row_spacing is not None:
+    if row_spacing is not None and not channel:
         r["transverse_ok"] = row_spacing >= 4 * d                        # 10.10.1.3
-    Qn, Qc, Qs, Asc = stud_Qn(d, fc, Ec, Fu)
+    if channel:
+        Qn = channel_Qn(channel["tf"], channel["tw"], channel["Lc"], fc, Ec)   # pt 182
+        Qc, Qs, Asc = Qn, None, None
+    else:
+        Qn, Qc, Qs, Asc = stud_Qn(d, fc, Ec, Fu)
     Qr = PHI_SC * Qn                                                      # pt 170
     P1p = 0.85 * fc * bs * ts                                             # pt 173
     Pp = min(P1p, steel_force)                                            # pt 174
@@ -81,13 +117,17 @@ def check_studs(d, h, n_row, fc, Ec, bs, ts, steel_force, Vf_N, Q, I, adtt_sl, n
         PT = Pp + Pn                                                      # pt 177, FT = 0
         r.update(P2n=P2n, Pn=Pn, PT=PT, n_req_T=math.ceil(PT / Qr - 1e-9))
     r["P"] = P
+    if nac:
+        r["nAC"] = additional_connectors(nac["As"], nac["fsr"], Zr)
+        r["nAC_req"] = math.ceil(r["nAC"] - 1e-9)
     return r
 
 
 # ---------------------------------------------------------------------------
 # Sườn tăng cứng ngang trung gian — Điều 10.11.1
 # ---------------------------------------------------------------------------
-def transverse_stiffener(D, tw, Fyw, bt, tp, Fys, d0, bf, pair=True, Vu=None, Vn=None, C=None):
+def transverse_stiffener(D, tw, Fyw, bt, tp, Fys, d0, bf, pair=True, Vu=None, Vn=None, C=None,
+                         long_bl=None, long_Il=None):
     """Kiểm tra pt 183–192. d0: bề rộng nhỏ hơn của hai khoang kề (mm).
     Vu, Vn, C (N, N, -) của khoang: khi Vu > φv·Vcr thì khoang dùng trường kéo (pt 191–192)."""
     r = dict()
@@ -123,6 +163,11 @@ def transverse_stiffener(D, tw, Fyw, bt, tp, Fys, d0, bf, pair=True, Vu=None, Vn
         r["It_req"], r["eq"] = It2, "192"
     r["okI"] = It >= r["It_req"]
     r["ok"] = r["ok183"] and r["ok184"] and r["okI"]
+    if long_bl is not None and long_Il is not None:
+        # Khoang có sườn tăng cứng dọc: thêm pt 195 (tr.131) It ≥ (bt/bλ)·(D/(3,0·do))·Iλ
+        r["It195"] = (bt / long_bl) * (D / (3.0 * d0)) * long_Il
+        r["ok195"] = It >= r["It195"]
+        r["ok"] = r["ok"] and r["ok195"]
     return r
 
 
