@@ -59,7 +59,13 @@ Có ba cách cài, theo thứ tự:
 
 ### Cài qua marketplace (Claude Code)
 
-Repo là một marketplace của Claude Code. Trong Claude Code, chạy:
+Repo là một marketplace của Claude Code. Cài một bước trong Claude Code:
+
+```text
+/plugin install tcvn --marketplace chieund/tcvn-bridge-road-skills
+```
+
+Hoặc thêm marketplace rồi cài:
 
 ```text
 /plugin marketplace add chieund/tcvn-bridge-road-skills

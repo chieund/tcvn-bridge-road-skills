@@ -1,5 +1,9 @@
 # Luon dung LF de install.sh / python chay duoc ke ca khi core.autocrlf=true
 * text=auto eol=lf
-# PowerShell tren Windows de CRLF
-*.ps1 text eol=crlf
+# PowerShell 5.1+ doc duoc LF. Plugin directory bat buoc moi rule line-ending
+# phai ghi eol=lf, nen khong dung eol=crlf o day.
+*.ps1 text eol=lf
+# File batch phai giu nguyen byte (cmd.exe khong doc LF), nen danh dau binary.
+*.bat -text
+*.cmd -text
 *.pdf binary
