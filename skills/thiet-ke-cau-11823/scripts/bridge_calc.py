@@ -10,6 +10,8 @@ vì dán thẳng vào thuyết minh tính toán.
 Lệnh:
   hl93         Mô men / lực cắt gối lớn nhất do HL-93 trên dầm giản đơn (một làn,
                chưa nhân IM, m và hệ số phân bố g)
+  continuous   HL-93 trên dầm liên tục nhiều nhịp (EI không đổi): mô men dương/âm,
+               90% hai xe tải (Điều 6.1.3.1), phản lực gối, lực cắt mép gối
   combine      Tác dụng có tổ hợp hệ số cho một TTGH (Cường độ I, Sử dụng I/III,
                Mỏi I/II), in theo khuôn báo cáo 4 dòng
   deflection   Độ võng hoạt tải của dầm giản đơn, so với L/800 hoặc L/1000
@@ -24,6 +26,7 @@ Lệnh:
 
 Ví dụ:
   python3 bridge_calc.py hl93 --L 30
+  python3 bridge_calc.py continuous --spans 30 40 30
   python3 bridge_calc.py combine --limit-state str1 --dc 420 --dw 180 --truck 250 --lane 80 --resistance 2050
   python3 bridge_calc.py deflection --L 30 --EI 2.5e7 --g 0.5
   python3 bridge_calc.py dist --kind moment --place interior --section k \
@@ -308,9 +311,88 @@ def cmd_hl93(a):
     print(f"Mỏi (một xe tải, trục sau 9.0 m, Điều 6.1.4): Mxe,mỏi = {num(r['m_fatigue'])} kN·m"
           " — dùng IM 15%, không nhân m")
     print()
-    print("Ghi chú: mô men âm 90% hai xe (Điều 6.1.3.1) chỉ áp dụng cho dầm liên tục — ngoài phạm vi lệnh này.")
+    print("Ghi chú: mô men âm 90% hai xe (Điều 6.1.3.1) chỉ áp dụng cho dầm liên tục — dùng lệnh continuous.")
     print(f"Bước tiếp: bridge_calc.py combine --limit-state str1 --dc ... --dw ... "
           f"--truck {r['m_vehicle']:.1f} --lane {r['m_lane']:.1f} --m <m hoặc g>")
+
+
+def _fmt_effect(e, unit):
+    s = (f"xe tải {num(e['truck'])}, tandem {num(e['tandem'])}, làn {num(e['lane'])} {unit}")
+    if "two_trucks" in e:
+        s += f"; 90% hai xe {num(e['two_trucks'])}, 90% làn {num(e['lane_90'])} {unit}"
+    return s
+
+
+def _signed(v):
+    """Số hạng cộng: âm thì để trong ngoặc, tránh '+ -1 183.4'."""
+    return f"({num(v)})" if v < 0 else num(v)
+
+
+def cmd_continuous(a):
+    import continuous as ct
+    try:
+        r = ct.hl93_continuous(a.spans, a.axle_factor)
+    except ValueError as e:
+        print(f"THIẾU ĐẦU VÀO: {e}. Nhập nhịp theo bội {ct.DX} m.")
+        sys.exit(2)
+    f = f"(1 + {short(r['im'])}/100)"
+    if a.json:
+        import json as _json
+        doc = {
+            "geometry": {"spans": r["spans"], "supports_x": r["supports_x"]},
+            "moment": {"x_m": [s["x"] for s in r["sections"]],
+                       "M_max_kNm": [s["pos"]["total"] for s in r["sections"]],
+                       "M_min_kNm": [s["neg"]["total"] for s in r["sections"]],
+                       "nguồn": "Điều 6.1.2, 6.1.3.1 TCVN 11823-3:2017"},
+            "reactions_kN": [x["total"] for x in r["reactions"]],
+            "ghi_chú": "Một làn, đã nhân IM cho phần xe, chưa nhân m và g. EI không đổi, gối cứng.",
+        }
+        with open(a.json, "w", encoding="utf-8") as fh:
+            _json.dump(doc, fh, ensure_ascii=False, indent=2)
+        print(f"Đã ghi {a.json}")
+        return
+    print(f"HL-93 — dầm liên tục {' + '.join(short(s) for s in r['spans'])} m, MỘT làn, "
+          "chưa nhân m / hệ số phân bố")
+    if a.axle_factor != 1.0:
+        print(f"Tải trọng trục nhân {short(a.axle_factor)} (đường cấp IV trở xuống, Điều 6.1.2.2)")
+    print("Nguồn: Điều 6.1.2, 6.1.3.1 TCVN 11823-3:2017 (tr.20–25). Trục ngược dấu bỏ qua, "
+          "tải làn chỉ đặt trên đoạn đường ảnh hưởng cùng dấu.")
+    print("Giả thiết mô hình (ngoài chuẩn): EI không đổi trên toàn dầm, gối cứng. "
+          "Tiết diện thay đổi hoặc gối lún: dùng phần mềm FEM.")
+    print()
+    print(f"Mô men dương lớn nhất từng nhịp (điểm chia 1/10 nhịp; tổng = Mxe·{f} + Mlàn):")
+    for j in range(1, len(r["spans"]) + 1):
+        s = max((s for s in r["sections"] if s["span"] == j), key=lambda s: s["pos"]["total"])
+        e = s["pos"]
+        print(f"  Nhịp {j}, x = {num(s['x'], 1)} m: {_fmt_effect(e, 'kN·m')}")
+        print(f"    → {e['governing']}: {num(e['vehicle'])}·{f} + {num(e['lane'])} = {num(e['total'])} kN·m")
+    print()
+    print("Mô men âm tại gối giữa (Điều 6.1.3.1 — xét thêm 90% hai xe tải cách 15 m + 90% làn):")
+    for sup in r["supports"][1:-1]:
+        e = sup["neg"]
+        lane = e["lane_90"] if e["case"] == "90% hai xe" else e["lane"]
+        print(f"  Gối {sup['index']}, x = {num(sup['x'], 1)} m: {_fmt_effect(e, 'kN·m')}")
+        print(f"    → {e['governing']}: {_signed(e['vehicle'])}·{f} + {_signed(lane)} = {num(e['total'])} kN·m")
+    if len(r["spans"]) == 1:
+        print("  (một nhịp — không có gối giữa)")
+    print()
+    print("Phản lực gối (gối giữa xét thêm 90% hai xe):")
+    for k, e in enumerate(r["reactions"]):
+        lane = e["lane_90"] if e["case"] == "90% hai xe" else e["lane"]
+        print(f"  Gối {k}: {_fmt_effect(e, 'kN')}")
+        print(f"    → {e['governing']}: {num(e['vehicle'])}·{f} + {num(lane)} = {num(e['total'])} kN")
+    print()
+    print("Lực cắt tại mép gối (không áp dụng 90% hai xe):")
+    for row in r["shears"]:
+        for side, name in (("left", "trái"), ("right", "phải")):
+            if side in row:
+                e = row[side]
+                print(f"  Gối {row['index']} mép {name}: {e['governing']} {_signed(e['vehicle'])}·{f}"
+                      f" + làn {_signed(e['lane'])} = {num(e['total'])} kN")
+    print()
+    print("Ghi chú: mỏi (Điều 6.1.4) và nhiều làn chưa xét trong lệnh này.")
+    print("Bước tiếp: bridge_calc.py combine --limit-state str1 --dc ... --dw ... "
+          "--truck <Mxe hoặc 90% hai xe> --lane <Mlàn hoặc 90% làn> --m <m hoặc g>")
 
 
 def cmd_combine(a):
@@ -559,6 +641,15 @@ def main(argv=None):
                    help="giảm tải trọng trục cho đường cấp IV trở xuống")
     h.add_argument("--json", help="ghi đường bao M(x) và V gối ra file JSON cho sketch.py --from")
     h.set_defaults(func=cmd_hl93)
+
+    ct_ = sub.add_parser("continuous",
+                         help="HL-93 trên dầm liên tục nhiều nhịp (một làn), Điều 6.1.3.1")
+    ct_.add_argument("--spans", type=float, nargs="+", required=True,
+                     help="chiều dài các nhịp (m), bội của 0,1 m, ví dụ: --spans 30 40 30")
+    ct_.add_argument("--axle-factor", type=float, default=1.0, choices=[1.0, 0.65, 0.5],
+                     help="giảm tải trọng trục cho đường cấp IV trở xuống")
+    ct_.add_argument("--json", help="ghi đường bao M(x) và phản lực ra file JSON")
+    ct_.set_defaults(func=cmd_continuous)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)

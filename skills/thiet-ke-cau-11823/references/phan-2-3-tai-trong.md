@@ -76,7 +76,7 @@
 - Khoảng cách 2 trục sau: thay đổi **4 300 → 9 000 mm** để gây ứng lực lớn nhất.
 - Khoảng cách bánh xe ngang trục: 1 800 mm. Tâm bánh cách mép làn thiết kế **≥ 600 mm**,
   cách phần nhô mặt cầu **≥ 300 mm**.
-- Hai xe tải liên tiếp cùng làn: khoảng cách đuôi–mũi **≥ 15 m**.
+- Hai xe tải trong cùng làn: chỉ dùng cho mô men âm và phản lực gối giữa, trục trước xe này cách trục sau xe kia **là 15 000 mm** (6.1.3.1, tr.24 — xem mục "Ứng lực bất lợi nhất" bên dưới).
 - Đường cấp IV trở xuống: được nhân tải trọng trục với **0,50 hoặc 0,65** nếu có yêu cầu.
 
 **Xe hai trục thiết kế / Tandem** (6.1.2.3): cặp trục **110 kN** mỗi trục, cách nhau
@@ -94,8 +94,16 @@ từ các bản AASHTO khác.)*
 
 **Ứng lực bất lợi nhất** (6.1.2.1, 6.1.3.1) = lớn hơn trong:
 1. Tandem + tải làn; 2. Xe tải thiết kế + tải làn;
-3. Riêng mô men âm giữa các điểm uốn & phản lực gối giữa: **90%** hiệu ứng của **2 xe tải**
-   (cách nhau ≥ 15 m, khoảng trục 145 kN lấy 4 300 mm) + **90%** tải làn.
+3. Riêng mô men âm giữa các điểm uốn ngược chiều (khi tải rải đều trên mọi nhịp) & phản lực
+   gối giữa: **90%** hiệu ứng của **2 xe tải** + **90%** tải làn. Trục trước xe này cách trục sau
+   xe kia **là 15 000 mm** (bản in ghi một giá trị, không ghi "tối thiểu"); khoảng trục 145 kN
+   của mỗi xe lấy **4 300 mm** (6.1.3.1, tr.24).
+
+**Bỏ trục không bất lợi** (6.1.3.1, tr.25): "Các trục bánh xe không gây ra ứng lực lớn nhất
+đang xem xét phải bỏ qua."
+
+**Đặt tải làn** (6.1.3.1, tr.25): tải làn đặt sao cho gây ra ứng lực lớn nhất — với dầm liên
+tục: chất lên các đoạn đường ảnh hưởng cùng dấu với ứng lực đang xét.
 
 ## D. Hệ số xung kích IM — Bảng 10, Điều 6.2 (Phần 3, tr.28)
 
