@@ -237,7 +237,7 @@ Trong đó:
 - `Myt` = mô men chảy theo cánh dưới chịu kéo, xác định theo Điều **D2 Phụ lục D** (N·mm).
 - `Rpt` = hệ số dẻo bản bụng cho chảy cánh chịu kéo, xác định theo Điều **A2.1** hay **A2.2**, khi thích hợp.
 
-## C. Chưa khóa (đợt sau)
+## C. Ghi chú còn lại
 
 - Đã soi lại A8, A29, A32 ở 220 dpi. Còn ⚠ do nghi in lỗi: A29 (Cb), A32 (bfc/bft), A10–A11 (D6.2). Cần đối chiếu nguồn khác trước khi dùng các chỗ này.
 - Không còn phần nào của Phụ lục A chưa đọc. Trang in 206–212 đã đọc hết.

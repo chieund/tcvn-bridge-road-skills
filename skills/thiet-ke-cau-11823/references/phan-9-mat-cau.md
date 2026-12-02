@@ -2,8 +2,22 @@
 
 > Số liệu chép từ bản in (text và ảnh tr.18, 2026-12-01). Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 9_*.pdf` (29 trang).
-> **Đã khóa:** 7.1–7.6 (tổng quát, kinh nghiệm, truyền thống, ván khuôn để lại và ván khuôn thép/bê tông, bản đúc sẵn, bản phân đoạn) và Điều 8.1–8.5 (mặt cầu kim loại), Hình 2–3 (mô tả).
+> **Đã khóa:** Điều 4–6 (yêu cầu chung, TTGH, phân tích; soi ảnh tr.11–14 ngày 2026-12-02), 7.1–7.6 (tổng quát, kinh nghiệm, truyền thống, ván khuôn để lại và ván khuôn thép/bê tông, bản đúc sẵn, bản phân đoạn) và Điều 8.1–8.5 (mặt cầu kim loại), Hình 2–3 (mô tả).
 > **CHƯA khóa:** các Hình khác của Phần 9 ngoài Hình 1–3.
+
+## A0. Yêu cầu thiết kế chung, trạng thái giới hạn, phân tích — Điều 4–6 (tr.11–14, đã soi ảnh 2026-12-02)
+
+- **Điều 4.1 Tác động ở mặt tiếp xúc (tr.11):** mặt cầu (trừ sàn lưới hở) phải liên hợp với dầm/cấu kiện đỡ, trừ khi có lý do buộc làm khác. Mặt cầu không liên hợp phải liên kết với cấu kiện đỡ để chống tách theo phương đứng. Neo chịu cắt/liên kết thiết kế theo hiệu ứng lực tính toán trên cơ sở **liên hợp đầy đủ**, dù có xét liên hợp khi định kích thước cấu kiện chính hay không. Truyền cắt qua mặt tiếp xúc với cấu kiện thép: Điều 6 Phần 6. Phải cấu tạo để điều tiết ứng lực giữa mặt cầu và chi tiết phụ/cấu kiện khác.
+- **Điều 4.2 Thoát nước mặt cầu (tr.12):** trừ sàn lưới thép không phủ kín, mặt cầu làm dốc ngang và dốc dọc theo Điều 6.6 Phần 2; xét hiệu ứng kết cấu của lỗ thoát nước.
+- **Điều 4.3 Chi tiết phụ bằng bê tông (tr.12):** trừ khi có quy định khác, bó vỉa, tường phòng hộ, lan can, lan can ô tô, tường phân cách làm liên tục về kết cấu; mức tham gia chịu lực với mặt cầu giới hạn theo Điều 5.1.
+- **Điều 4.4 Kết cấu đỡ mép bản (tr.12):** trừ khi bản thiết kế chịu bánh xe ở mép, phải cấu tạo đỡ mép bản; dầm đỡ mép không liền khối với bản theo Điều 7.1.4.
+- **Điều 4.5 Ván khuôn để lại cho cánh hẫng (tr.12):** không dùng ván khuôn để lại ở phần hẫng mặt cầu bê tông, trừ ván khuôn cho mặt cầu sàn mạng bản thép lấp kín bê tông.
+- **Điều 5.1 Tổng quát TTGH (tr.12):** chi tiết phụ bằng bê tông được xét cùng chịu lực ở TTGH sử dụng và mỏi, **không** xét ở TTGH cường độ và đặc biệt. Trừ phần hẫng, mặt cầu bê tông thỏa Điều 7.2 coi như thỏa TTGH sử dụng, mỏi, đặc biệt, cường độ, không cần thỏa các quy định khác của Điều 5.
+- **Điều 5.2 TTGH sử dụng (tr.12–13):** phân tích như kết cấu hoàn toàn đàn hồi, thỏa Phần 5 và 6. Với mặt cầu lưới kim loại, kim loại nhẹ khác và mặt cầu bê tông, độ võng do hoạt tải + xung kích không vượt: **L/800** (không có người đi bộ), **L/1000** (lề người đi bộ hạn chế), **L/1200** (người đi bộ mật độ đáng kể); L = chiều dài nhịp, khoảng cách tim 2 gối.
+- **Điều 5.3 TTGH mỏi và nứt gãy (tr.13):** không thiết kế mỏi cho mặt cầu bê tông; sàn mạng bản thép lấp đầy, lấp một phần và không lấp đầy liên hợp với bản BTCT theo Điều 6.2.1.8 Phần 4 và Điều 5.3 Phần 6. Mặt cầu mạng bản thép và bản thép trực hướng theo Điều 5.3 Phần 6. Mặt cầu bê tông không thuộc kết cấu nhiều dầm tính mỏi theo Điều 5.3 Phần 5.
+- **Điều 5.4 TTGH cường độ (tr.13):** mặt cầu và hệ mặt cầu có thể phân tích đàn hồi hoặc không đàn hồi; thiết kế, cấu tạo thỏa Phần 5 và 6.
+- **Điều 5.5 TTGH đặc biệt (tr.13):** thiết kế theo hiệu ứng lực do hoạt tải và tổ hợp tải dùng cho lan can, phương pháp phân tích và TTGH ở Phần 13; có thể dùng thí nghiệm theo Phần 13 để thỏa yêu cầu.
+- **Điều 6.1 Phương pháp phân tích (tr.14):** đàn hồi gần đúng (Điều 6.2.1 Phần 4), chính xác (Điều 6.3.2 Phần 4) hoặc thiết kế bản bê tông theo kinh nghiệm (Điều 7), theo các TTGH ở Điều 5. **Điều 6.2 Tải trọng:** vị trí tải, diện tích tiếp xúc lốp và tổ hợp theo Phần 3.
 
 ## A. Tổng quát — Điều 7.1 (tr.14–15)
 
@@ -19,6 +33,8 @@
 
 **Phạm vi (7.2.1):** chỉ áp dụng cho bản bê tông đặt trên dầm dọc. Không áp dụng cho điều khác của tiêu chuẩn, trừ khi có quy định riêng.
 Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối giữa của kết cấu liên tục.
+
+**Thiết kế (Điều 7.2.2, tr.15):** dùng được khi thỏa điều kiện Điều 7.2.4. Không dùng cho phần hẫng; phần hẫng thiết kế với: tải bánh xe cho mặt cầu có lan can và gờ chắn không liên tục bằng phương pháp dải tương đương; tải dạng tuyến tương đương cho mặt cầu có gờ chắn liên tục theo Điều 6.1.3.4 Phần 3; lực va dùng cơ cấu phá hoại theo Phần 13.
 
 **Điều kiện áp dụng (7.2.4, tr.16–17).** Phải thỏa **tất cả**:
 - Có khung ngang hoặc vách ngăn trên toàn bề rộng tại đường tim gối.
@@ -51,7 +67,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 
 ## C. Thiết kế truyền thống — Điều 7.3 (tr.18)
 
-Áp dụng cho bản bê tông có **bốn lớp cốt thép, mỗi hướng hai lớp**, theo Điều 7.1.1.
+Tổng quát (Điều 7.3.1): áp dụng cho bản bê tông có **bốn lớp cốt thép, mỗi hướng hai lớp**, theo Điều 7.1.1.
 
 **Phân bố cốt thép phụ dưới đáy (7.3.2), tính theo % cốt thép chính chịu mô men dương:**
 
@@ -60,6 +76,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 | Song song làn xe | `1750 / √S` (%) | **≤ 50 %** |
 | Vuông góc làn xe | `3840 / √S` (%) | **≤ 67 %** |
 
+- ⚠ Đã soi ảnh 250 dpi (tr.18): bản in ghi dòng vuông góc là `3840√S ≤ 67%` (thiếu dấu chia). Hiểu là `3840/√S`, cùng dạng với dòng song song `1750/√S` và vì `3840·√S` luôn vượt 67 % nên giới hạn sẽ vô nghĩa.
 - `S` = chiều dài nhịp có hiệu theo Điều 7.2.3 (mm).
 - Ví dụ: `S = 2 400 mm` → `√S = 48,99` → song song: `1750/48,99 = 35,7 %` (≤ 50 %, dùng 35,7 %); vuông góc: `3840/48,99 = 78,4 %` → **vượt 67 %**, lấy **67 %**.
 
@@ -143,7 +160,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
     - Đối với các mặt cầu trực hướng của cầu làm mặt bản lại phải thực hiện phân tích mức 3, trừ khi các phương pháp làm lại bản trực hướng được chứng minh đáp ứng yêu cầu của Điều 8.3.4.1.
 - **8.3.5 Thiết kế (tr.27–28):**
   - 8.3.5.1 Cộng tác dụng hiệu ứng cục bộ và tổng thể: tính ứng lực cực trị, tổ hợp ứng lực cục bộ và ứng lực tổng thể theo Điều 14.3 Phần 6.
-  - 8.3.5.2 Các trạng thái giới hạn: mặt cầu trực hướng thiết kế thỏa mãn yêu cầu Phần 6 ở mọi TTGH áp dụng, trừ quy định khác ở đây.
+  - 8.3.5.2 Các trạng thái giới hạn — 8.3.5.2.1 Tổng quát (tr.28): mặt cầu trực hướng thiết kế thỏa mãn yêu cầu Phần 6 ở mọi TTGH áp dụng, trừ quy định khác ở đây.
     - 8.3.5.2.2 TTGH sử dụng: thỏa mãn Điều 5.2.6 Phần 2.
     - 8.3.5.2.3 TTGH cường độ: với tổ hợp hiệu ứng cục bộ và tổng thể, áp dụng Điều 14.3 Phần 6. Hiệu ứng mất ổn định do nén của mặt cầu trực hướng phải khảo sát ở TTGH cường độ; nếu mất ổn định không khống chế thì sức kháng của bản phải dựa vào việc đạt đến giới hạn chảy ở mọi điểm của mặt cắt.
     - 8.3.5.2.4 TTGH mỏi: chi tiết đánh giá chịu mỏi theo mức độ phân tích thiết kế thích hợp (Điều 8.3.4). Áp dụng Điều 6.1.2 Phần 6 cho tải trọng gây mỏi. Quy tắc thiết kế mỏi ít nghiêm ngặt hơn có thể xem xét cho làn xe bên trong của mặt cầu chịu tải trọng xe ít thường xuyên hơn.
@@ -167,7 +184,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 - **Điều 8.3.4.3.2 (tr.26):** "Chiều rộng có hiệu... Điều 6.2.6.4 Phần 4" — trùng với viện dẫn của Điều 8.3.4.3.1; ghi theo ảnh.
 - **Hình 3 (tr.29):** ảnh nhỏ; chi tiết ký hiệu "c ≥ h/3" nhìn thấy trên hình, cần đối chiếu nếu dùng.
 - **Điều 8.3.4.2 (tr.25):** "Mô hình thí nghiệm... 2 lần khẩu độ nhịp của sườn" — ghi theo ảnh.
-- **Điều 8.3.5.2.3 (tr.28):** "Điều 14.3 Phần 6" — viện dẫn ghi theo ảnh; chưa kiểm vì Phần 6 chưa khóa Điều 14.
+- **Điều 8.3.5.2.3 (tr.28):** "Điều 14.3 Phần 6" — viện dẫn ghi theo ảnh; đã kiểm: Điều 14.3 Phần 6 (kết cấu phần trên có bản trực hướng, 14.3.4 cộng tác dụng hiệu ứng tổng thể và cục bộ) có ở `phan-6-giang-vom-coc.md` mục E, viện dẫn khớp.
 
 ### E2.5 Chưa khóa
 

@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi đợt này: Điều 13.7.2 (phần cuối: sườn tăng cứng bản bụng liên kết khung cứng, pt 351–352, tr.192), Điều 14.1 (nhịp dầm chạy dưới, tr.192), Điều 14.2.1–14.2.7 (giàn: tổng quát, cấu kiện, ứng suất thứ cấp, vách ngang, độ vồng, đường truyền lực, giằng khung cổng và chống lắc, tr.193–194).
 > Đợt 1–42: xem `phan-6-thep-*.md` và `phan-6-mo*.md`.
-> CHƯA khóa: Điều 14.2.7.3 phần cuối (tr.195, đã đọc đến "...đầu nhịp dàn"). Điều 14.2.8–14.2.10 đã khóa ở `phan-6-ban-tiep-diem.md` và `phan-6-giang-vom-coc.md`. Điều 14.3–14.4 và Điều 15 ở `phan-6-giang-vom-coc.md`.
+> Phần tiếp theo: Điều 14.2.7.3 phần cuối (tr.195) và 14.2.8.1–14.2.8.5 ở `phan-6-ban-tiep-diem.md`; Điều 14.2.8.5 cuối đến Điều 15 ở `phan-6-giang-vom-coc.md`. Các Điều khác: xem bản đồ Phần 6 ở mục E.
 > Lưu ý: đã soi ảnh tr.192 (pt 351–352, Điều 14.1), tr.193 (14.2.1–14.2.5) và tr.194 (14.2.6–14.2.7.3). Các chỗ đánh dấu ⚠ là nghi lỗi in, cần đối chiếu với nguồn khác trước khi dùng.
 
 ## A. Liên kết khung cứng — phần cuối Điều 13.7.2 (tr.191–192)
@@ -67,9 +67,9 @@ Dạng đầy đủ của pt (351) và (352) đã soi ảnh tr.192:
 
 ### C.7 Giằng khung cổng cầu và chống lắc — Điều 14.2.7 (tr.194)
 
-C.7.1 Tổng quát: phải tính kiểm tra để xem xét sự cần thiết bố trí các khung ngang thẳng đứng làm hệ liên kết giằng chống lắc ngang trong các giàn. Bất kỳ sự phân tích kết cấu đầy đủ nào, khi có hoặc không có hệ giằng chống lắc ngang trung gian, đều có thể được chấp nhận, với điều kiện là sự cân bằng, sự tương thích và sự ổn định đều thỏa mãn tất cả các trạng thái giới hạn.
+C.7.1 Tổng quát (Điều 14.2.7.1): phải tính kiểm tra để xem xét sự cần thiết bố trí các khung ngang thẳng đứng làm hệ liên kết giằng chống lắc ngang trong các giàn. Bất kỳ sự phân tích kết cấu đầy đủ nào, khi có hoặc không có hệ giằng chống lắc ngang trung gian, đều có thể được chấp nhận, với điều kiện là sự cân bằng, sự tương thích và sự ổn định đều thỏa mãn tất cả các trạng thái giới hạn.
 
-C.7.2 Nhịp giàn chạy dưới:
+C.7.2 Nhịp giàn chạy dưới (Điều 14.2.7.2):
 - Các nhịp giàn chạy dưới phải có hệ giằng ngang khung cổng cầu, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ sức chịu khi không có giằng cổng cầu.
 - Nếu hệ giằng khung cổng cầu được sử dụng, thì hệ đó nên là kiểu hai mặt phẳng hoặc kiểu hộp, liên kết cứng vào trụ cổng cầu và các bản cánh của mạ trên, bố trí cấu tạo cho chiều cao tối đa đến mức tĩnh không cho phép.
 - Nếu sử dụng khung cổng mặt phẳng đơn, thì cần đặt khung này trong mặt phẳng ngang trung tâm của các thanh cổng cầu, với các vách ngang giữa các bản bụng của các thanh cổng cầu để tạo sự phân bố ứng suất cổng cầu.
@@ -79,7 +79,17 @@ C.7.3 Nhịp giàn chạy trên (tr.194, đến hết đoạn đầu):
 - Các nhịp giàn chạy trên phải có hệ giằng chống lắc ngang trong mặt phẳng của các thanh đứng đầu dàn, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ.
 - Ở nơi mà hệ giằng chống lắc ngang được sử dụng, thì hệ này phải kéo dài đủ chiều cao của các giàn ở bên dưới hệ dầm mặt cầu, và hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn ... (tiếp tục tr.195, phần còn lại xem `phan-6-ban-tiep-diem.md` mục A).
 
-## E. Chưa khóa (đợt sau)
+## E. Phần tiếp theo
 
-- Điều 14.2.7.3 phần còn lại (tr.195) đã có ở `phan-6-ban-tiep-diem.md` mục A; các điều 14.2.8–14.2.10 đã có ở `phan-6-ban-tiep-diem.md` và `phan-6-giang-vom-coc.md`.
-- Phụ lục A–D: xem `phan-6-phu-luc*.md`.
+- Điều 14.2.7.3 phần cuối (tr.195) và 14.2.8.1–14.2.8.5 ở `phan-6-ban-tiep-diem.md`; Điều 14.2.8.5 cuối đến Điều 15 ở `phan-6-giang-vom-coc.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

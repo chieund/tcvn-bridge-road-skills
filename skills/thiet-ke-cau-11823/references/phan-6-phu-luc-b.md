@@ -184,7 +184,7 @@ Trong đó:
 - Có thể sử dụng các quan hệ mô men–góc quay danh định khác cho các mặt cắt trên gối trụ giữa thỏa mãn yêu cầu của Điều B2, miễn là khi xây dựng đường cong quan hệ đó có xét đến tất cả các yếu tố có tiềm năng ảnh hưởng tới đặc tính quan hệ mô men–góc quay trong phạm vi giằng buộc của các yêu cầu đó.
 - Các mặt cắt trên gối trụ giữa không thỏa mãn các yêu cầu của Điều B2 thì khi giải tích phải được coi là còn làm việc đàn hồi và phải thỏa mãn các quy định của các Điều **10.4.2, 10.8.1** hoặc **Điều A1**, khi có thể sau khi tìm được lời giải.
 
-## D. Chưa khóa (đợt sau)
+## D. Ghi chú còn lại
 
-- Các pt tham chiếu sang phần khác (pt 111 B3.2.1, pt 146 và 156 ở B2.5) chưa đối chiếu với file tương ứng của Phần 6.
+- Các pt tham chiếu sang phần khác: pt 111 (B3.2.1) ở `phan-6-thep-15-ttgh-su-dung-khong-hoi-phuc.md`; pt 146 (B2.5) ở `phan-6-thep-18-ban-bung-cat-truong-hop.md`; pt 156 (B2.5) ở `phan-6-thep-19-he-so-cat-c-k.md`.
 - Điều B6.2 (tr.219) đến hết trang: đã đọc, Hình B1 chỉ đọc đường cong, không số hóa.

@@ -1,11 +1,11 @@
 # Phần 13 — Lan can, phần tiếp theo: Điều 7.3.4.1–7.3.5.3.2 (tr.18–26)
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1 (tr.18–26, ghi trên đầu mỗi trang).
-> Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 13_Lan-can.pdf` (28 trang). Link: `nguon-chuan.md`.
+> Nguồn PDF cục bộ: `standards/tcvn-11823-2017-phan-13-lan-can.pdf` (28 trang). Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 7.3.4.1 lan can bê tông (pt 6–9), 7.3.4.2 lan can dạng cột và dầm chắn (pt 10–12), 7.3.4.3 lan can tổ hợp (pt 13–17, Hình 7–8), 7.3.5 phần hẫng mặt cầu (pt 18–21, Hình 9), 7.3.5.3.2 cắt xuyên thủng (pt 25–29, Hình 10).
 > Đợt trước: `phan-13-lan-can.md` (Bảng 1–2, Điều 7.2–7.3.3, Điều 8–11). Điều 8–11 đã khóa trong file đó.
 > Trạng thái kiểm chứng: pt (6)–(30), Hình 6–11 đã soi ảnh tr.18–27. Hình 10 (phá hoại cắt xuyên thủng) chỉ là sơ đồ, không chép số.
-> CHƯA khóa: không còn công thức chưa khóa trong Điều 7.3.4–7.3.5. Hình 10 chỉ là sơ đồ.
+> Đã khóa toàn bộ công thức Điều 7.3.4–7.3.5. Hình 10 chỉ là sơ đồ.
 
 ## A. Lan can bê tông — Điều 7.3.4.1 (tr.18–19)
 
@@ -200,7 +200,7 @@ Ký hiệu:
 
 **Hình 10 — Trạng thái phá hoại cắt xuyên thủng** (tr.26): sơ đồ phân bố giả định của lực để tính sức kháng cắt xuyên thủng; không có số liệu.
 
-## G. Điểm chưa khóa
+## G. Ngoài phạm vi file
 
 - Hình 10 chỉ là sơ đồ minh họa; không có công thức bổ sung.
-- Điều 7.3.4–7.3.5 đã đủ pt (6)–(29). Các điều khác thuộc Phần 13 đã khóa ở `phan-13-lan-can.md`.
+- Điều 7.3.4–7.3.5 đã đủ pt (6)–(29). Các điều khác thuộc Phần 13 (6, 7.1–7.3.3, 8–11, gồm 7.3.2.2) ở `phan-13-lan-can.md`.

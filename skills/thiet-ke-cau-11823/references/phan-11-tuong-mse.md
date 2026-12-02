@@ -58,13 +58,13 @@
 
 ### G.3 Chuyển vị và ổn định — TTGH sử dụng (10.4, tr.34)
 
-- Lún: theo 6.2. Độ lún cho phép dựa trên biến dạng dọc mặt tường và khả năng chịu lực lớn nhất của kết cấu.
+- **Điều 10.4.1 Lún (tr.34):** theo 6.2. Độ lún cho phép dựa trên biến dạng dọc mặt tường và khả năng chịu lực lớn nhất của kết cấu.
 - Lún lệch lớn trên khoảng ngắn: bố trí **khớp trượt đứng** trên toàn bộ chiều cao.
 - Phải đánh giá lún lệch trước/sau tường (ảnh hưởng biến dạng mặt bao, tuyến mặt bằng, ứng suất liên kết).
 - Tường MSE có tấm mặt **toàn bộ bằng bê tông cốt thép**:
   - Tổng độ lún cho phép: **50 mm**.
   - Lún lệch dọc: **1/500**.
-- Chuyển vị ngang: tính theo độ cứng tổng thể, độ đầm nén, loại đất, chiều dài cốt, độ lỏng mối nối, và quan trắc biến dạng.
+- **Điều 10.4.2 Chuyển vị ngang (tr.34):** tính theo độ cứng tổng thể, độ đầm nén, loại đất, chiều dài cốt, độ lỏng mối nối, và quan trắc biến dạng.
 - Ổn định tổng thể (10.4.3): theo 6.2.3; tính thêm mặt trượt phức hợp cắt qua khối đất có cốt (Hình 5, tr.35) cho tường trên mái dốc hoặc đất yếu. Cường độ lâu dài của mỗi lớp cốt cắt mặt trượt phức hợp xét như lực giữ.
 
 ### G.4 Ổn định ngoài (10.5, tr.35–37)

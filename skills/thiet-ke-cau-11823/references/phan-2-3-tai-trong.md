@@ -69,6 +69,8 @@
 - Tải trọng nào làm giảm tác dụng tải khác → lấy giá trị **nhỏ nhất** của nó; tải thường xuyên
   làm tăng ổn định/khả năng chịu tải → phải xét cả trị **tối thiểu** của γ (Điều 4.1, tr.15).
 - Cầu thi công phân đoạn, TTGH sử dụng: `DC + DW + EH + EV + ES + WA + CR + SH + TG + EL + PS` (pt 2, tr.15).
+- Ổn định tổng thể khối đất sau tường chắn, mái đất (có/không móng, móng nông hay sâu): đánh giá ở TTGH sử dụng theo **Tổ hợp Sử dụng I**, hệ số sức kháng theo **Điều 5.6 và Điều 6.2.3 Phần 11** (Điều 4.1 Phần 3, tr.15).
+- KCPD bê tông, TTGH cường độ: phân tích giản hóa có thể dùng γTU = **0,50** với I mặt cắt nguyên của cột/thân trụ; phân tích chính xác dùng γTU = **1,0** với I mặt cắt nứt một phần. γPS, γCR, γSH = **0,5** tương tự (kết cấu không phân đoạn, I nguyên). KCPD thép: γTU, γPS, γCR, γSH = **1,0** (Điều 4.1, tr.15).
 
 ## B. Hệ số tải trọng thường xuyên γp — Bảng 4 (Phần 3, tr.17)
 
@@ -106,6 +108,16 @@ khi không xét hoạt tải; **0,50** ở sử dụng khi xét hoạt tải. γ
 | KCPD đỡ KCPT không phân đoạn — dùng Ig | 0,5 | 0,5 |
 | KCPD đỡ KCPT không phân đoạn — dùng I có hiệu | 1,0 | 1,0 |
 | KCPD bằng thép | 1,0 | 1,0 |
+
+## B2. Hệ số tải trọng thi công, kích, bản trực hướng — Điều 4.2–4.4 (Phần 3, tr.18, đã soi ảnh)
+
+- **Điều 4.2 Hệ số tải trọng dùng cho tải trọng thi công.**
+  - **4.2.1 TTGH cường độ:** xét mọi tổ hợp cường độ thích hợp trong Bảng 3. Khi xét Cường độ I, III, V trong thi công: γ cho tải trọng kết cấu và phụ kiện **≥ 1,25**. Trừ khi có quy định khác, γ của tải thi công cho thiết bị và mọi hiệu ứng xung kích của nó **≥ 1,5** trong Cường độ I. γ gió trong Cường độ III **≥ 1,25**.
+  - **4.2.2 Độ võng ở TTGH sử dụng:** khi hợp đồng không quy định riêng, đánh giá độ võng thi công theo **Tổ hợp Sử dụng I**; ngoại trừ cầu thi công phân đoạn, tĩnh tải thi công được bổ sung vào Sử dụng I với γ = **1,0**. Cầu thi công phân đoạn: tổ hợp và giới hạn ứng suất theo Điều 14.2.3 Phần 5. Độ võng cho phép khi thi công phải chỉ rõ trong hồ sơ thiết kế.
+- **Điều 4.3 Hệ số tải trọng cho lực kích nâng hạ KCN và lực kéo sau cáp DƯL.**
+  - **4.3.1 Lực kích:** trừ khi có quy định đặc biệt, lực kích thiết kế trong khai thác **≥ 1,3 lần** phản lực gối liền kề điểm kích do tải thường xuyên. Kích dầm không dừng giao thông: thêm phản lực do hoạt tải theo kế hoạch duy trì giao thông × hệ số hoạt tải.
+  - **4.3.2 Lực thiết kế vùng neo kéo sau** = **1,2 lần** lực kích kéo căng cáp lớn nhất.
+- **Điều 4.4 Hệ số tải trọng cho bản trực hướng:** khi đánh giá mỏi mối hàn sườn dọc vào chi tiết khoét lỗ ở bụng dầm ngang và mối hàn sườn vào bản mặt, γLL của Mỏi I nhân thêm **1,5**.
 
 ## C. Hoạt tải HL-93 — Điều 6.1.1–6.1.3 (Phần 3, tr.20–25)
 

@@ -33,8 +33,9 @@ Kích thước lớn nhất và trọng lượng phiến dầm đúc ở bãi c�
 **14.1.3.1 Tổng quát (tr.161):** dầm đúc từng đốt trong xưởng, nối theo chiều dọc thành nhịp; KHÔNG coi là thi công phân đoạn (quy định 14.2 có thể áp dụng khi thích hợp). Hồ sơ phải thể hiện phương pháp thi công, mọi trụ tạm (cao độ, phản lực), giai đoạn dỡ gối tạm. Tính ứng suất do thay đổi sơ đồ tĩnh học, phân bố lại do từ biến. Thỏa mọi yêu cầu → được thiết kế hoàn toàn liên tục ở mọi TTGH cho tải tác dụng sau khi nối. Mất mát ứng suất: Điều 9.5 (cầu không phân đoạn); từ biến, co ngót: Điều 4.2.3. Mối nối dọc bản mặt cầu giữa các dầm: theo cả Điều 14.4.3. Nếu dùng chi tiết nhịp giản đơn nối liên tục: theo 14.1.4.
 
 **14.1.3.2 Mối nối giữa các phân đoạn (tr.162–163)**
-- Mối nối ướt (đổ tại chỗ) hoặc đúc ghép mộng (cấu tạo theo 14.2.4.2). Trình tự đổ bê tông mối nối và bản mặt cầu quy định trong hồ sơ.
-- Mối nối ướt: nối liên tục cho tải thường xuyên và nhất thời bằng DƯL căng sau và/hoặc cốt thép. **Bề rộng mối nối ướt ≥ 300 mm**, trừ mối nối tại vị trí dầm ngang **≥ 100 mm**. Nếu bề rộng > **150 mm** phải bố trí thép bó tăng cường ở biên chịu nén. Mối nối trong nhịp: cốt thép sườn As/s phải lớn hơn so với dầm liền kề. Bề mặt mối nối: tạo nhám lộ cốt liệu thô hoặc khóa chịu cắt theo 14.2.4.2.
+- Tổng quát (Điều 14.1.3.2.1): mối nối ướt (đổ tại chỗ) hoặc đúc ghép mộng (cấu tạo theo 14.2.4.2). Trình tự đổ bê tông mối nối và bản mặt cầu quy định trong hồ sơ.
+- Chi tiết mối nối ướt (Điều 14.1.3.2.2): nối liên tục cho tải thường xuyên và nhất thời bằng DƯL căng sau và/hoặc cốt thép. **Bề rộng mối nối ướt ≥ 300 mm**, trừ mối nối tại vị trí dầm ngang **≥ 100 mm**. Nếu bề rộng > **150 mm** phải bố trí thép bó tăng cường ở biên chịu nén. Mối nối trong nhịp: cốt thép sườn As/s phải lớn hơn so với dầm liền kề. Bề mặt mối nối: tạo nhám lộ cốt liệu thô hoặc khóa chịu cắt theo 14.2.4.2.
+- Chi tiết mối nối đúc ghép mộng (Điều 14.1.3.2.3): cấu tạo theo Điều 14.2.4.2.
 - 14.1.3.2.4 Thiết kế mối nối: giới hạn ứng suất tức thời trước mất mát theo Điều 9.4.1 cho cầu thi công phân đoạn, áp dụng ở mỗi giai đoạn DƯL, thay f'ci bằng cường độ tại lúc tạo DƯL; sau mất mát theo Điều 9.4.2 cho cầu phân đoạn, cả giai đoạn trung gian (thay f'c bằng cường độ lúc xếp tải). Hệ số sức kháng cho mối nối: Điều 5.4.2.2 đối với thi công phân đoạn. Cường độ nén bê tông mối nối ướt ở tuổi quy định phải trong giới hạn ứng suất thiết kế (tr.163).
 
 **14.1.3.3 Thiết kế dầm thi công phân đoạn (tr.163):** trong các đoạn dầm áp dụng giới hạn ứng suất Điều 9.4.1 (trước mất mát) và 9.4.2 (sau mất mát) **cho cầu thi công không phân đoạn**, thay f'ci/f'c bằng cường độ tại thời điểm tương ứng. Đoạn dầm đúc sẵn không có cốt thép DƯL: áp dụng Điều 7.3.4 đến khi kéo sau. Dầm chiều cao thay đổi: xét nén nghiêng và mất ổn định bản bụng cao mỏng.
@@ -184,9 +185,9 @@ Có cột chịu mô men liên kết với kết cấu phần trên: xét lực 
 **14.2.4.5 Thi công từng nhịp:** xác định ứng suất tích lũy do thay đổi sơ đồ; xét phân phối lại do từ biến.
 
 **14.2.4.6 Đúc đẩy (tr.180–182):**
-- Ứng suất mọi giai đoạn lao ≤ Điều 9.4 (cấu kiện có cốt thép dính bám qua mối nối và bó DƯL trong).
-- Hệ số ma sát trên gối lao giả định thay đổi **0 đến 4%**, lấy giá trị nguy hiểm hơn; cận trên giảm tới **3,5%** nếu quan trắc lún trụ và lực kích.
-- Sai số thi công cho phép cộng tác dụng với tải trọng lực:
+- Tổng quát (Điều 14.2.4.6.1): ứng suất mọi giai đoạn lao ≤ Điều 9.4 (cấu kiện có cốt thép dính bám qua mối nối và bó DƯL trong).
+- Phải dự kiến sức kháng KCPD do lực ma sát khi lao và lực neo giữ KCPT khi lao dốc xuống. Hệ số ma sát trên gối lao giả định thay đổi **0 đến 4%**, lấy giá trị nguy hiểm hơn; cận trên giảm tới **3,5%** nếu quan trắc lún trụ và lực kích.
+- Sai số thi công (Điều 14.2.4.6.2) cho phép cộng tác dụng với tải trọng lực:
 
 | Sai số | Trị số |
 |---|---|
@@ -197,7 +198,7 @@ Có cột chịu mô men liên kết với kết cấu phần trên: xét lực 
 
 - Lực ngang lên giá dẫn hướng ngang của gối lao **≥ 1%** phản lực đứng.
 - Ứng suất thi công: ½ nội lực do sai số + ½ nội lực do nhiệt (14.2.3) + tải trọng lực; ứng suất kéo bê tông **≤ 0,58√f'c**.
-- Chi tiết: tấm đệm lao cách mép ngoài sườn **≥ 75 mm**; lớp bê tông giữa đáy và ống bọc kéo sau **≥ 150 mm**; xét áp lực gối tại góc sườn/đáy, ống chưa bơm vữa, độ lệch tâm. Bó thẳng cho lao đặt trong bản mặt, bản đáy (hộp) và một phần ba dưới bản bụng (dầm T). Một mối nối thi công không nối quá **50%** số bó. Mặt mối nối: mộng chống cắt hoặc nhám biên độ **≥ 6 mm**; cốt thép thường dính bám dọc và ngang qua mối nối mỗi phía **2100 mm**, tối thiểu tương đương thanh **Ø13 a125 mm**.
+- Thiết kế các chi tiết (Điều 14.2.4.6.3): trụ và vách ngăn KCPT tại trụ thiết kế cho phép kích KCPT ở mọi giai đoạn lao và lắp gối vĩnh cửu; xét lực ma sát khi lao trong thiết kế KCPD. Tấm đệm lao cách mép ngoài sườn **≥ 75 mm**; lớp bê tông giữa đáy và ống bọc kéo sau **≥ 150 mm**; xét áp lực gối tại góc sườn/đáy, ống chưa bơm vữa, độ lệch tâm. Bó thẳng cho lao đặt trong bản mặt, bản đáy (hộp) và một phần ba dưới bản bụng (dầm T). Một mối nối thi công không nối quá **50%** số bó. Mặt mối nối: mộng chống cắt hoặc nhám biên độ **≥ 6 mm**; cốt thép thường dính bám dọc và ngang qua mối nối mỗi phía **2100 mm**, tối thiểu tương đương thanh **Ø13 a125 mm**.
 - 14.2.4.6.4 Thiết bị (tr.182): dung sai mặt trượt mũi dẫn theo 14.2.4.6.2; kiểm phản lực mũi dẫn; gối lao bù chệch hướng cục bộ mặt trượt tới **2 mm**; kích cỡ đủ cho ma sát và độ dốc; mất điện không gây trượt mất kiểm soát. "Hệ số ma sát giữa bê tông và các bề mặt thép hình được gia cường cứng của thiết bị lao phải lấy bằng **60%** ở trạng thái giới hạn sử dụng và lực ma sát không được vượt quá lực kéo là **30%**." Ván khuôn mặt trượt chịu mài mòn, độ võng khi đúc **≤ 2 mm**.
 
 ### 14.2.5 Kết cấu phần dưới cầu phân đoạn (tr.182)
@@ -234,11 +235,11 @@ Mố trụ theo Phần 11; xét tải lắp ráp, M, V do phương pháp thi cô
 ### 14.4.3 Cầu có bản mặt cầu đúc sẵn (tr.186–187)
 - 14.4.3.1: đơn nguyên đúc sẵn nối ngang thành hệ mặt cầu; liên tục cho tải nhất thời hoặc cả thường xuyên và nhất thời; nối liên tục nhịp giản đơn theo 14.1.3.2. Không có lớp phủ bê tông: chiều dày nhỏ nhất **90 mm** ở đỉnh lỗ rỗng (bản rỗng) và **140 mm** cho các bộ phận khác.
 - 14.4.3.2 Mối nối truyền lực cắt: khóa chống cắt cao **≥ 175 mm**; mô hình hóa như chốt; vữa không co ngót cường độ nén **≥ 35 MPa ở 24 giờ**.
-- 14.4.3.3 Mối nối truyền lực cắt–uốn: DƯL ngang kéo sau, mối nối đúc tại chỗ, lớp phủ bê tông đổ tại chỗ hoặc tổ hợp. Tính theo bản liên tục, trừ khi dùng phương pháp kinh nghiệm "Điều 7.2 Phần 7" (⚠ bản in ghi Phần 7; Điều 14.4.2.4 và 14.4.3.3.4 cùng nội dung ghi "Điều 7.2 Phần 9" — hiểu là Phần 9, bản mặt cầu). Mối nối thiết kế như bộ phận chịu uốn (14.4.3.3.4).
-  - Kéo sau ngang phân bố đều dọc nhịp; chiều cao chịu nén mối nối **≥ 175 mm**; DƯL trong mối nối **≥ 1,7 MPa** sau mọi mất mát.
-  - Mối nối thi công dọc: khóa nhồi vữa không co ngót **35 MPa trong 24 giờ**; chiều sâu khóa **≥ 125 mm**. Kéo sau ngang → bản cánh trên coi như bản toàn khối, nhưng không thiết kế bằng phương pháp kinh nghiệm (Điều 7.2 Phần 9). DƯL ngang xác định bằng phương pháp dải hoặc phân tích 2 chiều; ứng suất tại khóa **≥ 1,7 MPa** sau mất mát; trong **900 mm** cuối ở đầu tự do lấy **gấp đôi**.
-  - Mối nối đúc tại chỗ: cường độ tương đồng bộ phận đúc sẵn; chiều rộng **≥ 300 mm**.
-  - Lớp phủ kết cấu (để cải thiện phân bố tải theo 6.2.2.2, 6.2.2.3 Phần 4): dày **≥ 115 mm**, một lưới cốt thép đẳng hướng theo Điều 10.8, mặt tiếp xúc tạo nhám.
+- 14.4.3.3 Mối nối truyền lực cắt–uốn — 14.4.3.3.1 Tổng quát: nối bằng DƯL ngang kéo sau, mối nối đúc tại chỗ, lớp phủ bê tông đổ tại chỗ hoặc tổ hợp. 14.4.3.3.2 Thiết kế: tính theo bản liên tục, trừ khi dùng phương pháp kinh nghiệm "Điều 7.2 Phần 7" (⚠ bản in ghi Phần 7; Điều 14.4.2.4 và 14.4.3.3.4 cùng nội dung ghi "Điều 7.2 Phần 9" — hiểu là Phần 9, bản mặt cầu). Mối nối thiết kế như bộ phận chịu uốn (14.4.3.3.4).
+  - 14.4.3.3.3 Dự ứng lực kéo sau: kéo sau ngang phân bố đều dọc nhịp (có thể làm khối nhô để nối ống bọc); chiều cao chịu nén mối nối **≥ 175 mm**; DƯL trong mối nối **≥ 1,7 MPa** sau mọi mất mát.
+  - 14.4.3.3.4 Mối nối thi công dọc: khóa nhồi vữa không co ngót **35 MPa trong 24 giờ**; chiều sâu khóa **≥ 125 mm**. Kéo sau ngang → bản cánh trên coi như bản toàn khối, nhưng không thiết kế bằng phương pháp kinh nghiệm (Điều 7.2 Phần 9). DƯL ngang xác định bằng phương pháp dải hoặc phân tích 2 chiều; ứng suất tại khóa **≥ 1,7 MPa** sau mất mát; trong **900 mm** cuối ở đầu tự do lấy **gấp đôi**.
+  - 14.4.3.3.5 Mối nối đúc tại chỗ: cường độ tương đồng bộ phận đúc sẵn; chiều rộng **≥ 300 mm**.
+  - 14.4.3.3.6 Lớp phủ mặt trên kết cấu (để cải thiện phân bố tải theo 6.2.2.2, 6.2.2.3 Phần 4): dày **≥ 115 mm**, một lưới cốt thép đẳng hướng theo Điều 10.8, mặt tiếp xúc tạo nhám.
 
 ## 14.5 Quy định bổ sung cho cống (tr.187–188)
 - Xét tương tác đất–kết cấu theo Phần 12. Uốn: Điều 7. Cắt: Điều 8, trừ thay đổi dưới đây.

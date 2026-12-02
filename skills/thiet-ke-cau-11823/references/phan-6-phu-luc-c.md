@@ -129,7 +129,7 @@ Các sơ đồ dưới đây minh họa các điều tương ứng. Chỉ có t�
 - Lưu ý C4.1 (tr.224): cụm "Kh«ng (gi»ng liªn tôc)" có ký tự lỗi font trong text trích. Ảnh trang đọc được như bản in.
 - Lưu ý C4.2 (tr.225): sơ đồ có nhãn "Sai" và "Đúng" minh họa các cách bố trí. Chỉ liệt kê, không chép.
 
-## E. Chưa khóa (đợt sau)
+## E. Ngoài phạm vi file
 
 - Các sơ đồ C4.1–C4.10 chưa số hóa. Nếu cần dùng trong tính toán, phải soi ảnh từng trang và chép điều kiện từng ô.
 - Mục C3 là danh mục điều khoản của các Phần khác và của Phần 6. Chưa đối chiếu với nội dung từng điều được nêu.

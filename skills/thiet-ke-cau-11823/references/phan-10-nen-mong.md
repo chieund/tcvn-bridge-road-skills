@@ -7,9 +7,9 @@
 >
 > Đã khóa (đợt 1): hệ số sức kháng theo đất nền của móng nông / cọc đóng / cọc khoan nhồi /
 > cọc siêu nhỏ (Bảng 8–12, Điều 5.5.2, tr.32–37); TTGH đặc biệt (5.5.3, tr.37); sức kháng nén
-> danh định của **cọc đóng** (Điều 7.3.8, tr.73–88) gồm thử tĩnh Davisson, công thức động
+> danh định của **cọc đóng** (Điều 7.3.8, tr.74–89) gồm thử tĩnh Davisson, công thức động
 > FHWA/ENR, α–β–λ, Nordlund, SPT, CPT; nhóm cọc + sức kháng nhổ (7.3.9–7.3.11, tr.89–91);
-> sức kháng của **cọc khoan nhồi** (Điều 8.3.5, tr.106–111) gồm đất dính α/Nc, đất rời β/N60,
+> sức kháng của **cọc khoan nhồi** (Điều 8.3.5, tr.106–112) gồm đất dính α/Nc, đất rời β/N60,
 > đá (RQD, Hoek–Brown).
 >
 > Đã khóa (đợt 2): **móng nông Điều 6** (tr.38–63): kích thước có hiệu, lún đàn hồi, Hough,
@@ -19,7 +19,8 @@
 > Đợt 4 (mục G2): Điều 9 cọc siêu nhỏ (tr.116–127), pt (103)–(117), Bảng 10.9.3.5.2-1 (tr.122). Hệ số sức kháng Bảng 13, 14 của Điều 9 **không có trong bản in** (xem G2.6).
 > Đợt 5 (mục G3): Phụ lục C phân loại nền đá RMR (Bảng C1–C3, tr.149–151, soi ảnh).
 > Đợt 6 (mục G4): Phụ lục A (Tham khảo) tr.128–139: khảo sát hoá lỏng, pt (A1), Hình A1–A9. Phụ lục A không có điều khoản bắt buộc.
-> **Phần 10 đã khóa đủ** (Điều 5–9, Phụ lục A–C). Hình chỉ mô tả, không số hóa.
+> Đợt 7 (2026-12-02, lấp mục lục): gắn số Điều 6.1–6.4, 9.1.6, 9.3.8, 9.3.10.x; soi lại Bảng 9 (⚠ lệch dòng, mục A.2). Điều 4–5 (lời văn) ở `phan-10-khao-sat-tong-quat.md`; Điều 7.1–7.7, 8.1–8.4 ở `phan-10-coc.md`.
+> **Phần 10 đã khóa đủ theo mục lục** (Điều 4–9, Phụ lục A–C; Điều 1–3 không chép). Hình chỉ mô tả, không số hóa.
 >
 > ⚠ Nguyên tắc: giá trị dưới đây lấy THEO BẢN IN TCVN, kể cả khi khác AASHTO LRFD ấn bản khác.
 > Cấm "sửa" số theo AASHTO/22TCN 272 mà chưa đối chiếu bản in. Các biểu đồ (Hình 4–14, 18–31, B1, B3)
@@ -82,6 +83,8 @@
 | Sức kháng ngang của cọc đơn/nhóm theo đất nền | Mọi loại đất và đá | **1,0** |
 | Trạng thái giới hạn kết cấu (cọc thép / cọc BTCT) | Theo Điều 5.4.2 Phần 6 / Điều 5.4.2.1 Phần 5 | — |
 | Phân tích khả năng đóng cọc φda | Cọc thép / cọc BTCT | theo Phần 6 / Phần 5 |
+
+⚠ **Bảng 9 (tiếp theo), tr.34 — lệch dòng (soi ảnh 2026-12-02):** cột hệ số in 0,45 / 0,3 / 0,5 / 0,45 thẳng hàng với các dòng "Ma sát thành bên và sức chống chân cọc: Cát" / Nordlund/Thur / SPT / CPT, còn dòng "Mũi cọc tựa trên đá (sổ tay nền móng Canada, 1985)" **không có số**. Đọc nguyên văn theo dòng thì Nordlund = 0,3, SPT = 0,5, CPT = 0,45. Bảng trên ghi theo cách hiểu dời một dòng (dòng tiêu đề nhóm "Cát" không mang hệ số, nên mỗi số thuộc dòng kế dưới: Nordlund 0,45, SPT 0,30, CPT 0,50, đá 0,45) — hợp lý vì cột hệ số có đúng 4 số cho 4 phương pháp. Khi trích hồ sơ phải ghi rõ cách hiểu này.
 
 Ghi chú bản in (tr.33): `*` tiêu chí đóng cọc = cao độ mũi cọc đạt được + độ chối với loại búa;
 `**` thí nghiệm động yêu cầu tương hợp tín hiệu, xác định sức kháng tốt nhất khi đóng vỗ lại cọc.
@@ -151,17 +154,23 @@ có đặc tính hiếm → giảm hệ số Bảng 11 đi **20%**.
 
 ### E.1 Yêu cầu chung (6.1, tr.38–40)
 
-- Móng phải ổn định với lật (lệch tâm), trượt, nâng, ổn định chung và dịch chuyển ngang.
-- Chiều sâu đặt móng (6.1.2): dưới chiều sâu xói lở lớn nhất, theo Điều 6.4.4 Phần 2.
+- **Điều 6.1.1 Tổng quát (tr.38):** áp dụng cho móng nông đơn, móng băng liên tục, móng tổ hợp đỡ cột, tường, kết cấu phần dưới. Móng trên nền đắp: kiểm soát chất lượng nền đắp (kháng cắt, kháng nén). Định kích thước sao cho áp lực không vượt sức kháng danh định cả về chịu nén và lún. Móng phải ổn định với lật (lệch tâm), trượt, nâng, ổn định chung và dịch chuyển ngang.
+- Chiều sâu đặt móng (6.1.2): dưới chiều sâu xói lở lớn nhất, đáy hầm mỏ, theo Điều 6.4.4 Phần 2.
 - **Kích thước có hiệu** (6.1.3), pt (8): `B' = B − 2·eB`; `L' = L − 2·eL`.
   Dùng `B'`, `L'` thay `B`, `L` trong mọi pt, Bảng, Hình về sức kháng (6.3.1.1).
 - Phân bố ứng suất trên diện tích có hiệu (6.1.4): **đều** trên nền đất; **tuyến tính** (tam giác, hình thang) trên nền đá.
-- Nước ngầm (6.1.6): dùng mực nước ngầm cao nhất.
+  Phân bố ứng suất nén xác định theo Điều 6.3.2 Phần 11; thiết kế kết cấu móng theo 6.5.
+- **Điều 6.1.5 Neo của các móng trên nền nghiêng (tr.39):** móng trên đá nghiêng phẳng trơn, không được lớp đất phủ giữ: phải neo chắc (neo đá, bu lông neo, chốt...). Nên tránh ngõng nông đòi hỏi nổ mìn đào đá.
+- Nước ngầm (6.1.6): dùng mực nước ngầm cao nhất; xét ảnh hưởng nước ngầm và áp lực thấm khi tính sức kháng và lún.
+- **Điều 6.1.7 Lực nâng nhổ (tr.39):** móng chịu lực nâng phải tính sức kháng nhổ của nền và của kết cấu.
+- **Điều 6.1.8 Kết cấu liền kề (tr.40):** xét ảnh hưởng qua lại giữa móng mới và kết cấu hiện có.
 
 ### E.2 TTGH sử dụng — lún (6.2, tr.40–48)
 
-- Đánh giá tổng lún, chênh lệch lún, ổn định tổng thể. Tiêu chuẩn chuyển vị theo Điều 5.2.1.
+- **Điều 6.2.1 Tổng quát (tr.40):** đánh giá tổng lún, chênh lệch lún, ổn định tổng thể. Phải đánh giá ổn định tổng thể khi có ít nhất một điều kiện: tải nghiêng hoặc tải ngang; móng trên nền đắp; móng trên hoặc gần mái dốc; có thể mất một phần nền đỡ do lở hoặc xói; tầng chịu lực quá nghiêng.
+- **Điều 6.2.2 Các tiêu chuẩn chuyển vị (tr.40):** theo Điều 5.2.1.
 - Tải (6.2.3): lún tức thời dùng **Sử dụng I**. Lún theo thời gian trên đất dính: chỉ tải lâu dài.
+- **Điều 6.2.4.1 Tổng quát (tr.40):** tính lún theo số liệu thí nghiệm trong phòng, hiện trường hoặc cả hai; thông số phản ánh quá trình chịu tải, trình tự thi công, phân tầng. Tính cả tổng lún và chênh lệch lún, kể cả lún theo thời gian.
 - Tổng lún, pt (9): `St = Se + Sc + Ss` (đàn hồi + cố kết + thứ cấp), mm.
 - Phân bố ứng suất đứng: Hình 4 (Boussinesq, móng dài vô hạn L > 5B và móng vuông).
 
@@ -209,7 +218,7 @@ có đặc tính hiếm → giảm hệ số Bảng 11 đi **20%**.
 
 **Ổn định tổng thể (6.2.5, tr.48):** tổ hợp Sử dụng I; theo Điều 4.1 Phần 3, Điều 5.2.3 Phần 10, Điều 6.3.4 Phần 11.
 
-**Bảng 14 — Giá trị giới hạn sức kháng cho móng nông, TTGH sử dụng (tr.49).**
+**Điều 6.2.6.1 Các giá trị giới hạn sức kháng của nền ở TTGH sử dụng (tr.48) — Bảng 14 (tr.49).**
 Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **dưới 25 mm**. Chỉ dùng cho TTGH sử dụng.
 
 | Loại vật liệu chịu lực | Độ bền chắc tại vị trí | Biên độ thông thường (MPa) | Khuyến nghị (MPa) |
@@ -310,26 +319,33 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 
 **Trường hợp đặc biệt (tr.54–59):**
 
-| Trường hợp | Công thức | pt |
-|---|---|---|
-| Cắt cục bộ, chọc thủng | `c* = 0,67·c`; `φ* = tan⁻¹(0,67·tan Φf)` | (37), (38) |
-| Móng trên hoặc gần mái dốc | `Nq = 0`; `Nc`, `Nγ` thay bằng `Ncq`, `Nγq` (Hình 10, 11) | (39) |
-| Hệ số ổn định mái dốc | `B < Hs`: `Ns = 0`; `B ≥ Hs`: `Ns = [g·γ·Hs/c] × 10⁻⁹` | (40), (41) |
-| Chiều sâu giới hạn lớp thứ hai | `Hcrit = 3·B·ln(q1/q2) / [2·(1 + B/L)]` | (42) |
-| Hai lớp không thoát nước, lớp trên cứng trên lớp dưới mềm | `Nm = (1/βm + k·sc·Nc) ≤ sc·Nc`; `βm = B·L / [2·(B + L)·Hs2]`; `k = c2/c1` | (43)–(45) |
-| Hai lớp không thoát nước, lớp mềm trên lớp cứng | `Nm` theo Hình 13; `Ncm = Nm`; `Nqm = 1,0` | — |
-| Hai lớp thoát nước | `qn = [q2 + (1/K)·c'1·cot φ'1]·e^{2[1 + (B/L)]·K·tan φ'1·(H/B)} − (1/K)·c'1·cot φ'1` | (46) |
-| | `K = (1 − sin² φ'1)/(1 + sin² φ'1)` | (47) |
-| SPT, cát | `qn = 3,2 × 10⁻⁵ · N̄160 · B · (Cwq·Df/B + Cwγ)` (bản in "3,,2") | (48) |
-| CPT, đất rời | `qn = 8,2 × 10⁻⁵ · q̄c · B · (Cwq·Df/B + Cwγ)` | (49) |
+| Điều | Trường hợp | Công thức | pt |
+|---|---|---|---|
+| 6.3.1.2.2 (tr.54) | Cắt cục bộ, chọc thủng | `c* = 0,67·c`; `φ* = tan⁻¹(0,67·tan Φf)` | (37), (38) |
+| 6.3.1.2.3 (tr.54–56) | Móng trên hoặc gần mái dốc | `Nq = 0`; hệ số thay bằng `Ncq`, `Nγq` (Hình 10, 11) ⚠ | (39) |
+| 6.3.1.2.3 | Hệ số ổn định mái dốc (Hình 10) | `B < Hs`: `Ns = 0`; `B ≥ Hs`: `Ns = [g·γ·Hs/c] × 10⁻⁹` | (40), (41) |
+| 6.3.1.2.4 (tr.56–57) | Chiều sâu giới hạn lớp thứ hai | `Hcrit = 3·B·ln(q1/q2) / [2·(1 + B/L)]` | (42) |
+| 6.3.1.2.5 (tr.57–58) | Hai lớp không thoát nước, lớp chịu lực trên lớp dính mềm yếu | `Nm = (1/βm + k·sc·Nc) ≤ sc·Nc`; `βm = B·L / [2·(B + L)·Hs2]`; `k = c2/c1` | (43)–(45) |
+| 6.3.1.2.5 | Hai lớp không thoát nước, lớp chịu lực trên lớp dính rắn | `Nm` theo Hình 13; `Ncm = Nm`; `Nqm = 1,0` | — |
+| 6.3.1.2.6 (tr.59) | Hai lớp thoát nước | `qn = [q2 + (1/K)·c'1·cot φ'1]·e^{2[1 + (B/L)]·K·tan φ'1·(H/B)} − (1/K)·c'1·cot φ'1` | (46) |
+| 6.3.1.2.6 | | `K = (1 − sin² φ'1)/(1 + sin² φ'1)` | (47) |
+| 6.3.1.3 (tr.59–60) | SPT, cát | `qn = 3,2 × 10⁻⁵ · N̄160 · B · (Cwq·Df/B + Cwγ)` (bản in "3,,2") | (48) |
+| 6.3.1.3 | CPT, đất rời | `qn = 8,2 × 10⁻⁵ · q̄c · B · (Cwq·Df/B + Cwγ)` | (49) |
 
+- 6.3.1.2.4: khi lớp thứ hai nằm trong phạm vi `Hcrit` dưới đáy móng và có tính chất khác lớp trên, tính theo 6.3.1.2.5 (không thoát nước) hoặc 6.3.1.2.6 (thoát nước). `q1` sức kháng của lớp trên giả thiết dày vô hạn; `q2` sức kháng của móng giả định cùng kích thước đặt trên lớp dưới (MPa).
+- 6.3.1.2.5: `c1`, `c2` sức kháng cắt không thoát nước lớp trên, lớp dưới (MPa); `Hs2` khoảng cách từ đáy móng tới đỉnh lớp thứ hai; `sc` theo Bảng 19; `βm` chỉ số chọc thủng. Hình 12 (tr.58) mặt cắt 2 lớp.
+- ⚠ 6.3.1.2.3 (tr.54): bản in viết "Nc và Nq được thay thế bằng Ncq và Nγq" trong khi pt (39) đã cho `Nq = 0`; theo chỉ số, hợp lý là `Nc` → `Ncq` và `Nγ` → `Nγq`. Bản in cũng định nghĩa "B = Chiều dày móng (mm)" cho pt (41), hiểu là bề rộng móng.
+- 6.3.1.3 Các phương pháp bán thực nghiệm: dựa trên thí nghiệm tại chỗ (SPT, CPT) hoặc quan sát sức kháng của lớp đất tương tự, có xét kinh nghiệm tại chỗ.
 - SPT: `N̄160` trung bình từ đáy móng tới **1,5B** dưới đáy. CPT: `q̄c` trung bình trong chiều sâu **B** dưới đáy.
 - Thí nghiệm bàn nén (6.3.1.4): AASHTO T235 và ASTM D 1194.
 
 ### E.4 Nền đá, lệch tâm, trượt (6.3.2–6.3.4, tr.60–62)
 
-- Đá (6.3.2): đánh giá theo RMR (Phụ lục C) khi không đánh giá được bằng kỹ thuật.
+- **Điều 6.3.2.1 Tổng quát (tr.60):** xét tình trạng, hướng và sự không liên tục, mức phong hóa của nền đá. Đá rắn chắc: giải tích theo cường độ nén một trục và RQD; đá kém rắn chắc: khảo sát chi tiết. Không đánh giá được độ bền chắc bằng kỹ thuật thì theo RMR (Phụ lục C).
+- **Điều 6.3.2.2 Các phương pháp bán thực nghiệm (tr.60):** đối chiếu thực nghiệm với RMR, xét kinh nghiệm địa phương.
   Ứng suất nén có hệ số của nền đá **không lớn hơn** ứng suất nén có hệ số của bê tông móng.
+- **Điều 6.3.2.3 Phương pháp giải tích (tr.61):** theo nguyên lý cơ học đá, thông số sức kháng khối đá; xét ảnh hưởng của sự không liên tục tới dạng phá hoại.
+- **Điều 6.3.2.4 Thử tải (tr.61):** có thể dùng thử tải để xác định sức kháng nén danh định của móng trên đá.
 - **Lệch tâm TTGH cường độ (6.3.3):** `e ≤ B/3` (hoặc L/3) trên nền đất; `e ≤ 0,45·B` (hoặc 0,45·L) trên nền đá.
 - **Trượt (6.3.4):**
   - pt (50): `RR = φ·Rn = φτ·Rτ + φep·Rep`; `φτ`, `φep` theo **Bảng 8**.
@@ -340,8 +356,8 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 
 ### E.5 TTGH đặc biệt và kết cấu (6.4–6.5, tr.62–63)
 
-- Kiểm sức kháng nén, lệch tâm, trượt, ổn định tổng thể; φ theo Điều 5.5.3.
-- Lệch tâm TTGH đặc biệt: theo Điều 6.5 Phần 11. Hoạt tải làm giảm lệch tâm ở Đặc biệt I: lấy **0,0**.
+- **Điều 6.4.1 Tổng quát (tr.62–63):** kiểm sức kháng nén, lệch tâm (lật), trượt, ổn định tổng thể; φ theo Điều 5.5.3.
+- **Điều 6.4.2 Các giới hạn tải trọng lệch tâm (tr.63):** theo Điều 6.5 Phần 11. Hoạt tải làm giảm lệch tâm ở Đặc biệt I: lấy **γEQ = 0,0** (bản in ghi "γ EQ").
 - Kết cấu móng (6.5): theo Phần 5. Móng lệch tâm: dùng biểu đồ ứng suất hình thang hoặc tam giác do tải có hệ số.
 
 ## F. Chuyển vị ngang và sức kháng ngang của cọc — 7.2.4, 7.3.12, Bảng 21 (tr.69–70, 92–93)
@@ -421,12 +437,12 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 - **9.1.3 Cọc siêu nhỏ trong nền đắp:** cọc xuyên qua nền đắp phải ngàm vào đất gốc tối thiểu **3000 mm**, trừ khi đất gốc bên dưới nền đắp là đá cứng hoặc là loại đất cứng khác tạo ra sức kháng chịu nén dọc trục và sức kháng lực ngang danh định theo yêu cầu tương ứng chiều sâu ngập ít hơn.
 - **9.1.4 Cọc siêu nhỏ xiên:** theo Điều 7.1.4.
 - **9.1.5 Yêu cầu thiết kế:** giải quyết các vấn đề gồm: sức kháng dọc trục danh định và kích cỡ nhóm cọc; tương tác nhóm cọc; số lượng cọc; độ ngập sâu tối thiểu (an toàn chịu lực nhổ, xói, ma sát âm, hóa lỏng, lực ngang, địa chấn); biến dạng nền móng theo tiêu chuẩn chuyển vị; sức kháng danh định của kết cấu móng cọc; độ bền dài hạn (chống ăn mòn và xuống cấp).
-- **9.1.6:** lực kéo xuống theo Điều 7.1.6.2 và Điều 11.8 Phần 3; sự nâng lên do đất trương nở theo Điều 7.1.6.3; các kết cấu liền kề theo Điều 7.1.6.4.
+- **9.1.6** (tr.118–119), áp dụng Điều 7.1.6: **Điều 9.1.6.1** lực kéo xuống theo Điều 7.1.6.2 và Điều 11.8 Phần 3; **Điều 9.1.6.2** sự nâng lên do đất trương nở theo Điều 7.1.6.3; **Điều 9.1.6.3** các kết cấu liền kề theo Điều 7.1.6.4.
 
 ### G2.3 TTGH cường độ — phần chung và viện dẫn 9.3.1–9.3.4 (tr.119–120)
 
 - **9.3.1 Phần chung:** thiết kế TTGH cường độ phải xác định: các yêu cầu về tải trọng và công năng; kích thước cọc siêu nhỏ và sức kháng dọc trục danh định; kích thước và hình dạng của nhóm cọc siêu nhỏ để cung cấp khả năng chịu lực đủ cho nền móng; chiều dài cọc siêu nhỏ để cung cấp cho hồ sơ mời thầu; độ xuyên sâu tối thiểu của cọc siêu nhỏ, khi có yêu cầu, dựa trên điều kiện thực tế và tải trọng và giá trị chôn sâu lớn nhất để đáp ứng các yêu cầu của Điều 7.6; sức kháng danh định của cọc siêu nhỏ và/hoặc nhóm cọc siêu nhỏ.
-- **9.3.2** mực nước ngầm và lực đẩy nổi → Điều 7.3.4; **9.3.3** xói → Điều 7.3.5; **9.3.4** lực kéo xuống → Điều 7.3.6.
+- **9.3.2** mực nước ngầm và lực đẩy nổi → Điều 7.3.4; **9.3.3** xói → Điều 7.3.5; **9.3.4** lực kéo xuống → Điều 7.3.6 (như bản in, soi ảnh tr.120). ⚠ Viện dẫn lệch một số: trong Phần 10, nước ngầm là Điều 7.3.5, xói là 7.3.6, lực kéo xuống là 7.3.7; 7.3.4 là thay đổi sức kháng sau khi đóng cọc. Hiểu theo nội dung: 7.3.5 / 7.3.6 / 7.3.7.
 
 ### G2.3a TTGH sử dụng — 9.2 (tr.119)
 
@@ -468,19 +484,19 @@ Chú thích (1) của bảng: xem Điều 9.1 mô tả các loại cọc siêu n
 
 - **9.3.5.3 Sức kháng mũi cọc siêu nhỏ trong đá (tr.122–123):** xem xét sự hiện diện, hướng và tình trạng các vết phân vỉa của khối đá, phong hóa và điều kiện tương tự. Đánh giá độ chắc của khối đá theo Điều 4.6.4. Cọc siêu nhỏ đặt trên đá: sức kháng mũi có thể tính theo Điều 8.3.5.4.3.
 - **9.3.5.4 Thử tải cọc siêu nhỏ (tr.123):** thử tải theo ASTM D1143 (nén) và ASTM D3689 (kéo); nên dùng phương pháp thử tải nhanh, trừ khi cần số liệu quan hệ tải–độ lún dài hạn thì dùng phương pháp tiêu chuẩn. Sức kháng dọc trục xác định theo phương pháp Davisson (Điều 7.3.8.2). Số lượng thí nghiệm theo Điều 5.5.2.2; số cọc thử phải tăng khi lớp dưới mặt đất không đồng đều. Thử tải kiểm chứng tải trọng làm việc: một cọc trong một bộ phận kết cấu phần dưới hoặc **5 %** số cọc, theo số nào lớn hơn. Hệ số sức kháng theo Bảng 13.
-- **9.3.6–9.3.9 (tr.123):** chiết giảm do hiệu ứng nhóm theo Điều 10.7.3.9 (ghi theo ảnh); sức kháng nhổ của cọc đơn theo mục 9.3.7 (đánh giá khi cọc chịu lực kéo; kiểm tra độ bền chịu kéo của kết cấu cọc và cường độ liên kết với các bộ phận liên quan); nhóm cọc theo Điều 10.7.3.11; lực ngang theo Điều 10.7.3.12; cọc trong nhóm phải chú ý cấu tạo đầu cọc ngập sâu và ngàm chặt vào bệ cọc.
+- **9.3.6–9.3.9 (tr.123):** chiết giảm do hiệu ứng nhóm theo Điều 10.7.3.9 (ghi theo ảnh); sức kháng nhổ của cọc đơn theo mục 9.3.7 (đánh giá khi cọc chịu lực kéo; kiểm tra độ bền chịu kéo của kết cấu cọc và cường độ liên kết với các bộ phận liên quan); nhóm cọc (**Điều 9.3.8** sức kháng nhổ danh định của nhóm cọc) theo Điều 10.7.3.11; lực ngang theo Điều 10.7.3.12; cọc trong nhóm phải chú ý cấu tạo đầu cọc ngập sâu và ngàm chặt vào bệ cọc.
 
 ### G2.5 Sức kháng kết cấu — 9.3.10 (tr.124–127)
 
 - **9.3.10.1:** thiết kế kết cấu theo Phần 5 (bê tông cốt thép) và Phần 6 (thép). Chiều dài có ống vách và không có ống vách của mỗi cọc được thiết kế để chịu các lực phân bố trên cọc theo độ nghiêng và khoảng cách cọc. Hệ số sức kháng kết cấu theo Bảng 14.
 - **9.3.10.2 Sức kháng nén dọc trục:** mặt cắt phía trên có ống vách phải chịu toàn bộ tải trọng tính toán; mặt cắt phía dưới không có ống vách chịu toàn bộ tải trọng trừ đi phần tải được truyền cho đất xung quanh trong chiều dài ống vách ngập trong đất cứng hoặc đá (Điều 9.3.10.4). Với cọc xuyên một lớp đất yếu phía trên, nhô lên trên mặt đất, mặt đất phần trên cọc bị sói, kéo dài qua các hang động hoặc đất có thể hóa lỏng, ảnh hưởng của bất kỳ chiều dài không được chống đỡ hai bên phải được xem xét.
   - `RC = φC·Rn` (107), `φC` hệ số sức kháng kết cấu nén dọc (Bảng 14).
-  - Đoạn có ống vách bọc: `RCC = φCC·Rn` (108); `Rn = 0,85·[0,85·f′c·Ag + fy·(Ab + Ac)]` (109). `f′c` cường độ nén quy định của vữa cọc 28 ngày tuổi; `Ag` diện tích mặt cắt vữa trong cọc (mm²); `fy` cường độ chảy tối thiểu quy định của cốt thép hoặc ống vách thép bọc ngoài, hoặc ứng suất trong thanh cốt thép/ống thép tương ứng ứng biến 0,003, lấy giá trị nhỏ hơn (MPa); `Ab` diện tích mặt cắt thanh cốt thép (mm²); `Ac` diện tích mặt cắt vỏ vách thép (mm²).
-  - Đoạn không có ống vách bọc: `RCU = φCU·Rn` (110); `Rn = 0,85·[0,85·f′c·Ag + fy·Ab]` (111); các ký hiệu như trên, không có `Ac`.
+  - Đoạn có ống vách bọc (**Điều 9.3.10.2.1**, tr.124): `RCC = φCC·Rn` (108); `Rn = 0,85·[0,85·f′c·Ag + fy·(Ab + Ac)]` (109). `f′c` cường độ nén quy định của vữa cọc 28 ngày tuổi; `Ag` diện tích mặt cắt vữa trong cọc (mm²); `fy` cường độ chảy tối thiểu quy định của cốt thép hoặc ống vách thép bọc ngoài, hoặc ứng suất trong thanh cốt thép/ống thép tương ứng ứng biến 0,003, lấy giá trị nhỏ hơn (MPa); `Ab` diện tích mặt cắt thanh cốt thép (mm²); `Ac` diện tích mặt cắt vỏ vách thép (mm²).
+  - Đoạn không có ống vách bọc (**Điều 9.3.10.2.2**, tr.125): `RCU = φCU·Rn` (110); `Rn = 0,85·[0,85·f′c·Ag + fy·Ab]` (111); các ký hiệu như trên, không có `Ac`.
 - **9.3.10.3 Sức kháng kéo dọc trục:** tương tự 9.3.10.2 (chịu toàn bộ tải kéo trừ phần truyền vào đất trong chiều dài ống vách ngập trong đất cứng).
   - Kết cấu đã nhân hệ số: `RT = φT·Rn` (112).
-  - Đoạn có ống vách bọc: `RTC = φTC·Rn` (113); `Rn = fy·(Ab + Act)` (ghi theo ảnh); `Act` diện tích mặt cắt vỏ vách thép, có xét đến chiết giảm do rãnh ren (mm²).
-  - Đoạn không có ống vách bọc: `RTU = φTU·Rn` (114); `Rn = fy·Ab` (115).
+  - Đoạn có ống vách bọc (**Điều 9.3.10.3.1**, tr.126): `RTC = φTC·Rn` (113); `Rn = fy·(Ab + Act)` (ghi theo ảnh); `Act` diện tích mặt cắt vỏ vách thép, có xét đến chiết giảm do rãnh ren (mm²).
+  - Đoạn không có ống vách bọc (**Điều 9.3.10.3.2**, tr.126): `RTU = φTU·Rn` (114); `Rn = fy·Ab` (115).
 - **9.3.10.4 Tải trọng truyền vào đất qua đoạn ống vách ngập trong đất cứng:** `Pt = φ[π·db·αb·Lp]` (116); `Lp` chiều dài phần ngập vào đất cứng của ống vách cọc siêu nhỏ (mm); `φ` theo Bảng 13 (cho sức kháng theo đất nền chịu nén hoặc nhổ của cọc đơn).
   - Nếu tải truyền vào đất xung quanh được xét để giảm tải trọng lên phần bên dưới cọc không có ống vách bọc: `Pu = Q − Pt` (117); `Q = Σ ηi·γi·Qi` là tổng lực dọc trục tính toán (N).
 - **9.3.10.5 Dính kết vữa–thép:** kiểm tra sự dính kết ống vách với vữa và chiều dài khai triển của cốt thép theo Phần 5.

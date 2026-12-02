@@ -19,16 +19,26 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
 |---|---|---|
 | `references/phan-1-yeu-cau-chung.md` | Đã soi ảnh |  |
 | `references/phan-2-3-tai-trong.md` | Đã soi ảnh | 5 |
-| `references/phan-3-dong-dat.md` | Đã soi ảnh | 1 |
+| `references/phan-2-3-tong-the-vi-tri.md` | Đã soi ảnh | 6 |
+| `references/phan-3-ap-luc-dat-va-khac.md` | Đã soi ảnh | 18 |
+| `references/phan-3-dong-dat.md` | Đã soi ảnh | 2 |
 | `references/phan-3-gio.md` | Đã soi ảnh | 1 |
 | `references/phan-3-tinh-tai-nuoc-va-va.md` | Đã soi ảnh | 1 |
 | `references/phan-3-van-dung-tai-trong.md` | Đã soi ảnh | 3 |
 | `references/phan-4-phan-bo.md` | Đã soi ảnh | 3 |
+| `references/phan-4-phan-tich.md` | Đã soi ảnh | 7 |
 | `references/phan-5-betong.md` | Đã soi ảnh | 5 |
-| `references/phan-9-mat-cau.md` | Đã soi ảnh |  |
-| `references/phan-10-coc.md` | Đã soi ảnh | 2 |
-| `references/phan-10-nen-mong.md` | Đã soi ảnh | 3 |
-| `references/phan-11-mo-tru.md` | Đã soi ảnh | 1 |
+| `references/phan-5-chi-tiet-cot-thep.md` | Đã soi ảnh | 10 |
+| `references/phan-5-du-ung-luc.md` | Đã soi ảnh | 18 |
+| `references/phan-5-loai-ket-cau.md` | Đã soi ảnh | 10 |
+| `references/phan-5-nen-keo-cat-chung.md` | Đã soi ảnh | 13 |
+| `references/phan-5-trien-khai-dac-biet.md` | Đã soi ảnh | 15 |
+| `references/phan-5-vat-lieu-ttgh.md` | Đã soi ảnh | 4 |
+| `references/phan-9-mat-cau.md` | Đã soi ảnh | 1 |
+| `references/phan-10-coc.md` | Đã soi ảnh | 10 |
+| `references/phan-10-khao-sat-tong-quat.md` | Đã soi ảnh | 6 |
+| `references/phan-10-nen-mong.md` | Đã soi ảnh | 8 |
+| `references/phan-11-mo-tru.md` | Đã soi ảnh | 2 |
 | `references/phan-11-tuong-mo-dun.md` | Đã soi ảnh |  |
 | `references/phan-11-tuong-mse.md` | Đã soi ảnh | 13 |
 | `references/phan-12-btct.md` | Đã soi ảnh | 7 |
@@ -37,8 +47,8 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
 | `references/phan-12-phu-luc-a.md` | Đã soi ảnh | 7 |
 | `references/phan-12-tong-quat.md` | Đã soi ảnh |  |
 | `references/phan-13-lan-can-tiep.md` | Đã soi ảnh |  |
-| `references/phan-13-lan-can.md` | Đã soi ảnh |  |
-| `references/phan-14-goi.md` | Đã soi ảnh | 6 |
+| `references/phan-13-lan-can.md` | Đã soi ảnh | 2 |
+| `references/phan-14-goi.md` | Đã soi ảnh | 8 |
 | `references/phan-14-khe.md` | Đã soi ảnh | 6 |
 | `references/phan-6-*.md` (51 file) | xem bảng Phần 6 | |
 
@@ -50,8 +60,8 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
 
 ### Phần 2–3
 
-- **Phần 2** — TCVN 11823-2:2017, Điều 5.2.6.2: giới hạn võng (`phan-2-3-tai-trong.md`, mục F).
-- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`). Tĩnh tải Bảng 6, va xe và tàu Điều 6.5, tải trọng nước Điều 7 (`phan-3-tinh-tai-nuoc-va-va.md`). Gió Điều 8 (`phan-3-gio.md`). Vận dụng tải: phân bố qua đất đắp, mỏi, bản mặt cầu, bộ hành (`phan-3-van-dung-tai-trong.md`). Động đất Điều 9.1–9.8 (`phan-3-dong-dat.md`).
+- **Phần 2** — TCVN 11823-2:2017: đã chép đủ Điều 2–6 (`phan-2-3-tong-the-vi-tri.md`, soi ảnh tr.6–27): thuật ngữ có số, vị trí tuyến, tịnh không (Bảng 1, Hình 1–2), khảo sát, mục tiêu thiết kế (Bảng 2 chiều cao dầm, pt 1), thủy văn, thủy lực, xói. Giới hạn võng 5.2.6.2 ở `phan-2-3-tai-trong.md`, mục F.
+- **Phần 3** — TCVN 11823-3:2017: tải trọng và hệ số tải trọng (`phan-2-3-tai-trong.md`). Tĩnh tải Bảng 6, va xe và tàu Điều 6.5, tải trọng nước Điều 7 (`phan-3-tinh-tai-nuoc-va-va.md`). Gió Điều 8 (`phan-3-gio.md`). Vận dụng tải: phân bố qua đất đắp, mỏi, bản mặt cầu, bộ hành (`phan-3-van-dung-tai-trong.md`). Động đất Điều 9.1–9.10 (`phan-3-dong-dat.md`). Áp lực đất, tải chất thêm, lực kéo xuống, nhiệt độ, co ngót, từ biến, lún, ma sát, va tàu (Điều 10–13) và Phụ lục A, B (`phan-3-ap-luc-dat-va-khac.md`, pt 22–72). Phần 3 đã chép đủ tr.1–98.
   Nguồn văn bản: https://github.com/chieund/tcvn-thiet-ke-cau-duong/blob/main/tcvn-11823-2017/pdf/phan-03-tai-trong-va-he-so-tai-trong.pdf
 
 ### Phần 4
@@ -63,6 +73,7 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
   - Kiểm tra mặt cắt cứng dầm biên có vách ngăn (tr.47): Phần 4 chỉ nêu yêu cầu, không in công thức.
     `distribution.rigid_exterior_g()` cho giá trị chặn dưới theo tĩnh học của giả thiết đó.
     Khi trích vào hồ sơ, ghi rõ nguồn diễn giải.
+  - Phân tích (`references/phan-4-phan-tich.md`): khuếch đại mô men δb/δs (5.3.2.2), dải tương đương Bảng 3 (6.2.1), cống hộp đắp nông (6.2.10), cáp văng E_MOD (6.3.7), động đất Bảng 14–16 (7.4), pt 1–13, 21–25.
 
 ### Phần 5
 
@@ -76,12 +87,13 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
   - Lực cắt (Điều 8.3, tr.60–72): 4 phương pháp 8.3.4.1, 8.3.4.2(a), 8.3.4.2(b) Bảng 4, 8.3.4.3 Vci–Vcw. Lệnh `shear` và `mcr`.
   - Đã soi 7 điểm đối chiếu ngẫu nhiên. Sai lệch thuật ngữ ở mục A (φ) đã sửa theo bản in. Xem `references/phan-5-betong.md`, mục K.
   - Đợt 4 (`references/phan-5-betong.md`, mục L): Bảng 5 trọn ô (lệnh `shear --method general-b --sxe`), xoắn 8.3.6 pt 92–94, ma sát cắt 8.4 pt 95–104, giả thiết 7.2.1.
-  - Bản in không có đường cong σ–ε bằng số (7.2.1). CHƯA khóa: 8.5, 8.6.
-  - Hỏi tới đâu soi bản in tới đó.
+  - Bản in không có đường cong σ–ε bằng số (7.2.1).
+  - Đợt 5 (2026-12-02), đã soi ảnh toàn bộ tr.15–193: vật liệu, TTGH, chống-và-giằng (`phan-5-vat-lieu-ttgh.md`); cốt thép vỏ, cột, ép mặt, ngưỡng xoắn (`phan-5-nen-keo-cat-chung.md`); 8.5–9.5 phân đoạn và mất mát DƯL (`phan-5-du-ung-luc.md`); Điều 10 chi tiết cốt thép (`phan-5-chi-tiet-cot-thep.md`); Điều 11–13 triển khai, nối, lớp bảo vệ, dầm cao, đế móng, cọc (`phan-5-trien-khai-dac-biet.md`); Điều 14 và Phụ lục A (`phan-5-loai-ket-cau.md`). Phần 5 đã chép đủ pt 1–219.
+  - Mục J `phan-5-betong.md` đã sửa theo ảnh: pt 68–69 và pt 73 không có căn (0,125·f'c, 0,25·f'c), pt 71 dùng Aps·fps, pt 75 có sinα.
 
 ### Phần 6 — TCVN 11823-6:2017
 
-Chưa khóa đầy đủ: Điều 13.7.3 trở đi và phần cuối 14.2.8.5 (tr.191–198), 14.2.9 trở đi (tr.201–203), Phụ lục A3.3, A4. Phụ lục C: sơ đồ chưa số hóa.
+Đã chép đủ Điều 4–15 và Phụ lục A, B, D (đã soi ảnh). Bản in không có Điều 13.7.3 (Điều 13.7 chỉ gồm 13.7.1–13.7.2). Phụ lục C: các sơ đồ khối C4 chỉ ghi tên, trang và Điều được minh họa, chưa số hóa nội dung từng ô.
 Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `steel-negative` (Điều 10.8). Các trang dùng cho hai lệnh này đã soi lại ảnh; cách đọc lỗi in ghi ở `LOI-IN.md`.
 
 | Đợt | Điều khoản | File | Đối chiếu | ⚠ |
@@ -116,14 +128,14 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 | 28 | Điều 12.2.2.2–12.2.2.3 đầu | `references/phan-6-thep-28-ong-tron-khong-lien-hop.md` | Đã soi ảnh |  |
 | 29 | Điều 12.2.2.3 cuối, 12.2.2.4, 12.2.2.5 đầu | `references/phan-6-thep-29-ong-tron-thep-tgoc.md` | Đã soi ảnh | 1 |
 | 30 | Điều 12.2.2.1 phần oằn xoắn, 12.2.2.5–12.2.2.7 | `references/phan-6-thep-30-thep-hinh-u-goc.md` | Đã soi ảnh | 4 |
-| 31 | Điều 12.2.2.7 cuối, 12.2.3.1–12.2.3.3 đầu | `references/phan-6-thep-31-thep-boc-be-tong-cfst.md` | Đã soi ảnh | 2 |
+| 31 | Điều 12.2.2.7 cuối, 12.2.3.1–12.2.3.3 đầu | `references/phan-6-thep-31-thep-boc-be-tong-cfst.md` | Đã soi ảnh | 3 |
 | 32 | Điều 12.3, 13.1, 13.2.1–13.2.1.1 đầu | `references/phan-6-thep-32-lien-ket-cat-lien-hop.md` | Đã soi ảnh |  |
 | 33 | Điều 13.2.1.1–13.2.4.1 | `references/phan-6-thep-33-bulong-ma-sat.md` | Đã soi ảnh |  |
 | 34 | Điều 13.2.4.2–13.2.8 | `references/phan-6-thep-34-lo-bulong-khoang-cach.md` | Đã soi ảnh | 1 |
 | 35 | Điều 13.2.8 cuối–13.2.11 | `references/phan-6-thep-35-ep-mat-bulong-keo-cat.md` | Đã soi ảnh | 1 |
 | 36 | Điều 13.2.12, 13.3.1–13.3.4 | `references/phan-6-thep-36-bulong-neo-han.md` | Đã soi ảnh |  |
 | 37 | Điều 13.3.5–13.3.7, 13.4, 13.5, 13.6.1.1–13.6.1.2 | `references/phan-6-thep-37-han-goc-cat-khuon.md` | Đã soi ảnh |  |
-| 38 | Điều 13.6.1.3–13.6.1.4 | `references/phan-6-thep-38-moi-noi-cau-kien-nen.md` | Đã soi ảnh | 1 |
+| 38 | Điều 13.6.1.3–13.6.1.4 | `references/phan-6-thep-38-moi-noi-cau-kien-nen.md` | Đã soi ảnh | 3 |
 | 39 | Điều 13.6.1.4.3 cuối, 13.6.1.5, 13.6.2, 13.7.1–13.7.2 | `references/phan-6-thep-39-moi-noi-ban-canh.md` | Đã soi ảnh |  |
 | 40–46 | Mỏi Điều 6.1 | `references/phan-6-mo.md` | Đã soi ảnh |  |
 |  | Bảng 3 phần 1–3 | `references/phan-6-mo-bang3.md` | Đã soi ảnh |  |
@@ -140,11 +152,11 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 
 ### Phần 9
 
-- **Phần 9** — TCVN 11823-9:2017 (`references/phan-9-mat-cau.md`). Đã khóa 7.1–7.6 và 8.1–8.5. Chưa khóa: các hình ngoài Hình 1–3.
+- **Phần 9** — TCVN 11823-9:2017 (`references/phan-9-mat-cau.md`). Đã khóa Điều 4–6, 7.1–7.6 và 8.1–8.5. Các hình ngoài Hình 1–3 là sơ đồ, không số hóa.
 
 ### Phần 10
 
-- **Phần 10** — TCVN 11823-10:2017 (đợt 1 và 2, `references/phan-10-nen-mong.md`).
+- **Phần 10** — TCVN 11823-10:2017 (`references/phan-10-nen-mong.md`, `references/phan-10-coc.md`, `references/phan-10-khao-sat-tong-quat.md`).
   - φ theo đất nền: Bảng 8 móng nông (tr.32), Bảng 9 cọc đóng (tr.33–34), Bảng 10 cọc khoan nhồi (tr.36, giảm 20% cho móng một cọc), Bảng 11–12 cọc siêu nhỏ (tr.37).
   - TTGH đặc biệt (5.5.3, tr.37).
   - Sức kháng cọc đóng (Điều 7.3.8, tr.73–88): Davisson pt 55, FHWA pt 56, ENR pt 57, α–β–λ pt 62–65, Nordlund pt 66–67, SPT pt 68–70, CPT pt 71–72.
@@ -152,11 +164,11 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Cọc khoan nhồi (Điều 8.3.5, tr.106–111): α/Nc pt 85–89, β/N60 pt 90–95, đá pt 96–100, Bảng 22 αE.
   - Móng nông Điều 6 (tr.38–63): B', L' pt 8, lún pt 9–26 (Bảng 13), Bảng 14, qn pt 27–49 (Bảng 17–20), lệch tâm, trượt pt 50–51.
   - Sức kháng ngang 7.2.4, 7.3.12, Bảng 21 Pm (tr.70). Phụ lục B tham khảo: IGM pt B1–B40.
-  - Đã ghi 19 sai lệch và lỗi in (`references/phan-10-nen-mong.md`, mục H). Đáng chú ý: 8.3.5 dẫn nhầm "Bảng 12"; pt (16)–(18) thiếu Ccε/log; pt (28) in Cwq thay Cwγ; Phụ lục B (B3)–(B5) nghi sai đơn vị.
+  - Sai lệch và lỗi in ghi ở `LOI-IN.md`. Đáng chú ý: 8.3.5 dẫn nhầm "Bảng 12"; pt (16)–(18) thiếu Ccε/log; pt (28) in Cwq thay Cwγ; Phụ lục B (B3)–(B5) nghi sai đơn vị.
   - Đợt 3: lún nhóm cọc 7.2.3.1–7.2.3.2 (pt 52–54, Hình 15–16 mô tả, `references/phan-10-nen-mong.md`, mục G).
   - Đợt 6: Phụ lục A (tham khảo, động đất: pt A1, Hình A1–A9). Đợt 5: Phụ lục C phân loại RMR (Bảng C1–C3). Đợt 4: Điều 9 cọc siêu nhỏ (pt 103–117, Bảng 10.9.3.5.2-1 αb). Hệ số sức kháng Bảng 13–14 của Điều 9 không có trong bản in: không dùng (`references/phan-10-nen-mong.md`, mục G2.6).
-  - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). Phần 10 đã khóa đủ Điều 5–9 và Phụ lục A–C; Phụ lục A chỉ có mục tham khảo.
-  - Chưa khóa theo mục lục: 4.6.2.3, 4.6.5, 5.2.4, 5.5.2.1, 5.5.2.3, 5.5.2.4, 5.5.3.1, 6.1.7, 6.1.8, 6.2.4.1, 6.3.1.3, 6.3.2.1, 6.3.2.2, 6.3.2.4, 6.4.1, 6.4.2, 7.1.6.1.
+  - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). Phần 10 đã khóa đủ Điều 4–9 và Phụ lục A–C; Phụ lục A chỉ có mục tham khảo.
+  - Đợt 7 (2026-12-02): đã lấp đủ mục lục, soi ảnh. Điều 4–5 (khảo sát, Bảng 1–7, pt 1–7) ở `phan-10-khao-sat-tong-quat.md`; Điều 7.1–7.7 và 8.1–8.4 ở `phan-10-coc.md`. Sửa theo ảnh: pt (55) `B/2,5` (bản ghi cũ 5,2·B), Bảng 9 lệch dòng (⚠), pt (96)–(97) `qs/pa`.
 
 ### Phần 11
 
@@ -166,8 +178,8 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Trụ (Điều 7), tường hẫng (Điều 8), tường neo (Điều 9, pt 6).
   - Tường MSE (Điều 10): kích thước, ổn định ngoài và trong, ăn mòn, Bảng 2–4, động đất pt 17–34.
   - Tường mô đun (Điều 11).
-  - Đã ghi 13 lỗi in (`references/phan-11-mo-tru.md`, mục I). Chưa số hóa Hình 1–19. Chưa có lệnh script.
-  - Còn thiếu theo mục lục: 6.1.5.1, 6.1.5.2, 9.5.3, 10.6.3.1. Hình 1–19 chưa số hóa.
+  - Lỗi in ghi ở `LOI-IN.md`. Chưa số hóa Hình 1–19. Chưa có lệnh script.
+  - Đợt 7 (2026-12-02): đã lấp đủ mục lục (4.2, 6.1.5, 6.2.1, 8.3, 8.5.1, 8.6, 9.3.2, 9.5, 9.6, 10.4), soi ảnh.
 
 ### Phần 12
 
@@ -175,7 +187,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 
 ### Phần 13
 
-- **Phần 13** — TCVN 11823-13:2017 (`references/phan-13-lan-can.md`, `references/phan-13-lan-can-tiep.md`). Đã khóa 7.2–11. Còn thiếu theo mục lục: 7.3.2.2 (chưa đối chiếu nội dung). Hình 10 là sơ đồ, chưa số hóa.
+- **Phần 13** — TCVN 11823-13:2017 (`references/phan-13-lan-can.md`, `references/phan-13-lan-can-tiep.md`). Đã khóa Điều 6–11 (gồm 7.1, 7.3.1–7.3.2.2, soi ảnh). Hình 4–5 là đồ thị, chỉ đọc gần đúng; Hình 10 là sơ đồ, chưa số hóa.
 
 ### Phần 14
 
@@ -184,9 +196,9 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Gối: φ = 1,0, Bảng 4, lực ngang và mô men pt 12–17.
   - PTFE Bảng 5–6, mặt trượt cong pt 20–25, gối chậu pt 26–37.
   - Gối cao su phương pháp B pt 38–68 và phương pháp A pt 69–84, Bảng 7. Đồng thiếc Bảng 8, gối đĩa, dẫn hướng, tấm đệm.
-  - Đã ghi 15 lỗi in (`references/phan-14-goi.md`, mục H). Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
-  - Chưa khóa theo mục lục: 5.1.1, 5.1.3, 5.6.7, 5.6.9.1–5.6.9.3, 6.5.1, 7.2.6.1, 7.2.6.2, 7.4.5.1.
+  - Lỗi in ghi ở `LOI-IN.md`. Nghiêm trọng: pt (38) in (L − W), pt (59) mất mẫu số, pt (18) thiếu W·D1. Chưa có lệnh script.
+  - Đợt 7 (2026-12-02): đã lấp đủ mục lục Điều 5–7, soi ảnh.
 
-### Còn thiếu theo mục lục (Phần 2–5)
+### Phủ mục lục
 
-- **Phần 2, 3, 4, 5 — còn thiếu theo mục lục:** Phần 2 (22 mục), Phần 3 (22; đã khóa thêm Điều 5.1, 6.1.2.6, 6.1.3.3–6.1.7, 6.5, 7, 8, 9.1–9.8; còn Điều 9.9–9.10 và phần sau của 6.1.3.3), Phần 4 (36), Phần 5 (25). Phạm vi các phần này chỉ gồm những điều đã ghi ở trên; các mục còn lại chưa đối chiếu.
+Kiểm bằng số Điều (đợt 7, 2026-12-02): mọi Điều/tiểu mục của Phần 2–6 và 9–14 đã có trong file tham chiếu, trừ Điều 3 thuật ngữ (chỉ chép thuật ngữ có số liệu). Vài tiểu mục (ví dụ Phần 5 Điều 14.2.2.x, 14.2.3.x, 14.5.x; Phần 6 Điều 10.8.1.x) nằm dưới đề mục cha hoặc dải Điều, không ghi riêng số. Mọi phương trình đánh số của các Phần cũng đã có.

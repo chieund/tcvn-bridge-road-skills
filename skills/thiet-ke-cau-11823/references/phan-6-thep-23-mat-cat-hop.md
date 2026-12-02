@@ -4,7 +4,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 23 khóa: Điều 11.1 (tổng quát mặt cắt hộp, 11.1.1 xác định ứng suất, 11.1.2 gối, 11.1.3 liên kết bản cánh–thành hộp, 11.1.4 lỗ kiểm tra), Điều 11.2 (giới hạn tỷ lệ mặt cắt hộp, pt 208–212, Điều 11.2.3 hạn chế mặt cắt nhiều hộp), Điều 11.3 (khả năng thi công, pt 213–217), Điều 11.4–11.5 (tổng quát TTGH sử dụng, mỏi).
 > Đợt 1–22: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-22-suon-tang-cung-doc.md`.
-> CHƯA khóa: Điều 11.6 (TTGH cường độ, tr.142–), Điều 11.7–11.11, Điều 12–14, Điều 6.1 (mỏi, tr.36–59).
+> Phần tiếp theo: Điều 11.6–11.7, 11.8.1 ở `phan-6-thep-24-hop-uon-duong.md`. Các Điều khác: xem bản đồ Phần 6 ở mục J.
 > Đã soi ảnh: tr.137 (pt 207 và 135 MPa), tr.139–141 (pt 210–217, giới hạn hình học 11.2.3, 11.3, 11.4, 11.5). Pt 208–209 (tr.138) vẫn chép từ text.
 
 ## A. Tổng quát — Điều 11.1 (tr.136–137)
@@ -66,11 +66,11 @@ B.4 Ứng suất uốn ngang do biến dạng vặn mặt cắt phải xét khi 
 
 F.1 Thành hộp (Điều 11.2.1.1, tr.138): thành hộp có thể thẳng đứng hoặc xiên. Độ xiên của thành hộp so với mặt phẳng vuông góc đáy hộp không nên vượt **1/4**. Với thành xiên, kích thước xiên dùng để kiểm tra mọi yêu cầu thiết kế. Bản thành nối vào chính giữa bản cánh trên trong dầm lòng máng.
 
-F.2 Thành hộp không có sườn tăng cứng dọc, pt (208) (tr.138). Chép từ text:
+F.2 Thành hộp không có sườn tăng cứng dọc (Điều 11.2.1.2), pt (208) (tr.138). Đã soi ảnh:
 
 `D / tw ≤ 150` (pt 208)
 
-F.3 Thành hộp có sườn tăng cứng dọc, pt (209) (tr.138). Chép từ text:
+F.3 Thành hộp có sườn tăng cứng dọc (Điều 11.2.1.3), pt (209) (tr.138). Đã soi ảnh:
 
 `D / tw ≤ 300` (pt 209)
 
@@ -128,8 +128,17 @@ H.1 Điều 11.4 (TTGH sử dụng): áp dụng Điều 6.10.4 (trừ khi quy đ
 
 H.2 Điều 11.5 (mỏi và nứt gãy): áp dụng Điều 10.5 trừ khi quy định khác. Khi tính mỏi neo chống cắt, áp dụng Điều 11.10 khi thích hợp. Không áp dụng quy định mỏi của neo chống cắt trong Điều 10.10.3.
 
-## J. Chưa khóa (đợt sau)
+## J. Phần tiếp theo
 
-- Điều 11.6 (TTGH cường độ, tr.142–), 11.7 (uốn dương), 11.8 (uốn âm), 11.9 (cắt), 11.10 (neo), 11.11 (sườn tăng cứng).
-- Điều 12 (tr.152–166), Điều 13 (tr.167–191), Điều 14 (tr.192–202).
-- Điều 6.1 (mỏi, tr.36–59).
+- Điều 11.6–11.7, 11.8.1 ở `phan-6-thep-24-hop-uon-duong.md`.
+- Bản đồ Phần 6 (Điều → file):
+  - Điều 4.1–4.2, 5.4.2, 5.5: `phan-6-thep-01-vat-lieu-chot-phi.md`. Điều 4.3–5.3: `phan-6-thep-02-bulong-dinh-neo-vat-lieu.md`.
+  - Điều 6.1 (mỏi): `phan-6-mo.md`, `phan-6-mo-bang3.md`, `phan-6-mo-bang3-tiep.md`, `phan-6-mo-xoan.md`. Điều 6.2, 7.1–7.5: `phan-6-thep-03-tiet-dien-vach-khung-giang.md`.
+  - Điều 7.6–8.2.1: `phan-6-thep-04-chot-uon-nhiet.md`. Điều 8.2.2–8.7: `phan-6-thep-05-uon-cat-tru-keo-bulong.md`.
+  - Điều 9.1–9.4.1.1: `phan-6-thep-06-nen-doc-truc.md`. 9.4.1.2–9.4.1.3: `phan-6-thep-07-on-dinh-xoan.md`. Bảng 10, 9.4.2.1: `phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md`. Bảng 11, 9.4.2.2: `phan-6-thep-09-be-rong-ban-hieu-k-b.md`. 9.4.3–9.5: `phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md`. 9.6: `phan-6-thep-11-ong-cft.md`.
+  - Điều 10.1–10.12: `phan-6-thep-12-uon-chu-i-tiet-dien.md` đến `phan-6-thep-22-suon-tang-cung-doc.md` (10.1.1–10.1.6: -12; 10.1.6–10.1.10.2: -13; 10.2–10.3.4.1: -14; 10.3.4.2–10.6.2.3: -15; 10.6.2.3–10.7: -16; 10.8.1–10.8.2.3: -17; 10.8.3–10.9.3.2: -18; 10.9.3.2–10.10.1.2: -19; 10.10.1.3–10.10.4.3: -20; 10.11.1–10.11.2.4.2: -21; 10.11.3, 10.12: -22).
+  - Điều 11 (mặt cắt hộp): `phan-6-thep-23-mat-cat-hop.md` đến `phan-6-thep-26-hop-ban-keo-neo.md`.
+  - Điều 12: `phan-6-thep-27-uon-cat-cuong-do-ong.md` đến `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3: `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+  - Điều 13: `phan-6-thep-32-lien-ket-cat-lien-hop.md` đến `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối: `phan-6-quy-dinh-ket-cau.md`.
+  - Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+  - Phụ lục A–D: `phan-6-phu-luc-a.md`, `phan-6-phu-luc-b.md`, `phan-6-phu-luc-c.md`, `phan-6-phu-luc-d.md` (bản đồ: `phan-6-phu-luc.md`).

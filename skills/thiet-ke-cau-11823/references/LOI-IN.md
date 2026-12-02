@@ -9,6 +9,26 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 3. **Danh mục tài liệu viện dẫn, tr.5:** ghi "TCVN 4954:05" (in thiếu định dạng năm). Ghi nhận.
 4. **Điều 4.3 và 4.4, tr.9–10:** dấu "≥" và "=" đứng sai dòng trong bản in (ví dụ "ηD ≥ 1,05" và "= 1,00"); nội dung đọc được rõ theo ảnh. Ghi nhận.
 
+## `phan-10-coc.md`
+
+1. **Điều 8.3.7.2, pt (102) (tr.114), đã soi ảnh:** in `Au = π(Dp² − Dp)/4`, sai thứ nguyên; hợp lý `Au = π(Dp² − D²)/4`.
+2. **Điều 8.3.7.2 (tr.114), đã soi ảnh:** φup "quy định trong Bảng 12" — cùng sai lệch Bảng 12/Bảng 10 như 8.3.5.
+3. **Điều 7.3.8.2, pt (55) (tr.74), đã soi ảnh:** in `sf = QL/AE + B/2,5`; với B (mm) thì B/2,5 = 0,4B, vô lý. Hệ số giữ từ dạng AASHTO (B ft, sf inch); đổi sang mm là `+ B/30`. Bản ghi cũ "5,2·B" sai so với ảnh, đã sửa.
+4. **Pt (94) (tr.109), đã soi ảnh:** vế trái in `σ'v/pa`; câu dẫn nói ứng suất tiền cố kết, hiểu là `σ'p/pa`.
+5. **Điều 8.1.5, 8.3.6.2 (tr.99, 113), đã soi ảnh:** φ cọc khoan "theo Bảng 12" — cùng lỗi Bảng 12/Bảng 10 như 8.3.5.
+6. **Điều 8.3.7.2 (tr.114), đã soi ảnh:** dẫn 8.3.3 (Xói) cho sức kháng thành bên; nội dung đúng ở 8.3.5.
+7. **Điều 8.3.8 (tr.115), đã soi ảnh:** dẫn "Điều 7.3.1.2" (không tồn tại), hiểu là 7.3.12.
+8. **Điều 8.3 (tr.105), đã soi ảnh:** thiếu tiêu đề 8.3.1.
+9. **Điều 8.4 (tr.116), đã soi ảnh:** dẫn "Điều 5.3" cho hệ số φ; đúng là 5.5.3.
+
+## `phan-10-khao-sat-tong-quat.md`
+
+1. **Bảng 6 (tr.27), đã soi ảnh:** ba cột con dưới "Mô đun đàn hồi (MPa10³)" không có tiêu đề; hiểu là Lớn nhất / Nhỏ nhất / Trung bình.
+2. **Bảng 5 (tr.27), đã soi ảnh:** công thức Yang dùng `Eg` nhưng chú thích chỉ định nghĩa `ER`.
+3. **Điều 4.6.4 (tr.22), đã soi ảnh:** mb, s, a ghi đơn vị "(MPa)" trong khi không thứ nguyên.
+4. **Bảng không đánh số "Cấp của đá" (tr.20), đã soi ảnh:** không tên bảng, không câu dẫn, có chữ "to" tiếng Anh.
+5. **Điều 5.5.2.2 (tr.31), đã soi ảnh:** dẫn "Điều 10.5.5.2" (số AASHTO).
+
 ## `phan-10-nen-mong.md`
 
 1. **8.3.5 tr.106:** dẫn φqp, φqs theo "Bảng 12" — Bảng 12 là hệ số kết cấu **cọc siêu nhỏ**
@@ -34,6 +54,9 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 17. **Phụ lục B (B9) tr.144:** mẫu số in `1 − µb` (đúng ra `νb`); (B9)–(B10) dùng `L`, (B16) dùng `D` cho cùng chiều sâu ngàm. Dòng thừa "D13" dưới (B13).
 18. **Phụ lục B (B36), (B39), (B40) tr.148:** `faa` **không định nghĩa**; (B38) có dấu "−" thừa trước ngoặc nhọn; (B37) dùng `kf`, (B40) dùng `Kf`.
 19. **Phụ lục B tr.146:** "điểm (Qc1, wc1) trên Hình B1" — đường cong ở **Hình B2**.
+20. **Điều 9.3.2–9.3.4 (tr.120), đã soi ảnh:** viện dẫn lệch một số: nước ngầm dẫn "7.3.4", xói "7.3.5", kéo xuống "7.3.6"; trong Phần 10 các mục này là 7.3.5 / 7.3.6 / 7.3.7 (7.3.4 là thay đổi sức kháng sau đóng cọc).
+21. **Bảng 9 tiếp (tr.34), đã soi ảnh:** cột φ lệch một dòng. Nguyên văn: Nordlund 0,3, SPT 0,5, CPT 0,45, dòng "mũi cọc tựa trên đá" không có số. Hiểu dời một dòng: 0,45 / 0,30 / 0,50 / đá 0,45.
+22. **Điều 6.3.1.2.3 (tr.54), đã soi ảnh:** in "Nc và Nq được thay bằng Ncq và Nγq", hợp lý là Nc và Nγ; pt (41) định nghĩa "B = Chiều dày móng", hiểu là bề rộng.
 
 ## `phan-11-mo-tru.md`
 
@@ -50,6 +73,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 11. **10.10.2, tr.66:** "**P_H1 = 4,38 N** trên mỗi mm dài của tường" — thiếu đơn vị N/mm trong câu, nhưng đơn vị đúng là N/mm theo ngữ cảnh "trên mỗi mm dài".
 12. **10.2.3.1, tr.32 (đã soi ảnh):** ảnh in rõ "Tấm mặt tường cứngbằng bê tông và thép", chỉ dính chữ "cứngbằng". Chữ vỡ font trong bản ghi cũ là lỗi của text trích.
 13. **10.6.2.1, tr.41, pt (8):** công thức in dính `Tmax = σHSV(8)`; đọc là `T_max = σ_H S_V`, số (8) là số phương trình.
+14. **Điều 6.1.1 (tr.16), đã soi ảnh:** đề mục in "1.1 Tổng quát" ngay sau 6.1 và trước 6.1.2 — hiểu là 6.1.1.
 
 ## `phan-11-tuong-mse.md`
 
@@ -171,6 +195,8 @@ Các mục 3–7, 12–13 của `phan-11-mo-tru.md` ở trên cũng thuộc tư�
 4. **Điều 8.2, tr.27:** ghi "Ngoài ra ... tải trọng tập trung 890 N" và pt (30) `PLL = 890 + 0,73·L`. Khớp nhau. Không lỗi.
 5. **Điều 8.1, tr.26:** "quả cầu đường kính 150 mm" và "200 mm" khớp hình học; không lỗi.
 6. **Điều 7.3.4.1, tr.18–19:** định nghĩa `Mc` và `Lc` đã đối chiếu ảnh tr.19 (xem `phan-13-lan-can-tiep.md`).
+7. **Điều 7.3.3, pt (1) (tr.17), đã soi ảnh:** `He = G − 12WB/(2Ft)`; với mm, N hệ số 12 thừa (sót từ hệ Anh); hợp lý `He = G − WB/(2Ft)`.
+8. **Điều 7.3.3, pt (1) (tr.17), đã soi ảnh:** Ft dẫn "Bảng 3"; Phần 13 không có Bảng 3, Ft ở Bảng 2.
 
 ## `phan-14-goi.md`
 
@@ -195,6 +221,8 @@ Các mục 3–7, 12–13 của `phan-11-mo-tru.md` ở trên cũng thuộc tư�
 13. **Bảng 6, tr.40:** chỉ in hàng 20 °C. Bản in không có hệ số ma sát cho nhiệt độ thấp.
 14. **Mục lục, tr.3–6:** tiêu đề 4.2.2.1, 5.6.9.x, 7.2.3.2, 7.4.5.x, 7.5.3.x, 7.6.3.x in lỗi font (mất dấu). Nội dung trang không ảnh hưởng.
 15. **5.6.9.7.2, tr.30:** danh sách ký hiệu in `SWbo` (thiếu "t") cho `S_Wbot`, và `Dsb` cho `d_sb`.
+16. **Điều 7.8.1 (tr.60), đã soi ảnh:** in "kích thước … phải được định sao cho các bộ phận kim loại có tiếp xúc chặt chẽ để chuyển vị hoặc sự xoay thêm sẽ không xảy ra" — theo chữ là yêu cầu tiếp xúc cứng chặn chuyển vị, ngược mục đích gối đĩa và ý 7.4.3. Hiểu là kích thước sao cho không xảy ra tiếp xúc cứng kim loại–kim loại cản chuyển vị hoặc xoay thêm.
+17. **Điều 7.1.2 (tr.36), đã soi ảnh:** thép M270M ghi "cấp 250, 345 hoặc 395W"; không có cấp 395W, các Điều 7.4.2, 7.8.2, 7.9.3 ghi 345W — hiểu là 345W.
 
 ## `phan-14-khe.md`
 
@@ -208,6 +236,118 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 
 1. **Bảng 3 Phần 3, dòng Đặc biệt I (tr.16), đã soi ảnh:** cột DC/DW/EH… ghi "1,0" thay vì γp như AASHTO LRFD. Giữ nguyên bản in.
 2. **Điều 6.1.6 Phần 3 (tr.27), đã soi ảnh:** "đường bộ hành rộng hơn 600m"; theo ngữ cảnh phải là 600 mm.
+
+## `phan-2-3-tong-the-vi-tri.md`
+
+1. **Điều 5.2.6.3, pt (1) (tr.18), đã soi ảnh:** in `Las/D ≤ √(345/Fyc)`, thiếu hệ số đứng trước; với Fyc ≥ 345 MPa thì D ≥ Las, vô lý và mâu thuẫn giới hạn 25 ngay trên. Hiểu là `Las/D ≤ 25·√(345/Fyc)`.
+2. **Điều 5.2.6.3 (tr.18), đã soi ảnh:** "giới hạn chảy tối thiểu … là 485 hoặc nhỏ hơn" thiếu đơn vị, hiểu là MPa.
+3. **Điều 5.2.6.3 (tr.18), đã soi ảnh:** dẫn "Điều 6.10.1.3" (số AASHTO); trong TCVN 11823-6 là Điều 10.1.3 Phần 6.
+4. **Điều 2, thuật ngữ "Lũ hỗn hợp" (tr.7), đã soi ảnh:** đánh số "1.16", đúng thứ tự là 2.16.
+
+## `phan-3-ap-luc-dat-va-khac.md`
+
+1. **Điều 10.1 / 10.5.2 (tr.48, 50), đã soi ảnh:** đoạn về thoát nước in lặp hai lần; lần ở 10.1 dẫn "Phần 9", lần ở 10.5.2 dẫn "Phần 11" — Phần 11 hợp lý hơn.
+2. **Điều 10.5.4, bảng R trong Hình 7 (tr.53), đã soi ảnh:** hàng φf = 45, cột δ/φf = −0,2 in .339 (lặp số cột −0,3); Hình 8 (tr.54) in .276, theo dãy số .276 đúng.
+3. **Điều 10.5.6 (tr.56), đã soi ảnh:** "5,5 □10⁻⁶ MPa của chiều cao tường", ký tự lỗi font; hiểu là 5,5×10⁻⁶ MPa trên mỗi mm chiều cao.
+4. **Điều 10.5.6, Hình 9–15 (tr.57–63), đã soi ảnh:** ℓ, Sm, Su dùng trong hình nhưng chú dẫn chỉ định nghĩa b.
+5. **Điều 10.5.7.1, pt 31–32 (tr.63–64), đã soi ảnh:** công thức in `Pa`, `γ's`; danh sách ký hiệu in `pa`, `γs`.
+6. **Điều 10.5.7.2.2 (tr.65), đã soi ảnh:** lời văn dẫn "Hình16", hình đúng cho trường hợp này là Hình 17.
+7. **Điều 10.5.7.2.2, pt 36 (tr.65), đã soi ảnh:** hằng số 0,048 không có đơn vị, đứng cạnh 5,14·Sub (MPa).
+8. **Điều 10.5.7.2 (tr.65), đã soi ảnh:** không quy định khoảng 4 < Ns < 6.
+9. **Điều 10.6.2, pt 40 (tr.70), đã soi ảnh:** câu dẫn in "dải tải trọng tập trung", trong khi Hình 24 là một tải tập trung đơn.
+10. **Điều 10.6.2, pt 42–43 (tr.72), đã soi ảnh:** X₂ định nghĩa là "chiều dài đường tải trọng", nhưng trong công thức là khoảng cách tới đầu xa của tải.
+11. **Điều 10.6.3, Hình 27 (tr.74–75), đã soi ảnh:** đơn vị các đại lượng không ghi.
+12. **Điều 11.3, Bảng 25 (tr.80), đã soi ảnh:** bảng ghi T₃ = +3, lời văn ghi T₃ = 0 °C trừ khi có nghiên cứu hiện trường (≤ 3 °C); bảng không ghi đơn vị.
+13. **Điều 13.3 / 13.5 (tr.82–83), đã soi ảnh:** Điều 13.3 có 3 loại cầu nhưng AF chỉ cho 2 loại; thiếu AF cho "cầu quan trọng".
+14. **Điều 13.5.4, pt 58 (tr.87), đã soi ảnh:** in `PC = 0,111(0,1 − H/P)`, cho giá trị âm và gián đoạn với pt 57; hiểu là `0,111(1 − H/P)`.
+15. **Phụ lục B, Bảng B1 (tr.98), đã soi ảnh:** in "0,01εc", lời văn tr.97 ghi εc = 0,01.
+16. **Phụ lục B (tr.96), đã soi ảnh:** tiêu đề ghi "(Quy định)" nhưng nội dung dùng lời "khuyến nghị".
+
+## `phan-3-dong-dat.md`
+
+1. **Điều 9.9.4.3.3 Bước 4 (tr.45), đã soi ảnh:** in "nếu lực cắt… **không vượt quá** 10%… quay trở lại bước 3" — điều kiện lặp ngược nghĩa; phải lặp khi chênh lệch > 10%.
+
+## `phan-4-phan-tich.md`
+
+1. **Điều 5.3.2.2.2, pt (4) (tr.25), đã soi ảnh:** vế trái in "δb", trùng pt (3); theo ngữ cảnh (ΣPu, ΣPe, khung không giằng) là δs.
+2. **Điều 5.3.2.2.3, Bảng 2 (tr.27), đã soi ảnh:** ô "Vòm 2 khớp, tên/nhịp 0,2–0,3" in 0,70 (bằng vòm ngàm, ngoài dãy 1,04 → 1,16); hợp lý ≈ 1,10.
+3. **Điều 7.4.4, Bảng 16 (tr.77), đã soi ảnh:** hàng Vùng 1 ghi "< 0.025" và "> 0.025"; giá trị bằng 0,025 không thuộc hàng nào. Hiểu hàng 3 là "≥ 0,025".
+4. **Điều 6.1.2.4.2 (tr.31), đã soi ảnh:** "nhịp cong được chia bởi các bán kính dầm bằng đơn vị mm nhỏ hơn 0,06 bán kính" — "0,06 bán kính" sai thứ nguyên; hiểu là Las/R < 0,06 rad, tương tự "0,3 radian" ở Điều 6.1.2.4.3.
+
+## `phan-5-betong.md`
+
+1. **Điều 5.4.2.1 (tr.30), đã soi ảnh:** dẫn "Điều 5.4.3.3" cho thép tới 690 MPa; 5.4.3 không có tiểu mục 5.4.3.3. Có lẽ là Điều 4.3.3.
+
+## `phan-5-chi-tiet-cot-thep.md`
+
+1. **Điều 10.2.1 (tr.97), đã soi ảnh:** mục (b) "19, 22 và 25 mm: uốn 90° + 12db", mục (c) "25 mm và lớn hơn: uốn 135° + 6db" — thanh 25 mm nằm ở cả hai mục; hợp lý hơn nếu (c) áp cho thanh ≤ 25 mm.
+2. **Điều 10.4.3.1.2, Hình 8 (tr.104), đã soi ảnh:** nhãn cốt đai đọc là "D15" (ảnh mờ), có thể là D16; chỉ là hình minh họa.
+3. **Điều 10.4.3.1.3, pt 149 (tr.105), đã soi ảnh:** ký hiệu trước "= 0,85" in ô vuông do mất phông; hiểu là φ.
+4. **Điều 10.6.3 (tr.107), đã soi ảnh:** "Thanh đường kính 15 mm cho các thanh dọc 36 mm hoặc lớn hơn" không khớp dãy cỡ thanh; có thể là 13 hoặc 16 mm.
+5. **Điều 10.6.3 (tr.107), đã soi ảnh:** "hai hoặc nhiều thanh đường kính 35 được bó lại"; hiểu là 36 mm.
+6. **Điều 10.9.3.4.2 (tr.112), đã soi ảnh:** ứng suất cốt thép giằng "0,6 fy hoặc 240MPa" — nhiều khả năng đổi đơn vị sai (24 ksi ≈ 165 MPa); bản in không nói lấy trị nhỏ hơn.
+7. **Điều 10.9.6.2, pt 157 (tr.116), đã soi ảnh:** mẫu số in `Ab(1+λc)(1/beff − 1/t)` → bằng 0 khi beff = t; định nghĩa dùng "lc". Hiểu là `Ab[1 + lc(1/beff − 1/t)]`.
+8. **Điều 10.9.6.2, pt 158 (tr.116), đã soi ảnh:** điều kiện in "a ≤ s < 2a_aff", lỗi gõ của 2a_eff.
+9. **Điều 10.11.4.1.3 (tr.122), đã soi ảnh:** cùng ngưỡng lực nén in hai số "0,01 f'c Ag" và "0,00 f'c Ag"; 0,00 vô nghĩa, có thể đúng là 0,10 f'c Ag. File không tự sửa.
+10. **Điều 10.11.4.1.5 (tr.124), đã soi ảnh:** cự ly cốt bó "105 mm" mâu thuẫn "s ≤ 100 mm" ở pt 168–169 ngay trước.
+
+## `phan-5-du-ung-luc.md`
+
+1. **Điều 8.6.3 (tr.79), đã soi ảnh:** chu vi ngoài mặt cắt in lẫn `pc` / `Pe` / `Pc`.
+2. **Điều 8.6.4, pt (109) (tr.80), đã soi ảnh:** căn bao toàn bộ `√(2AoAvfy/s)`, sai thứ nguyên; hiểu là Tn = 2AoAvfy/s.
+3. **Điều 8.6.5 (tr.81), đã soi ảnh:** "Vc được tính theo Phương trình 115"; Vc là pt (114), pt (115) là Vs. Câu "kích thước mặt cắt phải thỏa" đặt trước pt (114), điều kiện thực là pt (116).
+4. **Điều 8.6.6 (tr.82), đã soi ảnh:** giới hạn 450 mm ghi cho "các thanh cốt đai", theo ngữ cảnh là khoảng cách cốt dọc quanh chu vi; dv dẫn "Điều 5.8.6.5" (AASHTO), TCVN là 8.6.5.
+5. **Điều 9.2, pt (120) (tr.84), đã soi ảnh:** thiếu ngoặc đóng; hiểu F' = F(1−e^−ψ)/ψ.
+6. **Bảng 9 (tr.88), đã soi ảnh:** ô "0,5√f'c ∠ 4,1" — "∠" là lỗi font của "≤". Ứng suất kéo chính sau mất mát in 0,289√f'ci, các ô khác dùng f'c.
+7. **Điều 9.5.4.2.3, pt (134) (tr.95), đã soi ảnh:** fpt "lấy không quá 0,55fpy" làm (fpt/fpy − 0,55) ≤ 0; hợp lý "không nhỏ hơn".
+8. **Điều 9.5.4.3.2, pt (137) (tr.95), đã soi ảnh:** in ψb(tf,tdi); danh mục định nghĩa ψb(tf,td).
+9. **Điều 9.5.4.3.4, pt (139)–(140) (tr.96), đã soi ảnh:** vế trái pt (140) in Kdf (trùng pt 136), hợp lý Δfcdf; pt (139) dùng Δfcd; mẫu pt (140) in ψb, hợp lý ψd.
+
+## `phan-5-loai-ket-cau.md`
+
+1. **Điều 14.4.1, pt 217–218 (tr.184), đã soi ảnh:** L in đơn vị "m"; với m thì 1750/√L luôn > 50%. Hệ số 1750 khớp khi L tính bằng mm (L = 20 000 mm → 12,4%); hiểu là L (mm).
+2. **Điều 14.2.3.4.1, pt 215 (tr.175), đã soi ảnh:** "1,1(DL + DIFF)" nhưng DL không có trong danh sách tải 14.2.3.2 (pt 216 dùng DC), hiểu là DC; "1.3" in dấu chấm thập phân; định nghĩa in "Al", công thức "AI".
+3. **Điều 14.2.3.3 (tr.175) và 14.2.5.2 (tr.182), đã soi ảnh:** 14.2.3.3 nói Bảng 14 không áp cho kết cấu phần dưới DƯL kéo sau thẳng đứng; 14.2.5.2 lại yêu cầu tính ứng suất kéo phần dưới DƯL thẳng đứng theo Bảng 14.
+4. **Bảng 14 (tr.174), đã soi ảnh:** tiêu đề nhóm cột in "HỆ SỐ HOẠT TẢI" nhưng phủ cả tĩnh tải, gió, tải khác; hiểu là "hệ số tải trọng".
+5. **Hình 19 (tr.179), đã soi ảnh:** in "32 mm ≤ h ≥ hai lần đường kính cấp phối lớn nhất"; hiểu là h ≥ 32 mm và h ≥ 2 lần cỡ hạt lớn nhất.
+6. **Điều 14.4.3.3.2 (tr.186), đã soi ảnh:** in "Điều 7.2 Phần 7" cho phương pháp kinh nghiệm; các chỗ cùng nội dung ghi Phần 9, hiểu là Phần 9.
+7. **Phụ lục A mục 3.B.1 (tr.189), đã soi ảnh:** cánh, sườn dẫn "14.1.2.2" (đúng 14.1.2.1); phương tiện cẩu lắp dẫn "14.1.2.3" (đúng 14.1.2.2).
+8. **Phụ lục A mục 3.J.2(2) (tr.191), đã soi ảnh:** "xác định β và □", ký hiệu thứ hai lỗi phông, hiểu là θ.
+
+## `phan-5-nen-keo-cat-chung.md`
+
+1. **Điều 7.3.4, pt (35) (tr.47), đã soi ảnh:** điều kiện "> 900 mm" và pt (35) dùng dc; cùng đoạn nói khoảng de/2. Hiểu là de.
+2. **Điều 7.3.5 (tr.48), đã soi ảnh:** "εt bằng hoặc lớn hơn 1,5εt" tự so sánh; hiểu là εt ≥ 1,5·εtl (= 0,0075 khi fy ≤ 420).
+3. **Điều 7.3.6.2, pt (36) (tr.48), đã soi ảnh:** vế phải "≤ I" không chỉ số; hiểu là Ig.
+4. **Điều 7.4.2, pt (40) (tr.50), đã soi ảnh:** "Nhưng không được lớn hơn 0,015" không rõ áp cho đại lượng nào; vế phải 0,135·f'c/fy đáng ngờ.
+5. **Điều 7.4.4 (tr.52), đã soi ảnh:** Ast định nghĩa là "giới hạn chảy quy định của cốt thép (MPa)"; đúng là diện tích cốt thép dọc (mm²).
+6. **Điều 7.4.7.2.2–7.4.7.2.3 (tr.55), đã soi ảnh:** dẫn "Điều 5.7.3" (AASHTO, tương ứng 7.3) và "hệ số sức kháng Điều 4.2" (đúng 5.4.2).
+7. **Điều 7.6.1, pt (57) (tr.56), đã soi ảnh:** Pn dẫn "Điều 6.3.4"; có thể là giằng kéo chống-giằng, cần đối chiếu.
+8. **Điều 8.2.1, pt (63) (tr.58), đã soi ảnh:** căn phủ `Vu² + 0,9phTu/(2A0)`, số hạng xoắn không bình phương, thiếu vế trái; hiểu là √(Vu² + (0,9phTu/2Ao)²).
+9. **Điều 8.2.2 (tr.59), đã soi ảnh:** dẫn "Điều 5.8.2 và 5.8.3" (AASHTO), tương ứng 8.2 và 8.3.
+10. **Điều 8.2.4, pt (65) (tr.59), đã soi ảnh:** dẫn "Phương trình 105".
+11. **Điều 8.2.8 (tr.61–62), đã soi ảnh:** "không vượt quá 420 MPa" mâu thuẫn câu kế tiếp cho phép thép > 420 dùng ứng suất tại ε = 0,0035, ≤ 520 MPa.
+
+## `phan-5-trien-khai-dac-biet.md`
+
+1. **Điều 11.2.1.1, pt 176 (tr.129), đã soi ảnh:** chỉ số in `λrλ` và `λl¦W` (lỗi phông); đúng là λrl và λlW theo phần định nghĩa.
+2. **Điều 11.2.1.3, pt 179 (tr.130), đã soi ảnh:** `ktr = 1,58 Atr/(s n)`; 1,58 = 40/25,4, có vẻ đổi đơn vị nhầm (hệ số 40 không thứ nguyên, ACI 318M vẫn 40). Giữ 1,58 thì ktr nhỏ ~25 lần, λd dài hơn — thiên an toàn.
+3. **Điều 11.2.2.2 (tr.131), đã soi ảnh:** cốt xoắn "bước xoắn không nhỏ hơn 100 mm" (hệ số 0,75); ý đúng là không lớn hơn 100 mm.
+4. **Điều 11.2.4.1 (tr.132), đã soi ảnh:** "λhb tính theo Phương trình178" phải là pt 182; "không nhỏ hơn giá trị nhỏ của 8db hoặc 150 mm" hiểu là λdh ≥ max(8db; 150 mm).
+5. **Điều 11.2.4.2 (tr.132), đã soi ảnh:** hệ số bê tông nhẹ 1,3 in ký hiệu λcf; đúng là λlW.
+6. **Điều 11.2.5.1 (tr.133), đã soi ảnh:** dẫn "Điều 11.2.6" cho hệ số điều chỉnh và mối nối chồng; đúng nên là 11.2.1.2–11.2.1.3 và 11.6.1.
+7. **Điều 11.5.2.1, pt 190 (tr.138–139), đã soi ảnh:** công thức dùng Ash, định nghĩa ghi Asp; coi là cùng đại lượng.
+8. **Điều 13.2.4.2, pt 195–198 (tr.147), đã soi ảnh:** dùng "=" thay "≤" ở các giới hạn Vn; pt 197 ghi av/d, pt 198 ghi av/de và bw·d — hiểu là de ở cả hai; "trừ khi" nghĩa là "với các điều kiện sau".
+9. **Điều 13.2.5.4–13.2.5.5, pt 204–205 (tr.149–150), đã soi ảnh:** pt 204 dùng C hoa (tức c), pt 205 dùng w thường (tức W); bf ở pt 207 chỉ có trên Hình 18.
+10. **Điều 13.3.8 (tr.155), đã soi ảnh:** "Đường kính thanh chốt không được lớn hơn đường kính cốt thép dọc là 3,8 mm" — hiểu là không vượt đường kính cốt dọc quá 3,8 mm.
+11. **Điều 13.4.1 (tr.155), đã soi ảnh:** câu về oằn bị đảo nghĩa; ý đúng: đoạn cọc *không* được tựa ngang đủ để ngăn oằn thì thiết kế như cột.
+12. **Điều 13.4.5.1 (tr.157), đã soi ảnh:** "diện tích chân cọc 64 500 mm²" — hiểu "chân cọc" là đầu trên cọc (butt), vì mũi cọc tách riêng 32 300 mm².
+
+## `phan-5-vat-lieu-ttgh.md`
+
+1. **Điều 4.2.3.2 (tr.23), đã soi ảnh:** ký hiệu in "khd = hệ số phụ thuộc thời gian", pt (1), (5), (6) dùng ktd; hiểu là ktd.
+2. **Điều 4.2.3.2 (tr.24), đã soi ảnh:** "giá trị kvs có thể lấy bằng 1,00" (sườn dày 150–200 mm); kvs không có trong pt (1)–(7); hiểu là ks của pt (2).
+3. **Điều 5.3.1, pt (9) (tr.28), đã soi ảnh:** (ΔF)TH dẫn "Điều 5.5.3.2, 5.5.3.3, hoặc 5.5.3.4" theo đánh số AASHTO; TCVN là Điều 5.3.2–5.3.4.
 
 ## `phan-6-ban-tiep-diem.md`
 
@@ -490,6 +630,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - **Pt (257)–(261) (tr.155):** đã soi ảnh, khớp.
 - **Điều 12.2.1 (tr.154):** "các quy định về oằn xoắn nằm ngang" — câu gốc. Ghi nguyên văn.
 - **Pt (254)–(256) (tr.154):** đã soi ảnh, khớp.
+- **Điều 12.2.2.1 (tr.155), đã soi ảnh:** chỉ có nhánh λf ≤ λpf (pt 257) và λpf < λf ≤ λrf (pt 258), không có công thức cho λf > λrf. Hiểu là điều này không áp dụng cho cánh mảnh; không ngoại suy pt 258.
 
 ## `phan-6-thep-28-ong-tron-khong-lien-hop.md`
 
@@ -531,6 +672,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - **Pt (303)–(304) (tr.163):** đã soi ảnh, ngưỡng đã sửa thành `2,0√(E/Fy)` và `8,8√(E/Fy)`.
 - **Pt (305)–(312) (tr.164–165):** đã soi ảnh. Pt 306 có ⚠ về thứ tự thừa số `c`.
 - **Mục D.2 (tr.164):** "Phương pháp phân bố ứng suất đàn hồi (PSDM) khai thác toàn bộ cường độ chảy" — ghi nguyên văn.
+- **Điều 12.2.3.3 (tr.166), đã soi ảnh:** "θb lấy −π/2 nếu y/rb nhỏ hơn một" nghi thiếu dấu trừ (đúng là y/rb < −1), vì pt 309 `θb = sin⁻¹(y/rb)` chỉ xác định khi |y/rb| ≤ 1.
 
 ## `phan-6-thep-32-lien-ket-cat-lien-hop.md`
 
@@ -585,6 +727,8 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - **Pt (343)–(346) (tr.187–188):** đã soi ảnh. Pt 343, 344, 345, 346 khớp với các mục B.3 đã sửa. ⚠ Định nghĩa `Fn` trong α chưa rõ.
 - **Điều 13.6.1.4.2 (tr.187):** "Vuw" và "Vu" trong pt 341–342 có chỉ số khác nhau. Ghi nguyên văn.
 - **Điều 13.6.1.4.3 (tr.188):** "Fn" và "Fyf" trong α = Fn/Fyf. Ghi nguyên văn.
+- **Pt (346) (tr.188), đã soi ảnh:** vế phải in `Rcf·|fcf/Rh|`, danh mục gán cho Fncf định nghĩa của ứng suất do tải ở cánh không khống chế. Hiểu là `Fncf = Rcf·|fncf/Rh| ≥ 0,75·α·φf·Fyf·Rg`.
+- **Điều 13.6.1.4.3 (tr.188), đã soi ảnh:** bản nối chịu nén "không vượt quá sức kháng kéo tính toán Rr", nhưng pt 347 dùng φc. Hiểu là sức kháng **nén** tính toán.
 
 ## `phan-6-thep-39-moi-noi-ban-canh.md`
 
@@ -645,3 +789,4 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 1. **Điều 7.2.4, tr.16:** "Chiều dầy phần lõi của bản không được ít hơn **100 cm**". Đơn vị có vẻ sai (100 mm hoặc 1 000 mm). **Không dùng khi chưa đối chiếu.**
 2. **Điều 7.4.1, tr.18:** "**2,4 × 10⁻³ MPa**" cho tải thi công: đơn vị và trị số cần đối chiếu. Ghi nhận.
 3. **Điều 7.2.4, tr.16:** tiêu đề gạch đầu dòng kèm dấu "**và**" thừa sau mục cuối (văn bản đọc được). Không ảnh hưởng số.
+4. **Điều 7.3.2 (tr.18), đã soi ảnh 250 dpi:** dòng cốt thép chính vuông góc làn xe in `3840√S ≤ 67%`, thiếu dấu chia; hiểu là `3840/√S` (cùng dạng `1750/√S`; nếu nhân thì luôn vượt 67 %).

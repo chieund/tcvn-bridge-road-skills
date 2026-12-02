@@ -22,6 +22,7 @@
 
 ### B.1 Đất (Điều 4.1)
 - Điều 4.1.1: phải thăm dò địa chất; với kết cấu vùi tựa trên móng và cống vòm dạng ống, ống đường kính lớn, phải khảo sát móng.
+- Điều 4.1.2 Đất nền (tr.11): xem xét loại đất và thuộc tính liên quan của đất nền đối với ổn định nền và lún dưới tác dụng tải trọng.
 - Điều 4.1.3, đất lấp bao kết cấu vùi theo AASHTO M 145:
   - ống mềm tiêu chuẩn và kết cấu bê tông: A-1, A-2 hoặc A-3 (GW, GP, SW, SP, GM, SM, SC, GC);
   - cống hộp kim loại và kết cấu bản mỏng nhịp lớn với lớp phủ nhỏ hơn 3600 mm: A-1, A-2-4, A-2-5 hoặc A-3 (GW, GP, SW, SP, GM, SM, SC, GC);
@@ -154,7 +155,7 @@ Mô men quán tính I của ống thép, nhôm và vòm cung tròn lấy theo B�
 
 ### D.2 TTGH sử dụng — Điều 6.2 (tr.18–19)
 - **6.2.1 Chuyển vị cho phép:** xác định theo chức năng và loại hình kết cấu, tuổi thọ dự kiến và hậu quả của dịch chuyển vượt quá cho phép.
-- **6.2.2 Độ lún:** theo Điều 6.2 Phần 10. Xét các chuyển vị: chênh lệch lún theo chiều dọc, lún khác nhau giữa ống và đất lấp, lún của móng và lún do tải trọng không cân bằng ở đoạn dưới mái taluy của cống chéo.
+- **6.2.2 Độ lún — 6.2.2.1 Tổng quát (tr.18):** theo Điều 6.2 Phần 10. Xét các chuyển vị: chênh lệch lún theo chiều dọc, lún khác nhau giữa ống và đất lấp, lún của móng và lún do tải trọng không cân bằng ở đoạn dưới mái taluy của cống chéo.
   - 6.2.2.2 Chênh lệch lún theo chiều dọc: theo Điều 6.2.4 Phần 10. Ống cống dễ bị lún khác nhau theo chiều dọc phải nối ghép bằng mối nối dương để ngăn lực tách mối nối, theo Phần 26 và 27 AASHTO LRFD Construction. Có thể quy định độ vồng thi công để đảm bảo thoát nước.
   - 6.2.2.3 Chênh lệch lún giữa kết cấu và đất đắp: móng thiết kế phòng lún, chú ý đất lấp. Ống có vòm ngược không đặt trên móng có độ lún ít hơn đất lấp bên cạnh; làm nền đồng nhất bằng vật liệu hạt đầm nén vừa phải.
   - 6.2.2.4 Độ lún của móng: lún đồng đều theo chiều dọc và ngang; lún đủ lớn để chống lực kéo xuống do lún đất lấp bên cạnh. Gặp nền xấu, xem xét đào bỏ một phần hoặc toàn bộ và thay bằng vật liệu đắp phù hợp, đầm nén. Thiết kế móng theo Điều 6 Phần 10. Phản lực móng của cống hộp kim loại xác định theo Điều 9.4.5. Hiệu ứng chiều sâu móng xét trong thiết kế móng vòm; phản lực móng coi là tác dụng theo hướng tiếp tuyến với vòm tại điểm liên kết và bằng lực nén của vòm ở móng.

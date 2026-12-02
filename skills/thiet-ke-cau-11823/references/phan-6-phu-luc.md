@@ -21,9 +21,9 @@ Phụ lục C (tr.220–236, tham khảo) được ghi trong `phan-6-phu-luc-c.m
 
 Phụ lục D (tr.237–244) đã chép đầy đủ trong `phan-6-phu-luc-d.md`: Bảng D1, D2, các pt D1–D24.
 
-## F. Chưa khóa (đợt sau)
+## F. Trạng thái các phụ lục
 
 - Phụ lục A: đã chuyển sang `phan-6-phu-luc-a.md` (còn ⚠: A8, A29 Cb, A32 J, tham chiếu D6.2).
-- Phụ lục B: đã chuyển sang `phan-6-phu-luc-b.md` (còn pt 111, 146, 156 là tham chiếu chưa đối chiếu).
+- Phụ lục B: đã chuyển sang `phan-6-phu-luc-b.md` (pt 111, 146, 156 là tham chiếu sang `phan-6-thep-15-…`, `-18-…`, `-19-…`).
 - Phụ lục C: các biểu đồ C4.x (hình, không số hóa), tham khảo.
 - Phụ lục D: đã chuyển sang `phan-6-phu-luc-d.md` (còn các pt ⚠ cần soi lại).
