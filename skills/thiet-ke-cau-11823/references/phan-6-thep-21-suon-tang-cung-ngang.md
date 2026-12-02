@@ -41,14 +41,14 @@ Trong đó:
 
 B.3 Mô men quán tính — Điều 10.11.1.3 (tr.129–130). Đã soi ảnh tr.129–130.
 
-Với sườn tăng cứng ngang kề các khoang bản bụng không chịu tác động của trường-kéo-chéo sau mất ổn định oằn, mô men quán tính It lấy giá trị thỏa:
+Với sườn tăng cứng ngang kề các khoang bản bụng không chịu tác động của trường-kéo-chéo sau mất ổn định oằn, mô men quán tính của sườn "phải lấy bằng giá trị nhỏ hơn trong các giới hạn sau" (soi lại ảnh tr.129 ngày 2026-12-02), tức `It ≥ min(It1, It2)`:
 
 `It ≥ It1` (pt 185) và `It ≥ It2` (pt 186)
 
 Trong đó:
 - `It1 = b·tw³·J` (pt 187)
 - `It2 = D⁴·ρt^1,3 / 40 · (Fyw / E)^1,5` (pt 188)
-- `J = 2,5 / (d / D)² − 2,0 ≥ 0,5` (pt 189)
+- `J = 2,5 / (d / D)² − 2,0 ≥ 0,5` (pt 189). Bản in ghi `d`, danh sách ký hiệu chỉ có `do`: đọc là do.
 - `Fcrs = 0,31·E / (bt / tp)² ≤ Fys` (pt 190)
 
 Ký hiệu:
@@ -69,7 +69,7 @@ Ký hiệu:
 B.4 Sườn tăng cứng ngang kề khoang chịu tác động của trường-kéo-chéo sau mất ổn định oằn (tr.130). Đã soi ảnh:
 
 - Pt (191): `It ≥ It1 + (It2 − It1)·ρw` (pt 191).
-- Nếu khác: `It ≥ It2` (pt 192).
+- Nếu khác: `It ≥ It2` (pt 192). ⚠ Bản in không nêu điều kiện của "Nếu khác"; theo AASHTO 6.10.11.1.3, pt 191 dùng khi It2 > It1, pt 192 khi It2 ≤ It1. Lệnh `steel-stiffener` dùng cách đọc này.
 
 Trong đó:
 - Nếu cả hai khoang kề sườn tăng cứng chịu tác động của trường-kéo-chéo sau mất ổn định oằn: `ρw` là tỷ số lớn nhất của `(Vu − φv·Vcr) / (φv·Vn − Vcr)` trong phạm vi hai khoang.
@@ -93,19 +93,19 @@ Chú thích (tr.131): tác động trường-kéo-chéo là khả năng bản b�
 
 ## C. Sườn tăng cứng ở vị trí gối — Điều 10.11.2 (tr.131–133)
 
-C.1 Tổng quát — Điều 10.11.2.1 (tr.131). Chép từ text:
+C.1 Tổng quát — Điều 10.11.2.1 (tr.131). Đã soi ảnh:
 - Sườn tăng cứng gối bố trí tại bản bụng của dầm tổ hợp ở mọi vị trí gối. Tại gối trên thép hình cán hoặc vị trí khác có lực tập trung, khi tải trọng không truyền qua bản mặt cầu hoặc hệ bản mặt cầu: dùng sườn tăng cứng gối hoặc bản bụng thỏa Điều D5 Phụ lục D.
 - Sườn tăng cứng gối gồm một hoặc nhiều thép bản hoặc thép góc liên kết bằng hàn hoặc bắt bulông vào hai bên bản bụng. Mối nối vào bản bụng thiết kế để truyền toàn bộ lực gối do tải trọng tính toán.
 - Sườn kéo dài trên toàn chiều cao bản bụng và khít nhất có thể tới mép ngoài các bản cánh.
 - Mỗi sườn tăng cứng được mài để lắp tựa khít bản cánh nhận tải, hoặc gắn vào bản cánh bằng đường hàn rãnh ngấu hoàn toàn.
 
-C.2 Chiều rộng phần nhô ra — Điều 10.11.2.2 (tr.131–132). Đã soi ảnh tr.131 (chỉ dòng mở đầu). Chép từ text:
+C.2 Chiều rộng phần nhô ra — Điều 10.11.2.2 (tr.131–132). Đã soi ảnh:
 
 `bt ≤ 0,48·tp·√(E / Fys)` (pt 196), đã soi ảnh tr.131.
 
 Trong đó: tp: chiều dày của phần nhô sườn tăng cứng (mm). Fys: cường độ chảy nhỏ nhất quy định của sườn tăng cứng (MPa).
 
-C.3 Sức kháng tựa — Điều 10.11.2.3 (tr.132). Chép từ text:
+C.3 Sức kháng tựa — Điều 10.11.2.3 (tr.132). Đã soi ảnh:
 
 - Sức kháng tựa tính toán cho sườn tăng cứng gối lắp khít: `(Rsb)r = φb·(Rsb)n` (pt 197).
 - Sức kháng tựa danh định: `(Rsb)n = 1,4·Apn·Fys` (pt 198).
@@ -115,7 +115,7 @@ Trong đó:
 - Apn: diện tích phần nhô ra của sườn tăng cứng phía ngoài gờ đường hàn giữa bản bụng và bản cánh, nhưng không nằm ngoài mép bản cánh (mm²).
 - Fys: cường độ chảy nhỏ nhất quy định của sườn tăng cứng (MPa).
 
-C.4 Sức kháng dọc trục — Điều 10.11.2.4 (tr.132). Chép từ text:
+C.4 Sức kháng dọc trục — Điều 10.11.2.4 (tr.132). Đã soi ảnh:
 - Điều 10.11.2.4.1: sức kháng tính toán dọc trục Pr xác định theo Điều 9.2.1 với Fy của sườn tăng cứng. Bán kính quán tính tính đối với giữa chiều dày bản bụng, chiều dài có hiệu lấy bằng **0,75 D** (D là chiều cao bản bụng).
 - Điều 10.11.2.4.2 (mặt cắt có hiệu):
   - Sườn tăng cứng bắt bulông vào bản bụng: mặt cắt cột có hiệu chỉ gồm các chi tiết của sườn tăng cứng.

@@ -1,6 +1,6 @@
 # Phần 3 — Tải trọng gió (TCVN 11823-3:2017, Điều 8)
 
-Nguồn: `standards/TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf`.
+Nguồn: `standards/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf`.
 Trang in = trang PDF + 1. Pt (16), (17), (18), Bảng 13, 14, 15 đã soi ảnh trang 32–36.
 Hình 4 (đồ thị hệ số cản C_d) chưa số hóa; xem bản in tr.34.
 
@@ -120,4 +120,4 @@ Khi có xe trên cầu, xét áp lực gió lên cả kết cấu và xe cộ.
 
 - Điều 8.1.1 (tổng quát) và 8.1.2 đã khóa đầy đủ công thức và bảng số; Hình 4 chỉ có ghi chú.
 - `phan-2-3-tai-trong.md` mục H có tóm tắt gió lên hoạt tải (WL). File này ghi chi tiết hơn theo bản in; chưa đối chiếu lại mục H với file này.
-- Điều 9 (động đất EQ) chưa khóa.
+- Điều 9 (động đất EQ): `phan-3-dong-dat.md`.

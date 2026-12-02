@@ -47,7 +47,7 @@ B.2 Tỷ lệ bản cánh — Điều 10.2.2 (tr.104). Đã soi ảnh. Bản cá
 
 - `bf / (2·tf) ≤ 12,0` (pt 95)
 - `bf ≥ D / 6` (pt 96)
-- `tf ≥ 1,1·tw` (pt 97). Bản in ghi "1,lt_w". Chọn đọc là 1,1·tw. Xem mục D.
+- `tf ≥ 1,1·tw` (pt 97, đã soi ảnh tr.104; text trích PDF ra "1,lt_w" là lỗi trích).
 
 Và:
 

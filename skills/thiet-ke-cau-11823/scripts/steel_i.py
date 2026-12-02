@@ -202,3 +202,76 @@ def check_negative(btop, ttop, D, tw, bbot, tbot, Fyc, Fyw, Fyt, Ar, yr, Lb,
                 awc=awc, Fyr=fyr, flb=flb, ltb=ltb, Fnc=fnc, Fnt=fnt,
                 ok_comp=f_bot <= PHI_F * fnc, ok_tens=f_top <= PHI_F * fnt,
                 pt93=D / tw <= 150)
+
+
+# ---------------------------------------------------------------------------
+# Sức kháng cắt bản bụng — Điều 10.9 (tr.119–121, đã soi ảnh)
+# ---------------------------------------------------------------------------
+PHI_V = 1.00                     # Điều 5.4.2
+K_UNSTIFFENED = 5.0              # Điều 10.9.2
+
+
+def shear_ratio_C(D, tw, Fyw, k):
+    """C theo pt 151–153. Trả về (C, pt, C_in) với C_in là trị theo dạng in của pt 153
+    (có căn trên Ek/Fyw — LOI-IN.md); C dùng dạng liên tục không căn."""
+    lam = D / tw
+    s = math.sqrt(E * k / Fyw)
+    if lam < 1.12 * s:
+        return 1.0, "151", None
+    if lam <= 1.40 * s:          # bản in: "< 1,40" ở pt 152 và "> 1,40" ở pt 153; điểm = gộp vào 152
+        return 1.12 / lam * s, "152", None
+    return 1.57 / lam ** 2 * (E * k / Fyw), "153", 1.57 / lam ** 2 * s
+
+
+def shear_k(D, d0):
+    """k theo pt 154."""
+    return 5.0 + 5.0 / (d0 / D) ** 2
+
+
+def check_shear(D, tw, Fyw, Vu_kN=None, d0=None, end_panel=False, longitudinal=False,
+                bfc=None, tfc=None, bft=None, tft=None):
+    """Sức kháng cắt bản bụng dầm I — Điều 10.9.1–10.9.3.3.
+
+    d0 = None -> không tăng cứng (10.9.2). Khoang được coi là tăng cứng khi d0 ≤ 3D
+    (không sườn dọc) hoặc ≤ 1,5D (có sườn dọc) — Điều 10.9.1; quá giới hạn -> không tăng cứng.
+    end_panel: khoang biên, pt 156, d0 ≤ 1,5D (Điều 10.9.3.3).
+    Trả dict; lực N, ứng suất MPa; Vu, Vr đổi ra kN."""
+    if end_panel and d0 is None:
+        raise ValueError("khoang biên cần d0")
+    Vp = 0.58 * Fyw * D * tw                                  # pt 147/150/157
+    r = dict(Vp=Vp, lam=D / tw, d0=d0, notes=[])
+    d0_max = (1.5 if longitudinal else 3.0) * D
+    stiffened = d0 is not None and d0 <= d0_max
+    if d0 is not None and not stiffened:
+        r["notes"].append(f"d0 = {d0:g} > {d0_max / D:g}D → coi như không tăng cứng (Điều 10.9.1)")
+    if end_panel and d0 > 1.5 * D:
+        r["notes"].append("khoang biên: d0 phải ≤ 1,5D (Điều 10.9.3.3) — KHÔNG ĐẠT cấu tạo")
+        r["end_d0_ok"] = False
+    else:
+        r["end_d0_ok"] = True
+    if not stiffened:
+        k = K_UNSTIFFENED
+        C, eq, C_in = shear_ratio_C(D, tw, Fyw, k)
+        Vn, case = C * Vp, "10.9.2 (pt 146)"
+    else:
+        k = shear_k(D, d0)
+        C, eq, C_in = shear_ratio_C(D, tw, Fyw, k)
+        if end_panel:
+            Vn, case = C * Vp, "10.9.3.3 (pt 156)"
+        else:
+            if None in (bfc, tfc, bft, tft):
+                raise ValueError("khoang trong có sườn tăng cứng cần bfc, tfc, bft, tft cho pt 148")
+            ratio = 2 * D * tw / (bfc * tfc + bft * tft)
+            r["ratio148"] = ratio
+            a = d0 / D
+            if ratio <= 2.5:
+                Vn, case = Vp * (C + 0.87 * (1 - C) / math.sqrt(1 + a * a)), "10.9.3.2 (pt 149)"
+            else:
+                Vn, case = Vp * (C + 0.87 * (1 - C) / (math.sqrt(1 + a * a) + a)), "10.9.3.2 (pt 155)"
+    r.update(stiffened=stiffened, k=k, C=C, C_eq=eq, C_printed=C_in, Vn=Vn, case=case,
+             Vr=PHI_V * Vn, lam_max=300.0 if longitudinal else 150.0)
+    r["dim_ok"] = r["lam"] <= r["lam_max"]                      # pt 93 / 94
+    if Vu_kN is not None:
+        r["Vu"] = Vu_kN * 1e3
+        r["ok"] = r["Vu"] <= r["Vr"] and r["dim_ok"] and r["end_d0_ok"]
+    return r

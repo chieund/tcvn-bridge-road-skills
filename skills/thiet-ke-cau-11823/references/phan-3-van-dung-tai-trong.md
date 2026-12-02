@@ -1,8 +1,8 @@
 # Phần 3 — Vận dụng tải trọng: kết cấu vùi, bản mặt cầu, mỏi, đường sắt, bộ hành (TCVN 11823-3:2017, Điều 6.1.2.6, 6.1.3.3–6.1.7)
 
-Nguồn: `standards/TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf`.
+Nguồn: `standards/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf`.
 Trang in = trang PDF + 1. Bảng 8, pt (3)–(10) đã soi ảnh trang 22–24; Bảng 9, pt (11), 6.1.3.4, 6.1.4, 6.1.6 đã soi ảnh trang 26–27.
-Phần văn bản của 6.1.3.3 và 6.1.3.1 đã đọc lớp văn bản, không soi ảnh toàn bộ.
+Phần cuối 6.1.3.1 và toàn bộ 6.1.3.3 đã soi ảnh tr.25–26 ngày 2026-12-02.
 
 ## A. Phân bố hoạt tải qua đất đắp — Điều 6.1.2.6 (tr.22–24)
 
@@ -88,6 +88,11 @@ Khi **H ≥ H_int-p**, **pt (9)**: l_w = l_i + s_a + LLDF(H)
 - Hiệu ứng xe tải thiết kế có cự ly trục bánh thay đổi (Điều 6.1.2.2) tổ hợp với tải trọng làn thiết kế; và
 - Với mô men âm giữa các điểm uốn ngược chiều khi tải rải đều trên các nhịp, và chỉ với phản lực gối giữa: lấy **90%** hiệu ứng của hai xe tải thiết kế có khoảng cách trục bánh trước xe này đến bánh sau xe kia là **15000 mm**, tổ hợp với **90%** hiệu ứng tải trọng làn thiết kế; khoảng cách giữa các trục 145 kN của mỗi xe tải lấy **4300 mm**.
 
+Phần cuối 6.1.3.1 (tr.25, đã soi ảnh):
+- Bỏ qua các trục bánh xe không gây ứng lực lớn nhất đang xét.
+- Tải trọng làn và vị trí bề rộng **3000 mm** của mỗi làn đặt sao cho gây ứng lực lớn nhất. Xe tải/xe hai trục bố trí theo chiều ngang sao cho tim tải trọng bánh xe không gần hơn: **300 mm** tính từ mép đá vỉa hay lan can khi thiết kế bản hẫng; **600 mm** tính từ mép làn xe thiết kế khi thiết kế bộ phận khác.
+- Trừ khi có quy định khác, chiều dài làn thiết kế (hoặc phần của nó) gây ứng lực lớn nhất phải chất tải trọng làn thiết kế.
+
 Phần 6.1.3.2 (chất tải độ võng) đã có trong `phan-2-3-tai-trong.md`, mục F.
 
 ### B.2 Bản mặt cầu và bản nắp cống hộp — Điều 6.1.3.3 (tr.25–26)
@@ -101,7 +106,9 @@ Khi thiết kế bằng phương pháp dải gần đúng:
 
 Tải trọng bánh xe giả thiết bằng nhau trong phạm vi một đơn vị trục xe. Tăng tải bánh do lực ly tâm và lực hãm **không** cần đưa vào tính bản mặt cầu.
 
-Khi dùng phương pháp chính xác để phân tích bản: phần sau của Điều 6.1.3.3 chưa đọc, chưa khóa.
+Khi dùng **phương pháp tính chính xác** để phân tích bản mặt cầu (tr.25–26, đã soi ảnh):
+- Nhịp chính của bản theo **phương ngang**: chỉ áp dụng các trục của xe tải thiết kế (Điều 6.1.2.2) hoặc xe hai trục thiết kế (Điều 6.1.2.3) trên bản.
+- Nhịp chính của bản theo **phương dọc** (kể cả các loại cầu bản): áp dụng **tất cả** tải trọng theo Điều 6.1.2.
 
 ### B.3 Bản hẫng — Điều 6.1.3.4 (tr.26)
 - Bản hẫng có chiều dài **không quá 1800 mm** tính từ tim dầm ngoài cùng đến mặt lan can bê tông liên tục với kết cấu: tải bánh xe dãy ngoài cùng có thể thay bằng **tải tuyến phân bố đều 14,6 N/mm**, đặt cách mặt lan can **300 mm**.
@@ -155,6 +162,5 @@ Lấy theo Phần 13.
 
 ## E. Phạm vi của file này
 
-- Đã khóa: 6.1.2.6, 6.1.3.3 (phần chính), 6.1.3.4, 6.1.4, 6.1.5–6.1.7.
-- Chưa khóa: phần sau của 6.1.3.3 (phương pháp chính xác cho bản mặt cầu).
+- Đã khóa: 6.1.2.6, 6.1.3.1 (phần cuối), 6.1.3.3 (cả phương pháp dải gần đúng và phương pháp chính xác), 6.1.3.4, 6.1.4, 6.1.5–6.1.7.
 - Điều 6.2.2 (IM cho kết cấu vùi, pt 12) đã có trong `phan-2-3-tai-trong.md`, mục D.

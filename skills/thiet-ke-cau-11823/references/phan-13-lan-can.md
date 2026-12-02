@@ -38,6 +38,16 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 - Lực thiết kế và hình học theo **Bảng 2**, minh họa Hình 6. Tải ngang và dọc trong Bảng 2 **không** tính đồng thời.
 - Tất cả lực đặt vào cấu kiện thanh dọc. Phân bố tải dọc tới cột phải phù hợp tính liên tục của thanh ngang.
 - Ký hiệu: `Ft` lực ngang theo cấp thử nghiệm (N); `G` chiều cao tâm trọng lực theo Bảng 1 (mm).
+- Áp dụng TTGH đặc biệt và tổ hợp tải tương ứng trong Bảng 3 Phần 3, trừ khi Điều này quy định khác (tr.17).
+- Chiều cao có hiệu của lực lật xe (tr.17): `He = G − 12·W·B / (2·Ft)` (pt 1)
+  - G = chiều cao tâm trọng lực xe phía trên mặt cầu theo Bảng 1 (mm); W = trọng lượng xe theo cấp thử nghiệm, Bảng 1 (N);
+    B = khoảng cách mép ngoài đến mép ngoài bánh xe trên một trục, Bảng 1 (mm); Ft = lực ngang theo cấp thử nghiệm "quy định trong Bảng 3" (N).
+  - ⚠ Hệ số **12** trong pt 1: với G, B (mm), W, Ft (N) thì `W·B/(2·Ft)` đã có đơn vị mm; số 12 nghi là sót từ bản hệ đơn vị Anh (đổi ft → in). Hiểu hợp lý: `He = G − W·B/(2·Ft)`. Khi thiết kế dùng `He min` của Bảng 2.
+  - ⚠ Ft dẫn "Bảng 3" — Ft nằm trong **Bảng 2** (Bảng 3 của Phần 13 không chứa Ft). Hiểu: Bảng 2.
+- Lan can phải thỏa (tr.17):
+  - `R̄ ≥ Ft` (pt 2)
+  - `Ȳ ≥ He` (pt 3)
+  - với `R̄ = ΣRi` (pt 4) và `Ȳ = Σ(Ri·Yi) / R̄` (pt 5); Ri = sức kháng của thanh lan can thứ i (N); Yi = khoảng cách từ mặt cầu tới thanh lan can thứ i (mm).
 
 **Bảng 2 — Các lực thiết kế đối với lan can đường ô tô (tr.18):**
 

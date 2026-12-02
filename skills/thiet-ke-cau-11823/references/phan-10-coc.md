@@ -123,6 +123,27 @@ và (nhổ theo móng khối quy ước).
   X, Y = bề rộng/dài nhóm (mm); Z = sâu khối đất dưới bệ (mm); Su = cường độ kháng cắt không
   thoát nước trung bình mặt ngoài nhóm (MPa); Wg = trọng lượng khối đất + cọc + bệ (N).
 
+## C2. Phân tích khả năng đóng cọc — Điều 7.8, pt (76)–(81) (tr.96–97)
+
+Tiêu chuẩn thi công cọc đóng cần gồm phân tích khả năng đóng cọc. Dùng phân tích phương trình
+sóng: ứng suất đóng cọc **σdr** tại bất kỳ vị trí nào trong cọc phải **thấp hơn** các giới hạn sau
+(φda = hệ số sức kháng theo **Bảng 9**):
+
+- Cọc thép, nén và kéo: **σdr = 0,9·φda·fy**   (76) — fy = cường độ chảy của thép (MPa).
+- Cọc bê tông (tr.97):
+  - nén: **σdr = φda·0,85·f'c**   (77)
+  - kéo, chỉ xét cốt thép: **σdr = 0,7·φda·fy**   (78)
+  f'c = cường độ chịu nén không kiềm chế của bê tông (MPa); fy = cường độ chảy của cốt thép (MPa).
+- Cọc bê tông dự ứng lực, môi trường bình thường:
+  - nén: **σdr = φda·(0,85·f'c − fpe)**   (79)
+  - kéo: **σdr = φda·(0,25·√f'c + fpe)**   (80)
+  fpe = ứng suất dự ứng lực có hiệu trong bê tông (MPa).
+- Cọc bê tông dự ứng lực, môi trường ăn mòn lớn, kéo: **σdr = φda·fpe**   (81)
+
+Phân tích khả năng đóng cọc dựa trên sức kháng đóng cọc tối đa cần thiết để: đạt độ ngập sâu tối
+thiểu (Điều 7.6); vượt qua sức kháng của phần đất không được tính vào sức kháng dọc trục/ngang
+trong tuổi thọ thiết kế (ví dụ phần bị xói, phần chịu lực kéo xuống); đạt sức kháng danh định yêu cầu.
+
 ## D. Cọc khoan nhồi — Điều 8.3.5 (tr.106–111)
 
 ### D.1 Công thức chung — 8.3.5, pt (82)–(84)
@@ -195,6 +216,29 @@ Thiết kế theo **ứng suất tổng** (không thoát nước) và **ứng su
   (8.3.5.3, tr.109–110).
 - **Thử tải (8.3.5.6):** phá hoại khi cọc **tụt không dừng** hoặc **lún/nâng = 5% đường kính**;
   φ theo Bảng 12?? — bản in ghi "Bảng 12" (xem mục H; thực chất là **Bảng 10**). Thử theo ASTM D1143.
+
+### D.5 Sức kháng nhổ cọc khoan — 8.3.7, pt (101)–(102), tr.114
+
+- **8.3.7.1:** cọc khoan chịu nhổ phải kiểm khả năng chịu nhổ, khả năng chịu kéo của kết cấu cọc
+  và liên kết với các bộ phận nối với cọc.
+- **8.3.7.2 Cọc đơn:** cọc thành thẳng — sức kháng nhổ tính như sức kháng thành bên của cọc chịu
+  nén (Điều 8.3.3). Cọc mở rộng đáy: **bỏ qua** ma sát thân cọc phía trên phần mở rộng hình chuông;
+  phần chuông xét như một neo:
+  **RR = φ·Rn = φup·Rsbell**   (101)
+  **Rsbell = qsbell·Au**   (102)
+  với **qsbell = Nu·Su** (MPa); **Au = π·(Dp² − Dp)/4** (mm²) ⚠.
+  - Nu = hệ số dính chịu nhổ; Dp = đường kính phần mở rộng hình chuông (mm); Db = chiều sâu ngàm
+    cọc trong lớp đất móng (mm); D = đường kính cọc (mm); Su = sức kháng cắt không thoát nước trung
+    bình trong phạm vi **2Dp** phía trên chân cọc (MPa); φup = hệ số sức kháng "quy định trong Bảng 12"
+    (bản in; cùng sai lệch Bảng 12/Bảng 10 như D.1).
+  - Đất phía trên lớp đất móng là đất trương nở: Su lấy trung bình trong phạm vi **nhỏ hơn** của
+    **2,0Dp** và **2,0Db**.
+  - **Nu** nội suy tuyến tính từ **0,0 khi Db/Dp = 0,75** tới **8,0 khi Db/Dp = 2,5**; Db là chiều sâu
+    phía dưới đỉnh lớp đất móng; đỉnh lớp đất móng lấy tại đáy vùng đất có độ ẩm thay đổi theo mùa.
+  - ⚠ Bản in (tr.114) ghi `Au = π(Dp² − Dp)/4` — vế trừ thiếu bình phương và sai ký hiệu (mm² trừ
+    mm). Diện tích vành chuông hợp lý là **Au = π·(Dp² − D²)/4** (D = đường kính thân cọc, có trong
+    danh sách ký hiệu nhưng không xuất hiện ở công thức nào khác). Dùng dạng hiểu này.
+- **8.3.7.3 Nhóm cọc khoan:** theo Điều 7.3.11 (mục C).
 
 ## G. Phụ lục B (tham khảo) — cọc khoan trong đá và IGM (tr.140–148)
 

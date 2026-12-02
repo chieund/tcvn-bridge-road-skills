@@ -22,7 +22,7 @@ Cài một lần cho tất cả các agent.
 Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điều và số trang in.
 Mọi file tham chiếu số liệu đã đối chiếu ảnh trang in (riêng `phan-6-phu-luc.md` chỉ là bản đồ nội dung). Chỗ bản in đáng ngờ được giữ nguyên văn, đánh dấu ⚠ và gom trong `references/LOI-IN.md`.
 Skill ghi cảnh báo khi trả lời từ các mục này. Trạng thái từng Phần: [`TRANG-THAI.md`](skills/thiet-ke-cau-11823/references/TRANG-THAI.md).
-Script tính mới phủ Phần 3 (gồm HL-93 dầm liên tục), 4, một phần Phần 5 và uốn dầm thép I liên hợp mô men dương và âm (Phần 6, Điều 10.7–10.8). Các Phần khác tra số và tính tay theo pt đã dẫn.
+Script tính mới phủ Phần 3 (gồm HL-93 dầm liên tục), 4, một phần Phần 5 và dầm thép I liên hợp: uốn mô men dương và âm, cắt bản bụng, mỏi chi tiết, neo đinh, sườn tăng cứng (Phần 6, Điều 10.7–10.11, 6.1.2). Các Phần khác tra số và tính tay theo pt đã dẫn.
 
 [![TCVN 11823:2017](https://img.shields.io/badge/TCVN-11823%3A2017-blue)](https://github.com/chieund/tcvn-bridge-road-skills)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-purple)](https://github.com/chieund/tcvn-bridge-road-skills/tree/main/skills)
@@ -153,7 +153,7 @@ Kết quả: xe tải ≈ 2 055,9 kN·m; làn ≈ 1 044,9 kN·m.
 
 | Skill | Phạm vi | Trạng thái |
 |---|---|---|
-| `thiet-ke-cau-11823` | Tra hệ số Phần 1–6 và 9–14; tính bằng script: HL-93 dầm giản đơn và liên tục, tổ hợp, độ võng, hệ số phân bố g (Phần 3–4), uốn, cắt, Mcr (Phần 5), uốn dầm thép I liên hợp mô men dương và âm (Phần 6); soạn thuyết minh theo TCVN 11823 | Bản nháp |
+| `thiet-ke-cau-11823` | Tra hệ số Phần 1–6 và 9–14; tính bằng script: HL-93 dầm giản đơn và liên tục, tổ hợp, độ võng, hệ số phân bố g (Phần 3–4), uốn, cắt, Mcr (Phần 5), dầm thép I liên hợp: uốn, cắt, mỏi, neo đinh, sườn tăng cứng (Phần 6); soạn thuyết minh theo TCVN 11823 | Bản nháp |
 
 Mỗi chuẩn dùng một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong `thiet-ke-cau-11823`.
 Các Phần nằm ở cấp `references/`. Không tách skill theo Phần.

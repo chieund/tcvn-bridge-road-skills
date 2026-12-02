@@ -4,8 +4,8 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
 > Đợt 38 khóa (đã soi ảnh tr.186–188 để xác nhận pt 341–346): Điều 13.6.1.3 (mối nối cấu kiện chịu nén, tr.186), Điều 13.6.1.4 (mối nối cấu kiện chịu uốn: tổng quát, mối nối bản bụng pt 341–342, mối nối bản cánh pt 343–346, tr.186–188).
 > Đợt 1–37: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-37-han-goc-cat-khuon.md`.
-> CHƯA khóa: pt 342 (dạng đầy đủ), pt 343 (Fcf), pt 344–346 chi tiết, phần sau 13.6.1.4.3 (tr.188–189), 13.6.2 trở đi (mối nối hàn), 13.7 (liên kết khung cứng, tr.191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: pt 341–346 đã soi ảnh (xem mục B.2 và B.3 đã sửa). Các mục khác vẫn chép từ text trích.
+> Đã soi ảnh toàn bộ tr.186–188 ngày 2026-12-02: pt 341–346 dạng đầy đủ, mọi định nghĩa ký hiệu và các mục A, B.1, B.2, B.3 khớp ảnh. Chỗ bản in đáng ngờ đánh dấu ⚠.
+> Phần tiếp theo: Điều 13.6.1.4.3 phần cuối (pt 347–348), 13.6.1.5 (bản đệm), 13.6.2 (mối nối hàn), 13.7.1–13.7.2 (liên kết khung cứng, pt 350) ở `phan-6-thep-39-moi-noi-ban-canh.md`; Điều 13.7.2 phần cuối (pt 351–352) và Điều 14.1–14.2.7 ở `phan-6-quy-dinh-ket-cau.md`; Điều 14.2.8 trở đi và Điều 15 ở `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`; Điều 6.1 (mỏi) ở `phan-6-mo*.md`; phụ lục ở `phan-6-phu-luc-a.md` … `phan-6-phu-luc-d.md`.
 
 ## A. Mối nối cấu kiện chịu nén — Điều 13.6.1.3 (tr.186)
 
@@ -31,7 +31,7 @@ B.2 Mối nối bản bụng — Điều 13.6.1.4.2 (tr.186–187):
 
   `Vuw = 1,5·Vu` (pt 341), áp dụng khi `Vu < 0,5·φv·Vn`.
 
-- Nếu không (`Vu ≥ 0,5·φv·Vn`), theo ảnh tr.187:
+- Nếu không (`Vu ≥ 0,5·φv·Vn`), đã soi ảnh tr.187 (dạng đầy đủ; vế trái in là `VUW`):
 
   `Vuw = (Vu + φv·Vn) / 2` (pt 342)
 
@@ -46,7 +46,7 @@ Yêu cầu thêm:
 
 B.3 Mối nối bản cánh — Điều 13.6.1.4.3 (tr.187–188), đã soi ảnh:
 - TTGH cường độ: bản nối và liên kết của nó với bản cánh khống chế phải đủ sức kháng tối thiểu bằng ứng suất thiết kế **Fcf** nhân với giá trị nhỏ hơn của diện tích có hiệu bản cánh **Ae** ở hai phía của mối nối.
-- Pt (343):
+- Pt (343), đã soi ảnh tr.187:
 
   `Fcf = [ (|fcf / Rh| + α·φf·Fyf)·Rg ] / 2 ≥ 0,75·α·φf·Fyf·Rg` (343)
 
@@ -76,11 +76,18 @@ B.3 Mối nối bản cánh — Điều 13.6.1.4.3 (tr.187–188), đã soi ản
   - `Ag`: diện tích nguyên của bản cánh chịu kéo (mm²).
   - `Fu`: cường độ chịu kéo nhỏ nhất quy định của bản cánh chịu kéo theo Bảng 1 (MPa).
   - `Fyt`: cường độ chảy quy định nhỏ nhất của bản cánh chịu kéo (MPa).
-  - `Rcf`: giá trị tuyệt đối của tỷ số giữa `Fcf` và `fcf` cho bản cánh không khống chế.
-  - `Fncf`: ứng suất uốn lớn nhất do tải trọng tính toán tại điểm giữa chiều dày của bản cánh không khống chế tại vị trí mối nối, đồng thời với `fcf` (MPa).
+  - `Rcf`: giá trị tuyệt đối của tỷ số giữa `Fcf` và `fcf` cho bản cánh **khống chế** (nguyên văn ảnh tr.188; bản ghi cũ ghi "không khống chế", đã sửa).
+  - `Fncf`: bản in định nghĩa là "ứng suất uốn lớn nhất do tải trọng tính toán tại điểm giữa chiều dày của bản cánh không khống chế tại vị trí mối nối đồng thời với fcf (MPa)" (nguyên văn tr.188).
+  - `Rg`: hệ số điều chỉnh sức kháng của bản cánh theo pt (345). `Rh`: như trên.
+  - ⚠ Pt (346): vế phải in là `Rcf·|fcf / Rh|` và danh mục gán cho `Fncf` (vế trái, ứng suất thiết kế) định nghĩa của một ứng suất do tải trọng ở bản cánh không khống chế. Cách hiểu hợp lý: vế phải dùng ứng suất của bản cánh **không khống chế** (`fncf`, ứng suất uốn lớn nhất tại điểm giữa chiều dày bản cánh không khống chế, đồng thời với fcf), tức `Fncf = Rcf·|fncf / Rh| ≥ 0,75·α·φf·Fyf·Rg`; định nghĩa trong danh mục thuộc về `fncf`, không phải `Fncf`. Lý do: nếu dùng `fcf` thì `Rcf·|fcf/Rh|` = `Fcf` (bỏ qua Rh), cánh không khống chế sẽ được thiết kế bằng ứng suất của cánh khống chế.
 
-## D. Chưa khóa (đợt sau)
+B.4 Bản nối chịu kéo và chịu nén — Điều 13.6.1.4.3 (tiếp, tr.188), đã soi ảnh:
+- Ở TTGH cường độ, lực thiết kế trong bản nối chịu kéo không được vượt quá sức kháng kéo tính toán theo Điều 13.5.2.
+- Lực thiết kế trong bản nối chịu nén không được vượt quá "sức kháng kéo tính toán", Rr, theo pt (347) (tr.189): `Rr = φc·Fy·As`. Pt (347) và phần còn lại của Điều 13.6.1.4.3 (liên kết bulông mối nối bản cánh, pt 348): xem `phan-6-thep-39-moi-noi-ban-canh.md` mục A–B.
+- ⚠ Bản in ghi "sức kháng kéo tính toán" cho bản nối chịu nén; pt (347) dùng φc (hệ số sức kháng nén) nên cách hiểu hợp lý là "sức kháng **nén** tính toán".
 
-- Phần cuối 13.6.1.4.3 (tr.188–189), đã soi tr.188 một phần. Trang 189 đã soi ở đợt 39.
-- Điều 13.6.2 trở đi (mối nối hàn, tr.189–191), 13.7 (liên kết khung cứng, tr.191).
-- Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
+## D. Phần tiếp theo
+
+- Phần cuối 13.6.1.4.3 (pt 347–348, tr.189), 13.6.1.5 (bản đệm, pt 349), 13.6.2 (mối nối hàn, Hình 5), 13.7.1–13.7.2 (pt 350): `phan-6-thep-39-moi-noi-ban-canh.md`.
+- Điều 13.7.2 phần cuối (pt 351–352, tr.192), Điều 14.1–14.2.7: `phan-6-quy-dinh-ket-cau.md`. Điều 14.2.8 trở đi, Điều 15: `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`.
+- Điều 6.1 (mỏi): `phan-6-mo*.md`. Phụ lục: `phan-6-phu-luc-a.md` … `phan-6-phu-luc-d.md`.

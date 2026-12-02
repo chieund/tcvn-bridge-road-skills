@@ -104,9 +104,9 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 | 16 | Điều 10.6.2.3 (pt 115), 10.6.3–10.6.4, 10.7 (pt 116–124) | `references/phan-6-thep-16-mat-cat-dac-chac.md` | Đã soi ảnh |  |
 | 17 | Điều 10.8.1–10.8.2.3 (pt 125–141) | `references/phan-6-thep-17-oan-canh-nen.md` | Đã soi ảnh | 2 |
 | 18 | Điều 10.8.3, 10.9.1–10.9.3.2 (pt 142–150) | `references/phan-6-thep-18-ban-bung-cat-truong-hop.md` | Đã soi ảnh |  |
-| 19 | Điều 10.9.3.2–10.9.3.3 (pt 151–157), 10.10.1–10.10.1.2 (pt 158) | `references/phan-6-thep-19-he-so-cat-c-k.md` | Đã soi ảnh |  |
-| 20 | Điều 10.10.1.3–10.10.4.3 (pt 163–181) | `references/phan-6-thep-20-neo-chong-cat.md` | Đã soi ảnh |  |
-| 21 | Điều 10.11.1–10.11.2.4.2 (pt 183–192, 196–198) | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | Đã soi ảnh |  |
+| 19 | Điều 10.9.3.2–10.9.3.3 (pt 151–157), 10.10.1–10.10.1.2 (pt 158) | `references/phan-6-thep-19-he-so-cat-c-k.md` | Đã soi ảnh | 1 |
+| 20 | Điều 10.10.1.3–10.10.4.3 (pt 163–181) | `references/phan-6-thep-20-neo-chong-cat.md` | Đã soi ảnh | 1 |
+| 21 | Điều 10.11.1–10.11.2.4.2 (pt 183–192, 196–198) | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | Đã soi ảnh | 1 |
 | 22 | Điều 10.11.3, 10.12.1–10.12.2.3 (pt 199–206) | `references/phan-6-thep-22-suon-tang-cung-doc.md` | Đã soi ảnh |  |
 | 23 | Điều 11.1–11.5 (pt 207–217) | `references/phan-6-thep-23-mat-cat-hop.md` | Đã soi ảnh |  |
 | 24 | Điều 11.1 phần cuối, 11.6, 11.7 (pt 218–228) | `references/phan-6-thep-24-hop-uon-duong.md` | Đã soi ảnh |  |

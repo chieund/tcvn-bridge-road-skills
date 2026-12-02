@@ -15,7 +15,7 @@ A.1 Tỷ số C, tỷ số của sức kháng ổn định chịu cắt với c�
 - Nếu `1,12·√(E·k / Fyw) ≤ D / tw < 1,40·√(E·k / Fyw)`: `C = [1,12 / (D / tw)]·√(E·k / Fyw)` (pt 152).
 - Nếu `D / tw > 1,40·√(E·k / Fyw)`: `C = [1,57 / (D / tw)²]·√(E·k / Fyw)` (pt 153).
 
-  Ghi chú pt 153: ảnh ghi căn bậc hai bao phủ Ek/Fyw. Đọc theo ảnh. Đối chiếu với pt 153 ở nguồn trước khi dùng.
+  ⚠ Ghi chú pt 153: soi lại ảnh tr.121 ngày 2026-12-02, bản in có căn bậc hai bao Ek/Fyw. Dạng in làm C nhảy bậc tại D/tw = 1,40√(Ek/Fyw) (pt 152 cho 1,12/1,40 = 0,80; pt 153 in cho 0,80/√(Ek/Fyw), cỡ 0,015). Dạng liên tục là `C = [1,57/(D/tw)²]·(E·k/Fyw)` (không căn, như AASHTO 6.10.9.3.2-6). Lệnh `steel-shear` dùng dạng không căn và in kèm trị theo bản in. Xem `LOI-IN.md`.
 
 A.2 Hệ số ổn định chịu cắt k, pt (154):
 

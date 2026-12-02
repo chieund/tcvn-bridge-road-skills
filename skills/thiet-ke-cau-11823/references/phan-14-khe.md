@@ -193,7 +193,7 @@ Cộng vào chuyển vị và góc quay lớn nhất theo tổ hợp cường đ
 | Dạng nứt | Công thức | pt |
 |---|---|---|
 | Loại A — chân mối hàn dầm giữa | `Δf = √(S_RB² + S_RZ²)`; `S_RB = M_V/S_Xcb + M_H/S_Ycb`; `S_RZ = M_OT/S_Wtop + R_V/A_Wtop`; `M_OT = R_H·d_cb` | (4)–(7) |
-| Loại B — chân mối hàn thanh gối đỡ | `Δf = √(S_RB² + S_RZ²)`; `S_RB = M_V/S_Xsb + ½·R_H·(d_cb + h_w + ½d_sb)/S_Xsb`; `S_RZ = R_H·(d_cb + h_w)/S_Wbot + R_V/A_Wbot` | (8)–(10) |
+| Loại B — chân mối hàn thanh gối đỡ (tr.29) | `Δf = √(S_RB² + S_RZ²)` (pt 8); `S_RB = M_V/S_Xsb + ½·R_H·(d_cb + h_w + ½·d_sb)/S_Xsb` (pt 9); `S_RZ = R_H·(d_cb + h_w)/S_Wbot + R_V/A_Wbot` (pt 10) | (8)–(10) |
 | Loại C — xuyên chiều cao mối hàn | `Δf = R_V/A_Wmid + R_H·(d_cb + ½h_w)/S_Wmid` | (11) |
 
 Ký hiệu: `M_V, M_H` biên độ mô men uốn dọc/ngang (N·mm); `S_Xcb, S_Ycb` mô đun chống uốn dọc/ngang dầm giữa (mm³);
