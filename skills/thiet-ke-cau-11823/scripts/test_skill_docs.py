@@ -42,6 +42,51 @@ class SkillRouting(unittest.TestCase):
         self.assertRegex(fm, r"(?m)^name: thiet-ke-cau-11823$")
         desc = re.search(r"(?m)^description: (.*)$", fm).group(1)
         self.assertLessEqual(len(desc), 1024)
+        # Một số agent đếm theo byte; chữ Việt có dấu tốn 2–3 byte/ký tự.
+        self.assertLessEqual(len(desc.encode("utf-8")), 1024)
+
+
+REPO_DIR = SKILL_DIR.parent.parent
+README_MD = (REPO_DIR / "README.md").read_text(encoding="utf-8")
+MANIFESTS = ["package.json", "gemini-extension.json", ".claude-plugin/plugin.json",
+             ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"]
+
+
+class ClaimsMatchStatus(unittest.TestCase):
+    """README, manifest và SKILL.md không hứa nhiều hơn TRANG-THAI.md và script."""
+
+    def test_readme_covers_every_part(self):
+        parts = {m for m in re.findall(r"^(phan-\d+)-", "\n".join(
+            p.name for p in REFERENCE_DIR.glob("phan-*.md")), re.M)}
+        for part in sorted(parts):
+            self.assertIn(part + "-", README_MD, part)
+
+    def test_readme_not_stale(self):
+        self.assertNotIn("Phần 6, đợt 1)", README_MD)
+
+    def test_no_fully_locked_claim(self):
+        # Nhiều file chép từ text, chưa soi ảnh: không quảng cáo "khóa theo bản in".
+        for f in MANIFESTS:
+            text = (REPO_DIR / f).read_text(encoding="utf-8")
+            self.assertNotIn("khóa theo bản in", text, f)
+        self.assertNotIn("khóa theo bản in", SKILL_MD.split("---")[1])
+
+    def test_unverified_warning_rule(self):
+        self.assertIn("chưa soi ảnh", SKILL_MD)
+        self.assertIn("chưa đối chiếu ảnh trang in", SKILL_MD)
+
+    def test_hand_calc_rule_matches_index(self):
+        # INDEX cho phép tính tay khi chưa có lệnh; SKILL.md phải nói cùng điều đó.
+        self.assertIn("chưa có lệnh", INDEX_MD)
+        self.assertIn("chưa có script kiểm", SKILL_MD)
+        self.assertNotIn("Mọi con số phải chạy qua", SKILL_MD)
+
+    def test_listed_commands_exist(self):
+        calc = (HERE / "bridge_calc.py").read_text(encoding="utf-8")
+        actual = set(re.findall(r'add_parser\(\s*"(\w+)"', calc))
+        line = next(l for l in SKILL_MD.splitlines() if l.startswith("Lệnh hiện có:"))
+        listed = set(re.findall(r"`(\w+)`", line.split("(trong")[0]))
+        self.assertEqual(listed, actual)
 
 
 class Part4Reference(unittest.TestCase):

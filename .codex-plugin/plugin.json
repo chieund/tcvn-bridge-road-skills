@@ -1,7 +1,7 @@
 {
   "name": "tcvn",
   "version": "0.1.0",
-  "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu khóa theo bản in).",
+  "description": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu chép từ bản in, ghi rõ mục chưa đối chiếu).",
   "author": {
     "name": "chieund"
   },
@@ -18,7 +18,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "TCVN Bridge Road Skills",
-    "shortDescription": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu khóa theo bản in).",
+    "shortDescription": "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017 (số liệu chép từ bản in, ghi rõ mục chưa đối chiếu).",
     "category": "Developer Tools",
     "capabilities": [
       "Interactive",

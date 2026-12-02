@@ -1,6 +1,6 @@
 ---
 name: thiet-ke-cau-11823
-description: "Trợ lý tra cứu và tính sơ bộ TCVN 11823:2017 cho cầu đường bộ Việt Nam, số liệu khóa theo bản in. Dùng khi hỏi: tải HL-93, IM, hệ số làn, tổ hợp tải (Phần 1–3); phân bố hoạt tải g, dầm giữa, dầm biên, cầu chéo, bản cánh có hiệu (Phần 4); bê tông, cốt thép, φ, cắt, uốn, nứt, mỏi, dự ứng lực (Phần 5); kết cấu thép, dầm I, liên kết, mỏi (Phần 6); mặt cầu, bản mặt cầu, hệ dầm ngang (Phần 9); móng nông, cọc đóng, cọc khoan nhồi, sức kháng nền, lún (Phần 10); mố, trụ, tường chắn, tường đất có cốt MSE, tường neo, tường mô đun (Phần 11); cống, kết cấu vùi, áo hầm (Phần 12); lan can (Phần 13); khe co giãn, gối cầu, PTFE, gối chậu, gối cao su (Phần 14); soạn thuyết minh tính toán theo TCVN. Từ khóa: TCVN 11823, cầu đường bộ, HL-93, Super-T, dầm I, bản mặt cầu, hệ số phân bố, φ, sức kháng, mố, trụ, MSE, gối cầu, khe co giãn, 22TCN 272."
+description: "Tra cứu và tính sơ bộ cầu đường bộ theo TCVN 11823:2017, số liệu chép từ bản in kèm số Điều và trang. Dùng khi hỏi: tải HL-93, IM, hệ số làn, tổ hợp tải; hệ số phân bố g, dầm giữa, dầm biên, cầu chéo; bê tông, uốn, cắt, nứt, mỏi, dự ứng lực; kết cấu thép, dầm I, liên kết; bản mặt cầu; móng nông, cọc đóng, cọc khoan nhồi, lún; mố, trụ, tường chắn, MSE; cống, áo hầm; lan can; khe co giãn, gối cầu; soạn thuyết minh tính toán. Từ khóa: TCVN 11823, cầu đường bộ, Super-T, φ, sức kháng, 22TCN 272."
 ---
 
 # Thiết kế cầu đường bộ theo TCVN 11823:2017
@@ -28,6 +28,10 @@ Số liệu không được đoán.
 5. Kết quả tính theo thứ tự: công thức tổng quát → thay số → kết quả → ĐẠT/KHÔNG ĐẠT.
 6. Kết quả là bản nháp kỹ thuật.
    Thêm một dòng ở cuối: "Cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ."
+7. Không phải mọi file tham chiếu đã đối chiếu ảnh trang in. Nếu mục dùng tới có ghi "chép từ text", "chưa soi ảnh" hoặc dấu ⚠:
+   - Vẫn dùng số liệu đó, nhưng ghi ngay dưới kết quả: "Số liệu chép từ text trích PDF, chưa đối chiếu ảnh trang in. Kiểm lại tr.… bản in."
+   - Ghi thêm cột hoặc chú thích "chưa soi ảnh" ở dòng tương ứng trong bảng tóm tắt.
+   - Danh sách theo Phần: `references/TRANG-THAI.md`.
 
 ## 2. Định tuyến
 
@@ -62,7 +66,14 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 
 ### Công cụ tính
 
-Không tự nhẩm số. Mọi con số phải chạy qua `scripts/bridge_calc.py`.
+Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
+Lệnh hiện có: `hl93`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+
+Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
+
+- Viết công thức tổng quát, thay số từng bước, ghi số Điều và pt.
+- Phép tính số học chạy bằng `python3 -c "..."`, không nhẩm. In lệnh đó kèm kết quả.
+- Ghi nhãn "Tính tay theo pt (…), chưa có script kiểm" ở dòng kết quả và trong bảng tóm tắt.
 
 Script cần Python 3.10 trở lên. Script chỉ dùng thư viện chuẩn.
 Đường dẫn `scripts/` tính từ thư mục chứa `SKILL.md`.
