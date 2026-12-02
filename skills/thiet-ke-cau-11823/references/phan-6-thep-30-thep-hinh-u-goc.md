@@ -2,43 +2,59 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 30 khóa (pt 293–299 đã soi ảnh tr.161–162; các pt 285–292 chưa soi): Điều 12.2.2.5 phần cuối (thép hình U, pt 293–296, tr.161), Điều 12.2.2.6 (thép góc đơn, tr.161), Điều 12.2.2.7 (thép thanh chữ nhật và thép tròn đặc, pt 297–299, tr.161–162).
+> Đợt 30 khóa (đã soi ảnh tr.160–162 ngày 2026-12-02, pt 285–299): Điều 12.2.2.1 phần cuối (oằn xoắn ngang thép hình I, pt 285–292, tr.160), Điều 12.2.2.5 phần cuối (thép hình U, pt 293–296, tr.161), Điều 12.2.2.6 (thép góc đơn, tr.161), Điều 12.2.2.7 (thép thanh chữ nhật và thép tròn đặc, pt 297–299, tr.161–162).
 > Đợt 1–29: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-29-ong-tron-thep-tgoc.md`.
-> Phần trong khoảng pt 284–292 (oằn xoắn ngang của thép hình I, tr.160) chép tóm tắt, chưa khóa đầy đủ.
+> Pt 285 và 287 có chỗ bản in đáng ngờ, ghi nguyên văn và đánh dấu ⚠ ở mục A.
 > CHƯA khóa: Điều 12.2.2.8 trở đi (tr.162–), Điều 12.2.3 (cấu kiện liên hợp chịu uốn và CFST, tr.163–165), Điều 12.3 (cắt liên hợp, tr.166), Điều 13 (tr.167–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
-> Lưu ý: pt 293–299 đã soi ảnh (xem mục D đã sửa). Pt 285–292 (tr.160) vẫn chưa soi ảnh.
 
-## A. Oằn xoắn ngang của thép hình I không liên hợp — Điều 12.2.2.1 (tiếp, tr.160)
+## A. Oằn xoắn ngang của thép hình I không liên hợp — Điều 12.2.2.1 (tiếp, tr.160). Đã soi ảnh tr.160.
 
-Khi chiều dài không giằng Lb lớn hơn Lp, phải kiểm tra oằn xoắn ngang. Sức kháng uốn danh định:
+- Zx: mô men tĩnh mặt cắt dẻo quanh trục x (mm³) (dòng đầu tr.160, phần cuối định nghĩa của pt trước).
 
-- Nếu `Lb ≤ Lr`: pt (285), dạng đọc từ text:
+Khi chiều dài không có giằng Lb lớn hơn Lp, phải kiểm tra khả năng oằn xoắn ngang. Sức kháng uốn danh định:
 
-  `Mn = Cb · [Mp − (Mp − 0,7·Fy·Sx)·((Lb − Lp) / (Lr − Lp))] ≤ Mp` (pt 285)
+- Nếu `Lb ≤ Lf` (nguyên văn bản in), pt (285):
 
-- Nếu `Lb > Lr`: `Mn = Fcr·Sx ≤ Mp` (pt 286).
+  `Mn = Cb·[(Mp − 0,7·Fy·Sx)·((Lb − Lp) / (Lr − Lp))] ≤ Mp` (pt 285, nguyên văn bản in)
+
+  ⚠ Bản in thiếu số hạng `Mp −` ở đầu ngoặc vuông. Dạng của AASHTO 6.12.2.2.1 là `Mn = Cb·[Mp − (Mp − 0,7·Fy·Sx)·((Lb − Lp)/(Lr − Lp))] ≤ Mp`; dạng in cho Mn = 0 khi Lb = Lp, không liên tục với Mn = Mp ở vùng Lb ≤ Lp. Điều kiện in `Lb ≤ Lf` cũng nghi là `Lb ≤ Lr` (Lf không được định nghĩa; nhánh sau là `Lb > Lr`).
+
+- Nếu `Lb > Lr`, pt (286): `Mn = Fcr·Sx ≤ Mp`.
 
 Trong đó:
-- Fcr: ứng suất đàn hồi oằn xoắn ngang (MPa), pt (287).
-- `c = h0 / 2 · √(Iy / Cw)`, hoặc dạng tương đương (pt 288). Đọc từ text trích, chưa soi ảnh.
-- Cw: hằng số xoắn vênh (mm⁶), pt (289).
-- Lp: pt (290), đọc từ text trích là `Lp = 1,78·ry·√(E / Fy)`. Chưa soi ảnh.
-- Lr: chiều dài không giằng giới hạn để bắt đầu đạt chảy danh định dưới mô men đều, có xét ứng suất dư cánh nén, pt (291). Chưa khóa đầy đủ.
-- rts: bán kính quán tính để xác định Lr, pt (292), chưa khóa đầy đủ.
+- Fcr: ứng suất đàn hồi oằn xoắn ngang (MPa), pt (287):
 
-Ký hiệu chung:
+  `Fcr = [Cb·π²·E / (Lb / rls)²] · √(1 + 0,078·(J·c / (Sx·h0))·(Lb / rLS)²)` (pt 287)
+
+  ⚠ Bản in ghi `rls` ở mẫu số và `rLS` trong căn; cả hai không có trong danh sách ký hiệu (danh sách chỉ có Rts). Theo AASHTO đây là `rts` (pt 292).
+
+- `c = (h0 / 2)·√(Iy / Cw)` (pt 288).
+- Cw: hằng số xoắn vênh (mm⁶), pt (289):
+
+  `Cw = (tf·b³·h0² / 12)·((3·b·tf + 2·h0·tw) / (6·b·tf + 2·h0·tw))` (pt 289)
+
+- Lp: chiều dài không giằng giới hạn để đạt được sức kháng uốn danh định Mp dưới điều kiện uốn dải đều (mm), pt (290):
+
+  `Lp = 1,78·ry·√(E / Fy)` (pt 290)
+
+- Lr: chiều dài không giằng giới hạn để bắt đầu đạt tới chảy danh định dưới tác dụng của mô men uốn dải đều có xét đến ứng suất dư của cánh chịu nén (mm), pt (291):
+
+  `Lr = 1,95·rts·(E / (0,7·Fy))·√(J·c / (Sx·h0))·√(1 + √(1 + 6,76·((0,7·Fy / E)·(Sx·h0 / (J·c)))²))` (pt 291)
+
+- rts, pt (292): `rts² = √(Iy·Cw) / Sx` (pt 292).
+
+Ký hiệu chung (tr.160):
 - Cb: hệ số điều chỉnh gradient mô men theo Điều A3.3 Phụ lục A.
 - Lb: chiều dài không giằng (mm).
 - b: khoảng cách giữa đầu mút của cánh và đường tim bản bụng (mm).
 - h0: khoảng cách giữa các trọng tâm bản cánh (mm).
 - Iy: mô men quán tính quanh trục y (mm⁴).
 - J: hằng số xoắn St. Venant (mm⁴).
-- Ry: bán kính quán tính quanh trục y (mm).
+- Rts (bản in viết hoa, là rts): bán kính quán tính để xác định Lr (mm).
+- Ry (bản in viết hoa, là ry trong pt 290): bán kính quán tính quanh trục y (mm).
 - Sx: mô men tĩnh mặt cắt đàn hồi quanh trục x (mm³).
-- tf: chiều dày bản cánh (mm). Với thép hình U cán, lấy chiều dày trung bình.
+- tf: chiều dày bản cánh (mm). Với thép hình U cán, lấy theo chiều dày trung bình.
 - tw: chiều dày bản bụng (mm).
-
-Lưu ý: pt 285 và 290 có hệ số có dạng nhiều chỗ không rõ trong text trích. Cần soi ảnh tr.160 trước khi dùng.
 
 ## B. Thép hình U — phần cuối của Điều 12.2.2.5 (tr.161)
 

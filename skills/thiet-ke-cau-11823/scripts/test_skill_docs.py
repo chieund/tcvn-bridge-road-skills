@@ -23,6 +23,29 @@ def read_part(prefix: str) -> str:
                       for p in sorted(REFERENCE_DIR.glob(f"{prefix}*.md")))
 
 
+def verification_status(path: pathlib.Path) -> tuple[str, int]:
+    """Mức đối chiếu ảnh trang in của một file tham chiếu, đọc từ chính ghi chú trong file.
+
+    Trả về (mức, số dấu ⚠). Bảng trong TRANG-THAI.md phải khớp hàm này.
+    """
+    text = path.read_text(encoding="utf-8")
+    head = "\n".join(text.splitlines()[:15]).lower()
+    body = text.lower()
+    warn = text.count("⚠")
+    if "chỉ lập bản đồ" in head:
+        return "Bản đồ nội dung", warn
+    seen = re.search(r"đã soi ảnh|chép từ \*\*ảnh|ảnh trang|text và ảnh", head)
+    if seen and not re.search(r"chưa soi|vẫn cần đối chiếu|đợt này chưa soi", head):
+        return "Đã soi ảnh", warn
+    if seen:
+        return "Một phần", warn
+    if "đối chiếu văn bản gốc" in head:
+        return "Đối chiếu text", warn
+    if "đã soi" in body:
+        return ("Một phần" if ("chưa soi" in body or "chép từ text" in body) else "Đã soi ảnh"), warn
+    return "Chưa ghi", warn
+
+
 def referenced_files(skill_md: str) -> set[str]:
     """Mọi `references/<ten>.md` được nhắc tới trong SKILL.md."""
     return set(re.findall(r"references/[\w.-]+\.md", skill_md))
@@ -87,6 +110,47 @@ class ClaimsMatchStatus(unittest.TestCase):
         line = next(l for l in SKILL_MD.splitlines() if l.startswith("Lệnh hiện có:"))
         listed = set(re.findall(r"`(\w+)`", line.split("(trong")[0]))
         self.assertEqual(listed, actual)
+
+
+class StatusTable(unittest.TestCase):
+    """Cột "Đối chiếu" trong TRANG-THAI.md khớp ghi chú trong từng file tham chiếu."""
+
+    TEXT = (REFERENCE_DIR / "TRANG-THAI.md").read_text(encoding="utf-8")
+
+    def test_rows_match_files(self):
+        rows = re.findall(r"`references/(phan-[\w.-]+\.md)` \| ([^|]+?) \| (\d*) \|", self.TEXT)
+        self.assertGreater(len(rows), 60)
+        for name, status, warn in rows:
+            self.assertEqual((status, int(warn or 0)),
+                             verification_status(REFERENCE_DIR / name), name)
+
+    def test_every_file_listed(self):
+        listed = set(re.findall(r"`references/(phan-[\w.-]+\.md)` \|", self.TEXT))
+        on_disk = {p.name for p in REFERENCE_DIR.glob("phan-*.md")}
+        self.assertEqual(on_disk, listed)
+
+
+class IndexTable(unittest.TestCase):
+    ROWS = [[c.strip() for c in line.strip().strip("|").split("|")]
+            for line in INDEX_MD.splitlines()
+            if line.startswith("| ") and not line.startswith("| Câu hỏi về")]
+
+    def test_four_columns(self):
+        for row in self.ROWS:
+            self.assertEqual(len(row), 4, row[0][:60])
+
+    def test_status_column_matches_files(self):
+        for _, f, _, status in self.ROWS:
+            m = re.search(r"references/(phan-[\w.-]+\.md)", f)
+            if m:
+                self.assertEqual(status, verification_status(REFERENCE_DIR / m.group(1))[0], m.group(1))
+
+    def test_commands_exist(self):
+        calc = (HERE / "bridge_calc.py").read_text(encoding="utf-8")
+        actual = set(re.findall(r'add_parser\(\s*"([\w-]+)"', calc)) | {"sketch"}
+        for _, _, cmd, _ in self.ROWS:
+            for name in re.findall(r"`([\w-]+)", cmd):
+                self.assertIn(name, actual, cmd)
 
 
 class Part4Reference(unittest.TestCase):
@@ -623,7 +687,7 @@ class Part6Batch26Reference(unittest.TestCase):
 
     def test_flange_tension_and_shear_pt247_250(self):
         for s in ["`Fnt = Rh·Fyt` (pt 247)", "`Vui = Vu / cos θ` (pt 248)", "**18·tf**",
-                  "`bι ≤ 0,48·ts·√(E / Fyc)` (pt 250)"]:
+                  "`bλ ≤ 0,48·ts·√(E / Fyc)` (pt 250)"]:
             self.assertIn(s, self.TEXT)
 
 

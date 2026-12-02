@@ -7,7 +7,7 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 10.1 (tổng quát), 10.2 (tải trọng: lắp đặt chuẩn, trọng lượng chất lỏng, hoạt tải, pt 23–26, Bảng 16 và Hình 8), 10.3 (TTGH sử dụng, vết nứt), 10.4.1–10.4.2.4.2 (sức kháng, phân bố áp lực, hệ số chế tạo, cốt thép chịu uốn và cốt thép tối thiểu, pt 27–31).
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-kim-loai.md` (Điều 6.8–7), `phan-12-kim-loai.md` (Điều 8), `phan-12-kim-loai.md` (Điều 9).
-> Trạng thái kiểm chứng: pt (23)–(31) và Bảng 16 soi ảnh tr.43–47. Bảng 14–15 (chuẩn lắp đặt, tr.41–42), 10.2.2–10.4.1 và 10.4.2.1–10.4.2.3 chép từ text, chưa soi ảnh các trang đó.
+> Trạng thái kiểm chứng: đã soi ảnh toàn bộ tr.40–48 (Điều 10.1–10.4.2.4.3, Bảng 14–16, Hình 8–9, pt 23–35) ngày 2026-12-02; các phần sau của file đã soi ảnh tr.48–61 và tr.73–75 cùng ngày. Nghi lỗi in đánh dấu ⚠ tại chỗ.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ### A. Tổng quát và TTGH sử dụng — Điều 10.1, 10.3 (tr.40, 45)
@@ -22,16 +22,22 @@
 
 #### B.1 Các cách lắp đặt chuẩn — Điều 10.2.1 (tr.40–42)
 - Hồ sơ thiết kế quy định tầng đệm móng và phần đất lấp phù hợp với Điều 27.5.2 của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD.
-- Yêu cầu độ chặt tối thiểu và chiều dày lớp đệm cho chuẩn lắp đặt cống trước khi đắp nền và chuẩn lắp đặt cống trong hào đào theo **Bảng 14** và **Bảng 15** tương ứng (chép từ text, chưa soi ảnh tr.41–42).
-- Bảng 14 (cống trước khi đắp nền), tóm tắt theo loại lắp đặt:
+- Yêu cầu độ chặt tối thiểu và chiều dày lớp đệm cho chuẩn lắp đặt cống trước khi đắp nền và chuẩn lắp đặt cống trong hào đào theo **Bảng 14** và **Bảng 15** tương ứng (đã soi ảnh tr.41–42).
+- Bảng 14 — Đất dùng cho chuẩn lắp đặt cống trước đắp nền và các yêu cầu đầm nén tối thiểu (tr.41), tóm tắt theo loại lắp đặt:
   - Loại 1: chiều dày lớp đệm đối với nền đất tối thiểu `Bc/600` mm, không ít hơn 75 mm; đối với nền đá tối thiểu `Bc/300` mm, không ít hơn 150 mm. Đầm nén: phần nách và phần ngoài lớp đệm **95% SW**; phần thành bên phía dưới **90% SW, 95% ML hay 100% CL**.
-  - Loại 2 (ống e-líp nằm, e-líp đứng hoặc ống vòm): cùng chiều dày lớp đệm như loại 1; đầm nén phần nách **90% SW hay 95% ML**; phần thành bên phía dưới **85% SW, 90% ML hay 95% CL**.
-  - Loại 3 (ống e-líp, vòm): cùng chiều dày lớp đệm; đầm nén cả hai phần **85% SW, 90% ML hay 95% CL**.
-  - Loại 4: đối với nền đất không cần lớp đệm; đối với nền đá tối thiểu `Bc/300` mm, không ít hơn 150 mm. Không cần đầm lèn, trừ khi dùng CL (**85% CL**).
-  - Chú thích (*): "95% SW" là độ chặt Proctor tiêu chuẩn tối thiểu bằng 95% giá trị Proctor cải tiến tương đương trong Bảng 27.5.2.2-3 của AASHTO LRFD.
-  - Phần đất ngoài lớp đệm, ở hông và phần dưới, ngoài phần trong vòng `Bc/3` tính từ chân vòm, phải đầm chặt ít nhất bằng độ chặt của phần lớn đất đắp phủ trên ống.
-  - Chiều rộng ít nhất của phần dưới của hố đào lấy bằng **1,33 Bc** hoặc rộng hơn nếu cần.
-  - Phần dưới hố đào có vách đất tự nhiên: đảm bảo độ rắn chắc ít nhất tương đương yêu cầu đầm lèn của vùng sườn phía dưới; nếu không, đào bỏ và thay bằng đất đầm chặt đến cao trình quy định.
+  - Loại 2 (cách lắp đặt dùng cho ống ellip nằm, ellip đứng hay ống vòm): cùng chiều dày lớp đệm như loại 1; đầm nén phần nách **90% SW hay 95% ML**; phần thành bên phía dưới **85% SW, 90% ML hay 95% CL**.
+  - Loại 3 (cách lắp đặt dùng cho ống ellip nằm, ellip đứng hay ống vòm): cùng chiều dày lớp đệm; đầm nén cả hai phần **85% SW, 90% ML hay 95% CL**.
+  - Loại 4: đối với nền đất không cần lớp đệm; đối với nền đá tối thiểu `Bc/300` mm, không ít hơn 150 mm. Cả hai phần: không cần đầm lèn, trừ phi CL dùng **85% CL**.
+  - Chú thích (*): "95% SW" nghĩa là loại vật liệu đất SW với độ chặt Proctor tiêu chuẩn nhỏ nhất bằng 95% các giá trị Proctor cải tiến tương đương cho trong Bảng 27.5.2.2-3 của tiêu chuẩn thi công cầu đường bộ AASHTO LRFD.
+  - Phần đất nằm ở vùng ngoài lớp đệm móng, ở hông (bản in ghi "ở h") và phần dưới, ngoài phần trong vòng `Bc/3` tính từ các chân vòm của ống, phải đầm chặt ít nhất bằng độ chặt của phần lớn vùng đất đắp lấp phủ trên ống.
+  - Chiều rộng ít nhất của phần dưới thấp của hố đào lấy bằng **1,33 Bc** hoặc rộng hơn, nếu cần có không gian thích hợp để đạt độ chặt quy định đối với vùng nách và đệm móng.
+  - Phần dưới hố đào có vách đất tự nhiên: đảm bảo độ rắn chắc của phần đất dưới vách hố đào ít nhất tương đương yêu cầu đầm lèn của vùng sườn phía dưới và phần đất lấp phủ bên trên kết cấu; nếu không, đào bỏ và thay bằng đất đầm chặt đến cao trình quy định.
+- Bảng 15 — Đất dùng cho chuẩn lắp đặt cống trong hào đào và các yêu cầu đầm nén tối thiểu (tr.42). Chiều dày lớp đệm giống Bảng 14 cho cả bốn loại (nền đất `Bc/600` mm, không ít hơn 75 mm; nền đá `Bc/300` mm, không ít hơn 150 mm; loại 4 nền đất không cần lớp đệm). Cột "Phần hông và phần ngoài lớp đệm" giống cột nách của Bảng 14. Cột "Phần thành bên ở phía dưới":
+  - Loại 1: **90% SW, 95% ML hay 100% CL** hoặc đất thiên nhiên có độ rắn chắc đồng đều;
+  - Loại 2: **85% SW, 95% ML, 95% CL** hay đất thiên nhiên có độ rắn chắc đồng đều (⚠ bản in ghi "95% ML"; Bảng 14 loại 2 và Bảng 15 loại 3, 4 đều ghi 90% ML, nghi in nhầm);
+  - Loại 3: **85% SW, 90% ML, 95% CL** hay đất thiên nhiên có độ rắn chắc đồng đều;
+  - Loại 4: **85% SW, 90% ML, 95% CL** hay đất thiên nhiên có độ rắn chắc đồng đều (phần hông: không cần đầm lèn, trừ khi CL dùng 85% CL).
+  - Ghi chú Bảng 15: (*) "95% SW" như Bảng 14. Cao độ đỉnh hố đào không được thấp hơn cao độ trắc dọc đường hoàn thiện là **0,1H**; đối với lòng đường, đỉnh của nó không được thấp hơn đáy của vật liệu làm móng mặt đường là **300 mm**. Đất trong vùng đệm móng và vách kết cấu phải đầm lèn ít nhất có độ chặt như quy định đối với hầu hết đất của vùng đất lấp. Vách hố đào có mái dốc trong vòng **10°** so với đường thẳng đứng: không cần xét độ đầm chặt hay độ rắn chắc của đất ở vùng vách hố đào và vùng thành bên phía dưới. Vách hố đào có mái dốc lớn hơn **10°**, gồm cả phần nền đắp: phải đầm lèn phần vách bên phía dưới ít nhất đạt độ đầm chặt quy định cho đất trong vùng đất lấp.
 - `Bc` là kích thước ngang của cống (mm).
 
 #### B.2 Trọng lượng của đất — pt (23) (tr.43, đã soi ảnh)
@@ -46,7 +52,7 @@
 - `γs` tỷ trọng của đất (kg/m³).
 
 - Trọng lượng đơn vị của đất để tính tải trọng do đất gây ra lấy bằng trọng lượng đơn vị của loại đất đắp quy định cho lắp đặt cống, nhưng **không ít hơn 1760 kg/m³**.
-- Thiết kế với chuẩn lắp đặt trước khi đắp nền và trong hào đào, lấy `Fe` bằng hệ số hiệu ứng vòm thẳng đứng `VAF` của Bảng 16 cho từng loại chuẩn lắp đặt.
+- Thiết kế cống với chuẩn lắp đặt trước khi đắp nền và trong hào đào theo phần nhô (dương) các điều kiện tải trọng nền đắp, lấy `Fe` bằng hệ số hiệu ứng vòm thẳng đứng `VAF` của Bảng 16 cho từng loại chuẩn lắp đặt.
 - Với chuẩn lắp đặt dùng phân bố áp lực đất theo phân bố HEGER (Hình 8 và Bảng 16).
 
 #### B.3 Trọng lượng chất lỏng trong ống — Điều 10.2.2 (tr.45)
@@ -90,7 +96,7 @@ Các kích thước không thứ nguyên của vùng áp lực:
 Chú thích bảng:
 - VAF và HAF là hệ số hiệu ứng vòm thẳng đứng và nằm ngang; biểu thị toàn bộ tải trọng đất thẳng đứng và nằm ngang, trị số không thứ nguyên tác dụng lên ống. Tổng tải trọng thực tế thẳng đứng và nằm ngang bằng `(VAF)·(PL)` và `(HAF)·(PL)`, với `PL` là tải trọng của lăng thể.
 - A1 đến A6 là tích phân của các thành phần áp lực đất không thứ nguyên, tức diện tích dưới các biểu đồ áp lực thành phần.
-- Giả thiết áp lực thay đổi theo parabola hoặc đường thẳng như Hình 8, với các đại lượng không thứ nguyên ở các điểm khống chế: h1, h2, uh1, uh2, a và b.
+- Giả thiết áp lực thay đổi theo parabola hoặc đường thẳng như Hình 8, với các đại lượng không thứ nguyên ở các điểm khống chế: h1, h2, uh1, uh2, a và b (⚠ ghi chú Bảng 16 ghi "uh2" nhưng Hình 8 cạnh đó ghi "vh2"; theo pt (26) dùng hệ số `v` cho vùng h2 thì "vh2" hợp lý hơn).
 - Các kích thước không thứ nguyên nằm ngang và thẳng đứng của vùng áp lực thành phần xác định bởi các hệ số c, d, e, uc, vd và f.
 
 ### C. Sức kháng của kết cấu — Điều 10.4 (tr.45–48)
@@ -139,7 +145,7 @@ Chú thích bảng:
 Ký hiệu: `Si` đường kính trong hoặc khẩu độ ngang của ống (mm); `h` chiều dày vách ống (mm); `fy` cường độ chảy của cốt thép (MPa).
 
 
-**10.4.2.4.3 Cốt thép chịu uốn tối đa không có cốt đai (tr.48, chép từ text, chưa soi ảnh):** diện tích `Asmax` cho thép bên trong chịu kéo hướng tâm, với `rs` bán kính của thép phía trong, `f'c` cường độ nén bê tông, `fy` cường độ chảy, `Rφ = φr/φf`, `Frp = 1,0` trừ khi minh chứng bằng thí nghiệm. Hệ số `Frt` theo khẩu độ trong: 1 + 0,000328(1830 − Si) khi 300 ≤ Si ≤ 1830; 0,80 + (16,77/10⁶)·(Si − 3660)² khi 1830 ≤ Si ≤ 3660 (chép từ text, ký hiệu chưa soi ảnh); 0,80 khi Si > 3660. Các điều kiện cho cốt thép chịu nén tiếp tục trên tr.48.
+**10.4.2.4.3 Cốt thép chịu uốn tối đa không có cốt đai (tr.48, đã soi ảnh):** diện tích `Asmax` cho thép bên trong chịu kéo hướng tâm, với `rs` bán kính của thép phía trong, `f'c` cường độ nén bê tông, `fy` cường độ chảy, `Rφ = φr/φf`, `Frp = 1,0` trừ khi minh chứng bằng thí nghiệm. Hệ số `Frt` theo khẩu độ trong: 1 + 0,000328·(1830 − Si) khi 300 mm ≤ Si ≤ 1830 mm (bản in ghi ký hiệu "Fn"); (3660 − Si)² / (16,77×10⁶) + 0,80 khi 1830 mm ≤ Si ≤ 3660 mm; 0,80 khi Si > 3660 mm. Công thức đầy đủ pt (32)–(35) xem mục "Điều 10.4.2.4.3–10.4.2.7.1" bên dưới.
 
 ### Trạng thái phần tiếp theo
 
@@ -152,7 +158,7 @@ Ký hiệu: `Si` đường kính trong hoặc khẩu độ ngang của ống (mm
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 10.4.2.4.3 (cốt thép chịu uốn tối đa không có cốt đai, pt 32–35), 10.4.2.4.4 (cốt thép khống chế bề rộng vết nứt, pt 36–41, Bảng 17), 10.4.2.4.5 (lớp bê tông bảo vệ), 10.4.2.5 (sức kháng cắt không có cốt đai hướng tâm, pt 42–50), 10.4.2.6 (sức kháng cắt có cốt đai hướng tâm, pt 51–55), 10.4.2.7.1 (neo cốt đai chịu kéo hướng tâm, bắt đầu).
 > Đợt trước: `phan-12-btct.md` (Điều 10.1–10.4.2.4.2).
-> Trạng thái kiểm chứng: pt (32)–(55), Bảng 17 soi ảnh tr.48–52. Văn xuôi tr.48–52 đã khớp ảnh.
+> Trạng thái kiểm chứng: pt (32)–(55), Bảng 17 và văn xuôi Điều 10.4.2.4.3–10.4.2.7.1 soi ảnh tr.48–52 (soi lại 2026-12-02).
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ### A. Cốt thép chịu uốn tối đa không có cốt đai — Điều 10.4.2.4.3 (tr.48)
@@ -168,7 +174,7 @@ Ký hiệu: `Si` đường kính trong hoặc khẩu độ ngang của ống (mm
 - `Frp` = 1,0 trừ khi giá trị lớn hơn được minh chứng bằng số liệu thí nghiệm.
 
 Trong đó `Frt` theo khẩu độ trong `Si`:
-- với 300 mm ≤ Si ≤ 1830 mm: `Fn = 1 + 0,000328·(1830 − Si)` (ảnh ghi ký hiệu "Fn", xem mục E);
+- với 300 mm ≤ Si ≤ 1830 mm: `Fn = 1 + 0,000328·(1830 − Si)` (⚠ bản in ghi ký hiệu "Fn" cho khoảng này, trong khi hai khoảng còn lại và pt (32) dùng `Frt`; `Fn` ở pt (47)–(48) là hệ số lực dọc trục khác, nghi in nhầm, hiểu là `Frt`);
 - với 1830 mm ≤ Si ≤ 3660 mm: `Frt = (3660 − Si)² / (16,77×10⁶) + 0,80`;
 - với Si > 3660 mm: `Frt = 0,80`.
 
@@ -198,7 +204,7 @@ Trong đó:
 - `j = 0,74 + 0,1·(e/d)` ≤ 0,9 (38);
 - `i = 1 / (1 − j·d/e)` (39);
 - `e = Ms/Ns + d − h/2` (40);
-- `B1 = [ (25,4·tb·S1) / (2n) ]^(1/3)` (41).
+- `B1 = [ (25,4)·tb·Sl / (2n) ]^(1/3)` (41) (ảnh ghi `S` chỉ số dưới chữ "l").
 
 Ký hiệu:
 - `Ms` mô men uốn ở trạng thái giới hạn sử dụng (N·mm/mm);
@@ -209,7 +215,7 @@ Ký hiệu:
 - `C1` hệ số khống chế nứt cho các loại cốt thép, lấy theo **Bảng 17**;
 - `As` diện tích cốt thép (mm²/mm);
 - `tb` lớp bảo vệ cốt thép (mm);
-- `S1` cự ly cốt thép tròn (mm);
+- `Si` cự ly cốt thép tròn (mm) (⚠ bản in ghi "Si" trong phần ký hiệu và trong điều kiện `tb²·Si/n` dưới Bảng 17, nhưng pt (41) ghi `Sl`; `Si` ở Điều 10.4.2.4.2 lại là đường kính trong của ống, nên đây nghi là `Sl` cự ly cốt thép vòng);
 - `n` = 1,0 khi cốt thép kéo có một lớp; = 2,0 khi cốt thép kéo gồm nhiều lớp;
 - `φ` hệ số sức kháng uốn theo Điều 5.5.
 
@@ -223,7 +229,7 @@ Ký hiệu:
 
 - Với cốt thép loại 2 trong Bảng 17 mà `tb²·Si/n > 50000`, hệ số bề rộng vết nứt `Fcr` cũng phải khảo sát bằng các hệ số `B1` và `C1` quy định cho loại 3, và dùng trị số `Fcr` lớn hơn.
 
-### C. Lớp bê tông bảo vệ tối thiểu — Điều 10.4.2.4.5 (tr.50, chép từ text)
+### C. Lớp bê tông bảo vệ tối thiểu — Điều 10.4.2.4.5 (tr.50, đã soi ảnh)
 
 Áp dụng Điều 5.12.3 Phần 5 về lớp bê tông bảo vệ tối thiểu, trừ:
 - chiều dày vách ống nhỏ hơn **63 mm**: lớp bảo vệ không được mỏng hơn **20 mm**;
@@ -296,7 +302,7 @@ Ký hiệu bổ sung:
 - `φv`, `φr` hệ số kháng cắt và kháng kéo hướng tâm theo Điều 5.5;
 - `Fc` hệ số độ cong xác định theo pt (49).
 
-### F. Neo cốt thép đai — Điều 10.4.2.7.1 (tr.52, chép từ text)
+### F. Neo cốt thép đai — Điều 10.4.2.7.1 (tr.52, đã soi ảnh)
 
 Khi bố trí cốt đai chịu kéo hướng tâm, phải neo các cốt đai vòng quanh từng đường chu vi của lồng cốt thép bên trong để khai triển sức kháng của cốt đai, và cũng phải neo chúng xung quanh lồng ngoài, hoặc được chôn vào vùng chịu nén một đoạn đủ dài để phát huy sức kháng cần thiết của cốt đai.
 
@@ -346,8 +352,8 @@ Khi bố trí cốt đai chịu kéo hướng tâm, phải neo các cốt đai v
   - `BFLL` hệ số nền cho hoạt tải quy định trong Điều 10.4.3.2.3;
   - `Si` đường kính trong của ống (mm);
   - `WE` tổng tải trọng đất chưa nhân hệ số, quy định trong Điều 10.2.1 (N/mm);
-  - `WF` tổng tải trọng chất lỏng chưa nhân hệ số trong ống, quy định trong Điều 10.2.3 (N/mm);
-  - `WL` toàn bộ hoạt tải chưa nhân hệ số trên một đơn vị chiều dài ống, quy định trong Điều 10.2.4 (N/mm).
+  - `WF` tổng tải trọng chất lỏng chưa nhân hệ số trong ống, quy định trong Điều 10.2.3 (N/mm) (⚠ bản in dẫn Điều 10.2.3, nhưng trọng lượng chất lỏng nằm ở Điều 10.2.2);
+  - `WL` toàn bộ hoạt tải chưa nhân hệ số trên một đơn vị chiều dài ống, quy định trong Điều 10.2.4 (N/mm) (⚠ bản in dẫn Điều 10.2.4, nhưng Phần 12 không có Điều 10.2.4; hoạt tải nằm ở Điều 10.2.3).
 
 - Đối với cống lắp đặt theo chuẩn loại 1 (xem Bảng 14, 15), các tải trọng D tính ở trên phải được **nhân với hệ số lắp đặt 1,10**.
 
@@ -411,8 +417,8 @@ Các giá trị tính toán của `CA`, `CN`, `x` theo **Bảng 19**.
   `q = 0,48 · (p / Fe) · (1 + 0,73p · Bc / H)` (59)
 
   Ký hiệu chung cho pt (58)–(59):
-  - `p` tỷ số hình chiếu, tỷ số của khoảng cách thẳng đứng tính từ đỉnh ngoài của ống đến mặt lớp lót nền với chiều cao phía ngoài thẳng đứng của ống (xem Điều 10.4.3.2.3 trong bản in);
-  - `Fe`, `Bc`, `H` là ký hiệu chép theo ảnh; định nghĩa chi tiết chưa đối chiếu, sẽ kiểm tra khi dùng.
+  - `p` tỷ số hình chiếu, tỷ số của khoảng cách thẳng đứng tính từ đỉnh ngoài của ống đến mặt lớp lót nền với chiều cao phía ngoài thẳng đứng của ống (đã soi ảnh tr.55);
+  - `Fe`, `Bc`, `H`: bản in không định nghĩa lại tại Điều 10.4.3.2.2; dùng theo định nghĩa ở pt (23) Điều 10.2.1 (`Fe` hệ số tương tác đất–kết cấu, `Bc` kích thước ngang ngoài–ngoài của cống, `H` chiều cao đất lấp trên ống, mm). Hình 9(c) tr.46 thể hiện `p` qua kích thước `pB'c`.
 
 **Bảng 19 — Các giá trị tính toán của các thông số trong phương trình hệ số nền** (đã soi ảnh tr.55)
 
@@ -485,7 +491,7 @@ Khi dùng thanh có gờ, sợi có gờ hoặc lưới cốt sợi có gờ, c�
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 11.1–11.5 (tổng quát, tải trọng và phân bố hoạt tải, điều chỉnh tải trọng đất pt 60–63, Hình 10–12, TTGH sử dụng, thiết kế kết cấu, cốt thép tối thiểu, lớp bảo vệ, thi công).
 > Đợt trước: `phan-12-btct.md` (Điều 10.4.3.2.2–10.5).
-> Trạng thái kiểm chứng: pt (60)–(63), Hình 10–12 và Điều 11.2–11.4 soi ảnh tr.57–60; Điều 11.5 chép từ text, đã khớp ảnh tr.61 ở phần chữ.
+> Trạng thái kiểm chứng: pt (60)–(63), Hình 10–12 và Điều 11.1–11.4 soi ảnh tr.57–60; Điều 11.5 soi ảnh tr.61 (2026-12-02).
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ### A. Tổng quát — Điều 11.1 (tr.57)
@@ -542,13 +548,13 @@ Giới hạn:
 
 **Hình 12 — Hệ số Cd cho trường hợp thi công đào hào** (đã soi ảnh tr.59)
 
-Hình 12 là đồ thị, trục tung `H/Bd`, trục hoành "trị số hệ số tải trọng Cd" (0 đến 5). Công thức đi kèm:
+Hình 12 là đồ thị, trục tung "tỷ số H/B_D" (0 đến 14), trục hoành "trị số hệ số tải trọng Cd" (0 đến 5). Mỗi đường cong trên hình ghi nhãn "Kμ và Kμ' = …". Công thức đi kèm:
 
 `Cd = [1 − e^(−2·Kμ'·H/Bd)] / (2·Kμ')` (ghi theo ảnh)
 
 Các trị số `Kμ'` ghi trong Hình 12:
 
-| Vật liệu lấp / điều kiện | Kμ' |
+| Vật liệu lấp / điều kiện | Kμ và Kμ' |
 |---|---|
 | Mặt vật liệu hạt không dính kết (min đối với mặt vật liệu hạt không dính kết) | 0,1924 |
 | Cát và sỏi (max đối với cát và sỏi) | 0,165 |
@@ -619,7 +625,7 @@ Hình 10 và 11 là sơ đồ mặt cắt: Hình 10 thi công đắp nền (lớ
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 14.1–14.5.12 (tổng quát, vật liệu, lớp bảo vệ, đặc trưng hình học, thiết kế, pt 86–87). Phụ lục A (tr.76 trở đi) không thuộc file này.
 > Đợt trước: `phan-12-kim-loai.md` (Điều 13).
-> Trạng thái kiểm chứng: Điều 14.2–14.5 soi ảnh tr.74–75; Điều 14.1 chép từ text, khớp ảnh tr.73.
+> Trạng thái kiểm chứng: Điều 14.1–14.2.1 soi ảnh tr.73; Điều 14.2.2–14.5.12 soi ảnh tr.74–75 (2026-12-02).
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ### A. Tổng quát và vật liệu — Điều 14.1–14.2 (tr.73–74)

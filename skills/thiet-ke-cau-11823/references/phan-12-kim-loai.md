@@ -7,21 +7,21 @@
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 6.8 (xử lý đầu cống), 6.9 (gỉ và bào mòn), Điều 7 (cống ống kim loại gợn sóng, vòm cung tròn, kết cấu bản mỏng: tổng quát, sức kháng, ống lót trơn, chi tiết tăng cứng, thi công).
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6).
-> Trạng thái kiểm chứng: pt (2)–(6) và các mục 7.2.1–7.2.6 soi ảnh tr.23–25; mục 7.3 (760 mm, 75 mm, 60%) soi ảnh tr.25; Điều 6.8–6.9 và 7.1 chép từ text trích, chưa soi ảnh tr.22.
+> Trạng thái kiểm chứng: đã soi ảnh toàn bộ Điều 6.8–7.5 (tr.22–25): Điều 6.8–6.9, 7.1 soi ảnh tr.22–23 (2026-12-02); pt (2)–(6), các mục 7.2.1–7.2.6, 7.3, 7.4 soi ảnh tr.23–25.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
-### A. Xử lý đầu cống và gỉ — Điều 6.8–6.9 (tr.22, chép từ text)
+### A. Xử lý đầu cống và gỉ — Điều 6.8–6.9 (tr.22, đã soi ảnh)
 
 - **6.8.1 Tổng quát:** chú ý đặc biệt cấu tạo bảo vệ chân mái taluy ở đầu cống, nơi có nước dềnh hoặc có thể xói hoặc xuất hiện lực đẩy nâng đầu cống. Xem xét xử lý an toàn giao thông, như làm lưới sắt đủ khỏe nghiêng theo mái dốc nền đường bao kín phạm vi đầu cống; kéo dài cống ra ngoài điểm nguy hiểm ở mái dốc nền đường; hoặc xây tường đầu cống có lan can.
 - **6.8.2 Cống mềm xây chéo:** xử lý đầu cống mềm (ống cống kim loại) đặt chéo so với tim đường và kéo dài qua nền đắp, bằng cách đắp mở rộng nền đường uốn cho nền đường bao đầu cống để đảm bảo tải trọng đối xứng ở hai đầu ống, hoặc tường đầu phải thiết kế chịu lực đẩy ở đầu ống cống bị cắt.
 - **6.9 Các điều kiện gỉ và bào mòn:** xem xét sự xuống cấp của sức bền kết cấu do gỉ và bào mòn. Nếu thiết kế cống kim loại và cống nhựa có độ dày khống chế theo điều kiện hệ số độ uốn trong lắp đặt, có thể giảm hoặc bỏ qua yêu cầu bảo vệ chống gỉ và bào mòn, miễn là khi cống xuống cấp vẫn đủ độ bền chịu tải suốt tuổi thọ.
 
-### B. Tổng quát — Điều 7.1 (tr.22, chép từ text)
+### B. Tổng quát — Điều 7.1 (tr.22–23, đã soi ảnh)
 
 - Áp dụng cho kết cấu vùi dạng ống kim loại gợn sóng, ống bằng dải kim loại uốn xoắn ốc và các loại kết cấu bản mỏng.
 - Ống cống kim loại gợn sóng và cống vòm cung tròn có thể chế tạo bằng liên kết đinh tán, hàn hoặc khóa nối bằng các tấm gợn sóng vành khuyên hoặc xoắn ốc. Kết cấu bản mỏng, vòm cung tròn và vòm chỉ bắt bu lông với các tấm gợn sóng dạng vành khuyên.
 - Tỷ lệ giữa đường tên vòm với chiều dài nhịp của vòm của kết cấu bản mỏng dạng vòm không nhỏ hơn **0,3**.
-- Thiết kế kết cấu có bán kính lớn hơn **4000 mm** phải áp dụng các quy định của Điều 8.
+- Thiết kế kết cấu có bán kính lớn hơn **4000 mm** phải áp dụng các quy định của Điều 8 (tr.23).
 
 ### C. Sức kháng của kết cấu — Điều 7.2 (tr.23–24, đã soi ảnh)
 
@@ -106,16 +106,18 @@ Khi thiết kế cần yêu cầu việc thi công và lắp đặt theo Phần 
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 8 (kết cấu bản mỏng nhịp lớn): 8.1 tổng quát, 8.2 TTGH sử dụng, 8.3 sức kháng (đặc trưng mặt cắt, Bảng 5, lực nén, sườn), 8.4 thiết kế nền móng (pt 7–9), 8.5 đất lấp bao (pt 10–11), 8.6 xử lý phần đầu, 8.7 bản giảm tải, 8.8 thi công.
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-kim-loai.md` (Điều 6.8–7).
-> Trạng thái kiểm chứng: pt (7)–(11), Bảng 5 soi ảnh tr.27–31. Điều 8.3.2–8.3.5, 8.6.3–8.7 chép từ text, chưa soi ảnh tr.28, 32–34. Hình 1, 2 (sơ đồ) và Hình 4 (chi tiết đầu cống) không số hóa.
+> Trạng thái kiểm chứng: đã soi ảnh toàn bộ Điều 8 (tr.25–34): pt (7)–(11), Bảng 5 soi ảnh tr.27–31; Điều 8.1–8.3.5, 8.6–8.8 soi ảnh tr.25–28, 31–34 (2026-12-02). Hình 1, 2 (sơ đồ) và Hình 4 (chi tiết đầu cống) không số hóa.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
-### A. Tổng quát và TTGH — Điều 8.1–8.2 (tr.26, chép từ text)
+### A. Tổng quát và TTGH — Điều 8.1–8.2 (tr.25–26, đã soi ảnh)
 
 - Điều 7 và Điều 8 áp dụng để thiết kế kết cấu bản mỏng kim loại gợn sóng nhịp lớn.
-- Là kết cấu nhịp lớn: (a) kết cấu bản mỏng dạng ống và dạng vòm có đặc trưng quy định ở Điều 8.3.5; (b) hình dạng đặc biệt với bán kính đường cong ở đỉnh hoặc bản mặt bên lớn hơn **4000 mm**. Cống hộp kim loại không coi là cống nhịp lớn, quy định ở Điều 9.
+- Là kết cấu nhịp lớn (dạng minh họa trên Hình 1, tr.26: e-líp ngang, vòm thấp, vòm cao, quả lê ngược, vòm quả lê): (a) kết cấu bản mỏng dạng ống và dạng vòm có đặc trưng quy định ở Điều 8.3.5; (b) hình dạng đặc biệt với bán kính đường cong ở đỉnh hoặc bản mặt bên lớn hơn **4000 mm**. Cống hộp kim loại không coi là cống nhịp lớn, quy định ở Điều 9.
 - **8.2:** không yêu cầu kiểm tra theo TTGH sử dụng.
 
 ### B. Sức kháng — Điều 8.3 (tr.26–28)
+
+Phải áp dụng quy định của Điều 7 trừ các yêu cầu về oằn và uốn quy định tại Điều này. Kích thước, đặc trưng mặt cắt, chiều dài nối tối thiểu, yêu cầu cơ học và hóa học và đặc tính bu lông cho mặt cắt kết cấu bản mỏng nhịp lớn theo Phụ lục A hoặc quy định ở Điều này.
 
 #### B.1 Đặc trưng mặt cắt — Điều 8.3.1
 - **8.3.1.1 Mặt cắt:** áp dụng Điều 7 trừ các quy định của Điều này. Kết cấu không mô tả ở đây coi là thiết kế đặc biệt. Áp dụng Bảng A3 Phụ lục A; yêu cầu tối thiểu về đặc trưng mặt cắt lấy theo **Bảng 5**.
@@ -152,14 +154,14 @@ Chiều dày tối thiểu của lớp đất phủ (mm), theo bán kính đỉn
 - **8.3.1.2 Kiểm soát hình dạng:** không áp dụng Điều 7.2.4 và 7.2.6 cho kết cấu bản mỏng nhịp lớn.
 - **8.3.1.3 Yêu cầu cơ học và hóa học:** áp dụng Bảng A3, A8 và A10 Phụ lục A.
 
-#### B.2 Lực nén tính toán — Điều 8.3.2 (tr.28, chép từ text)
+#### B.2 Lực nén tính toán — Điều 8.3.2 (tr.28, đã soi ảnh)
 Xác định lực nén tính toán ở vách theo pt (2) (Điều 7.2.2), với điều kiện trị số S trong pt (2) thay bằng **hai lần** bán kính đỉnh vòm `RT`.
 
 #### B.3 Diện tích vách và mối nối — Điều 8.3.3, 8.3.4 (tr.28)
 - Diện tích vách: áp dụng Điều 7.2.3.
 - Sức kháng của mối nối: áp dụng Điều 7.2.5.
 
-#### B.4 Chi tiết đặc biệt — Điều 8.3.5 (tr.28, chép từ text)
+#### B.4 Chi tiết đặc biệt — Điều 8.3.5 (tr.28, đã soi ảnh)
 - **8.3.5.1 Thanh tăng cứng dọc liên tục:** phải liên kết với bản gợn sóng ở hai chân đỉnh vòm. Thanh tăng cứng có thể làm bằng kim loại, bê tông riêng lẻ hoặc tổ hợp.
 - **8.3.5.2 Sườn tăng cường:** gắn theo các dạng kết cấu có thể làm cứng bản kim loại. Cấu tạo cần: uốn cong phù hợp với độ cong của bản; gắn chặt vào kết cấu để cùng làm việc với bản gợn sóng; đặt theo cự ly đủ để tăng mô men quán tính của mặt cắt theo yêu cầu thiết kế.
 
@@ -213,7 +215,7 @@ Bệ móng bê tông cốt thép thiết kế theo Điều 10.6 Phần 10, và x
 ### D. Đất lấp bao xung quanh kết cấu vùi — Điều 8.5 (tr.30–31)
 
 - **8.5.1 Tổng quát:** vật liệu đắp lấp bao theo Điều 4.1.3 đối với kết cấu bản mỏng khẩu độ lớn. Xác định chiều rộng phần đắp bao mỗi bên để hạn chế thay đổi hình dạng trong thi công nền đường ngoài phạm vi đất bao, và khống chế độ võng ở TTGH sử dụng.
-- **8.5.2 Yêu cầu thi công:** phần đất bao phải kéo dài đến vách hố đào và đầm chặt, hoặc kéo dài tới khoảng cách phù hợp để bảo vệ hình dạng kết cấu do tải trọng thi công. Có thể lấp đất vào phần chiều rộng hố đào còn lại, đầm chặt theo Điều 8.5.3. Trong điều kiện nền đắp, chiều rộng lấp đất kết cấu nhỏ nhất phải bằng **1800 mm**. Nếu dùng vật liệu đắp khác nhau ở cạnh nhau không đảm bảo tiêu chí độ lọc nước địa kỹ thuật, phải dùng vải địa kỹ thuật thích hợp.
+- **8.5.2 Yêu cầu thi công:** phần đất bao phải kéo dài đến vách hố đào và đầm chặt, hoặc kéo dài tới khoảng cách phù hợp để bảo vệ hình dạng kết cấu do tải trọng thi công. Có thể lấp đất vào phần chiều rộng hố đào còn lại, đầm chặt theo Điều 8.5.3. Trong điều kiện nền đắp, chiều rộng lấp đất kết cấu nhỏ nhất phải bằng **1800 mm** (⚠ Hình 2 tr.31 ghi kích thước "2400 mm MIN." cho phần đất lấp kết cấu mỗi bên, không khớp trị số 1800 mm trong lời văn; giữ nguyên cả hai như bản in). Nếu dùng vật liệu đắp khác nhau ở cạnh nhau không đảm bảo tiêu chí độ lọc nước địa kỹ thuật, phải dùng vải địa kỹ thuật thích hợp.
 - **8.5.3 Yêu cầu sử dụng:**
   - Chiều rộng phần đất bao mỗi bên phải đủ để giới hạn biến dạng nén ngang là **1%** khẩu độ kết cấu vùi về mỗi bên.
   - Khi xác định biến dạng nén ngang, dựa trên bề rộng và chất lượng vật liệu đắp đã chọn, và vật liệu nền đắp tại chỗ hoặc vật liệu đắp khác trong phạm vi mỗi bên lấy rộng ra một khoảng bằng đường tên của kết cấu cộng chiều cao đất phủ trên nó (Hình 2).
@@ -234,10 +236,10 @@ Bệ móng bê tông cốt thép thiết kế theo Điều 10.6 Phần 10, và x
     - `PBrg` áp lực tựa cho phép để giới hạn ứng biến nén ở vách hố đào hay nền đắp (MPa).
   - Phần bao đất lấp phải lấy liên tục trên đỉnh kết cấu cho đến trị số nhỏ hơn của: cao độ đất phủ nhỏ nhất quy định cho kết cấu đó; mặt đáy của mặt đường hay mặt đáy lớp móng đường bằng đất loại hạt (khi lớp móng nằm dưới lớp mặt đường); mặt đáy của bất cứ bản giảm tải nào hoặc kết cấu tương tự tại đó có bản giảm tải.
 
-### E. Xử lý phần đầu kết cấu vùi — Điều 8.6 (tr.31–34)
+### E. Xử lý phần đầu kết cấu vùi — Điều 8.6 (tr.31–34, đã soi ảnh)
 
-- **8.6.1 Tổng quát:** thiết kế và chọn phương án xử lý phần đầu kết cấu bản mỏng là một phần không tách rời với thiết kế kết cấu bản mỏng (chép từ text).
-- **8.6.2 Các loại cấu tạo đầu có vỏ tiêu chuẩn:** theo Hình 4 (cửa vuông, đầu vát, đầu cắt xiên; sơ đồ không số hóa). Khi dùng đầu vát có bậc:
+- **8.6.1 Tổng quát:** thiết kế và chọn phương án xử lý phần đầu kết cấu bản mỏng là một phần không tách rời với thiết kế kết cấu bản mỏng.
+- **8.6.2 Các loại cấu tạo đầu có vỏ tiêu chuẩn:** theo Hình 4 tr.32: (A) cửa vuông, (B) đầu vát, (C) đầu cắt xiên (các yêu cầu toàn bộ tường đầu); sơ đồ không số hóa, hình (B) ghi độ dốc 2:1 (TYP.). Khi dùng đầu vát có bậc:
   - phần nâng cao của bậc trên cùng phải bằng hoặc lớn hơn đường tên của phần vòm đỉnh, tức các tấm bản ở phần vòm đỉnh không được cắt đi;
   - với kết cấu có bản vòm ngược ở đáy, bậc dưới cùng thỏa yêu cầu như bậc trên cùng;
   - với các vòm, bậc dưới cùng phải cao ít nhất **150 mm**;
@@ -246,17 +248,17 @@ Bệ móng bê tông cốt thép thiết kế theo Điều 10.6 Phần 10, và x
   - Đầu bị vát hoàn toàn chỉ dùng khi có thiết kế đặc biệt. Kết cấu có đáy vòm ngược phải có bậc dưới phù hợp yêu cầu đầu cong kiểu vát có bậc.
   - Mép cắt vát của mọi tấm bản phải được chống đỡ bởi vòng đai dốc bằng bê tông cứng thích hợp.
   - Phần đầu cắt chéo phải liên kết đầy đủ và được chống đỡ bởi tường đầu bằng bê tông cốt thép hoặc kết cấu cứng khác, kéo dài tới khoảng cách thích hợp trên đỉnh kết cấu để chống lại lực đẩy nén vòng từ các tấm bản. Ngoài áp lực chủ động thẳng góc của đất và hoạt tải, tường đầu phải thiết kế chống lại thành phần áp lực hướng tâm theo Điều 8.5.
-- **8.6.3 Chống đỡ cân bằng (chép từ text, chưa soi ảnh):** đất đỡ hai bên cống phải cân bằng vuông góc với kết cấu. Thay cho thiết kế đặc biệt, phần dốc chạy vuông góc ngang qua kết cấu không vượt quá **10%** khi chiều cao lớp đất phủ ≤ **3000 mm**, và **15%** khi lớp đất phủ cao hơn. Nếu kết cấu đặt chéo với nền đắp, phần đất đắp phải cấu tạo vênh đi để chống đỡ cân bằng và cung cấp bề rộng đất lấp và bề rộng nền cần thiết để giữ đầu kết cấu.
-- **8.6.4 Bảo vệ kết cấu chịu tác động thủy lực (chép từ text):**
+- **8.6.3 Chống đỡ cân bằng:** đất đỡ hai bên cống phải cân bằng vuông góc với kết cấu. Thay cho thiết kế đặc biệt, phần dốc chạy vuông góc ngang qua kết cấu không vượt quá **10%** khi chiều cao lớp đất phủ ≤ **3000 mm**, và **15%** khi lớp đất phủ cao hơn. Nếu kết cấu đặt chéo với nền đắp, phần đất đắp phải cấu tạo vênh đi để chống đỡ cân bằng và cung cấp bề rộng đất lấp và bề rộng nền cần thiết để giữ đầu kết cấu.
+- **8.6.4 Bảo vệ kết cấu chịu tác động thủy lực:**
   - 8.6.4.1: bảo vệ phần đất lấp bao, móng, vỏ kết cấu và vật liệu đắp khác trong phạm vi chịu ảnh hưởng.
   - 8.6.4.2 Bảo vệ đất lấp: khi chọn cấp phối đất đắp, xét tổn thất tính nguyên vẹn của đất lấp do đặt cống. Nếu dùng vật liệu dễ trôi, kết cấu và phần đầu đất bao phải được cách ly đủ để khống chế đất di chuyển và/hoặc thẩm thấu.
   - 8.6.4.3 Tường chân khay: kết cấu thoát nước có bản đáy vòm ngược hoàn toàn phải có tường chân khay ở thượng lưu và hạ lưu. Các tấm bản vòm ngược liên kết bu lông với tường chân khay bằng bu lông **φ 20 mm**, cự ly tim đến tim **500 mm**. Khai triển tường chân khay tới chiều sâu thích đáng để giới hạn thẩm thấu và khống chế lực đẩy nâng (8.6.4.4) và xói lở (8.6.4.5).
-  - 8.6.4.4 Lực nâng thu lực: xét lực nâng với kết cấu có bản đáy vòm ngược hoàn toàn khi mực nước thiết kế trong ống có thể hạ đột ngột. Thiết kế có giải pháp giới hạn gradient thủy lực khi mực nước ở phần đất lấp cao hơn trong cống, đảm bảo bản đáy vòm ngược không bị oằn và kết cấu không bị nổi lên. Có thể tính oằn theo Điều 7.2.4 với khẩu độ kết cấu bằng **hai lần** bán kính của bản đáy vòm ngược.
-  - 8.6.4.5 Xói lở: theo Điều 6.5. Nếu gặp đất dễ xói, có thể dùng các phương tiện chống xói truyền thống. Không cần móng sâu (cọc hoặc giếng chìm) trừ khi thiết kế đặc biệt xét lún chênh lệch và khả năng chống đỡ chắn giữ đất lấp khi xảy ra xói dưới bệ cọc.
+  - 8.6.4.4 Lực nâng thủy lực: xét lực nâng với kết cấu có bản đáy vòm ngược hoàn toàn khi mực nước thiết kế trong ống có thể hạ đột ngột. Thiết kế có giải pháp giới hạn gradient thủy lực khi mực nước ở phần đất lấp cao hơn trong cống, đảm bảo bản đáy vòm ngược không bị oằn và kết cấu không bị nổi lên. Có thể tính oằn theo Điều 7.2.4 với khẩu độ kết cấu bằng **hai lần** bán kính của bản đáy vòm ngược.
+  - 8.6.4.5 Xói lở: theo Điều 6.5. Nếu gặp đất dễ xói, có thể dùng các phương tiện chống xói truyền thống. Không cần móng sâu (cọc hoặc giếng chìm) trừ khi phải thiết kế đặc biệt đảm bảo xét đến lún chênh lệch và không đủ khả năng chống đỡ chắn giữ phần đất lấp khi xảy ra xói lở dưới bệ cọc.
 
-### F. Bản bê tông giảm tải — Điều 8.7 (tr.34, chép từ text)
+### F. Bản bê tông giảm tải — Điều 8.7 (tr.34, đã soi ảnh)
 - Có thể dùng bản bê tông giảm tải để giảm mô men trong kết cấu bản mỏng nhịp dài.
-- Chiều dài bản giảm tải lớn hơn khẩu độ kết cấu ít nhất **600 mm**.
+- Chiều dài bản bê tông giảm tải phải lấy ít nhất là lớn hơn khẩu độ kết cấu **600 mm**.
 - Kéo dài bản giảm tải qua phần chiều rộng chịu tải trọng của xe; chiều dày xác định theo Điều 9.4.6.
 
 ### G. Thi công và lắp đặt — Điều 8.8 (tr.34)
@@ -273,7 +275,7 @@ Hồ sơ thiết kế quy định thi công và lắp đặt theo Phần 26 củ
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf`. Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 9.1 (tổng quát, sườn tăng cường), 9.2 (tải trọng), 9.3 (TTGH sử dụng), 9.4 (sức kháng: mô men tĩnh tải và hoạt tải, mô men dẻo, hệ số đất phủ, phản lực móng, bản giảm tải), 9.5 (thi công), Bảng 7–13, Hình 6–7.
 > Đợt trước: `phan-12-tong-quat.md` (Điều 1–6), `phan-12-kim-loai.md` (Điều 6.8–7), `phan-12-kim-loai.md` (Điều 8).
-> Trạng thái kiểm chứng: Bảng 7, 8, 9, 10, 11, 12, 13, pt (12)–(22) đã soi ảnh tr.35–40. Điều 9.1, 9.2–9.4.1 chép từ text, đã soi ảnh tr.35–36 (văn xuôi khớp). Hình 6, 7 là sơ đồ.
+> Trạng thái kiểm chứng: Bảng 7, 8, 9, 10, 11, 12, 13, pt (12)–(22) đã soi ảnh tr.35–40. Điều 9.1, 9.2–9.4.1 đã soi ảnh tr.34–36 (văn xuôi khớp). Hình 6, 7 là sơ đồ.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 
 ### A. Tổng quát và sườn tăng cường — Điều 9.1 (tr.34–35)

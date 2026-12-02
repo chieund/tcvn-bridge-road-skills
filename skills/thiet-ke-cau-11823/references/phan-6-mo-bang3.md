@@ -1,10 +1,10 @@
-# Phần 6 — Bảng 3: các loại chi tiết bị mỏi do tải trọng gây ra (tr.37–42)
+# Phần 6 — Bảng 3: các loại chi tiết bị mỏi do tải trọng gây ra (tr.38–42)
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Phạm vi file này: Bảng 3 phần 1–3 (tr.37–42), đã soi ảnh tr.38–42. Hằng số A là ký hiệu trong bản in (đơn vị MPa³), Ngưỡng mỏi (ΔF)TH (MPa).
+> Phạm vi file này: Bảng 3 mục 1.3 đến hết phần 3 (tr.38–42), đã soi ảnh tr.38–42. Soi lại tr.37–38 ngày 2026-12-02: mục 1.1–1.2 nằm ở tr.37 và đã ghi trong `phan-6-mo.md` (khớp ảnh); mục 1.3 bắt đầu ở tr.38. Hằng số A là ký hiệu trong bản in (đơn vị MPa³), Ngưỡng mỏi (ΔF)TH (MPa).
 > Liên quan: `phan-6-mo.md` (Điều 6.1 đầu và phần 1.1–1.2 của Bảng 3).
-> Chưa khóa: Bảng 3 phần 4 trở đi (tr.43–55, gồm các chi tiết mối hàn khác, thanh và bản cuối, mặt cầu trực hướng), Bảng 4 (giới hạn ADTT cho FCM), các dòng mục 1.1–1.2 chưa soi ảnh tr.37.
+> Bảng 3 phần 4–9 (tr.43–54) và Bảng 4 (ADTT cho FCM, tr.55): xem `phan-6-mo-bang3-tiep.md` (đã soi ảnh tr.38–57). Mục 1.2 ghi hằng số A = 3,93 × 10¹¹ khác các dòng loại B khác (3,93 × 10¹²), xem `phan-6-mo.md` và `LOI-IN.md`.
 
 ## Phần 1 — Vật liệu thép thường ở cách xa mối hàn bất kỳ (tiếp)
 

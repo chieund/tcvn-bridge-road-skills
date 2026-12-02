@@ -110,7 +110,7 @@ Khi kiểm tra khả năng thi công theo Điều 10.3.2, nếu:
 
 Nếu không thỏa điều trên, Rb tính theo pt (89):
 
-`Rb = 1 − [a / (1200 + 300·awc)] · (2·Dc / tw − λrw) ≤ 1,0` (pt 89)
+`Rb = 1 − [a / (1200 + 300·awc)] · (2·Dc / tw − λrw) ≤ 1,0` (pt 89) ⚠ Bản in ghi "a" ở tử số, không định nghĩa; đọc là awc (xem `LOI-IN.md`).
 
 Trong đó: a, awc, λrw được định nghĩa ở tr.103, chưa khóa trong đợt này. Xem mục F.
 

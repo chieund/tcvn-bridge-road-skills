@@ -3,7 +3,7 @@
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 12_Ket-cau-vui-va-ao-ham.pdf` (83 trang). Link: `nguon-chuan.md`.
 > Phạm vi file này: Điều 1 (phạm vi), 2 (tài liệu viện dẫn, không số liệu), 3 (thuật ngữ), 4 (đất và vật liệu), 5 (trạng thái giới hạn và hệ số sức kháng, Bảng 1–2–3), 6 (qui định thiết kế chung, Bảng 4).
-> Trạng thái kiểm chứng: Bảng 1, 2, 3, 4, 5.6.4 và pt (1) đã soi ảnh tr.13–21. Các đoạn văn còn lại chép từ text trích PDF, chưa soi ảnh.
+> Trạng thái kiểm chứng: đã soi ảnh toàn bộ nội dung file: Bảng 1, 2, 3, 4, 5.6.4 và pt (1) soi ảnh tr.13–21; các đoạn văn Điều 1, 3–6 soi ảnh tr.8, 10–21 (2026-12-02). Điều 2 (tài liệu viện dẫn, tr.8–10) không chép.
 > Phần này đã khóa theo phạm vi ghi trong dòng "Phạm vi" và các file Phần 12 liên kết. Tình trạng toàn Phần 12 xem `SKILL.md` mục 2 và 7.
 > Lưu ý: text trích PDF có lỗi chữ (ví dụ "Tng quát", "Chiu dc"). Số liệu dưới đây đối chiếu với ảnh trang.
 
@@ -12,11 +12,11 @@
 - Tiêu chuẩn quy định yêu cầu thiết kế kết cấu vùi như cống ống kim loại, kết cấu bản mỏng, kết cấu bản mỏng khẩu độ lớn, kết cấu hộp bản mỏng, ống bê tông cốt thép, vòm bê tông cốt thép đúc tại chỗ và đúc sẵn, kết cấu hộp và e-líp, ống cống bằng nhựa dẻo nóng. Bản áo hầm (vách hầm) xem xét là các pa-nen thép uốn nguội.
 - Định nghĩa chính (Điều 3):
   - Kết cấu vùi: kết cấu xây dựng bằng phương pháp đắp nền hoặc đào hào.
-  - Cống: kết cấu vùi mặt cắt ngang hình cong hoặc hình chữ nhật để thoát nước, hoặc cho xe, người đi bộ qua.
+  - Cống: kết cấu vùi mặt cắt ngang hình cong hoặc hình chữ nhật để thoát nước, hoặc cho xe cộ, tiện ích công cộng hay người đi bộ đi qua.
   - Tấm lượn sóng sâu: tấm lượn sóng theo AASHTO M167 có đường tên uốn cong sóng lớn hơn 123 mm.
   - Chiều rộng hào hẹp: mặt ngoài của ống cứng cộng 300 mm.
   - Tỷ lệ chiếu: tỷ lệ giữa cự ly thẳng đứng từ đỉnh phía ngoài của ống đến mặt đất hoặc mặt móng với chiều cao thẳng đứng của mép ngoài của ống; chỉ áp dụng cho ống bê tông cốt thép.
-  - Hầm: khoảng trống nằm ngang hoặc gần nằm ngang trong đất, đào theo hình đã thiết kế trước bằng phương pháp đào hầm, không phải phương pháp cắt-và-phủ.
+  - Hầm: khoảng trống nằm ngang hoặc gần nằm ngang trong đất, đào theo hình đã thiết kế trước bằng phương pháp đào hầm, không phải phương pháp cắt-và-phủ (đào hào).
 
 ## B. Đất và vật liệu — Điều 4 (tr.11–13)
 
@@ -29,12 +29,12 @@
   - ống cống nhựa dẻo nóng, vật liệu nền, đất đắp bao: đất A-1, A-2-4 hoặc A-3, nhiều nhất 50% cỡ hạt qua sàng 100 và 20% cỡ hạt qua sàng 200.
 
 ### B.2 Vật liệu (Điều 4.2)
-- 4.2.1 Cống nhôm và kết cấu bản mỏng nhôm: (tr.11–12, chép từ text).
+- 4.2.1 Cống nhôm và kết cấu bản mỏng nhôm (tr.11–12): nhôm làm ống cống kim loại gợn sóng và vòm cung tròn theo AASHTO M 196 (ASTM B 745M); nhôm làm kết cấu bản mỏng, vòm cung tròn, vòm và kết cấu hộp theo AASHTO M 219 (ASTM B 746M). Chú thích: kết cấu bản mỏng là kết cấu vùi chế tạo uốn từ các tấm kim loại lượn sóng thành mặt cắt ngang hình tròn, enlip đứng, enlip nằm ngang có khẩu độ đến 3000 mm hoặc 7000 mm với chiều cao đến 4500 mm, làm kết cấu thoát nước hoặc hầm chui qua đường cho người và phương tiện giao thông (nguyên văn bản in).
 - 4.2.2 Bê tông: theo Điều 4 Phần 5, trừ f'c có thể dựa vào thí nghiệm mẫu.
 - 4.2.3 Ống cống bê tông đúc sẵn: phù hợp AASHTO M170M (ASTM C 76M). Có thể dùng bề dày vách không giống kích thước tiêu chuẩn nếu thiết kế theo Tiêu chuẩn này.
 - 4.2.4 Kết cấu bê tông đúc sẵn (vòm, e-líp, hộp): phù hợp AASHTO M 206M (ASTM C 506), M 207M (ASTM C 507), M 259M (ASTM C 789M), M 273M (ASTM C 850M).
 - 4.2.5 Ống cống thép và kết cấu bản mỏng thép: thép gợn sóng theo AASHTO M 36M (ASTM A 760M); thép kết cấu bản mỏng, vòm cung tròn, vòm và kết cấu hộp theo AASHTO M167M (ASTM A 761M).
-- 4.2.6 Cốt thép: theo Điều 4.3 Phần 5. Với sợi trơn và tấm lưới sợi hàn trơn, cường độ chảy có thể lấy bằng **450 MPa**; với tấm lưới sợi hàn có gờ, **480 MPa**. (chép từ text)
+- 4.2.6 Cốt thép: theo Điều 4.3 Phần 5. Với sợi trơn và tấm lưới sợi hàn trơn, cường độ chảy có thể lấy bằng **450 MPa**; với tấm lưới sợi hàn có gờ, **480 MPa**.
 - 4.2.7 Ống nhựa dẻo nóng: vách cứng, gợn sóng hoặc định dạng, làm bằng PE hoặc PVC. Ống PE theo ASTM F 714 (vách cứng), AASHTO M294 (gợn sóng), ASTM F 894 (vách định dạng). Ống PVC theo AASHTO M 278 (vách cứng), ASTM F 679 (vách cứng), AASHTO M 304 (vách định dạng).
 
 ## C. Trạng thái giới hạn và hệ số sức kháng — Điều 5 (tr.13–16)
@@ -201,7 +201,7 @@ Ký hiệu: S đường kính ống cống (mm); Bc đường kính ngoài hoặ
 - Ống đường kính lớn hơn 1800 mm: cự ly nên là **900 mm**.
 
 ### D.8 Các điều còn lại
-- 6.8 Xử lý đầu cống và 6.9 Các điều kiện gỉ và bào mòn (tr.22) đã chép từ text, xem `phan-12-kim-loai.md` mục A.
+- 6.8 Xử lý đầu cống và 6.9 Các điều kiện gỉ và bào mòn (tr.22, đã soi ảnh), xem `phan-12-kim-loai.md` mục A.
 
 ## Trạng thái phần tiếp theo
 
