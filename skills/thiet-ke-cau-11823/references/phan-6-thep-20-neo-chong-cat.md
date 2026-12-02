@@ -18,7 +18,7 @@
 
 B.1 Neo đinh:
 
-- Khi lưu lượng xe tải bình quân một ngày trên một làn (ADTT)SL trong thời gian tuổi thọ thiết kế **≥ 960** xe tải ngày đêm: dùng tổ hợp tải trọng mỏi I, sức kháng cắt mỏi vô hạn:
+- Khi lưu lượng xe tải bình quân một ngày trên một làn (ADTT)SL trong thời gian tuổi thọ thiết kế **≥ 960** xe tải ngày đêm (bản in: "nhiều hơn 960"; thép U ghi "nhiều hơn hoặc bằng 1850" — skill dùng ≥ cho cả hai): dùng tổ hợp tải trọng mỏi I, sức kháng cắt mỏi vô hạn:
 
   `Zr = 38·d²` (pt 163)
 
@@ -49,7 +49,7 @@ Ký hiệu:
 - d: đường kính neo đinh (mm).
 - N: số chu kỳ quy định theo Điều 6.1.2.5, `N = 365·75·n·(ADTT)SL` (pt 4, xem `phan-6-mo-bang3-tiep.md`).
 - W: chiều dài của thép hình U đo vuông góc hướng bản cánh dầm (mm).
-- w: chiều dài có hiệu của bản (mm), lấy bằng 1220 mm, trừ vị trí trên đỉnh trụ w có thể lấy 600 mm. Định nghĩa ở tr.123 (`phan-6-thep-19-he-so-cat-c-k.md` mục C.4, đã soi ảnh).
+- w trong pt (167): ⚠ danh sách ký hiệu của Điều 10.10.2 (tr.125, đã soi ảnh) chỉ định nghĩa W; hiểu w = W (chiều dài thép U). Không lấy w = 1220/600 mm của tr.123 — ký hiệu đó là chiều dài có hiệu của bản dùng cho Ffat2 (pt 162); nếu dùng thì Zr hữu hạn (≈ 450×1220 N) lớn gấp ~8 lần Zr vô hạn 368·W, vô lý.
 
 Bước neo phải xác định từ pt (158) (đợt 19), sử dụng Zr và phạm vi lực cắt Vsr. ⚠ Bản in (tr.125) ghi "xác định từ Phương trình163"; pt 163 là Zr, công thức bước neo là pt 158. Xem `LOI-IN.md`. Xét ảnh hưởng của neo chống cắt lên sức kháng mỏi của bản cánh theo Điều 6.1.2.
 

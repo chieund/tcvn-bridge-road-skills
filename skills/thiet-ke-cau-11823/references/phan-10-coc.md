@@ -160,7 +160,7 @@ Chỉ cho **cát và cát bột không pha sét**.
 - **qp = 0,038·N₁₆₀·(Db/D) ≤ qL**   (68)
   N₁₆₀ = số búa SPT hiệu chỉnh áp lực tầng phủ (Điều 4.6.2.4, búa/300 mm);
   D = bề rộng/đường kính cọc (mm); Db = chiều dài cọc ngập trong tầng chịu lực (mm).
-  **qL = 8 × (0,4·N₁₆₀)** cho **cát**; **qL = 6 × (0,3·N₁₆₀)** cho **cát bột** (MPa).
+  **qL = 8 × (0,4·N₁₆₀)** cho **cát**; **qL = 6 × (0,3·N₁₆₀)** cho **cát bột** (MPa) — nguyên văn tr.86. ⚠ Hệ số 8 và 6 là của dạng đơn vị Anh (qL = 8·N160, 6·N160 ksf); dạng SI là 0,4·N160 và 0,3·N160 MPa, khớp Hình 29 (qL ≤ ~35 MPa). Lệnh `pile` dùng 0,4·N160 / 0,3·N160.
 - **Thành bên, cọc đóng chiếm chỗ** (đặc/hộp mũi kín): **qs = 0,0019·N₁₆₀** (69)
 - **Thành bên, cọc đóng không chiếm chỗ** (thành mỏng mũi hở, không tạo lõi đất, vd cọc H):
   **qs = 0,00096·N₁₆₀** (70)
@@ -172,7 +172,7 @@ Chỉ cho **cát và cát bột không pha sét**.
   qc1 = trung bình qc trên **y·D** dưới mũi, y từ 0,7→4,0, lấy **giá trị nhỏ nhất** (quy tắc
   đường tối thiểu, kể cả nhánh lên b–c); qc2 = trung bình qc trong **8D trên mũi** (c–e),
   cùng quy tắc; bỏ đỉnh lõm nhỏ nếu trong cát, giữ nếu trong sét.
-- **Rs = Ks,c·[ (8D/Li)·Σᵢ₌₁^N₁ fsi·asi·hi + Σᵢ₌N₁^N₂ fsi·asi·hi ]**   (72)
+- **Rs = Ks,c·[ Σᵢ₌₁^N₁ (Li/8Di)·fsi·asi·hi + Σᵢ₌₁^N₂ fsi·asi·hi ]**   (72) — soi lại ảnh tr.88 (2026-12-02): hệ số là Li/8Di (bản ghi cũ chép ngược 8D/Li)
   Kc cho sét / Ks cho cát theo **Hình 31**; Li = chiều sâu tới điểm giữa khoảng đang xét;
   Di = bề rộng/đường kính; fsi = ma sát đơn vị cục bộ CPT (MPa); asi = chu vi; hi = chiều dài
   khoảng; N₁ = số khoảng từ mặt đất đến **8D**; N₂ = từ 8D đến mũi cọc.

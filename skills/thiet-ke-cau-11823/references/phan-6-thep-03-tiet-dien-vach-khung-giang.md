@@ -113,7 +113,7 @@ E.2 Dầm có mặt cắt chữ I (7.4.2, tr.62):
   - Lr: chiều dài không giằng giới hạn theo pt 137 (mm).
   - R: bán kính cong nhỏ nhất của khoang dầm (mm).
   - Lb không vượt **9 000 mm** trong mọi trường hợp.
-  - Ghi chú: bản in tham chiếu pt 137, nằm ngoài đợt này. Pt 137 (`Lr = π·rt·√(E / Fyr)`) ở `phan-6-thep-17-oan-canh-nen.md` (Điều 10.8.2.3).
+  - Ghi chú: bản in tham chiếu pt 137. Pt 137 (`Lr = π·rt·√(E / Fyr)`) ở `phan-6-thep-17-oan-canh-nen.md` (Điều 10.8.2.3).
 
 E.3 Dầm mặt cắt hộp (7.4.3, tr.63):
 - Vách ngăn hoặc khung ngang trong tiết diện hộp tại gối, để chống xoay ngang, chuyển vị và vênh mặt cắt. Phải truyền mô men xoắn và lực ngang từ hộp xuống gối.
@@ -122,7 +122,7 @@ E.3 Dầm mặt cắt hộp (7.4.3, tr.63):
 - Cửa chui qua vách ngăn trung gian: tối thiểu **450 mm rộng × 610 mm cao**. Tính tác động lỗ đến ứng suất vách, gia cố quanh lỗ nếu cần.
 - Phải bố trí vách ngăn và khung ngang trung gian. Với hộp đơn, dầm cong bằng, nhiều hộp không đáp ứng Điều 11.2.3 hoặc có cánh hộp không đáp ứng Điều 11.1.1: khoảng cách vách ngăn trong không vượt **12 000 mm**.
 - Bản bụng vách ngăn trong và ngoài lòng hộp phải thỏa pt 88. Sức kháng cắt danh định của bản bụng vách ngăn theo pt 156.
-- Ghi chú: pt 88 và pt 156 nằm ngoài đợt này.
+- Pt 88 (`2·Dc/tw ≤ λrw`) ở `phan-6-thep-13-hieu-ung-oan-ban-bung.md`; pt 156 (`Vn = Vcr = C·Vp`) ở `phan-6-thep-19-he-so-cat-c-k.md`.
 
 E.4 Giàn và vòm (7.4.4, tr.63–64):
 - Vách ngăn tại các liên kết vào dầm ngang mặt cầu, các liên kết khác và điểm đặt tải tập trung. Có thể làm vách ngăn trong để giữ liên kết.

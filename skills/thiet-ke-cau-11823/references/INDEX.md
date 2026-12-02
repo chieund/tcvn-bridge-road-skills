@@ -66,8 +66,8 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Kết cấu thép (Phần 6), đợt 17: mặt cắt không liên hợp chịu mô men âm, ứng suất bản cánh pt 125–127, oằn cục bộ bản cánh nén pt 128–132, ổn định xoắn ngang Lp/Lr/Cb/Fcr pt 133–141 | `references/phan-6-thep-17-oan-canh-nen.md` | `steel-negative` (Điều 10.8.2). | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 18: f1 và f2 (pt 142–143), sức kháng kéo bản cánh Fnt (pt 144), sức kháng cắt bản bụng không tăng cứng Vn = C·Vp (pt 145–147), bản bụng tăng cứng khoang trong (pt 148–150) | `references/phan-6-thep-18-ban-bung-cat-truong-hop.md` | `steel-negative` dùng Fnt pt 144; `steel-shear` (pt 145–150). | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 19: hệ số C và k cắt (pt 151–155), khoang đầu dầm (pt 156–157), neo chống cắt tổng quát và bước neo (pt 158) | `references/phan-6-thep-19-he-so-cat-c-k.md` | `steel-shear` (pt 151–157; pt 153 đọc không căn, ⚠). Neo chống cắt: chưa có lệnh. | Đã soi ảnh |
-| Kết cấu thép (Phần 6), đợt 20: neo chống cắt, khoảng cách và lớp phủ, sức kháng mỏi neo đinh và thép U (pt 163–168), neo bổ sung đổi dấu (pt 169), sức kháng cường độ neo và lực cắt danh định (pt 170–181) | `references/phan-6-thep-20-neo-chong-cat.md` | `steel-stud` (neo đinh, cầu thẳng). Neo U, pt 169: tính tay. | Đã soi ảnh |
-| Kết cấu thép (Phần 6), đợt 21: sườn tăng cứng ngang (chiều rộng nhô ra pt 183–184, mô men quán tính pt 185–192), sườn tăng cứng gối (pt 196–198), mặt cắt có hiệu | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | `steel-stiffener` (trung gian pt 183–192; gối pt 196–198). Pt 195: tính tay. | Đã soi ảnh |
+| Kết cấu thép (Phần 6), đợt 20: neo chống cắt, khoảng cách và lớp phủ, sức kháng mỏi neo đinh và thép U (pt 163–168), neo bổ sung đổi dấu (pt 169), sức kháng cường độ neo và lực cắt danh định (pt 170–181) | `references/phan-6-thep-20-neo-chong-cat.md` | `steel-stud` (neo đinh hoặc neo U, neo bổ sung pt 169; cầu thẳng) | Đã soi ảnh |
+| Kết cấu thép (Phần 6), đợt 21: sườn tăng cứng ngang (chiều rộng nhô ra pt 183–184, mô men quán tính pt 185–192), sườn tăng cứng gối (pt 196–198), mặt cắt có hiệu | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | `steel-stiffener` (trung gian pt 183–192, khoang có sườn dọc pt 195; gối pt 196–198) | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 22: sườn tăng cứng dọc (pt 199–205), bản táp chiều dài và đầu nối (pt 206) | `references/phan-6-thep-22-suon-tang-cung-doc.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 23: mặt cắt hộp (11.1), giới hạn tỷ lệ thành và bản cánh hộp và nhiều hộp (pt 208–212), xoắn và ứng suất ngang (pt 207), khả năng thi công (pt 213–217), TTGH sử dụng và mỏi (11.4–11.5) | `references/phan-6-thep-23-mat-cat-hop.md` | — | Đã soi ảnh |
 | Kết cấu thép (Phần 6), đợt 24: khống chế nứt gãy mặt hộp (11.1), TTGH cường độ mặt hộp (11.6, pt 218), uốn dương mặt hộp đặc chắc và không đặc chắc (11.7, pt 219–228) | `references/phan-6-thep-24-hop-uon-duong.md` | — | Đã soi ảnh |
@@ -111,7 +111,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 |---|---|---|---|
 | Móng nông, φ theo đất nền, TTGH đặc biệt (Phần 10): φ (Bảng 8–12), móng nông (sức kháng nén Bảng 17–20, lún, Bảng 13–14, lệch tâm, trượt) | `references/phan-10-nen-mong.md` | — | Đã soi ảnh |
 | Khảo sát địa chất (Phần 10, Điều 4–5): số điểm và chiều sâu khoan Bảng 1, hiệu chỉnh SPT N1/N60/N160 (pt 1–7), góc ma sát theo SPT, đất trương nở, Hoek–Brown/GSI/mi, mô đun Em và Poisson của đá Bảng 2–7, TTGH và nguyên tắc φ | `references/phan-10-khao-sat-tong-quat.md` | — | Đã soi ảnh |
-| Cọc (Phần 10): cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-coc.md` | — | Đã soi ảnh |
+| Cọc (Phần 10): cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-coc.md` | `pile` (cọc đơn; nhóm cọc, P–y, IGM: tính tay) | Đã soi ảnh |
 
 ## Phần 11 — Mố, trụ, tường chắn
 
@@ -151,7 +151,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
 | Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | — | Đã soi ảnh |
-| Gối cầu (Phần 14): φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi.md` | chưa có lệnh. Báo lỗi in pt (38), (59) trước khi tính gối cao su. | Đã soi ảnh |
+| Gối cầu (Phần 14): φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi.md` | `bearing-elastomer` (gối cao su cốt thép A/B; gối khác: tính tay). Báo lỗi in pt (38), (59). | Đã soi ảnh |
 
 ## Chung — sơ đồ, thuyết minh, nguồn
 

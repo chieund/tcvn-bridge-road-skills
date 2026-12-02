@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -110,6 +110,12 @@ python3 scripts/bridge_calc.py steel-stud --d 22 --h 150 --n-row 3 --fc 30 --bs 
         --steel-force 1.6e7 --Vf 300 --Q 1.2e7 --I 6e10 --adtt-sl 1500   # neo đinh — Điều 10.10
 python3 scripts/bridge_calc.py steel-stiffener --kind bearing --D 1600 --tw 14 --Fyw 345 \
         --bt 180 --tp 20 --Fys 345 --Ru 2500 --clip 25    # sườn gối — Điều 10.11.2
+python3 scripts/bridge_calc.py pile --kind driven --D 400 --shape vuong \
+        --layer "h=10000 type=dinh method=alpha su=0.05 alpha=0.9 g=8" \
+        --layer "h=8000 type=roi method=spt N160=25 g=9" --Pu 900   # cọc đơn — Phần 10, Điều 7.3.8.6
+python3 scripts/bridge_calc.py bearing-elastomer --method B --L 350 --W 450 --hri 12 --n-inner 4 \
+        --cover 6 --hs 3 --G 0.9 --P-st 700 --P-cy 300 --theta-st 0.005 --theta-cy 0.003 \
+        --delta-st 20 --delta-cy 2 --pt59 W                # gối cao su — Phần 14, Điều 7.5
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -155,11 +161,18 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - Tự chọn Mỏi I (γ 1,50, vô hạn) khi ADTT_SL vượt Bảng 4, ngược lại Mỏi II (γ 0,75, hữu hạn pt 3–4). `--combo` để ép.
   - Δf nhập vào là biên độ ứng suất do xe tải mỏi đã gồm IM 15%, chưa nhân γ. Lấy ΔM mỏi từ `hl93`/`continuous`, nhân g một làn (chia 1,20), chia mô đun mặt cắt liên hợp ngắn hạn.
   - Cấu kiện FCM (Mỏi I + tuổi thọ hữu hạn) và chi tiết pt 5 (loại C điều chỉnh): tính tay.
-- `steel-stud`: neo đinh trên cầu thẳng (Ffat = Fp = FT = 0). Mỏi: Zr pt 163–165 (ngưỡng ADTT_SL 960), bước neo p ≤ n·Zr/Vsr (pt 158), 6d ≤ p ≤ 600 mm. Cường độ: Qn pt 181 (Fu 415 MPa), Qr = 0,85·Qn, số neo n = P/Qr (pt 171–174); `--continuous` thêm PT = Pp + Pn (pt 176–179).
+- `steel-stud`: neo đinh trên cầu thẳng (Ffat = Fp = FT = 0). Mỏi: Zr pt 163–165 (ngưỡng ADTT_SL 960), bước neo p ≤ n·Zr/Vsr (pt 158), 6d ≤ p ≤ 600 mm. Cường độ: Qn pt 181 (Fu 415 MPa), Qr = 0,85·Qn, số neo n = P/Qr (pt 171–174); `--continuous` thêm PT = Pp + Pn (pt 176–179). Neo thép U: `--channel-L --channel-tf --channel-tw` (Zr pt 166–168, ngưỡng 1850, w hiểu là W; Qn pt 182). Neo bổ sung tại điểm đổi dấu: `--nac-As --nac-fsr` (pt 169).
   - `--Vf` là biên độ lực cắt đứng do tổ hợp mỏi, đã nhân γ và IM. Q, I của mặt cắt liên hợp ngắn hạn.
   - Ec mặc định theo pt (8) Phần 5 (K1 = 1, wc 2400); nhập `--Ec` nếu có số liệu.
-- `steel-stiffener --kind transverse`: sườn trung gian pt 183–192. Không có `--Vu`: coi khoang không dùng trường kéo, It ≥ min(It1, It2). Có `--Vu` (kèm kích thước cánh): tính Vcr, Vn của khoang; Vu > φv·Vcr thì dùng pt 191 hoặc 192 (đọc theo AASHTO, ⚠ `LOI-IN.md`).
+- `steel-stiffener --kind transverse`: sườn trung gian pt 183–192. Không có `--Vu`: coi khoang không dùng trường kéo, It ≥ min(It1, It2). Có `--Vu` (kèm kích thước cánh): tính Vcr, Vn của khoang; Vu > φv·Vcr thì dùng pt 191 hoặc 192 (đọc theo AASHTO, ⚠ `LOI-IN.md`). Khoang có sườn dọc: thêm `--long-bl --long-Il` kiểm pt 195.
 - `steel-stiffener --kind bearing`: sườn gối kép hàn. pt 196, tựa pt 197–198 (`--clip` trừ vát góc), cột KL = 0,75D với dải bụng 9tw mỗi bên (pt 23–25, Q = 1). Fyw < Fys: dải bụng giảm theo Fyw/Fys.
+- `pile`: cọc đơn chịu nén và nhổ. `--layer` lặp lại từ trên xuống (`h=… type=dinh|roi|da g=γ′ …`, phương pháp ma sát theo lớp: alpha, beta, lambda, nordlund, spt, cpt); mũi lấy ở đáy lớp cuối hoặc `--tip`.
+  - Cọc đóng: φ Bảng 9 theo phương pháp từng lớp. ⚠ Bảng 9 tr.34 lệch dòng (dùng cách hiểu dời một dòng); pt 68 qL dùng 0,4·N160 / 0,3·N160 MPa (bản in ghi "gấp 8 lần", xem `LOI-IN.md`). In cả hai cách đọc trong cảnh báo.
+  - Cọc khoan nhồi: đất dính pt 85–89, đất rời pt 90–95, đá pt 96–100; φ Bảng 10, `--single` giảm 20%.
+  - Hệ số đọc từ biểu đồ (Hình 18–31) người dùng nhập. Nhóm cọc: hàm `piles.group_compression/group_uplift` (chưa có CLI).
+- `bearing-elastomer`: gối chất dẻo cốt bản thép, `--method B` (Điều 7.5, pt 38–64, 68) hoặc `A` (Điều 7.6, pt 75–78).
+  - Si dùng (L + W) thay chữ in (L − W) ở pt 38 (`--si-ban-in` để tính theo chữ in). Ổn định PP B (pt 59 mất mẫu số) chỉ kiểm khi `--pt59 W`; không thì báo "Chưa kiểm".
+  - γs pt 50 dùng hrt (bản in Δs/hri). hs ≥ 15 mm (tr.52, nghi lỗi in) chỉ in làm thông tin.
 - Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 

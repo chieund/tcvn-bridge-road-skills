@@ -13,6 +13,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import bridge_calc as bc  # noqa: E402
 import steel_details as sd  # noqa: E402
+REF = pathlib.Path(__file__).resolve().parent.parent / "references"
 
 
 def run(args):
@@ -70,6 +71,48 @@ class NeoDinh(unittest.TestCase):
         self.assertIn("Ec ≈ 31 650 MPa", text)
 
 
+class NeoThepU(unittest.TestCase):
+    """Neo thép U pt 166–168, 182 (tr.124, 128); neo bổ sung pt 169 (tr.125)."""
+
+    def test_channel_fatigue(self):
+        # ADTT 2000 ≥ 1850 -> Mỏi I: Zr = 368·150 = 55 200 N (pt 166)
+        self.assertEqual(sd.channel_fatigue_Zr(150, 2000, 1)[:2], (368 * 150, "I"))
+        self.assertEqual(sd.channel_fatigue_Zr(150, 1850, 1)[1], "I")
+        # ADTT 500, n = 1: N = 365·75·500 = 13 687 500; log N = 7,13633; B = 1641 − 189·7,13633 = 292,23
+        Zr, combo, N, B = sd.channel_fatigue_Zr(150, 500, 1)
+        self.assertEqual((combo, N), ("II", 13687500))
+        self.assertAlmostEqual(B, 292.23, delta=0.01)
+        self.assertAlmostEqual(Zr, 292.23 * 150, delta=2)        # pt 167 với w = W
+
+    def test_channel_Qn(self):
+        # 0,3·(10 + 3,5)·150·√(30·30000) = 607,5·948,68 = 576 325 N
+        self.assertAlmostEqual(sd.channel_Qn(10, 7, 150, 30, 30000), 576325, delta=5)
+
+    def test_check_with_channel_and_nac(self):
+        args = dict(STUD, d=None, h=None)
+        r = sd.check_studs(**args, channel=dict(tf=10, tw=7, Lc=150), nac=dict(As=6000, fsr=50))
+        self.assertEqual(r["kind"], "channel")
+        self.assertNotIn("h_d_ok", r)
+        self.assertEqual(r["p_min"], 0.0)
+        self.assertAlmostEqual(r["Qr"], 0.85 * sd.channel_Qn(10, 7, 150, 30, 30000))
+        self.assertAlmostEqual(r["nAC"], 6000 * 50 / r["Zr"])
+
+    def test_nac_stud(self):
+        # Neo đinh d22, ADTT 500: α = 238 − 29,5·7,13633 = 27,478; Zr = 27,478·484 = 13 299 N
+        # nAC = 6000·50/13 299 = 22,56 -> 23 neo (pt 169)
+        r = sd.check_studs(**STUD, nac=dict(As=6000, fsr=50))
+        self.assertAlmostEqual(r["nAC"], 22.56, delta=0.01)
+        self.assertEqual(r["nAC_req"], 23)
+
+    def test_reference_matches_code(self):
+        ref = (REF / "phan-6-thep-20-neo-chong-cat.md").read_text(encoding="utf-8")
+        for s in ("`Zr = 368·W` (pt 166)", "`B = 1641 − 189·log N` (pt 168)", "**≥ 1850**",
+                  "`nAC = As · fsr / Zr` (pt 169)", "hiểu w = W"):
+            self.assertIn(s, ref)
+        ref21 = (REF / "phan-6-thep-21-suon-tang-cung-ngang.md").read_text(encoding="utf-8")
+        self.assertIn("`Qn = 0,3·(tf + 0,5·tw)·Lc·√(f'c·Ec)` (182)", ref21)
+
+
 class SuonTrungGian(unittest.TestCase):
     def test_no_tension_field_uses_smaller(self):
         r = sd.transverse_stiffener(1600, 14, 345, 120, 12, 345, 3000, 400, pair=False)
@@ -97,6 +140,19 @@ class SuonTrungGian(unittest.TestCase):
         r = sd.transverse_stiffener(1600, 14, 345, 200, 10, 345, 1600, 400)
         self.assertLess(r["Fcrs"], 345)                            # 0,31E/(20)² = 155
         self.assertAlmostEqual(r["rho_t"], 345 / r["Fcrs"])
+
+
+class SuonDocPt195(unittest.TestCase):
+    def test_pt195(self):
+        # (bt/bλ)·(D/(3·do))·Iλ = (150/120)·(1800/(3·2700))·4e6 = 1,25·0,2222·4e6 = 1,111e6 mm⁴
+        r = sd.transverse_stiffener(1800, 14, 345, 150, 14, 345, 2700, 400, True, long_bl=120, long_Il=4e6)
+        self.assertAlmostEqual(r["It195"], 1.25 * 1800 / 8100 * 4e6)
+        self.assertEqual(r["ok195"], r["It"] >= r["It195"])
+        r0 = sd.transverse_stiffener(1800, 14, 345, 150, 14, 345, 2700, 400, True)
+        self.assertNotIn("It195", r0)
+        r2 = sd.transverse_stiffener(1800, 14, 345, 150, 14, 345, 2700, 400, True, long_bl=120, long_Il=1e12)
+        self.assertFalse(r2["ok195"])
+        self.assertFalse(r2["ok"])
 
 
 class SuonGoi(unittest.TestCase):
@@ -131,6 +187,17 @@ class CLI(unittest.TestCase):
                     "--adtt-sl", "500", "--continuous"])
         for s in ("Điều 10.10", "pt 158", "pt 165", "pt 181", "pt 177"):
             self.assertIn(s, text)
+
+    def test_channel_cli(self):
+        text = run(["steel-stud", "--channel-L", "150", "--channel-tf", "10", "--channel-tw", "7", "--n-row", "2",
+                    "--fc", "30", "--bs", "2400", "--ts", "200", "--steel-force", "1.6e7", "--Vf", "300",
+                    "--Q", "1.2e7", "--I", "6e10", "--adtt-sl", "500", "--nac-As", "6000", "--nac-fsr", "50"])
+        for s in ("Neo thép U", "pt 167", "pt 168", "pt 182", "pt 169"):
+            self.assertIn(s, text)
+        with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as e:
+            bc.main(["steel-stud", "--n-row", "2", "--fc", "30", "--bs", "2400", "--ts", "200",
+                     "--steel-force", "1.6e7", "--Vf", "300", "--Q", "1.2e7", "--I", "6e10", "--adtt-sl", "500"])
+        self.assertEqual(e.exception.code, 2)
 
     def test_stiffener_bearing(self):
         text = run(["steel-stiffener", "--kind", "bearing", "--D", "1600", "--tw", "14", "--Fyw", "345",

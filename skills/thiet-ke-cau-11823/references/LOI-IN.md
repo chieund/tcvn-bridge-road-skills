@@ -5,7 +5,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 ## `phan-1-yeu-cau-chung.md`
 
 1. **Điều 1, tr.5:** "toàn bộ 11 Phần khác" — đúng với 12 Phần của bộ.
-2. **Điều 4.2.1, tr.8:** văn bản dẫn "Điều 10.11.4.1.2 Phần 5" cho cột BTCT vùng động đất 3. Chưa đối chiếu với Phần 5 đã khóa (Điều 10 chưa khóa): **chưa kiểm**.
+2. **Điều 4.2.1, tr.8:** văn bản dẫn "Điều 10.11.4.1.2 Phần 5" cho cột BTCT vùng động đất 3. Đã đối chiếu (2026-12-02): Phần 5 Điều 10.11.4.1.2 là "Sức kháng uốn" của cột trong mục yêu cầu cột vùng động đất 3 (`phan-5-chi-tiet-cot-thep.md`, tr.122) — viện dẫn đúng chủ đề.
 3. **Danh mục tài liệu viện dẫn, tr.5:** ghi "TCVN 4954:05" (in thiếu định dạng năm). Ghi nhận.
 4. **Điều 4.3 và 4.4, tr.9–10:** dấu "≥" và "=" đứng sai dòng trong bản in (ví dụ "ηD ≥ 1,05" và "= 1,00"); nội dung đọc được rõ theo ảnh. Ghi nhận.
 
@@ -20,6 +20,8 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 7. **Điều 8.3.8 (tr.115), đã soi ảnh:** dẫn "Điều 7.3.1.2" (không tồn tại), hiểu là 7.3.12.
 8. **Điều 8.3 (tr.105), đã soi ảnh:** thiếu tiêu đề 8.3.1.
 9. **Điều 8.4 (tr.116), đã soi ảnh:** dẫn "Điều 5.3" cho hệ số φ; đúng là 5.5.3.
+10. **Điều 7.3.8.6.7, pt (68) (tr.86), đã soi ảnh:** qL "gấp 8 lần giá trị 0,4N160 đối với cát và 6 lần giá trị 0,3N160 đối với cát bột (MPa)" — trộn hệ số dạng đơn vị Anh (8·N160, 6·N160 ksf) với dạng SI. Hiểu qL = 0,4·N160 / 0,3·N160 MPa (khớp Hình 29); đọc theo chữ thì trần lớn gấp 8 lần, không bao giờ khống chế.
+11. **Pt (72) (tr.88), đã soi ảnh:** hệ số đoạn từ mặt đất tới 8D in `Li/8Di`; bản ghi cũ chép ngược `8D/Li`, đã sửa.
 
 ## `phan-10-khao-sat-tong-quat.md`
 
@@ -452,7 +454,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - **Pt (350) (tr.192):** ảnh ghi `fv` trong danh mục biến, pt (350) đợt 39 ghi `φv`. ⚠ Có thể in lỗi.
 - **Pt (352) (tr.192):** ảnh ghi `tc < 0,4·√Af`. Khớp với biến đã liệt kê.
 - **Điều 14.2.1 (tr.193):** "các tiết điểm đầu mạ thượng" và "giàn chủ" là cách viết bản in. Ghi nguyên văn.
-- **Điều 14.2.5 (tr.193):** "khối lượng thực" trong bản in, có thể là "diện tích thực". ⚠ Chưa đối chiếu.
+- **Điều 14.2.5 (tr.193), đã soi ảnh:** "diện tích hiệu dụng của bản khoét lỗ phải là khối lượng thực giữa các tim của các lỗ khoét chia cho chiều dài từ tim đến tim" — "khối lượng" ở đây là thể tích (thể tích / chiều dài = diện tích), đúng thứ nguyên; chỉ là cách dùng từ.
 - **Điều 14.2.7.3 (tr.194):** đoạn sau "hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn ..." tiếp tục tr.195. Phần còn lại đã đọc ở `phan-6-ban-tiep-diem.md` mục A.
 
 ## `phan-6-thep-01-vat-lieu-chot-phi.md`
@@ -569,6 +571,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - **Pt (181) (tr.127):** ký hiệu Asc, Fu không được định nghĩa trong đoạn. Ghi nhận.
 - **Điều 10.10.4.2 (tr.126):** "điểm có mô men bằng không kề đó" ghi nguyên văn.
 - **Pt (169) (tr.125):** đã soi ảnh, khớp: `nAC = As·fsr / Zr`.
+- **Điều 10.10.2, pt (167) (tr.124–125), đã soi ảnh:** `Zr = B w` dùng w thường, nhưng danh sách ký hiệu ngay sau chỉ định nghĩa W (chiều dài thép U); w = 1220/600 mm ở tr.123 là của pt (162). Hiểu w = W. Ngưỡng neo đinh in "nhiều hơn 960", thép U in "nhiều hơn hoặc bằng 1850"; skill dùng ≥ cho cả hai.
 
 ## `phan-6-thep-21-suon-tang-cung-ngang.md`
 
@@ -655,7 +658,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 - Điều 7.3 (tr.61), đã soi ảnh: chiều dày bản mặt cầu trực hướng không nhỏ hơn 15 mm hoặc 4% khoảng cách lớn hơn giữa các sườn, khớp với ảnh.
 - Điều 7.4.2 (tr.62), đã soi ảnh: chữ "vị trí" và các cụm khác khớp với ảnh; text trích cũ có lỗi OCR ("vj trí"), không phải lỗi bản in.
 - Điều 7.4.3 (tr.63): "cuả" (cuả thay cho của). Lỗi chính tả trong bản in.
-- Các tham chiếu pt 88, pt 137, pt 156 và Điều 11.1.1, 11.2.3 nằm ngoài đợt này. Chưa kiểm chứng.
+- Các tham chiếu pt 88 (`2Dc/tw ≤ λrw`, `phan-6-thep-13`), pt 137 (`Lr`, `phan-6-thep-17`), pt 156 (`Vcr = C·Vp`, `phan-6-thep-19`) và Điều 11.1.1, 11.2.3 (`phan-6-thep-23`) đã đối chiếu (2026-12-02): đúng chủ đề nơi dẫn.
 
 ## `phan-6-thep-30-thep-hinh-u-goc.md`
 
@@ -690,7 +693,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 
 ## `phan-6-thep-34-lo-bulong-khoang-cach.md`
 
-- **Bảng 13–17 (tr.172–176):** đã soi ảnh Bảng 14–17, khớp. Bảng 13 (tr.172) chưa soi lại trong đợt này.
+- **Bảng 13–17 (tr.172–176):** đã soi ảnh Bảng 14–17, khớp. Bảng 13 (tr.172) đã soi lại 2026-12-02, khớp đủ 7 dòng.
 - **Pt (318)–(320) (tr.173):** đã soi ảnh. Pt 319 có nhân tử "40·t" cần đối chiếu (xem ⚠ ở mục C.2).
 - **Điều 13.2.7 (tr.174–175):** "1270 mm" và "0,80" đã soi ảnh, khớp.
 - **Điều 13.2.8 (tr.175):** Bảng 15 có ký hiệu "M164 (A325M)" và "M253 (A490M)" trong bản in. Ghi nguyên văn.
