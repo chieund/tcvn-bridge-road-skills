@@ -2,10 +2,10 @@
 
 > Số liệu chép từ bản in. Trang in = trang PDF + 1.
 > Nguồn PDF cục bộ: `standards/TCVN 11823_Phan 6_Ket-cau-thep.pdf`. Link: `nguon-chuan.md`.
-> Đợt 27 khóa (phần chắc chắn; các công thức đánh dấu "chưa khóa" xem mục E): Điều 12.1 (phạm vi, 12.1.2 TTGH cường độ: pt 252–253, 12.1.2.3.2), Điều 12.2.1–12.2.2.1 (cấu kiện chữ I và H: pt 257–261).
+> Đợt 27 khóa: Điều 12.1 (phạm vi, 12.1.2 TTGH cường độ: pt 252–253, 12.1.2.3.2, 12.1.2.3.3 ống tròn pt 254–256), Điều 12.2.1–12.2.2.1 (cấu kiện chữ I và H: pt 257–261).
 > Đợt 1–26: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-26-hop-ban-keo-neo.md`.
-> CHƯA khóa: pt 254–256 (sức kháng cắt ống tròn, tr.154), pt 258 đầy đủ, Điều 12.2.2.2 trở đi (tr.155–), Điều 12.2.3 (CFST và cột liên hợp chịu uốn), Điều 12.3, Điều 13, Điều 14, Điều 6.1 (mỏi), phụ lục.
-> Đã soi ảnh: có, tr.153–155 cho pt 252–261. Mục E ghi các chỗ còn lại.
+> Phần tiếp theo: Điều 12.2.2.2–12.2.2.3 ở `phan-6-thep-28-ong-tron-khong-lien-hop.md`; 12.2.2.3–12.2.2.5 ở `phan-6-thep-29-ong-tron-thep-tgoc.md`; oằn xoắn ngang thép hình I (cuối 12.2.2.1) và 12.2.2.5–12.2.2.7 ở `phan-6-thep-30-thep-hinh-u-goc.md`; Điều 12.2.3 ở `phan-6-thep-31-thep-boc-be-tong-cfst.md`; Điều 12.3 ở `phan-6-thep-32-lien-ket-cat-lien-hop.md`; Điều 13–15, Điều 6.1 và phụ lục ở các file `phan-6-*.md` tương ứng.
+> Đã soi ảnh: tr.153–155 cho pt 252–261; soi lại tr.154–155 ngày 2026-12-02 (pt 254–258 đầy đủ, khớp; nhánh λf > λrf không có trong bản in, xem mục C.2).
 
 ## A. Điều 12.1 — Điều kiện áp dụng (tr.152–153)
 
@@ -46,13 +46,13 @@ B.5 Thép ống tròn — Điều 12.1.2.3.3 (tr.153–154): sức kháng cắt 
 
 `Vn = 0,5·Fcr·Ag` (pt 254)
 
-Đã soi ảnh tr.154, pt (255) và (256):
+Trong đó Fcr lấy theo pt (255), hoặc theo pt (256) (bản in ghi "Hoặc:" giữa hai pt, không nói rõ chọn giá trị nào), đã soi ảnh tr.154:
 
-`Fcr1 = 1,6·E / √[(Lv/D)·(D/t)^(5/4)] ≤ 0,58·Fy` (255)
+`Fcr1 = 1,6·E / √[(Lv/D)·(D/t)^(5/4)] ≤ 0,58·Fy` (pt 255)
 
-`Fcr2 = 0,78·E / (D/t)^(3/2) ≤ 0,58·Fy` (256)
+`Fcr2 = 0,78·E / (D/t)^(3/2) ≤ 0,58·Fy` (pt 256)
 
-Trong đó `Lv` = khoảng cách giữa các điểm lực cắt lớn nhất và bằng không (mm); `D` đường kính ngoài (mm); `t` chiều dày thiết kế thành ống (mm), lấy bằng 0,93 lần chiều dày danh định của thép mặt cắt rỗng tròn HSS hàn điện, các loại khác lấy bằng chiều dày danh định; `Ag` diện tích nguyên của mặt cắt theo chiều dày ống thiết kế (mm²).
+Ghi chú: trong ảnh, dấu căn ở mẫu pt (255) phủ cả `(Lv/D)·(D/t)^(5/4)`; số mũ 5/4 đặt ngoài ngoặc `(D/t)`, bên trong dấu căn.
 
 Trong đó:
 - Ag: diện tích nguyên của mặt cắt theo chiều dày ống thiết kế (mm²).
@@ -71,11 +71,11 @@ C.2 Cấu kiện hình I và H — Điều 12.2.2.1 (tr.154–155):
 Sức kháng uốn danh định đối với uốn quanh trục song song với bản bụng:
 
 - Nếu `λf ≤ λpf`: `Mn = Mp` (pt 257).
-- Nếu `λpf < λf ≤ λrf`: pt (258), đã soi ảnh tr.155:
+- Nếu `λpf < λf ≤ λrf`: pt (258), đã soi ảnh tr.155 (dạng đầy đủ):
 
   `Mn = [1 − (1 − Sy/Zy)·((λf − λpf) / (0,45·√(E / Fyf)))]·Fyf·Zy` (258)
 
-- Nhánh `λf > λrf` không xuất hiện trong trang 155 của bản in. ⚠ Cần soi lại trang liền kề trước khi dùng.
+- Nhánh `λf > λrf`: bản in không có. Đã soi ảnh tr.154 và tr.155: sau pt (258) bản in chuyển ngay sang định nghĩa λf, λpf, λrf (pt 259–261) rồi sang Điều 12.2.2.2 (pt 262) ngay trên tr.155; phần oằn xoắn ngang ở tr.160 (`phan-6-thep-30-thep-hinh-u-goc.md`) cũng không có nhánh này. ⚠ Bản in chỉ quy định hai nhánh; với `λf > λrf` không có công thức. Cách hiểu hợp lý: Điều 12.2.2.1 không áp dụng cho cánh có `λf > λrf` (cánh mảnh); không tự ngoại suy pt (258) ra ngoài λrf.
 
 Ký hiệu:
 - `λf = bf / (2·tf)` (pt 259).
@@ -92,12 +92,13 @@ Lưu ý: pt (261) λrf dùng hệ số 0,83. Pt 240 (đợt 25, mặt hộp) dù
 
 Pt (258), đã soi ảnh. Các biến: `Sy` mô đun mặt cắt đàn hồi quanh trục song song với bản bụng (mm³); `Zy` mô đun mặt cắt dẻo quanh trục song song với bản bụng (mm³); `Fyf` cường độ chảy nhỏ nhất của bản cánh có cường độ nhỏ hơn (MPa).
 
-Điều 12.2.2.2 (cấu kiện hình hộp): bắt đầu tr.155, chưa khóa.
+Điều 12.2.2.2 (cấu kiện hình hộp, pt 262 trở đi): bắt đầu cuối tr.155, xem `phan-6-thep-28-ong-tron-khong-lien-hop.md`.
 
-## E. Chưa khóa (đợt sau)
+## E. Phần tiếp theo
 
-- Nhánh λf > λrf (Điều 12.2.2.1): chưa thấy trong bản in trang 155, cần soi lại trang liền kề.
-- Xem nhánh λf > λrf nêu trên.
-- Điều 12.2.2.2 (cấu kiện hộp, tr.155–).
-- Điều 12.2.2.3 trở đi (thép hình và ống tròn không liên hợp), Điều 12.2.3 (cấu kiện liên hợp chịu uốn, CFST), Điều 12.3 (cắt cấu kiện liên hợp, tr.166).
-- Điều 13 (tr.167–191), Điều 14 (tr.192–202), Điều 6.1 (mỏi, tr.36–59), phụ lục.
+- Điều 12.2.2.2 (cấu kiện hộp, pt 262–271) và 12.2.2.3 đầu: `phan-6-thep-28-ong-tron-khong-lien-hop.md`.
+- Điều 12.2.2.3 cuối, 12.2.2.4, 12.2.2.5 đầu: `phan-6-thep-29-ong-tron-thep-tgoc.md`.
+- Oằn xoắn ngang thép hình I (Điều 12.2.2.1 tiếp, pt 285–292), 12.2.2.5–12.2.2.7: `phan-6-thep-30-thep-hinh-u-goc.md`.
+- Điều 12.2.3 (cấu kiện liên hợp chịu uốn, CFST): `phan-6-thep-31-thep-boc-be-tong-cfst.md`.
+- Điều 12.3 (cắt cấu kiện liên hợp): `phan-6-thep-32-lien-ket-cat-lien-hop.md`.
+- Điều 13: `phan-6-thep-32-…` đến `phan-6-thep-39-moi-noi-ban-canh.md`. Điều 14–15: `phan-6-quy-dinh-ket-cau.md`, `phan-6-ban-tiep-diem.md`, `phan-6-giang-vom-coc.md`. Điều 6.1: `phan-6-mo*.md`. Phụ lục: `phan-6-phu-luc-a.md` … `phan-6-phu-luc-d.md`.

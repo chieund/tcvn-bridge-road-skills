@@ -40,11 +40,12 @@ class CauTao82(unittest.TestCase):
         self.assertAlmostEqual(tau, (600e3 / 0.9) / (300 * 700), places=6)
 
     def test_smax_pt6869(self):
-        # νu < 0,125√f'c → min(0,8dv, 600); νu ≥ → min(0,4dv, 300)  (tr.61)
+        # νu < 0,125·f'c → min(0,8dv, 600); νu ≥ → min(0,4dv, 300)  (tr.61, không có căn)
         self.assertEqual(rcs.s_max(700, 0.5, 50.0), 560.0)        # 0,8·700=560
         self.assertEqual(rcs.s_max(800, 0.5, 50.0), 600.0)        # chặn 600
-        self.assertEqual(rcs.s_max(700, 1.0, 50.0), 280.0)        # 1,0 ≥ 0,125√50=0,884
-        self.assertEqual(rcs.s_max(900, 1.0, 50.0), 300.0)        # chặn 300
+        self.assertEqual(rcs.s_max(700, 1.0, 50.0), 560.0)        # 1,0 < 0,125·50 = 6,25
+        self.assertEqual(rcs.s_max(700, 7.0, 50.0), 280.0)        # 7,0 ≥ 6,25
+        self.assertEqual(rcs.s_max(900, 7.0, 50.0), 300.0)        # chặn 300
 
     def test_av_min_pt66(self):
         # Av ≥ 0,083·bv·s·√f'c/fy  (tr.60)
@@ -71,7 +72,7 @@ class DonGian8341(unittest.TestCase):
     def test_full_simple_bam_trần_pt73(self):
         r = rcs.shear_simple(self.FC, self.BV, self.DV, self.AV, self.FY, self.S,
                              Vu=250e3)
-        cap = 0.25 * math.sqrt(35) * 300 * 700
+        cap = 0.25 * 35 * 300 * 700                       # pt (73) không căn
         self.assertAlmostEqual(r.cap, cap, places=0)
         self.assertAlmostEqual(r.Vn, min(r.Vc + r.Vs, cap), places=0)
         self.assertAlmostEqual(r.Vr, 0.9 * r.Vn, places=0)

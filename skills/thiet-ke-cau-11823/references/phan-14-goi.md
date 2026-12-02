@@ -189,7 +189,7 @@ Vòng đồng: ASTM B36M (nửa cứng) cho mặt cắt chữ nhật; QQ-B-626 c
 | Vách và đáy chậu, gối có dẫn hướng hoặc cố định, chịu tải ngang | `tw, tb ≥ √(25·Hu·θu / Fy)` | (33) |
 | Chiều dày pít-tông | **≥ 6,0% Dp** (trừ ở vành) | 7.4.7 |
 | Cơ cấu cơ khí liên kết trên–dưới | chịu lực ngang **lớn hơn của** `Hu` (cường độ, cực hạn) **hoặc 15%** tải đứng lớn nhất TTGH sử dụng | 7.4.7 |
-| Chiều cao vành pít-tông truyền tải ngang | `hw ≥ 1,5·Hu / (Dp·Fy)`, `hw ≥ 3 mm`, `hw ≥ 0,03·Dp` | (34)–(36) |
+| Chiều cao vành pít-tông truyền tải ngang (tr.45) | `hw ≥ 1,5·Hu / (Dp·Fy)` (pt 34); `hw ≥ 3 mm` (pt 35); `hw ≥ 0,03·Dp` (pt 36) | (34)–(36) |
 | Khoảng hở vành pít-tông | `c ≥ 0,5 mm`; vành hình trụ: `c ≥ θu·(hw − Dp·θu/2)` | (37) |
 
 Yêu cầu hình học (7.4.3): chậu đủ sâu để vòng đai và vành pít-tông luôn tiếp xúc hoàn toàn với vách; tiếp xúc kim loại không ngăn chuyển vị hoặc quay thêm.

@@ -60,8 +60,9 @@ def tau_u(Vu: float, Vp: float, bv: float, dv: float, phi: float = 0.9) -> float
 
 
 def s_max(dv: float, tau: float, fpc: float) -> float:
-    """Cự ly cốt thép ngang tối đa smax — 8.2.7 tr.61: pt (68)/(69)."""
-    if tau < 0.125 * math.sqrt(fpc):
+    """Cự ly cốt thép ngang tối đa smax — 8.2.7 tr.61: pt (68)/(69).
+    Ngưỡng 0,125·f'c, không có căn (đã soi ảnh tr.61)."""
+    if tau < 0.125 * fpc:
         return min(0.8 * dv, 600.0)
     return min(0.4 * dv, 300.0)
 
@@ -101,14 +102,14 @@ def vc_general(beta: float, fpc: float, bv: float, dv: float) -> float:
 
 def vs_steel(Av: float, fy: float, dv: float, s: float, theta: float,
              alpha: float = 90.0) -> float:
-    """Vs — pt (75): Av·fy·(cotθ + cotα)·dv/s. Cốt đai vuông góc α=90."""
+    """Vs — pt (75): Av·fy·dv·(cotθ + cotα)·sinα/s (đã soi ảnh tr.64). Cốt đai vuông góc α=90."""
     ct = 1.0 / math.tan(math.radians(theta))
     ca = 1.0 / math.tan(math.radians(alpha)) if alpha != 90.0 else 0.0
-    return Av * fy * (ct + ca) * dv / s
+    return Av * fy * (ct + ca) * math.sin(math.radians(alpha)) * dv / s
 
 
 def _vn(Vc, Vs, Vp, fpc, bv, dv, phi):
-    cap = 0.25 * math.sqrt(fpc) * bv * dv + Vp            # pt (73) tr.64
+    cap = 0.25 * fpc * bv * dv + Vp                       # pt (73) tr.64, không có căn (đã soi ảnh)
     Vn = min(Vc + Vs + Vp, cap)
     return Vn, Vn * phi, cap
 
@@ -340,7 +341,7 @@ def shear_simplified(fpc: float, bv: float, dv: float, Av: float, fy: float,
         notes = ["Vci<Vcw → cotθ = 1,0"]
     theta = math.degrees(math.atan(1.0 / cot))
     Vs = Av * fy * (cot + 1.0) * dv / s                    # pt (75) α=90
-    cap = 0.25 * sqrt * bv * dv                            # pt (73), Vp=0
+    cap = 0.25 * fpc * bv * dv                             # pt (73), Vp=0, không có căn
     Vn = min(Vc + Vs, cap)
     return ShearSimplified(Vc, cap, Vs, Vn, phi * Vn, phi, theta, cot, gov, Vci,
                            Vcw, Mcre, notes)

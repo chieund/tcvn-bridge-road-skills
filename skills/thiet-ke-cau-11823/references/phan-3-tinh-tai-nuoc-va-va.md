@@ -1,6 +1,6 @@
 # Phần 3 — Tĩnh tải, va xe, tải trọng nước (TCVN 11823-3:2017, Điều 5, 6.5, 7)
 
-Nguồn: `standards/TCVN 11823_Phan 3_Tai-trong-va-he-so-tai-trong.pdf`.
+Nguồn: `standards/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf`.
 Trang in = trang PDF + 1. Bảng 6, Bảng 11, Bảng 12 và pt (14), (15) đã soi ảnh trang 19, 30, 31.
 Điều 6.5.1–6.5.3 và Điều 7.1, 7.2, 7.4, 7.5 lấy từ lớp văn bản, số liệu đối chiếu bằng đọc lại.
 
@@ -39,7 +39,7 @@ Ghi chú:
 ## B. Áp lực đất EH, ES, DD — Điều 5.2 (tr.19)
 
 Áp lực đất, tải trọng gia tải trên đất và tải trọng kéo xuống (ma sát âm) xác định theo "Điều 10" của bản in.
-Bản in không ghi rõ Điều 10 thuộc phần nào. Phần này chưa đối chiếu, chưa có công thức áp lực đất trong file này.
+"Điều 10" ở đây là Điều 10 của chính Phần 3 (Tải trọng do đất, tr.48–78): xem `phan-3-ap-luc-dat-va-khac.md` (EH 10.5, ES/LS 10.6, DD 10.8).
 
 ## C. Va xe và va tàu — Điều 6.5 (tr.29–30)
 
@@ -116,9 +116,10 @@ Lực cản ngang = áp lực theo chiều ngang × diện tích hứng nước 
 - Hậu quả thay đổi điều kiện móng sau xói do lũ thiết kế: xét ở TTGH cường độ và TTGH sử dụng.
 - Hậu quả do lũ kiểm tra: xét ở TTGH đặc biệt.
 
-## E. Phạm vi chưa khóa trong file này
+## E. Phạm vi của file này và dẫn chéo
 
-- Điều 6.1.3.2–6.1.7 (chất tải độ võng, tải trọng đường sắt, bộ hành, lan can): đã có một phần trong `phan-2-3-tai-trong.md` (mục F, mục H). Chưa đối chiếu đầy đủ.
-- Điều 6.2.2 (IM kết cấu vùi): chưa khóa.
-- Điều 8 (gió WS, WL, Điều 8.2 gió thẳng đứng, Điều 8.3 khí động): chưa khóa, ngoài 8.1.3 đã có trong `phan-2-3-tai-trong.md` mục H.
-- Điều 9 (động đất EQ, 9.1–9.9): chưa khóa.
+- Điều 6.1.3.2–6.1.7 (chất tải độ võng, bản mặt cầu, mỏi, đường sắt, bộ hành, lan can): `phan-3-van-dung-tai-trong.md` và `phan-2-3-tai-trong.md` (mục F, G).
+- Điều 6.2.2 (IM kết cấu vùi, pt 12): `phan-2-3-tai-trong.md`, mục D.
+- Điều 8 (gió WS, WL, gió thẳng đứng, khí động): `phan-3-gio.md`.
+- Điều 9 (động đất EQ, 9.1–9.10): `phan-3-dong-dat.md`.
+- Điều 10–13 (áp lực đất EH/ES/LS/DD, nhiệt độ TU/TG, co ngót, từ biến, lún, PS, ma sát FR, va tàu CV): `phan-3-ap-luc-dat-va-khac.md`.
