@@ -21,6 +21,10 @@ Lệnh:
                trình (16), Điều 6.2.2.5 (tr.55)
   shear        Sức kháng cắt φVn — Phần 5, Điều 8.3 (simple/general-a/general-b/simplified)
   mcr          Mômen nứt pt (33) + ngưỡng As,min — Phần 5, Điều 7.3.3
+  steel-flexure  Dầm thép I liên hợp chịu mô men dương — Phần 6, Điều 10.7, Mp theo
+               Bảng D1, đặc chắc pt 113, Mn pt 117–119 (My theo Phụ lục D2), độ dẻo pt 124
+  steel-negative Dầm thép I liên hợp chịu mô men âm — Phần 6, Điều 10.8: fbu,
+               Rb, oằn cục bộ pt 128–132, oằn xoắn ngang pt 133–141, pt 125–126
   flexure      Sức kháng uốn danh định/dùng φMn cho mặt cắt BTCT-DƯL —
                Phần 5, Điều 7.3.2 (phương trình 31-32)
 
@@ -343,6 +347,7 @@ def cmd_continuous(a):
             "moment": {"x_m": [s["x"] for s in r["sections"]],
                        "M_max_kNm": [s["pos"]["total"] for s in r["sections"]],
                        "M_min_kNm": [s["neg"]["total"] for s in r["sections"]],
+                       "dM_fatigue_kNm": [s["fatigue"]["range_im"] for s in r["sections"]],
                        "nguồn": "Điều 6.1.2, 6.1.3.1 TCVN 11823-3:2017"},
             "reactions_kN": [x["total"] for x in r["reactions"]],
             "ghi_chú": "Một làn, đã nhân IM cho phần xe, chưa nhân m và g. EI không đổi, gối cứng.",
@@ -390,9 +395,156 @@ def cmd_continuous(a):
                 print(f"  Gối {row['index']} mép {name}: {e['governing']} {_signed(e['vehicle'])}·{f}"
                       f" + làn {_signed(e['lane'])} = {num(e['total'])} kN")
     print()
-    print("Ghi chú: mỏi (Điều 6.1.4) và nhiều làn chưa xét trong lệnh này.")
+    print(f"Mỏi — Điều 6.1.4.1 (một xe tải, trục 145 kN cách 9,0 m, IM {short(IM['fatigue'])}%, không làn, không m):")
+    print("  biên độ ΔM = M+ − M− (Phần 6, Điều 6.1: tác dụng mỏi là biên độ hoạt tải)")
+    for j in range(1, len(r["spans"]) + 1):
+        s = max((s for s in r["sections"] if s["span"] == j), key=lambda s: s["fatigue"]["range"])
+        e = s["fatigue"]
+        print(f"  Nhịp {j}, x = {num(s['x'], 1)} m: M+ = {num(e['pos'])}, M− = {num(e['neg'])} kN·m"
+              f" → ΔM = {num(e['range'])}; ΔM·(1 + {short(IM['fatigue'])}/100) = {num(e['range_im'])} kN·m")
+    for sup in r["supports"][1:-1]:
+        e = next(s for s in r["sections"] if abs(s["x"] - sup["x"]) < 1e-9)["fatigue"]
+        print(f"  Gối {sup['index']}, x = {num(sup['x'], 1)} m: M+ = {num(e['pos'])}, M− = {num(e['neg'])} kN·m"
+              f" → ΔM·(1 + {short(IM['fatigue'])}/100) = {num(e['range_im'])} kN·m")
+    print("  Chưa nhân γ Mỏi I/II và hệ số phân bố g (đã chứa 1,20 của một làn — chia lại 1,20, mục E).")
+    print()
+    print("Ghi chú: nhiều làn chưa xét trong lệnh này.")
     print("Bước tiếp: bridge_calc.py combine --limit-state str1 --dc ... --dw ... "
           "--truck <Mxe hoặc 90% hai xe> --lane <Mlàn hoặc 90% làn> --m <m hoặc g>")
+
+
+def cmd_steel_flexure(a):
+    import steel_i as si
+    fyw = a.Fyw if a.Fyw is not None else a.Fyc
+    fyt = a.Fyt if a.Fyt is not None else a.Fyc
+    my_calc = None
+    if a.continuous and a.My is None and None not in (a.n, a.MD1, a.MD2):
+        try:
+            my_calc = si.yield_moment_positive(a.bs, a.ts, a.bc, a.tc, a.D, a.tw, a.bt, a.tt,
+                                               a.Fyc, fyt, a.n, a.MD1, a.MD2, a.th)
+        except ValueError as e:
+            print(f"NGOÀI PHẠM VI: {e}. Nhập --My tính tay theo Phụ lục D2.")
+            sys.exit(1)
+        a.My = my_calc["My_kNm"]
+    try:
+        r = si.check_positive(a.bs, a.ts, a.fc, a.bc, a.tc, a.D, a.tw, a.bt, a.tt,
+                              a.Fyc, fyw, fyt, a.th, a.Mu, a.continuous, a.My, a.Rh)
+    except ValueError as e:
+        print(f"THIẾU ĐẦU VÀO: {e}. Cho --My, hoặc --n --MD1 --MD2 để tính My theo Phụ lục D2.")
+        sys.exit(2)
+    ok = lambda b: "ĐẠT" if b else "KHÔNG ĐẠT"
+    print("Dầm thép I liên hợp, mô men dương, cầu thẳng — TCVN 11823-6:2017 Điều 10.6.2.2, 10.7")
+    print("Đơn vị: mm, MPa, N. Bỏ qua cốt thép dọc trong bản (Prb = Prt = 0, Phụ lục D1 cho phép)."
+          " fℓ = 0 (không xét uốn ngang bản cánh).")
+    print()
+    print("1. Mô men dẻo Mp — Bảng D1 Phụ lục D (tr.238)")
+    print(f"   Ps = 0,85·f'c·bs·ts = 0,85·{short(a.fc)}·{short(a.bs)}·{short(a.ts)} = {num(r['Ps'], 0)} N")
+    print(f"   Pc = Fyc·bc·tc = {short(a.Fyc)}·{short(a.bc)}·{short(a.tc)} = {num(r['Pc'], 0)} N")
+    print(f"   Pw = Fyw·D·tw = {short(fyw)}·{short(a.D)}·{short(a.tw)} = {num(r['Pw'], 0)} N")
+    print(f"   Pt = Fyt·bt·tt = {short(fyt)}·{short(a.bt)}·{short(a.tt)} = {num(r['Pt'], 0)} N")
+    where = {"I": "bản bụng (TH I; điều kiện có Ps — bản in thiếu Ps, xem LOI-IN.md)",
+             "II": "cánh trên (TH II)",
+             "III-VII": "bản bê tông (TH III–VII với Prb = Prt = 0)"}[r["case"]]
+    print(f"   PNA nằm trong {where}: Ȳ = {num(r['Ybar'], 1)} mm")
+    print(f"   Mp = {num(r['Mp'] / 1e6)} kN·m")
+    print(f"   Dp = {num(r['Dp'], 1)} mm, Dt = {num(r['Dt'], 1)} mm")
+    print()
+    print("2. Mặt cắt đặc chắc — Điều 10.6.2.2 (tr.111)")
+    c = r["checks"]
+    print(f"   Fyc = {short(a.Fyc)} ≤ 485 MPa: {ok(c['Fyc485'])}")
+    print(f"   pt 93: D/tw = {num(a.D / a.tw, 1)} ≤ 150: {ok(c['pt93'])}")
+    print(f"   pt 113: 2·Dcp/tw = 2·{num(r['Dcp'], 1)}/{short(a.tw)} = {num(2 * r['Dcp'] / a.tw, 1)}"
+          f" ≤ 3,76·√(E/Fyc) = {num(r['lim113'], 1)}: {ok(c['pt113'])}"
+          f"  (Dcp theo D4, tr.241{'; PNA không qua bụng -> Dcp = 0' if r['Dcp'] == 0 else ''})")
+    if not r["compact"]:
+        print()
+        print("NGOÀI PHẠM VI: mặt cắt không đặc chắc — kiểm tra theo Điều 10.7.2 (pt 120–123),"
+              " cần fbu theo giai đoạn thi công, Rb, Rh. Tra references/phan-6-thep-16-mat-cat-dac-chac.md, mục C.3.")
+        sys.exit(1)
+    print()
+    print("3. Sức kháng uốn danh định — Điều 10.7.1.2 (tr.113)")
+    if r["Dp"] <= 0.1 * r["Dt"]:
+        print(f"   Dp = {num(r['Dp'], 1)} ≤ 0,1·Dt = {num(0.1 * r['Dt'], 1)} → pt 117: Mn = Mp = {num(r['Mn_raw'] / 1e6)} kN·m")
+    else:
+        print(f"   Dp = {num(r['Dp'], 1)} > 0,1·Dt = {num(0.1 * r['Dt'], 1)} → pt 118:"
+              f" Mn = Mp·(1,07 − 0,7·Dp/Dt) = {num(r['Mp'] / 1e6)}·(1,07 − 0,7·{r['Dp'] / r['Dt']:.4f})"
+              f" = {num(r['Mn_raw'] / 1e6)} kN·m")
+    if my_calc is not None:
+        print(f"   My — Phụ lục D2.2 pt (D1)–(D2), tr.239–240 (n = {short(a.n)}, 3n = {short(3 * a.n)};"
+              f" MD1 = {num(a.MD1)}, MD2 = {num(a.MD2)} kN·m):")
+        for fl, name, fy in (("top", "cánh trên", a.Fyc), ("bot", "cánh dưới", fyt)):
+            side = "S_top" if fl == "top" else "S_bot"
+            s = {k: my_calc[k][side] for k in ("SNC", "SLT", "SST")}
+            v = my_calc["by_flange"][fl]
+            print(f"     {name}: SNC = {num(s['SNC'], 0)}, SLT = {num(s['SLT'], 0)}, SST = {num(s['SST'], 0)} mm³;"
+                  f" MAD = SST·({short(fy)} − MD1/SNC − MD2/SLT) = {num(v['MAD'] / 1e6)} → My = {num(v['My'] / 1e6)} kN·m")
+        print(f"     My = min = {num(my_calc['My_kNm'])} kN·m")
+    if r["cap119"] is not None:
+        print(f"   pt 119 (nhịp liên tục): Mn ≤ 1,3·Rh·My = 1,3·{short(a.Rh)}·{num(a.My)} = {num(r['cap119'] / 1e6)} kN·m"
+              f" → Mn = {num(r['Mn'] / 1e6)} kN·m")
+    print(f"   Mr = φf·Mn = 1,00·{num(r['Mn'] / 1e6)} = {num(r['Mr'] / 1e6)} kN·m  (φf Điều 5.4.2)")
+    print()
+    print(f"4. Tính dẻo — pt 124 (tr.114): Dp = {num(r['Dp'], 1)} ≤ 0,42·Dt = {num(0.42 * r['Dt'], 1)}: {ok(r['ductile'])}")
+    if a.Mu is not None:
+        print()
+        print(f"5. pt 116: Mu + (1/3)·fℓ·Sxt = {num(a.Mu)} ≤ φf·Mn = {num(r['Mr'] / 1e6)} kN·m: {ok(a.Mu * 1e6 <= r['Mr'])}")
+        print(f"   Kết luận: {ok(r['ok'])}")
+    print()
+    print("Lưu ý: Bảng D1 TH III–VII có ký hiệu ⚠ (Crb, Crt) — đã tránh bằng cách bỏ qua cốt thép dọc.")
+
+
+def cmd_steel_negative(a):
+    import steel_i as si
+    fyw = a.Fyw if a.Fyw is not None else a.Fyc
+    fyt = a.Fyt if a.Fyt is not None else a.Fyc
+    try:
+        r = si.check_negative(a.btop, a.ttop, a.D, a.tw, a.bbot, a.tbot, a.Fyc, fyw, fyt,
+                              a.Ar, a.yr, a.Lb, a.MD1, a.MD2, a.MLL, a.Cb)
+    except ValueError as e:
+        print(f"NGOÀI PHẠM VI: {e}.")
+        sys.exit(1)
+    ok = lambda b: "ĐẠT" if b else "KHÔNG ĐẠT"
+    print("Dầm thép I liên hợp, mô men âm (cánh dưới chịu nén) — TCVN 11823-6:2017 Điều 10.8")
+    print("Đơn vị: mm, MPa. Mô men đã nhân hệ số, trị tuyệt đối. fℓ = 0. Rh = 1,0 (Fyw ≥ Fy cánh, Điều 10.1.10.1).")
+    print("Không dùng Phụ lục A (bản bụng đặc chắc) — Điều 10.8 cho kết quả thiên về an toàn.")
+    print()
+    print("1. Ứng suất bản cánh fbu — Điều 10.1.1.1.3 (tr.96–97)")
+    print(f"   MD1 = {num(a.MD1)} kN·m trên mặt cắt thép: S_dưới = {num(r['Snc']['S_bot'], 0)}, S_trên = {num(r['Snc']['S_top'], 0)} mm³")
+    print(f"   MD2 + MLL = {num(a.MD2 + a.MLL)} kN·m trên thép + cốt thép dọc (Ar = {num(a.Ar, 0)} mm²):"
+          f" S_dưới = {num(r['Scr']['S_bot'], 0)}, S_trên = {num(r['Scr']['S_top'], 0)} mm³")
+    print(f"   fbu cánh dưới (nén) = {num(r['f_comp'], 1)} MPa; fbu cánh trên (kéo) = {num(r['f_tens'], 1)} MPa")
+    print()
+    print("2. Hệ số Rb — Điều 10.1.10.2 (tr.102–103)")
+    print(f"   Dc = {num(r['Dc'], 1)} mm (D3.1, thép + cốt thép dọc); λrw = 5,7·√(E/Fyc) = {num(r['lam_rw'], 1)} (pt 90)")
+    if r["Rb"] == 1.0:
+        print(f"   2·Dc/tw = {num(2 * r['Dc'] / a.tw, 1)} ≤ λrw → Rb = 1,0 (pt 88)")
+    else:
+        print(f"   2·Dc/tw = {num(2 * r['Dc'] / a.tw, 1)} > λrw; awc = {r['awc']:.3f} (pt 91)"
+              f" → Rb = {r['Rb']:.4f} (pt 89, tử số đọc là awc — LOI-IN.md)")
+    print()
+    f = r["flb"]
+    print(f"3. Oằn cục bộ cánh nén — Điều 10.8.2.2 (tr.115–116); Fyr = {num(r['Fyr'], 1)} MPa")
+    if f["lam_f"] <= f["lam_pf"]:
+        print(f"   λf = {f['lam_f']:.2f} ≤ λpf = {f['lam_pf']:.2f} → pt 128: Fnc = Rb·Rh·Fyc = {num(f['Fnc'], 1)} MPa")
+    else:
+        print(f"   λf = {f['lam_f']:.2f} > λpf = {f['lam_pf']:.2f} (λrf = {f['lam_rf']:.2f}) → pt 129: Fnc = {num(f['Fnc'], 1)} MPa")
+    if fyt != a.Fyc:
+        print(f"   pt 131–132 in Fyt: đã tính với Fyt và Fyc, lấy Fnc nhỏ hơn (dùng {short(f['Fy_lim'])} MPa).")
+    print()
+    L = r["ltb"]
+    print("4. Oằn xoắn ngang — Điều 10.8.2.3 (tr.116–117)")
+    print(f"   rt = {num(L['rt'], 1)} mm (pt 141, dùng Dc·tw — LOI-IN.md); Lp = {num(L['Lp'], 0)} mm (pt 136),"
+          f" Lr = {num(L['Lr'], 0)} mm (pt 137); Lb = {num(a.Lb, 0)} mm, Cb = {short(a.Cb)}")
+    extra = f", Fcr = {num(L['Fcr'], 1)} MPa (pt 140)" if L["eq"] == "135" else ""
+    print(f"   → pt {L['eq']}: Fnc = {num(L['Fnc'], 1)} MPa{extra}")
+    print()
+    print(f"5. Kiểm tra TTGH cường độ (φf = 1,00): Fnc = min = {num(r['Fnc'], 1)} MPa")
+    print(f"   pt 125: fbu = {num(r['f_comp'], 1)} ≤ φf·Fnc = {num(r['Fnc'], 1)} MPa: {ok(r['ok_comp'])}")
+    print(f"   pt 126: fbu = {num(r['f_tens'], 1)} ≤ φf·Fnt = {num(r['Fnt'], 1)} MPa (pt 144): {ok(r['ok_tens'])}")
+    print(f"   pt 93: D/tw = {num(a.D / a.tw, 1)} ≤ 150: {ok(r['pt93'])}")
+    print(f"   Kết luận: {ok(r['ok_comp'] and r['ok_tens'] and r['pt93'])}")
+    print()
+    print("Chưa xét: ứng suất cốt thép dọc, uốn ngang bản cánh fℓ, Cb chi tiết (pt 139 cần f1, f2 — nhập --Cb).")
 
 
 def cmd_combine(a):
@@ -651,6 +803,43 @@ def main(argv=None):
     ct_.add_argument("--json", help="ghi đường bao M(x) và phản lực ra file JSON")
     ct_.set_defaults(func=cmd_continuous)
 
+    sf = sub.add_parser("steel-flexure",
+                        help="Dầm thép I liên hợp chịu mô men dương — Phần 6, Điều 10.7")
+    for name, h in (("bs", "bề rộng bản bê tông có hiệu (mm)"), ("ts", "chiều dày bản (mm)"),
+                    ("fc", "f'c bản (MPa)"), ("bc", "bề rộng cánh trên (mm)"),
+                    ("tc", "chiều dày cánh trên (mm)"), ("D", "chiều cao bản bụng (mm)"),
+                    ("tw", "chiều dày bản bụng (mm)"), ("bt", "bề rộng cánh dưới (mm)"),
+                    ("tt", "chiều dày cánh dưới (mm)"), ("Fyc", "Fy cánh chịu nén (MPa)")):
+        sf.add_argument(f"--{name}", type=float, required=True, help=h)
+    sf.add_argument("--Fyw", type=float, help="Fy bản bụng (MPa), mặc định = Fyc")
+    sf.add_argument("--Fyt", type=float, help="Fy cánh chịu kéo (MPa), mặc định = Fyc")
+    sf.add_argument("--th", type=float, default=0.0, help="chiều cao vút, đáy bản -> đỉnh cánh trên (mm)")
+    sf.add_argument("--Mu", type=float, help="mô men TTGH cường độ (kN·m)")
+    sf.add_argument("--continuous", action="store_true", help="mặt cắt trong nhịp dầm liên tục (pt 119)")
+    sf.add_argument("--My", type=float, help="mô men chảy My theo Phụ lục D2 (kN·m), cần khi --continuous")
+    sf.add_argument("--Rh", type=float, default=1.0, help="hệ số lai Rh (1,0 cho mặt cắt đồng nhất)")
+    sf.add_argument("--n", type=float, help="tỷ số mô đun n = Es/Ec (pt 74) — để tính My theo Phụ lục D2")
+    sf.add_argument("--MD1", type=float, help="mô men tĩnh tải trên mặt cắt thép, đã nhân hệ số (kN·m)")
+    sf.add_argument("--MD2", type=float, help="mô men tĩnh tải trên mặt cắt liên hợp dài hạn, đã nhân hệ số (kN·m)")
+    sf.set_defaults(func=cmd_steel_flexure)
+
+    sn = sub.add_parser("steel-negative",
+                        help="Dầm thép I liên hợp chịu mô men âm — Phần 6, Điều 10.8")
+    for name, h in (("btop", "bề rộng cánh trên (mm)"), ("ttop", "chiều dày cánh trên (mm)"),
+                    ("D", "chiều cao bản bụng (mm)"), ("tw", "chiều dày bản bụng (mm)"),
+                    ("bbot", "bề rộng cánh dưới — chịu nén (mm)"), ("tbot", "chiều dày cánh dưới (mm)"),
+                    ("Fyc", "Fy cánh dưới chịu nén (MPa)"), ("Lb", "chiều dài không giằng cánh nén (mm)"),
+                    ("MD1", "|M| tĩnh tải trên mặt cắt thép, đã nhân hệ số (kN·m)"),
+                    ("MD2", "|M| tĩnh tải sau liên hợp, đã nhân hệ số (kN·m)"),
+                    ("MLL", "|M| hoạt tải + IM, đã nhân hệ số (kN·m)")):
+        sn.add_argument(f"--{name}", type=float, required=True, help=h)
+    sn.add_argument("--Fyw", type=float, help="Fy bản bụng (MPa), mặc định = Fyc")
+    sn.add_argument("--Fyt", type=float, help="Fy cánh trên chịu kéo (MPa), mặc định = Fyc")
+    sn.add_argument("--Ar", type=float, default=0.0, help="diện tích cốt thép dọc trong bề rộng có hiệu (mm²)")
+    sn.add_argument("--yr", type=float, default=0.0, help="tim cốt thép dọc cao hơn đỉnh cánh trên (mm)")
+    sn.add_argument("--Cb", type=float, default=1.0, help="hệ số Cb (pt 138–139), mặc định 1,0")
+    sn.set_defaults(func=cmd_steel_negative)
+
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)
     c.add_argument("--dc", type=float, default=0.0, help="tác dụng của DC")
@@ -674,7 +863,8 @@ def main(argv=None):
     f = sub.add_parser("deflection", help="Độ võng hoạt tải của dầm giản đơn")
     f.add_argument("--L", type=float, required=True, help="nhịp dầm (m)")
     f.add_argument("--EI", type=float, required=True, help="độ cứng chống uốn (kN·m²)")
-    f.add_argument("--g", type=float, default=1.0, help="hệ số phân bố cho một dầm")
+    f.add_argument("--g", type=float, default=1.0, help="hệ số phân bố cho một dầm, đã gồm hệ số làn m "
+                        "(Điều 5.2.6.2 Phần 2 → Điều 6.1.1.2 Phần 3)")
     f.add_argument("--pedestrian", action="store_true",
                    help="có tải người đi bộ → giới hạn L/1000")
     f.add_argument("--axle-factor", type=float, default=1.0, choices=[1.0, 0.65, 0.5])

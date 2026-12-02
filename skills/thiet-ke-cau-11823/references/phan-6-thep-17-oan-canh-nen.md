@@ -54,7 +54,7 @@ C.1 Sức kháng ổn định xoắn ngang của bản cánh chịu nén dạng 
 
   `Fnc = Cb · [1 − (1 − Fyr / (Rh·Fyc)) · ((Lb − Lp) / (Lr − Lp))] · Rb·Rh·Fyc ≤ Rb·Rh·Fyc` (pt 134)
 
-- Nếu `Lb > Lp`: `Fnc = Fcr ≤ Rb·Rh·Fyc` (pt 135).
+- Nếu `Lb > Lp`: `Fnc = Fcr ≤ Rb·Rh·Fyc` (pt 135). ⚠ Bản in ghi "Lb > Lp"; nghĩa đúng là Lb ≥ Lr (xem `LOI-IN.md`).
 
 C.2 Lp: chiều dài không giằng giới hạn để đạt sức kháng uốn danh định Rb·Rh·Fyc dưới tác dụng của mô men uốn rải đều:
 
@@ -76,7 +76,7 @@ C.5 Fcr, ứng suất ổn định xoắn ngang đàn hồi (MPa):
 
 C.6 rt, bán kính quán tính có hiệu chịu ổn định xoắn ngang (mm):
 
-`rt = bfc / √{12·[1 + (1/3)·(Dt / (bfc·tfc))]}` (pt 141)
+`rt = bfc / √{12·[1 + (1/3)·(Dt / (bfc·tfc))]}` (pt 141) ⚠ Bản in ghi "Dt", sai thứ nguyên; đọc là `Dc·tw` (xem `LOI-IN.md`).
 
 Trong đó:
 - Fyr: như mục B.2.

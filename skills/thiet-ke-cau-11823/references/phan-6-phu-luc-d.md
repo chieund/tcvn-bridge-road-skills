@@ -107,11 +107,12 @@
 - Mặt cắt liên hợp vùng mô men âm: `Dc` tính với mặt cắt bao gồm phần đầm thép cộng với cốt thép dọc, trừ trường hợp sau. Ở TTGH sử dụng, bản bê tông được coi là có hiệu chịu kéo để tính ứng suất uốn của mặt cắt liên hợp do tổ hợp tải trọng sử dụng II. Khi đó `Dc` tính theo pt (D3).
 
 ### D3.2 Ở trạng thái mô men dẻo (`Dcp`)
-- Vùng mô men âm, khi trục trung hòa dẻo đi qua bản bụng, `Dcp` tính như sau theo Bảng D2:
+- Bản in (tr.241, đã soi ảnh 170 dpi): "Đối với mặt cắt liên hợp trong vùng mô men **âm**, ... tính như sau theo các trường hợp ghi trong **Bảng D1**, khi trục trung hòa dẻo đi qua bản bụng".
+  ⚠ Nghi lỗi in chữ "âm": Bảng D1 là bảng mô men dương, D4 có số hạng bê tông chịu nén `0,85·f'c·As`, và câu tiếp theo (tr.242) ghi "mọi mặt cắt liên hợp **khác** trong vùng mô men dương: Dcp = 0". Skill dùng D4 cho **mô men dương** (lệnh `steel-flexure`). Xem `LOI-IN.md`.
 
   `Dcp = (D/2)·[(Fyt·At − Fyc·Ac − 0,85·f'c·As − Fyrs·Ars)/(Fyw·Aw) + 1]` (D4)
 
-  Ghi chú: pt (D4) trong ảnh tr.241 thuộc mục D3.2 áp dụng cho mặt cắt liên hợp vùng mô men âm, khi trục trung hòa dẻo đi qua bản bụng. Trình tự ký hiệu:
+  Ký hiệu (tr.241–242):
   - `Ac` = diện tích cánh chịu nén (mm²);
   - `Ars` = tổng diện tích cốt thép dọc trong phạm vi chiều rộng có hiệu của bản bê tông mặt cầu (mm²);
   - `As` = diện tích bản bê tông (mm²);

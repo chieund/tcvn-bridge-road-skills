@@ -12,7 +12,7 @@ Giả thiết mô hình (ngoài chuẩn, phải ghi trong thuyết minh): EI kh�
 gối cứng không lún. Kết quả cho MỘT làn, chưa nhân IM, m và hệ số phân bố g.
 """
 from bridge_calc import (IM, LANE_LOAD, TANDEM_AXLES, TANDEM_SPACING, TRUCK_AXLES,
-                         TRUCK_FRONT_SPACING, TRUCK_REAR_SPACING)
+                         TRUCK_FRONT_SPACING, TRUCK_REAR_SPACING, TRUCK_REAR_SPACING_FATIGUE)
 
 DX = 0.1                 # m, bước lưới đặt tải; mọi khoảng cách trục là bội của DX
 TWO_TRUCK_GAP = 15.0     # m, trục trước xe sau -> trục sau xe trước (6.1.3.1, tr.24)
@@ -143,8 +143,8 @@ def _mirror(axles):
     return sorted((length - x, p) for x, p in axles)
 
 
-def _truck_trains(axle_factor):
-    lo, hi = TRUCK_REAR_SPACING
+def _truck_trains(axle_factor, spacing=None):
+    lo, hi = TRUCK_REAR_SPACING if spacing is None else (spacing, spacing)
     out = []
     for k in range(round(lo / DX), round(hi / DX) + 1):
         s = k * DX
@@ -192,6 +192,14 @@ def _effects(il, sign, trains, two_truck):
     return r
 
 
+def _fatigue(il, trains):
+    """Mỏi — Điều 6.1.4.1: một xe tải, trục 145 kN cách 9 m, không làn, không m.
+    Biên độ = M+ lớn nhất − M− nhỏ nhất; range_im đã nhân (1 + IM mỏi/100)."""
+    pos = max(vehicle_extreme(il, t, +1) for t in trains)
+    neg = min(vehicle_extreme(il, t, -1) for t in trains)
+    return dict(pos=pos, neg=neg, range=pos - neg, range_im=(pos - neg) * (1 + IM["fatigue"] / 100))
+
+
 def _negative_zone(beam, x):
     """x nằm giữa hai điểm uốn ngược chiều khi tải rải đều trên mọi nhịp (M < 0)."""
     n = _idx(beam.L)
@@ -206,6 +214,7 @@ def hl93_continuous(spans, axle_factor=1.0, per_span=10):
     beam = _Beam(spans)
     trains = dict(truck=_truck_trains(axle_factor), tandem=_tandem_trains(axle_factor),
                   two=_two_truck_trains(axle_factor))
+    fat_trains = _truck_trains(axle_factor, TRUCK_REAR_SPACING_FATIGUE)
     sections = []
     for j, s in enumerate(spans):
         x0 = beam.sup[j]
@@ -216,7 +225,8 @@ def hl93_continuous(spans, axle_factor=1.0, per_span=10):
             _, il = influence_line(spans, "M", x)
             sections.append(dict(span=j + 1, x=x,
                                  pos=_effects(il, +1, trains, False),
-                                 neg=_effects(il, -1, trains, _negative_zone(beam, x))))
+                                 neg=_effects(il, -1, trains, _negative_zone(beam, x)),
+                                 fatigue=_fatigue(il, fat_trains)))
     supports = []
     for k, x in enumerate(beam.inner, start=1):
         sec = next(s for s in sections if abs(s["x"] - x) < 1e-9)

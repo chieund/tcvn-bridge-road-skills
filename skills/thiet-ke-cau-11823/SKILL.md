@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -98,6 +98,10 @@ python3 scripts/bridge_calc.py flexure --fc 35 --bw 200 --b 1200 --hf 150 \
         --ds 900 --As 15000 --fy 420                       # Mr = φMn — Phần 5, Điều 7.3.2
 python3 scripts/bridge_calc.py shear --method simple --fc 35 --bv 300 --dv 700 \
         --Av 400 --s 150 --fy 420 --Vu 400        # Vr = φVn — Điều 8.3 (simple|general-a|general-b|simplified)
+python3 scripts/bridge_calc.py steel-flexure --bs 2400 --ts 200 --fc 30 --bc 400 --tc 20 \
+        --D 1500 --tw 14 --bt 500 --tt 30 --Fyc 345 --Mu 12000   # dầm thép I liên hợp, M dương — Phần 6, Điều 10.7
+python3 scripts/bridge_calc.py steel-negative --btop 400 --ttop 25 --D 1500 --tw 14 --bbot 500 --tbot 40 \
+        --Fyc 345 --Ar 4000 --yr 100 --Lb 6000 --MD1 3000 --MD2 1500 --MLL 4000   # M âm — Điều 10.8
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -127,8 +131,16 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - Mô men âm trong vùng giữa các điểm uốn ngược chiều và phản lực gối giữa: tự xét thêm 90% hai xe tải cách 15 m + 90% làn (Điều 6.1.3.1, tr.24).
   - Trục ngược dấu bỏ qua, tải làn chỉ đặt trên đoạn đường ảnh hưởng cùng dấu (tr.25).
   - Giả thiết EI không đổi, gối cứng. Phải ghi giả thiết này trong thuyết minh. Tiết diện thay đổi hoặc gối lún: dùng FEM.
+  - Mỏi (Điều 6.1.4.1): một xe tải, trục sau 9 m, IM 15%, không làn. In biên độ ΔM = M+ − M− tại mặt cắt bất lợi từng nhịp và tại gối giữa; chưa nhân γ Mỏi và g.
   - Kết quả "tổng" đã nhân IM cho phần xe. Khi chuyển sang `combine`, truyền phần xe (chưa IM) và phần làn của trường hợp khống chế.
-- Ngoài phạm vi script: dầm liên tục có EI thay đổi, mỏi trên dầm liên tục, gió, động đất.
+- `steel-flexure`: dầm thép I liên hợp chịu mô men dương, cầu thẳng. Mp theo Bảng D1 (bỏ cốt thép dọc), đặc chắc pt 93 và 113, Mn pt 117–119, độ dẻo pt 124, Mu ≤ φf·Mn với fℓ = 0.
+  - Không đặc chắc: in "NGOÀI PHẠM VI" (exit 1), tính tay theo pt 120–123.
+  - Nhịp liên tục: thêm `--continuous` và `--n --MD1 --MD2` để script tính My theo Phụ lục D2.2 (hoặc `--My` nếu đã có).
+- `steel-negative`: dầm thép I liên hợp chịu mô men âm theo Điều 10.8 (không dùng Phụ lục A). Ứng suất fbu theo giai đoạn (thép; thép + cốt thép dọc), Rb pt 88–91, oằn cục bộ pt 128–132, oằn xoắn ngang pt 133–141, kiểm tra pt 125, 126, 144.
+  - Mô men nhập trị tuyệt đối, đã nhân hệ số. `--Cb` mặc định 1,0 (pt 138); pt 139 cần f1, f2 tính tay.
+  - Lệnh dùng 3 cách đọc lỗi in đã ghi trong `references/LOI-IN.md`: pt 89 (awc), pt 135 (Lb ≥ Lr), pt 141 (Dc·tw). Ghi trong thuyết minh.
+  - Mặt cắt lai (Fyw < Fy cánh): "NGOÀI PHẠM VI" (exit 1).
+- Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 
 ## 5. Định dạng thuyết minh

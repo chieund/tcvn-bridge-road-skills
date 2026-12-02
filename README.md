@@ -20,9 +20,9 @@ Skill chạy trên Claude Code, Codex, Gemini CLI, GitHub Copilot CLI và OpenCo
 Cài một lần cho tất cả các agent.
 
 Mọi số liệu chép từ bản in chuẩn. Mỗi số liệu có số Điều và số trang in.
-Một phần chưa đối chiếu ảnh trang in, chủ yếu Phần 6 từ đợt 24 và Phần 12 (ghi "chép từ text", "chưa soi ảnh" hoặc ⚠).
+Mọi file tham chiếu số liệu đã đối chiếu ảnh trang in (riêng `phan-6-phu-luc.md` chỉ là bản đồ nội dung). Chỗ bản in đáng ngờ được giữ nguyên văn, đánh dấu ⚠ và gom trong `references/LOI-IN.md`.
 Skill ghi cảnh báo khi trả lời từ các mục này. Trạng thái từng Phần: [`TRANG-THAI.md`](skills/thiet-ke-cau-11823/references/TRANG-THAI.md).
-Script tính mới phủ Phần 3 (gồm HL-93 dầm liên tục), 4 và một phần Phần 5. Các Phần khác tra số và tính tay theo pt đã dẫn.
+Script tính mới phủ Phần 3 (gồm HL-93 dầm liên tục), 4, một phần Phần 5 và uốn dầm thép I liên hợp mô men dương và âm (Phần 6, Điều 10.7–10.8). Các Phần khác tra số và tính tay theo pt đã dẫn.
 
 [![TCVN 11823:2017](https://img.shields.io/badge/TCVN-11823%3A2017-blue)](https://github.com/chieund/tcvn-bridge-road-skills)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-purple)](https://github.com/chieund/tcvn-bridge-road-skills/tree/main/skills)
@@ -153,7 +153,7 @@ Kết quả: xe tải ≈ 2 055,9 kN·m; làn ≈ 1 044,9 kN·m.
 
 | Skill | Phạm vi | Trạng thái |
 |---|---|---|
-| `thiet-ke-cau-11823` | Tra hệ số Phần 1–6 và 9–14; tính bằng script: HL-93 dầm giản đơn và liên tục, tổ hợp, độ võng, hệ số phân bố g (Phần 3–4), uốn, cắt, Mcr (Phần 5); soạn thuyết minh theo TCVN 11823 | Bản nháp |
+| `thiet-ke-cau-11823` | Tra hệ số Phần 1–6 và 9–14; tính bằng script: HL-93 dầm giản đơn và liên tục, tổ hợp, độ võng, hệ số phân bố g (Phần 3–4), uốn, cắt, Mcr (Phần 5), uốn dầm thép I liên hợp mô men dương và âm (Phần 6); soạn thuyết minh theo TCVN 11823 | Bản nháp |
 
 Mỗi chuẩn dùng một skill. TCVN 11823 có 14 Phần. Cả 14 Phần nằm trong `thiet-ke-cau-11823`.
 Các Phần nằm ở cấp `references/`. Không tách skill theo Phần.
@@ -177,7 +177,7 @@ Chỉ tách khi một thành phần dùng chung cho nhiều mảng, ví dụ khu
 | [`phan-14-goi.md`](skills/thiet-ke-cau-11823/references/phan-14-goi.md) | Khe co giãn (khe hở, răng lược, khe mô đun MBJS Bảng 2–3), gối cầu: Bảng 4 chọn gối, PTFE Bảng 5–6, mặt trượt cong, gối chậu, gối cao su phương pháp A và B (Bảng 7), đồng thiếc Bảng 8, gối đĩa, dẫn hướng |
 | [`phan-1-yeu-cau-chung.md`](skills/thiet-ke-cau-11823/references/phan-1-yeu-cau-chung.md) | Phần 1: hệ số η (tính dẻo, tính dư, tầm quan trọng), TTGH |
 | `phan-3-*.md` ([thư mục](skills/thiet-ke-cau-11823/references/)) | Phần 3: tĩnh tải Bảng 6, nước và va, gió Điều 8, động đất Điều 9, vận dụng tải trọng |
-| `phan-6-*.md` ([thư mục](skills/thiet-ke-cau-11823/references/)) | Phần 6: vật liệu, φ, kéo, nén, uốn dầm I và hộp, ống, liên kết, mỏi, quy định kết cấu, phụ lục A–D. Từ đợt 24 chủ yếu chép từ text, chưa soi ảnh |
+| `phan-6-*.md` ([thư mục](skills/thiet-ke-cau-11823/references/)) | Phần 6: vật liệu, φ, kéo, nén, uốn dầm I và hộp, ống, liên kết, mỏi, quy định kết cấu, phụ lục A–D. Mức đối chiếu từng đợt: `TRANG-THAI.md` |
 | [`phan-9-mat-cau.md`](skills/thiet-ke-cau-11823/references/phan-9-mat-cau.md) | Phần 9: bản mặt cầu, thiết kế theo kinh nghiệm, ván khuôn để lại, bản đúc sẵn |
 | `phan-12-*.md` ([thư mục](skills/thiet-ke-cau-11823/references/)) | Phần 12: cống kim loại, BTCT, ống nhựa, áo hầm, Phụ lục A |
 | `phan-13-*.md` ([thư mục](skills/thiet-ke-cau-11823/references/)) | Phần 13: lan can, cấp thử nghiệm TL1–TL5, lực thiết kế, phần hẫng mặt cầu |
