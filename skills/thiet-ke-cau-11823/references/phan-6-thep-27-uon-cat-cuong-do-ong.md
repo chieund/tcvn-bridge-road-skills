@@ -25,7 +25,7 @@ B.1 Sức kháng uốn — Điều 12.1.2.1, pt (252):
 
 Trong đó: Mn sức kháng uốn danh định theo Điều 12.2.2 (không liên hợp) hoặc 12.2.3 (liên hợp) (N·mm). φf theo Điều 5.4.2. Đường cong tương tác P–M của ống thép tròn nhồi bê tông (CFST) xác định theo Điều 12.2.3.3.
 
-Ghi chú: bản in ghi `Mn = φf Mn` tại pt (252). Ký hiệu vế trái là Mr theo văn bản. Ghi nguyên văn.
+⚠ Ghi chú: bản in ghi `Mn = φf Mn` tại pt (252). Ký hiệu vế trái là Mr theo văn bản. Ghi nguyên văn.
 
 B.2 Tải trọng dọc trục kết hợp với uốn — Điều 12.1.2.2: áp dụng Điều 8.2.3 cho kéo dọc trục và uốn kết hợp, hoặc Điều 9.2.2 cho nén dọc trục và uốn kết hợp.
 

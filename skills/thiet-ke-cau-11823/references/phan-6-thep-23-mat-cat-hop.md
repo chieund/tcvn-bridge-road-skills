@@ -17,7 +17,7 @@ A.3 Mọi cấu kiện mặt cắt hộp chịu uốn phải thỏa tối thiể
 - Giới hạn tỷ lệ mặt cắt ngang theo Điều 11.2.
 - Khả năng thi công theo Điều 11.3.
 - TTGH sử dụng theo Điều 11.4.
-- TTGH mỏi và nứt gãy theo Điều 11.5. Bản in ghi "theo Điều 11.3" trong danh sách, khả năng là lỗi. Xem mục E.
+- TTGH mỏi và nứt gãy theo Điều 11.5. ⚠ Bản in ghi "theo Điều 11.3" trong danh sách, khả năng là lỗi. Xem mục E.
 - TTGH cường độ theo Điều 11.6.
 
 A.4 Sức kháng ổn định chịu uốn của bộ phận có bản bụng mảnh theo Điều 10.1.9. Hệ số chiết giảm cường độ bản cánh trong bộ phận lai có bản bụng mảnh theo Điều 10.1.10.

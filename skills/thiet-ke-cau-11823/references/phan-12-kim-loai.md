@@ -402,7 +402,7 @@ Trong đó:
 - `g` gia tốc trọng trường (m/s²);
 - `V` phản lực móng chưa tính với hệ số (N/mm);
 - `γs` tỷ trọng đất lấp (kg/m³);
-- `H` chiều cao lớp phủ trên đỉnh (mm);
+- `H` chiều cao lớp phủ trên đỉnh (mm) (⚠ số hạng thứ nhất pt (21) in `Hs`, danh mục ghi `H`; nghi lỗi ký hiệu);
 - `R` chiều cao cống (mm);
 - `S` chiều dài nhịp (mm);
 - `AL` tổng tải trọng trục (N).
@@ -439,6 +439,8 @@ Trong đó:
 | 128 000 | 1,05 |
 | 200 000 | 1,10 |
 | 222 000 | 1,15 |
+
+⚠ Dòng 128 000 N → 1,05 đứng sau 142 000 N → 1,00: tải trục không đơn điệu. Ghi nguyên văn (xem `LOI-IN.md`).
 
 **Bảng 13 — Hệ số điều chỉnh cường độ bê tông Rc** (đã soi ảnh tr.40)
 
@@ -519,7 +521,7 @@ Trị số Cdt đọc từ đồ thị chưa chép thành bảng số; khi dùng
 
 #### C.3 Ổn định oằn — Điều 13.3.3 (tr.71)
 
-- Phải áp dụng các quy định của Điều 13.2.2 và 7.2.4, trừ khi hệ số độ cứng của đất `k` có thể thay đổi từ **0,22 đến 0,44**, phụ thuộc vào chất lượng và mức sử dụng vật liệu chèn lấp.
+- Phải áp dụng các quy định của Điều 13.2.2 (⚠ Điều 13.2 bản in chỉ có 13.2.1–13.2.3, không có tiêu đề 13.2.2; nghi lỗi viện dẫn) và 7.2.4, trừ khi hệ số độ cứng của đất `k` có thể thay đổi từ **0,22 đến 0,44**, phụ thuộc vào chất lượng và mức sử dụng vật liệu chèn lấp.
 
 #### C.4 Sức kháng của mối nối — Điều 13.3.4 (tr.72)
 

@@ -18,7 +18,7 @@ Trong đó:
 - Fub: cường độ chịu kéo qui định tối thiểu của bulông neo theo Điều 4.3 (MPa).
 - Ns: số lượng mặt phẳng chịu cắt của một bulông neo.
 
-Ghi chú: pt (333) khác pt (321) (0,48) chỉ ở tên bulông. Dạng đúng cho mặt phẳng cắt qua ren là 0,38 (pt 322, đợt 34). Bản in ghi pt 333 cho trường hợp "mặt phẳng cắt trong phạm vi đường ren" với hệ số 0,48. Ghi nguyên văn, xem mục E.
+⚠ Ghi chú: pt (333) khác pt (321) (0,48) chỉ ở tên bulông. Dạng đúng cho mặt phẳng cắt qua ren là 0,38 (pt 322, đợt 34). Bản in ghi pt 333 cho trường hợp "mặt phẳng cắt trong phạm vi đường ren" với hệ số 0,48. Ghi nguyên văn, xem mục E.
 
 ## B. Liên kết hàn — tổng quát, Điều 13.3.1 (tr.180)
 
@@ -47,7 +47,7 @@ C.3 Liên kết hàn ngấu không hoàn toàn — Điều 13.3.2.3:
 
   `Rr = 0,6·fe2·Fexx` (pt 336)
 
-  Trong đó: fe2 hệ số sức kháng đối với kim loại hàn (bản in ghi "theo Điều 4.2" — có thể là lỗi tham chiếu, xem mục E).
+  Trong đó: fe2 hệ số sức kháng đối với kim loại hàn (⚠ bản in ghi "theo Điều 4.2" — có thể là lỗi tham chiếu, xem mục E).
 
 C.4 Liên kết hàn góc — Điều 13.3.2.4:
 - Chịu kéo hoặc nén song song trục đường hàn: lấy theo sức kháng của kim loại cơ bản (Điều 13.3.2.4.1).
@@ -77,7 +77,7 @@ Bảng 18 — Kích thước nhỏ nhất của đường hàn góc:
 | T ≤ 20 | 6 |
 | 20 < T | 8 |
 
-Ghi chú: bảng 18 trong text trích chỉ có hai dòng. Cần soi tr.182 để xác nhận có dòng bổ sung không.
+Ghi chú: đã soi ảnh tr.182 (2026-12-03): Bảng 18 chỉ có hai dòng (T ≤ 20 → 6 mm; 20 < T → 8 mm), không có dòng bổ sung.
 
 ## G. Phần tiếp theo
 

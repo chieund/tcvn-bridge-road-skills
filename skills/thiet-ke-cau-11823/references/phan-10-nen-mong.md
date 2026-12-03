@@ -142,7 +142,7 @@ có đặc tính hiếm → giảm hệ số Bảng 11 đi **20%**.
 
 - **Xói (5.5.3.2):** phải bảo đảm sức kháng danh định **sau xói** chịu được tổ hợp cường độ
   **không nhân hệ số**; với sức kháng **nhổ** của cọc/cọc khoan: **φ = 0,8 hoặc nhỏ hơn**.
-  (Bản in có câu "các hệ số sức kháng bằng." bị khuyết số — xem mục E, không tự điền.)
+  (Bản in có câu "các hệ số sức kháng bằng." bị khuyết số ⚠ — xem `LOI-IN.md`, không tự điền.)
 - **Các TTGH đặc biệt khác (5.5.3.3):** động đất, va trôi do tàu/xe → **φ = 1,0**;
   sức kháng nhổ cọc/cọc khoan: **φ = 0,8 hoặc nhỏ hơn**.
 
@@ -195,7 +195,7 @@ có đặc tính hiếm → giảm hệ số Bảng 11 đi **20%**.
 | 5 | **1,22** | **1,24** |
 | 10 | **1,41** | **1,41** |
 
-**Đất dính — lún cố kết (6.2.4.3, tr.43–46).** Như bản in (xem lỗi in mục H):
+**Đất dính — lún cố kết (6.2.4.3, tr.43–46).** Như bản in (⚠ pt 16–18 nghi thiếu `Ccε`/`log`, xem `LOI-IN.md`):
 
 | Trường hợp | Theo độ rỗng e | pt | Theo ứng biến εv | pt |
 |---|---|---|---|---|
@@ -212,7 +212,7 @@ có đặc tính hiếm → giảm hệ số Bảng 11 đi **20%**.
 
 - Đá trung bình đến rất tốt (RMR): có thể giả thiết lún đàn hồi **nhỏ hơn 15 mm**.
 - Phải tính lún khi RQD **≤ 10%**, hoặc khe nối xấu (tỷ lệ tương đối **≤ 10%**), hoặc không đạt loại trung bình–rất tốt.
-- Móng tròn hoặc vuông: pt (23) `ρ = q0·(1 − ν²)·λ·Ip/Em` (bản in ghi `λ`, định nghĩa ghi `r`); pt (24) `Ip = √π / βz`.
+- Móng tròn hoặc vuông: pt (23) `ρ = q0·(1 − ν²)·λ·Ip/Em` (⚠ bản in ghi `λ`, định nghĩa ghi `r`); pt (24) `Ip = √π / βz`.
 - Móng chữ nhật: pt (25) `ρ = q0·(1 − ν²)·B·Ip/Em`; pt (26) `Ip = (L/B)^(1/2) / βz`.
 - `βz` lấy cột **cứng** của Bảng 13. `ν` theo Bảng 7 khi không có thí nghiệm. `r` = bán kính hoặc B/2.
 
@@ -236,7 +236,7 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 | Sét vô cơ đồng nhất, sét cát hay sét bùn (CL, CH) | Rất chặt / Trung bình–chặt / Xốp rời | 0,29–0,57 / 0,19–0,29 / 0,048–0,096 | **0,38 / 0,19 / 0,048** |
 | Bùn vô cơ, bùn sét hoặc bùn cát, cát hạt nhỏ pha sét trầm tích (ML, MH) | Sệt quánh tới cứng / Sệt trung bình tới sệt quánh / Mềm | 0,19–0,38 / 0,096–0,29 / 0,048–0,096 | **0,29 / 0,14 / 0,048** |
 
-(*) Bản in "0,29-0,18" — khoảng đảo chiều, xem mục H.
+(*) ⚠ Bản in "0,29-0,18" — khoảng đảo chiều, xem `LOI-IN.md`.
 
 - Bán thực nghiệm (6.2.6.2): đá theo RMR. Giá trị không vượt cường độ nén nở hông của đá hoặc sức kháng danh định bê tông **0,3·f'c**.
 
@@ -315,7 +315,7 @@ Dùng cho cầu nhỏ khi thiếu số liệu khảo sát. Giới hạn lún **d
 | 42 | **1,15** | **1,20** | **1,25** | **1,30** |
 
 - Chỉ dùng `dq` khi đất phía trên cao độ chịu lực cũng rắn chắc như lớp dưới; nếu không, lấy **1,0**.
-- Nội suy tuyến tính cho góc ma sát trung gian (bản in ghi "Bảng 19", xem mục H).
+- Nội suy tuyến tính cho góc ma sát trung gian (⚠ bản in ghi "Bảng 19", xem `LOI-IN.md`).
 
 **Trường hợp đặc biệt (tr.54–59):**
 
@@ -505,13 +505,13 @@ Chú thích (1) của bảng: xem Điều 9.1 mô tả các loại cọc siêu n
 
 ### G2.6 Lỗi in và điểm cần lưu ý (KHÔNG tự sửa)
 
-- **Bảng 13 và Bảng 14 (Điều 9):** văn bản viện dẫn Bảng 13 (φqp, φqs, φ của cọc đơn chịu nén hoặc nhổ, φ trong pt 116) và Bảng 14 (φC, φCC, φCU, φTC, φTU, pt 107–114). **Bản in không có bảng số 13/14 nào trong Điều 9** (Điều 9 kết thúc ở tr.127). Trong bản in, số 13 và 14 cũng là bảng của Điều 6 (lún móng nông, Bảng 13 hệ số βz; Bảng 14 giới hạn sức kháng móng nông). Không rõ hệ số đúng cho Điều 9. **Không dùng hệ số sức kháng cho cọc siêu nhỏ từ bảng nào khi chưa đối chiếu.**
+- ⚠ **Bảng 13 và Bảng 14 (Điều 9):** văn bản viện dẫn Bảng 13 (φqp, φqs, φ của cọc đơn chịu nén hoặc nhổ, φ trong pt 116) và Bảng 14 (φC, φCC, φCU, φTC, φTU, pt 107–114). **Bản in không có bảng số 13/14 nào trong Điều 9** (Điều 9 kết thúc ở tr.127). Trong bản in, số 13 và 14 cũng là bảng của Điều 6 (lún móng nông, Bảng 13 hệ số βz; Bảng 14 giới hạn sức kháng móng nông). Không rõ hệ số đúng cho Điều 9. **Không dùng hệ số sức kháng cho cọc siêu nhỏ từ bảng nào khi chưa đối chiếu.**
 - **Bảng 10.9.3.5.2-1 (tr.122):** tiêu đề in là "Bảng 10.9.3.5.2-1", văn bản gọi "Bảng 24". Ghi theo ảnh.
 - **Pt (104), (105) (tr.120):** ảnh ghi `Rp = q·Ap·p` và `Rs = q·As·s` với chỉ số lặp; ghi theo nội dung `qp·Ap` và `qs·As` theo danh mục ký hiệu. Ký hiệu đúng: `qp` (mũi), `qs` (dính kết).
-- **Pt (106) (tr.121):** ảnh ghi chiều dài `Lp` trong công thức nhưng danh mục ký hiệu ghi `Lb` ("chiều dài dính kết"). Ghi theo ảnh; chưa đối chiếu nguồn khác.
+- ⚠ **Pt (106) (tr.121):** ảnh ghi chiều dài `Lp` trong công thức nhưng danh mục ký hiệu ghi `Lb` ("chiều dài dính kết"). Ghi theo ảnh; chưa đối chiếu nguồn khác.
 - **Tiêu đề 9.2.5 (tr.119):** in "10.9.2.5 Lún do lực kéo xuống". Ghi theo ảnh.
 - **9.2.2 (tr.119):** "Điều.5.2.1 và .5.2.2" (thiếu khoảng trắng), ghi theo ảnh.
-- **Viện dẫn Điều 10.7.3.9, 10.7.3.11, 10.7.3.12 (tr.123):** ghi "Điều 10.7.3.x" trong khi các mục tương ứng của Phần 10 là 7.3.9, 7.3.11, 7.3.12. Ghi theo ảnh; đây là nghi lỗi viện dẫn.
+- ⚠ **Viện dẫn Điều 10.7.3.9, 10.7.3.11, 10.7.3.12 (tr.123):** ghi "Điều 10.7.3.x" trong khi các mục tương ứng của Phần 10 là 7.3.9, 7.3.11, 7.3.12. Ghi theo ảnh; đây là nghi lỗi viện dẫn.
 - **Điều 9.3.10.4 (tr.126):** pt (116) có ký hiệu `Lp` chiều dài phần ngập; xem pt (106).
 - **Điều 9.1.5 (tr.119):** danh sách mục "độ xuyên sâu tối thiểu ... Điều 7.6" — ghi theo ảnh.
 

@@ -30,7 +30,7 @@
 
 | TH | Vị trí PNA | Điều kiện | `Ȳ` | `Mp` |
 |---|---|---|---|---|
-| I | Trên bản bụng | `Pt + Pw ≥ Pc + Prb + Prt` | `Ȳ = (D/2)·[(Pt − Pc − Ps − Prt − Prb)/Pw + 1]` | `Mp = (Pw/2D)·[Ȳ² + (D − Ȳ)²] + [Ps·ds + Prt·drt + Prb·drb + Pc·dc + Pt·dt]` |
+| I | Trên bản bụng | `Pt + Pw ≥ Pc + Prb + Prt` ⚠ thiếu Ps, xem `LOI-IN.md` | `Ȳ = (D/2)·[(Pt − Pc − Ps − Prt − Prb)/Pw + 1]` | `Mp = (Pw/2D)·[Ȳ² + (D − Ȳ)²] + [Ps·ds + Prt·drt + Prb·drb + Pc·dc + Pt·dt]` |
 | II | Ở bản cánh trên | `Pt + Pw + Pc ≥ Ps + Prb + Prt` | `Ȳ = (tc/2)·[(Pw + Pt − Ps − Prt − Prb)/Pc + 1]` | `Mp = (Pc/2tc)·[Ȳ² + (tc − Ȳ)²] + [Ps·ds + Prt·drt + Prb·drb + Pw·dw + Pt·dt]` |
 | III | Bản bê tông, dưới `Prb` | `Pt + Pw + Pc ≥ (Crb/ts)·Ps + Prb + Prt` | `Ȳ = ts·[(Pc + Pw + Pt − Prt − Prb)/Ps]` | `Mp = (Ȳ²·Ps/2ts) + [Prt·drt + Prb·drb + Pc·dc + Pw·dw + Pt·dt]` |
 | IV | Bản bê tông, tại `Prb` | `Pt + Pw + Pc + Prb ≥ (Crb/ts)·Ps + Prt` | `Ȳ = crb` | `Mp = (Ȳ²·Ps/2ts) + [Prt·drt + Pc·dc + Pw·dw + Pt·dt]` |

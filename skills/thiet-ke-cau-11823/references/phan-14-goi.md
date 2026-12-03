@@ -234,7 +234,7 @@ Từ biến lấy theo Bảng 7 hoặc thí nghiệm. Kiểm soát chất lượ
 | Ứng biến cắt do tải dọc trục | `γa = Da·σs / (G·Si)`; `Da = 1,4` (chữ nhật), `Da = 1,0` (tròn) | (43)–(45) |
 | Ứng biến cắt do quay, gối chữ nhật | `γr = Dr·(L/hri)²·θs/n`; `Dr = 0,5` | (46), (47) |
 | Ứng biến cắt do quay, gối tròn | `γr = Dr·(D/hri)²·θs/n`; `Dr = 0,375` | (48), (49) |
-| Ứng biến cắt do biến dạng cắt | `γs = Δs / hri` (bản in; định nghĩa ký hiệu ghi "tổng chiều dày") | (50) |
+| Ứng biến cắt do biến dạng cắt | `γs = Δs / hri` (bản in; ⚠ định nghĩa ký hiệu ghi "tổng chiều dày", theo nghĩa là `hrt`) | (50) |
 
 - `st` = tĩnh; `cy` = theo chu kỳ (tải giao thông và tải lặp). Các tải khác coi là tĩnh.
 - Gối chữ nhật: đánh giá cho quay quanh trục song song trục ngang cầu; cũng xét quay quanh trục dọc.
@@ -330,7 +330,7 @@ Gối cốt thép theo phương pháp A: lớp trong cùng chiều dày, lớp p
 **Độ lún (7.6.3.3, tr.57):**
 
 - Thêm vào quy định 7.5.3.6. FGP (không có số liệu sản phẩm): **1,5 lần** lún của gối cốt thép cùng hệ số hình dạng.
-- PEP hoặc một lớp trong của gối cốt thép, hoạt tải tức thời + tĩnh tải ban đầu, không xung kích: lún **≤ 0,09·hri** (bản in ghi "009hri", xem `LOI-IN.md`).
+- PEP hoặc một lớp trong của gối cốt thép, hoạt tải tức thời + tĩnh tải ban đầu, không xung kích: lún **≤ 0,09·hri** (⚠ bản in ghi "009hri", xem `LOI-IN.md`).
 - CDP: `εs = σs / Ec` — pt (77); `Ec` = **207 MPa** khi không có thí nghiệm.
 
 **Cắt (7.6.3.4, tr.57–58):**

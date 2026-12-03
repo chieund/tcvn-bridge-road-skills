@@ -116,7 +116,7 @@ C.3 Cấu kiện chịu nén và uốn đồng thời. Pt (40), đã soi ảnh:
 - Mry: φf nhân sức kháng uốn danh định quanh trục y theo Điều 12 (N·mm).
 - Mux, Muy: mô men quanh trục x và y do tải trọng tính toán (N·mm).
 
-Lỗi in: bản in ghi "Mry = sức kháng uốn tính toán quanh trục x" và dùng ký hiệu Mry cho trục x, trong khi Mrx là ký hiệu đúng cho trục x. Đây là lỗi ký hiệu đã kiểm trên ảnh tr.83. Xem mục D.
+⚠ Lỗi in: bản in ghi "Mry = sức kháng uốn tính toán quanh trục x" và dùng ký hiệu Mry cho trục x, trong khi Mrx là ký hiệu đúng cho trục x. Đây là lỗi ký hiệu đã kiểm trên ảnh tr.83. Xem mục D.
 
 ## E. Phần tiếp theo
 

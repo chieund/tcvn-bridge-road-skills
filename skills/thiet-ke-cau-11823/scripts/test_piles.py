@@ -402,5 +402,127 @@ class KhopReference(unittest.TestCase):
         self.assertIn("**A = σ'vb + qu·[mb·(σ'vb/qu)]^a**   (100)", c)
 
 
+class LunNhomCoc(unittest.TestCase):
+    """Lún nhóm cọc 7.2.3 (pt 52–54, Hình 15–16, tr.66–69) — tính tay."""
+
+    def test_group_plan(self):
+        # 3 hàng × 4 cột, D = 400, s = 1200: B = 3×1200 + 400 = 4000; Y = 2×1200 + 400 = 2800 -> (2800, 4000)
+        self.assertEqual(p.group_plan(3, 4, 400, 1200), (2800, 4000))
+        self.assertEqual(p.group_plan(2, 2, 500, 1500, s_y=2000), (2000, 2500))
+
+    def test_mong_tuong_duong_15a(self):
+        # Hình 15a: tại mũi cọc, không lan; z = 3000 + 9000 = 12 000; q = 9e6/(3000×4000) = 0,75 MPa
+        r = p.equivalent_footing(3000, 4000, 9000, case="a", z_bear=3000, Q=9e6)
+        self.assertAlmostEqual(r["z_eq"], 12000)
+        self.assertEqual((r["B1"], r["Y1"]), (3000, 4000))
+        self.assertAlmostEqual(r["q"], 0.75)
+
+    def test_mong_tuong_duong_15d_lan_1_4(self):
+        # Db = 12 000 -> 2Db/3 = 8000; lan 1H:4V: B1 = 3000 + 2×8000/4 = 7000; Y1 = 8000
+        r = p.equivalent_footing(3000, 4000, 12000, case="d", z_bear=2000, Q=14e6)
+        self.assertAlmostEqual(r["z_eq"], 10000)
+        self.assertAlmostEqual(r["B1"], 7000)
+        self.assertAlmostEqual(r["Y1"], 8000)
+        self.assertAlmostEqual(r["q"], 14e6 / 56e6)
+        self.assertAlmostEqual(r["D_eff"], 8000)
+
+    def test_mong_tuong_duong_16_khong_lan(self):
+        r = p.equivalent_footing(3000, 4000, 6000, case="16", z_bear=10000)
+        self.assertAlmostEqual(r["z_eq"], 14000)
+        self.assertEqual((r["B1"], r["Y1"]), (3000, 4000))
+        self.assertNotIn("q", r)
+        r = p.equivalent_footing(3000, 4000, 6000, case="b", spread_above=0)
+        self.assertEqual(r["B1"], 3000)
+        with self.assertRaises(ValueError):
+            p.equivalent_footing(3000, 4000, 6000, case="e")
+
+    def test_15c_canh_bao_8_9D(self):
+        r = p.equivalent_footing(3000, 3000, 3000, case="c", z_bear=6000)
+        self.assertAlmostEqual(r["z_eq"], 8000)          # D = 9000: 2D/3 + 2/9D = 8/9D = 8000
+        self.assertTrue(any("8/9D" in w for w in r["canh_bao"]))
+
+    def test_lan_2_1(self):
+        # Δσ = Q/((B1 + z)(Y1 + z)) với 1H:2V: z = 2000 -> 6e6/(5000×6000) = 0,2 MPa
+        self.assertAlmostEqual(p.stress_below(6e6, 3000, 4000, 2000), 0.2)
+        self.assertAlmostEqual(p.stress_below(6e6, 3000, 4000, 0), 0.5)
+
+    def test_pt52_spt(self):
+        # Hình 16: B = 4000, Y = 6000, Db = 6000 -> D' = 4000; I = 1 − 0,125×4000/4000 = 0,875
+        # q = 12e6/(4000×6000) = 0,5 MPa; ρ = 30×0,5×0,875×√4000/25 = 33,20 mm
+        r = p.group_settlement_sand(12e6, 4000, 6000, 6000, case="16", N160=25, S_allow=40)
+        self.assertAlmostEqual(r["I"], 0.875)
+        self.assertAlmostEqual(r["q"], 0.5)
+        self.assertAlmostEqual(r["rho"], 30 * 0.5 * 0.875 * math.sqrt(4000) / 25)
+        self.assertAlmostEqual(r["rho"], 33.20, places=2)
+        self.assertEqual(r["ket_luan"], "Đạt")
+
+    def test_pt53_cpt(self):
+        # ρ = q·B·I/(24·qc) = 0,5×4000×0,875/(24×10) = 7,2917 mm
+        r = p.group_settlement_sand(12e6, 4000, 6000, 6000, case="16", qc=10)
+        self.assertAlmostEqual(r["rho"], 0.5 * 4000 * 0.875 / 240)
+        self.assertIsNone(r["ket_luan"])
+
+    def test_pt54_I_min(self):
+        # D'/B lớn: 1 − 0,125×(2×30000/3)/3000 = 0,1667 < 0,5 -> I = 0,5
+        r = p.group_settlement_sand(5e6, 3000, 3000, 30000, case="16", N160=20)
+        self.assertEqual(r["I"], 0.5)
+
+    def test_pt52_ngoai_15b_16_canh_bao(self):
+        r = p.group_settlement_sand(5e6, 3000, 3000, 9000, case="a", N160=20)
+        self.assertTrue(any("Hình 15b và Hình 16" in w for w in r["canh_bao"]))
+        with self.assertRaises(ValueError):
+            p.group_settlement_sand(5e6, 3000, 3000, 9000, N160=20, qc=5)
+
+    def test_tai_dung_footing_dan_hoi(self):
+        import footing as fd
+        r = p.group_settlement_footing(12e6, 4000, 6000, 6000, case="16", Es=40, nu=0.3, rigid=True)
+        ref = fd.elastic_settlement(0.5, 4000, 6000, 40, 0.3, rigid=True)
+        self.assertAlmostEqual(r["Se"], ref["Se"])
+        self.assertAlmostEqual(r["St"], ref["Se"])
+
+    def test_tai_dung_footing_co_ket(self):
+        import footing as fd
+        # lớp sét 4000 ngay dưới móng tương đương: z giữa = 2000, Δσ = 12e6/(6000×8000) = 0,25 MPa
+        r = p.group_settlement_footing(12e6, 4000, 6000, 6000, case="16",
+                                       layers=[dict(h=4000, type="set", s0=0.2, e0=0.9, Cc=0.3, Cr=0.05, sp=0.2)],
+                                       S_allow=100)
+        ref = fd.consolidation_settlement(4000, 0.2, 0.45, 0.2, e0=0.9, Cc=0.3, Cr=0.05)
+        self.assertAlmostEqual(r["Sc"], ref["Sc"])
+        # tay: 4000/1,9 × 0,3 × log(0,45/0,2) = 222,3 mm
+        self.assertAlmostEqual(r["Sc"], 4000 / 1.9 * 0.3 * math.log10(2.25), places=6)
+        self.assertEqual(r["ket_luan"], "Không đạt")
+
+    def test_tai_dung_footing_hough_va_z(self):
+        import footing as fd
+        # lớp cát bắt đầu 2000 dưới móng tương đương, dày 2000: z giữa = 3000 -> Δσ = 12e6/(7000×9000)
+        ds = 12e6 / (7000 * 9000)
+        r = p.group_settlement_footing(12e6, 4000, 6000, 6000, case="16",
+                                       layers=[dict(h=2000, z=2000, type="hough", Cp=40, s0=0.15)])
+        ref = fd.hough_settlement([dict(Hc=2000, C_prime=40, sigma0=0.15, dsigma=ds)])
+        self.assertAlmostEqual(r["Se"], ref["Se"])
+        self.assertEqual(r["Sc"], 0.0)
+        with self.assertRaises(ValueError):
+            p.group_settlement_footing(12e6, 4000, 6000, 6000)
+
+    def test_group_check(self):
+        self.assertEqual(p.group_check(3e6, 3.1e6)["ket_luan"], "Đạt")
+        self.assertEqual(p.group_check(3.2e6, 3.1e6)["ket_luan"], "Không đạt")
+
+    def test_khop_reference_pt52_54(self):
+        nm = (REF / "phan-10-nen-mong.md").read_text(encoding="utf-8")
+        sec = nm.split("## G. Lún nhóm cọc")[1].split("## G2.")[0]
+        self.assertIn("`ρ = 30·q·I·√B / N1₆₀` (52)", sec)
+        self.assertIn("`ρ = q·B·I / (24·qc)` (53)", sec)
+        self.assertIn("`I = 1 − 0,125·(D′/B) ≥ 0,5` (54)", sec)
+        self.assertIn("`D′` chiều sâu có hiệu lấy bằng 2D_b/3", sec)
+        self.assertIn("không áp dụng chiết giảm kích thước", sec)
+        self.assertIn("với độ dốc 1 : 2", sec)
+        self.assertEqual((p.GROUP_SPT_COEF, p.GROUP_CPT_COEF, p.GROUP_I_COEF, p.GROUP_I_MIN), (30.0, 24.0, 0.125, 0.5))
+        self.assertAlmostEqual(p.EQ_DEPTH_RATIO, 2 / 3)
+        self.assertEqual(p.SPREAD_BELOW, 2.0)
+        coc = (REF / "phan-10-coc.md").read_text(encoding="utf-8")
+        self.assertIn("giả thiết phân phối tải cho từng cọc theo Phần 4", coc)   # không cài P/n ± M·x/Σx²
+
+
 if __name__ == "__main__":
     unittest.main()

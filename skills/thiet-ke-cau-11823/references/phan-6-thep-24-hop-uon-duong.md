@@ -48,7 +48,7 @@ B.2 Yêu cầu cấu tạo mặt cắt chịu uốn — Điều 11.6.2.
 
   Mặt cắt đặc chắc thỏa Điều 11.7.1; nếu không, xem là không đặc chắc và thỏa Điều 11.7.2. Mặt cắt đặc chắc và không đặc chắc thỏa yêu cầu tính dẻo theo Điều 10.7.3.
 
-  Ghi chú: giới hạn cường độ chảy trong điều này là **480 MPa**. Điều 10.6.2.2 (đợt 15) ghi **485 MPa**. Ghi nguyên văn, xem mục D.
+  ⚠ Ghi chú: giới hạn cường độ chảy trong điều này là **480 MPa**. Điều 10.6.2.2 (đợt 15) ghi **485 MPa**. Ghi nguyên văn, xem mục D.
 
 - Điều 11.6.2.3 (mặt cắt chịu mô men âm): áp dụng Điều 11.8. Không áp dụng Phụ lục A. Không áp dụng phương pháp Phụ lục B khi phân bố lại mô men âm ở đỉnh trụ trung gian của dầm liên tục do tải trọng tính toán.
 

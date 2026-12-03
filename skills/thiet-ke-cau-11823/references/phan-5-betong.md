@@ -19,7 +19,7 @@
 
 ## A. Hệ số sức kháng φ — Điều 5.4.2.1 "Thi công theo phương pháp thông thường" (tr.30–31)
 
-Áp dụng cả cho cốt thép thường có giới hạn chảy tới 690 MPa theo Điều 5.4.3.3.
+Áp dụng cả cho cốt thép thường có giới hạn chảy tới 690 MPa theo Điều 5.4.3.3 (⚠ 5.4.3 không có tiểu mục 5.4.3.3; có lẽ là Điều 4.3.3, xem `LOI-IN.md`).
 
 | Trường hợp | φ |
 |---|---|

@@ -27,7 +27,7 @@ Dạng đầy đủ của pt (351) và (352) đã soi ảnh tr.192:
 - `tw < Af / (tb + 5k)` (351)
 - `tc < 0,4·√Af` (352)
 
-Ở pt (351), ảnh ghi `tb` trong mẫu, nhưng danh mục biến không định nghĩa `tb`. Có thể là `tp` (chiều dày bản cánh truyền lực tập trung). Xem mục D.
+Ở pt (351), ⚠ ảnh ghi `tb` trong mẫu, nhưng danh mục biến không định nghĩa `tb`. Có thể là `tp` (chiều dày bản cánh truyền lực tập trung). Xem mục D.
 
 ## B. Nhịp dầm chạy dưới — Điều 14.1 (tr.192)
 

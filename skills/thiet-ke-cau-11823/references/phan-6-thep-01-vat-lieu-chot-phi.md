@@ -96,7 +96,7 @@ Trạng thái giới hạn cường độ. Bản in ghi bằng dấu chấm lử
 | Neo đinh chịu cắt khi kéo (φst) | 0,75 |
 
 Ghi chú:
-- Ký hiệu φ cho kim loại hàn ngấu từng phần khi kéo trực giao được in là "φe1 = 0,80", trùng ký hiệu với hàng cắt ngấu hoàn toàn (φe1 = 0,85). Đây có thể là lỗi ký hiệu của bản in. Ghi nhận, chưa sửa. Xem mục G.
+- ⚠ Ký hiệu φ cho kim loại hàn ngấu từng phần khi kéo trực giao được in là "φe1 = 0,80", trùng ký hiệu với hàng cắt ngấu hoàn toàn (φe1 = 0,85). Đây có thể là lỗi ký hiệu của bản in. Ghi nhận, chưa sửa. Xem mục G.
 - Với nhiều dòng, bản in dùng dấu chấm (0.80, 0.50) thay dấu phẩy. Giá trị vẫn là 0,80 và 0,50.
 
 ## D. Trạng thái giới hạn đặc biệt — Điều 5.5 (tr.36)

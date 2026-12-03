@@ -67,7 +67,7 @@ Trong bản in, ô loại, hằng số và ngưỡng của mục 6.2 để trố
 
   | R (mm) | Loại | Hằng số A (MPa³) | Ngưỡng (ΔF)TH (MPa) |
   |---|---|---|---|
-  | R ≥ 590 | C | 1,44 × 10¹² | 110 (xem mục E) |
+  | R ≥ 590 | C | 1,44 × 10¹² | 110 ⚠ (ảnh tr.48 in đúng 110; Bảng 7 cho loại C là 69, nghi lỗi in, xem `LOI-IN.md`) |
   | 590 > R ≥ 150 | C | 1,44 × 10¹² | 69 |
   | 150 > R ≥ 50 | D | 7,21 × 10¹¹ | 48 |
   | 50 > R | E | 3,61 × 10¹¹ | 31 |

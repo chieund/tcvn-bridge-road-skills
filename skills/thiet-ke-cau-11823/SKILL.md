@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing`, `rc-column`, `earth-pressure`, `wall-stability`, `pile-group`, `mse-wall`, `culvert`, `railing`, `joint` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -120,6 +120,21 @@ python3 scripts/bridge_calc.py ps-loss --fpbt 1395 --Aps 4200 --Ag 500000 --Ig 1
         --Mg 1500 --fci 35 --H 75                         # mất mát DƯL — Phần 5, Điều 9.5
 python3 scripts/bridge_calc.py footing --B 3 --L 6 --Df 1.5 --phi 32 --rho 1900 --Dw 2 --Vu 6000 \
         --MB 900 --V 4200 --H 300 --Hu 450 --Es 40 --S-allow 25   # móng nông — Phần 10, Điều 6
+python3 scripts/bridge_calc.py rc-column --b 500 --h 800 --fc 30 --fy 420 --n 12 --db 25 --cover 50 \
+        --Pu 2000 --Mu 400 --Muy 200 --lu 8 --K 1.5 --sway   # cột BTCT — Phần 5, Điều 7.4
+python3 scripts/bridge_calc.py earth-pressure --phi 30 --delta 20 --H 6 --gamma 19 --gamma-sat 20 \
+        --Dw 2 --qs 10 --ls abutment --case active        # áp lực đất — Phần 3, Điều 10
+python3 scripts/bridge_calc.py wall-stability --H 6 --toe 1 --stem 0.6 --heel 2.4 --tbase 0.6 \
+        --phi-s 30 --ls-auto --gamma-c 24 --gamma-s 19 --phi-f 30 --qn 0.6   # ổn định mố/tường — Phần 11, Điều 5–6
+python3 scripts/bridge_calc.py pile-group --kind driven --rows 3 --cols 3 --D 400 --s 1200 --soil roi \
+        --Rn1 1500 --RR1 675 --Pu 5500 --Q 4500 --case 16 --Db 6000 --z-bear 9000 --N160 25 --S-allow 25   # nhóm cọc — Phần 10
+python3 scripts/bridge_calc.py mse-wall --H 6 --L 5 --reinf strip --Sv 0.75 --phi-r 34 --gamma-r 19.6 \
+        --phi-f 30 --gamma-f 18.6 --ls-auto --b 50 --t 4 --Sh 0.375 --Fy 450 --qR 0.6 --phi 30   # tường MSE — Phần 11, Điều 10
+python3 scripts/bridge_calc.py culvert --type metal --D 1800 --H-fill 1.5 --gamma-s 18.64 --A 2.05 --I 39.2 \
+        --r 4.37 --Fy 228 --Fu 310 --corr steel-12.7 --seam 300 --live HL93   # cống ống kim loại — Phần 12
+python3 scripts/bridge_calc.py railing --level TL-4 --type wall --H 860 --Mw 30 --Mc 40   # lan can — Phần 13
+python3 scripts/bridge_calc.py joint --L 60 --zone north --Tset 25 --H 80 --VS 100 --fci 35 \
+        --t-set 90 --t-end 10000 --gap-set 50              # khe co giãn — Phần 14, Phần 3 pt 46
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -173,7 +188,10 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
 - `pile`: cọc đơn chịu nén và nhổ. `--layer` lặp lại từ trên xuống (`h=… type=dinh|roi|da g=γ′ …`, phương pháp ma sát theo lớp: alpha, beta, lambda, nordlund, spt, cpt); mũi lấy ở đáy lớp cuối hoặc `--tip`.
   - Cọc đóng: φ Bảng 9 theo phương pháp từng lớp. ⚠ Bảng 9 tr.34 lệch dòng (dùng cách hiểu dời một dòng); pt 68 qL dùng 0,4·N160 / 0,3·N160 MPa (bản in ghi "gấp 8 lần", xem `LOI-IN.md`). In cả hai cách đọc trong cảnh báo.
   - Cọc khoan nhồi: đất dính pt 85–89, đất rời pt 90–95, đá pt 96–100; φ Bảng 10, `--single` giảm 20%.
-  - Hệ số đọc từ biểu đồ (Hình 18–31) người dùng nhập. Nhóm cọc: hàm `piles.group_compression/group_uplift` (chưa có CLI).
+  - Hệ số đọc từ biểu đồ (Hình 18–31) người dùng nhập.
+- `pile-group`: nhóm cọc (Phần 10, chiều dài mm, lực kN). Cọc đơn nhập `--Rn1/--RR1` hoặc tính từ `--layer` như `pile`. Nén nhóm 7.3.9 (η sét; Bảng 23 cọc khoan trong cát; móng khối `--R-block`), nhổ nhóm pt 74–75, kiểm Pu ≤ RR nhóm.
+  - Lún nhóm: móng tương đương theo Hình 15a–d/16 (`--case`), pt 52/53/54 (SPT/CPT đất rời) hoặc lún đàn hồi/cố kết/Hough của `footing` tại móng tương đương (`--settle-layer`), lan 1H:2V.
+  - ⚠ Vị trí móng tương đương và độ dốc lan đọc từ hình. Phân phối tải lên từng cọc: Phần 10 dẫn sang Phần 4, lệnh không tính.
 - `bearing-elastomer`: gối chất dẻo cốt bản thép, `--method B` (Điều 7.5, pt 38–64, 68) hoặc `A` (Điều 7.6, pt 75–78).
   - Si dùng (L + W) thay chữ in (L − W) ở pt 38 (`--si-ban-in` để tính theo chữ in). Ổn định PP B (pt 59 mất mẫu số) chỉ kiểm khi `--pt59 W`; không thì báo "Chưa kiểm".
   - γs pt 50 dùng hrt (bản in Δs/hri). hs ≥ 15 mm (tr.52, nghi lỗi in) chỉ in làm thông tin.
@@ -182,6 +200,26 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
 - `footing`: móng nông Điều 6. Kích thước m, lực kN (`--Vu`, `--Hu`, `--MB/--ML` có hệ số; `--V`, `--H` không hệ số cho hệ số nghiêng). B', L' pt 8; lệch tâm e ≤ B/3 (đất), 0,45B (đá); qR theo lý thuyết pt 27–38 (Bảng 17–20) hoặc SPT/CPT pt 48–49; trượt pt 50–51; lún pt 9–26 khi có `--Es`.
   - ⚠ pt 28 số hạng thứ ba dùng Cwγ (bản in Cwq); nội suy Bảng 13, 17, 18, 20 là cách hiểu của script. φb mặc định theo Bảng 8 cần chọn lại theo phương pháp xác định thông số đất (`--phi-b`).
   - Chưa làm: móng gần mái dốc, nền hai lớp (pt 42–47), sức kháng nén nền đá 6.3.2, ổn định tổng thể.
+- `rc-column`: cột BTCT chịu nén lệch tâm Phần 5 Điều 7.4. Mặt cắt chữ nhật (lớp `--bars "As:d,..."` hoặc `--n --db --cover` rải theo chu vi) hoặc tròn `--D`. Giới hạn thép pt 38/40, Pr pt 43–45, biểu đồ P–M theo tương thích biến dạng (εcu = 0,003, φ theo εt pt 13), kiểm (Pu, Mu); `--out-csv` xuất điểm tương tác.
+  - Độ mảnh 7.4.3 khi có `--lu`: EI pt 41/42, δb/δs theo Phần 4 pt 3–6 (`--sway`, `--Mus`, `--sumPu/--sumPe` cho nhóm cột). `--Muy`: uốn hai chiều pt 46–48 (mặt cắt không tròn).
+  - ⚠ pt 40 (vế trái As·fy/(Ag·f'c), giới hạn min(0,135f'c/fy; 0,015)), Ast pt 44–45, Phần 4 pt 4 (δb → δs): theo `LOI-IN.md`. Không có DƯL, cột rỗng 7.4.7, động đất.
+- `earth-pressure`: áp lực đất ngang Phần 3 Điều 10. k_o pt 23–24 (OCR), k_a Coulomb pt 25–26, k_p = R × k_p (Hình 7/8, k_p nhập tay `--kp-curve`, R tra bảng) hoặc Coulomb tham khảo, chất lỏng tương đương Bảng 21.
+  - Biểu đồ p = k·γ·z có mực nước (10.3), ES pt 38, LS pt 45 (h_eq Bảng 22/23). In hợp lực, cánh tay đòn, mô men đáy theo EH/WA/ES/LS. Tùy chọn AEP tường neo đất rời pt 31–32, động đất tường MSE giản lược (Phần 11 pt 18–24).
+  - Không có Mononobe–Okabe tổng quát (bản in không in công thức).
+- `wall-stability`: ổn định mố/tường trọng lực, bán trọng lực, tường hẫng trên móng nông, Phần 11 Điều 5–6, 1 m dài, mô men quanh mũi. `--ka` hoặc `--phi-s` (ka pt 25 với δ = β = 0); `--heq` hoặc `--ls-auto` (Bảng 22).
+  - Tổ hợp Cường độ Ia (γ min DC/EV, γ max EH) và Ib (γ max) theo Bảng 3–4 Phần 3; Sử dụng I chỉ báo; Đặc biệt I khi có `--kae`. Kiểm lệch tâm 6.3.3, ép nền pt 1–5 (`--qR`, `--qn`×φb, hoặc `--c/--phi` qua `footing`), trượt (φτ Bảng 1), bị động `--kp`.
+  - Chưa làm: mặt đất dốc β, góc δ, áp lực nước, xói ngầm, ổn định tổng thể, thiết kế kết cấu thân/bản đáy.
+- `mse-wall`: tường MSE Phần 11 Điều 10 (dải thép, lưới thép, địa kỹ thuật), đất đắp sau nằm ngang. Kích thước L ≥ 0,7H, độ chôn, Sv. Ổn định ngoài như tường trọng lực (tổ hợp Ia/Ib, φb = 0,65). Ổn định trong từng lớp: kr/ka Hình 9, Tmax pt 8, kéo tuột pt 9 (F* Hình 11, α Bảng 2), đứt cốt pt 10–15 (ăn mòn theo tuổi thọ, RF Bảng 4), liên kết pt 16. `--A`: động đất pt 18–31.
+  - ⚠ Bảng 4 "RF_ID, RF_D phải nhỏ hơn 1,1" (nghi thiếu "không", `LOI-IN.md`): chỉ cảnh báo. Không có đắp dốc, tải tập trung, mố trên MSE.
+- `culvert`: kết cấu vùi Phần 12. Tải đất (lăng thể; Fe/Ft/Cd pt 60–63 cống hộp BTCT; VAF pt 23 ống BTCT), hoạt tải HL-93 qua đất (Phần 3 pt 3–10, IM pt 12), lớp phủ Bảng 4.
+  - `--type metal`: TL pt 2, sức kháng vách pt 3, oằn pt 4/5, mối nối φ 0,67, FF Bảng 2/3; nhịp lớn S = 2RT. `--type plastic`: PF, Ms Bảng 22, oằn pt 71–73, ứng biến pt 78–82, FF ≤ 0,54. Đặc trưng mặt cắt (Phụ lục A) nhập tay.
+  - ⚠ PL không có công thức trong bản in (lấy γEV·đất + 1,75·P_L). Không thiết kế kết cấu ống/hộp BTCT, cống hộp kim loại, áo hầm.
+- `railing --level TL-x --type wall|post-beam|combined`: lan can ô tô Phần 13 Điều 7.3. Lực thiết kế Bảng 2 (TL-1…TL-5). Tường bê tông theo đường chảy (Rw, Lc pt 6–7; `--end` va ở đầu tường pt 8–9), cột–dầm R nhỏ nhất theo N nhịp (pt 10–12), tổ hợp tường + thanh R̄, Ȳ (pt 13–17). Kiểm R̄ ≥ Ft, Ȳ ≥ He, H ≥ H min (φ = 1,0).
+  - Mw, Mc nhập (kN·m/m) hoặc tính từ cốt thép (`--fc --fy --As-w --d-w --As-c --d-c`). Xuất lực xuống bản hẫng (T pt 19; Md, T, Pv pt 20–24), không thiết kế bản, không cắt xuyên thủng pt 25–29.
+  - ⚠ pt 7 "L1/2" đọc Lt/2; pt 12 "Li" đọc Lt; RR, R'R của tổ hợp lấy pt 10 (N = 1), pt 11 (N = 2) khi không nhập (cách hiểu).
+- `joint`: khe co giãn. Nhiệt độ Bảng 24 Phần 3 (vùng bắc/nam 16°B, loại kết cấu, độ cao), ΔT = α·L·ΔT_tk (pt 46) × γTU = 1,20, tách mở/đóng theo `--Tset`; co ngót/từ biến còn lại sau lắp khe (Phần 5 pt 1–7) hoặc nhập `--eps-sh`; DƯL, sai số nhập tay.
+  - Kiểm độ mở khe Điều 5.3.2 Phần 14 (khe đơn ≤ 100, mô đun ≤ 75 mỗi ô, kết cấu thép Wmin ≥ 25, răng lược), dải khe hở lắp đặt khả thi, gợi ý loại khe theo 3.41, 3.45, Bảng 2.
+  - ⚠ pt 46 in không có γTU, lời văn 11.2.2 yêu cầu dùng trị lớn. Bản in không có bảng chọn loại khe; không xét TG, xoay, cường độ MBJS.
 - Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 

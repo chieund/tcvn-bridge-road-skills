@@ -13,7 +13,7 @@ A.1 Bản cánh chịu nén có giằng gián đoạn, TTGH cường độ, pt (
 
 `fbu + (1/3)·fℓ ≤ φf·Fnc` (pt 125)
 
-Trong đó: φf theo Điều 5.4.2; fbu theo Điều 10.1.6 (MPa); fℓ theo Điều 10.1.6 (MPa); Fnc sức kháng uốn danh định của bản cánh chịu nén theo Điều 10.8.2 (MPa). Bản in ghi "bản cánh chịu kéo" trong phần mô tả Fnc, không khớp với bản cánh chịu nén. Ghi nguyên văn, xem mục E.
+Trong đó: φf theo Điều 5.4.2; fbu theo Điều 10.1.6 (MPa); fℓ theo Điều 10.1.6 (MPa); Fnc sức kháng uốn danh định của bản cánh chịu nén theo Điều 10.8.2 (MPa). ⚠ Bản in ghi "bản cánh chịu kéo" trong phần mô tả Fnc, không khớp với bản cánh chịu nén. Ghi nguyên văn, xem mục E.
 
 A.2 Bản cánh chịu kéo có giằng gián đoạn, pt (126):
 
@@ -43,7 +43,7 @@ Trong đó:
 - Rb: hệ số phân tán tải trọng bản bụng theo Điều 10.1.10.2.
 - Rh: hệ số lai theo Điều 10.1.10.1.
 
-Ghi chú: pt 131–132 dùng Fyt trong bản in (không phải Fyc). Ghi nguyên văn.
+Ghi chú: ⚠ pt 131–132 dùng Fyt trong bản in (không phải Fyc). Ghi nguyên văn.
 
 ## C. Sức kháng ổn định xoắn ngang — Điều 10.8.2.3 (tr.116–117). Đã soi ảnh.
 

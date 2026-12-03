@@ -10,7 +10,7 @@
 
 - Phải cấu tạo chi tiết các đường truyền lực đảm bảo đủ để truyền tất cả các lực đã dự kiến. Không được dự kiến bằng cách liên kết tất cả các bộ phận ngang vào các thành phần thích hợp cấu thành mặt cắt ngang của cấu kiện chịu lực dọc.
 - Các đường truyền tải phải được bố trí bằng cách liên kết các thành phần khác nhau thông qua hàn nối hoặc bắt bulông.
-- Để kiểm soát ổn định và uốn đàn hồi của bản bụng, các quy định của **Điều 6.10.5.3** phải được thỏa mãn (tham chiếu theo bản in, không có tiền tố Phần).
+- Để kiểm soát ổn định và uốn đàn hồi của bản bụng, các quy định của **Điều 6.10.5.3** phải được thỏa mãn (tham chiếu theo bản in, không có tiền tố Phần). ⚠ Nghi giữ số hiệu AASHTO; trong TCVN tương ứng Điều 10.5.3 Phần 6, xác nhận trước khi dùng.
 
 ## B. Các bản liên kết ngang — Điều 6.1.3.1 (tr.58)
 

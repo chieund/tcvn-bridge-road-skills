@@ -51,7 +51,7 @@ Phần 1 — Vật liệu thép thường ở xa mối hàn bất kỳ:
 | A | 1.1 Thép cơ bản, trừ thép không sơn tự chống rỉ, bề mặt cán và làm sạch. Mép cắt bằng lửa độ nhám 0,025 mm hoặc thấp hơn, không có góc lõm | 8,19 × 10¹² | 165 | Cách xa tất cả mối hàn hoặc mối nối kết cấu |
 | B | 1.2 Thép cơ bản không sơn tự chống rỉ với bề mặt cán hoặc làm sạch. Mép cắt bằng lửa độ nhám 0,025 mm hoặc thấp hơn, không bao gồm góc nối | 3,93 × 10¹¹ | 110 | Cách xa mối hàn hoặc mối nối kết cấu |
 
-Ghi chú: số liệu hằng số A đã soi ảnh tr.37 (1.1: 8,19 × 10¹², 1.2: 3,93 × 10¹¹). Chi tiết mục 1.3–3.7 xem `phan-6-mo-bang3.md`.
+Ghi chú: số liệu hằng số A đã soi ảnh tr.37 (1.1: 8,19 × 10¹², 1.2: 3,93 × 10¹¹). ⚠ Ảnh in đúng 3,93E+11 cho mục 1.2, nhưng các dòng loại B khác ghi 3,93 × 10¹²; nghi lỗi in số mũ (xem `LOI-IN.md`). Chi tiết mục 1.3–3.7 xem `phan-6-mo-bang3.md`.
 
 Các mục 1.3 trở đi của Bảng 3: xem `phan-6-mo-bang3.md` (mục 1.3 đến hết phần 3) và `phan-6-mo-bang3-tiep.md` (phần 4–9).
 

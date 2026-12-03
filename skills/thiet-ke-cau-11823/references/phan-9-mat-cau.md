@@ -43,7 +43,7 @@ Cốt thép đẳng hướng có thể tham gia chịu mô men âm ở gối gi�
 - Bản đúc tại chỗ hoàn toàn, bảo dưỡng bằng nước.
 - Chiều dày bản không đổi (trừ nách và chỗ tăng dày cục bộ).
 - **Tỷ lệ chiều dài có hiệu / chiều dày thiết kế: từ 6,0 đến 18,0.**
-- Chiều dày phần lõi bản: bản in ghi "**không được ít hơn 100 cm**" (xem mục F).
+- Chiều dày phần lõi bản: bản in ghi "**không được ít hơn 100 cm**" ⚠ (đơn vị nghi sai; không dùng khi chưa đối chiếu, xem `LOI-IN.md`).
 - Chiều dài có hiệu (7.2.3) **≤ 4 100 mm**.
 - Chiều dày bản ≥ **175 mm** (không kể lớp mặt dự phòng).
 - Phần hẫng nhô ra ngoài tim dầm ngoài cùng **≥ 5 lần** chiều dày bản; hoặc **≥ 3 lần** nếu có gờ chắn bê tông liên tục liên hợp với phần hẫng.
@@ -83,7 +83,7 @@ Tổng quát (Điều 7.3.1): áp dụng cho bản bê tông có **bốn lớp c
 ## D. Ván khuôn để lại — Điều 7.4.1 (tr.18–19)
 
 - Ván khuôn để lại phải đủ độ cứng đàn hồi dưới tải thi công.
-- Tải thi công không nhỏ hơn trọng lượng ván khuôn và bê tông cộng với **2,4 × 10⁻³ MPa**.
+- Tải thi công không nhỏ hơn trọng lượng ván khuôn và bê tông cộng với **2,4 × 10⁻³ MPa** ⚠ (đơn vị và trị số cần đối chiếu, xem `LOI-IN.md`).
 - Ứng suất uốn do tải thi công (không hệ số) **không vượt quá**:
   - 75 % cường độ chảy của thép; hoặc
   - 65 % cường độ chịu nén 28 ngày của bê tông; hoặc cường độ chịu kéo của panen DƯL.

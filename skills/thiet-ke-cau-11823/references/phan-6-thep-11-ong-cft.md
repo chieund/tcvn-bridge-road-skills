@@ -34,11 +34,11 @@ B.2 Sức kháng nén dọc trục (9.6.3.2, tr.93):
 `Pr = φc · Pn` (pt 66)
 
 - φc: hệ số sức kháng nén uốn kết hợp của cột liên hợp CFST theo Điều 5.4.2.
-- Pn: sức kháng chịu nén danh định (MPa). Bản in ghi đơn vị MPa, thường là N. Xem mục D.
+- Pn: sức kháng chịu nén danh định (MPa). ⚠ Bản in ghi đơn vị MPa, thường là N. Xem mục D.
 
 Sức kháng nén danh định của cột CFST chịu nén dọc trục theo pt 67–72:
-- Nếu `Pe > 0,44·P0`: `Pn = 0,658·P0` (pt 67). Bản in không hiện số mũ. Xem mục D.
-- Nếu `Pe ≤ 0,658·P0`: `Pn = 0,877·P0` (pt 68). Điều kiện trong bản in ghi 0,658·P0. Xem mục D.
+- Nếu `Pe > 0,44·P0`: `Pn = 0,658·P0` (pt 67). ⚠ Bản in không hiện số mũ (ảnh tr.93). Xem mục D.
+- Nếu `Pe ≤ 0,658·P0`: `Pn = 0,877·P0` (pt 68). ⚠ Điều kiện trong bản in ghi 0,658·P0 (ảnh tr.93). Xem mục D.
 
 Trong đó:
 

@@ -22,7 +22,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 | Gió lên công trình và hoạt tải (Phần 3, Điều 8): V = V_B·S (Bảng 13–14), gió ngang pt (17), gió dọc, WL Bảng 15, gió thẳng đứng pt (18), khí động 8.3 | `references/phan-3-gio.md` | chưa có lệnh. Hình 4 (C_d) chưa số hóa; tra bản in tr.34. | Đã soi ảnh |
 | Vận dụng tải trọng (Phần 3): phân bố hoạt tải qua đất đắp cống (6.1.2.6, LLDF Bảng 8, pt 3–10), bản mặt cầu và bản hẫng (6.1.3.3–6.1.3.4), tải mỏi (6.1.4, Bảng 9, pt 11), đường sắt, bộ hành (6.1.5–6.1.6) | `references/phan-3-van-dung-tai-trong.md` | — | Đã soi ảnh |
 | Động đất (Phần 3, Điều 9.1–9.10): hệ số gia tốc A, vùng động đất (Bảng 16), đất loại I–IV và S (Bảng 17), C_sm pt (19)–(21), R cho kết cấu phần dưới và liên kết (Bảng 18–19), tổ hợp 100%/30% | `references/phan-3-dong-dat.md` | — | Đã soi ảnh |
-| Áp lực đất EH (ko, ka Coulomb, kp, Bảng 20 góc ma sát, chất lỏng tương đương, tường hẫng, tường neo, MSE), tải chất thêm ES/LS, lực kéo xuống DD, nhiệt độ TU/TG (Bảng 24–25), co ngót, từ biến, lún, ma sát FR, va tàu/sà lan CV (AF, PA, PG, PC, năng lượng, lực va), sức kháng vượt cường độ Phụ lục B (Phần 3, Điều 10–13, pt 22–72) | `references/phan-3-ap-luc-dat-va-khac.md` | — | Đã soi ảnh |
+| Áp lực đất EH (ko, ka Coulomb, kp, Bảng 20 góc ma sát, chất lỏng tương đương, tường hẫng, tường neo, MSE), tải chất thêm ES/LS, lực kéo xuống DD, nhiệt độ TU/TG (Bảng 24–25), co ngót, từ biến, lún, ma sát FR, va tàu/sà lan CV (AF, PA, PG, PC, năng lượng, lực va), sức kháng vượt cường độ Phụ lục B (Phần 3, Điều 10–13, pt 22–72) | `references/phan-3-ap-luc-dat-va-khac.md` | `earth-pressure` (k_o, k_a, k_p, nước ngầm, ES, LS Bảng 22/23, AEP; tường hẫng, tải dải, va tàu: tính tay) | Đã soi ảnh |
 
 ## Phần 4 — Phân tích, phân bố hoạt tải
 
@@ -37,7 +37,7 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 |---|---|---|---|
 | Bê tông (Phần 5): φ theo chế độ phá hoại, φ cắt và xoắn, εcu/εcl/εtl, α1/β1, Ec/fr/Es, uốn BTCT và DƯL (pt 23–32), cắt Điều 8.3 (Bảng 4 và Bảng 5), xoắn 8.3.6, ma sát cắt mặt tiếp xúc 8.4, Mcr/As,min, nứt, mỏi | `references/phan-5-betong.md` | `flexure`, `shear`, `mcr` | Đã soi ảnh |
 | Vật liệu, trạng thái giới hạn và chống-và-giằng (Phần 5, Điều 1–7.1): thuật ngữ, giãn nở nhiệt, từ biến/co ngót pt 1–7, giới hạn f'c, Bảng 1 fpu/fpy, Ep, ống bọc, mỏi bê tông pt 9–11, Bảng 3 φ phân đoạn, chống-và-giằng pt 14–21, tỷ lệ n | `references/phan-5-vat-lieu-ttgh.md` | — | Đã soi ảnh |
-| Cốt thép vỏ, phân bố lại mô men, độ võng Ie, cột BTCT (hàm lượng, độ mảnh, EI, Pn, uốn hai chiều, đai xoắn, cột rỗng), ép mặt, cấu kiện chịu kéo, ngưỡng xoắn Tcr, loại cốt ngang và fy, mặt cắt nguy hiểm cạnh gối (Phần 5, Điều 7.3.4–8.3.2, pt 35–65) | `references/phan-5-nen-keo-cat-chung.md` | — | Đã soi ảnh |
+| Cốt thép vỏ, phân bố lại mô men, độ võng Ie, cột BTCT (hàm lượng, độ mảnh, EI, Pn, uốn hai chiều, đai xoắn, cột rỗng), ép mặt, cấu kiện chịu kéo, ngưỡng xoắn Tcr, loại cốt ngang và fy, mặt cắt nguy hiểm cạnh gối (Phần 5, Điều 7.3.4–8.3.2, pt 35–65) | `references/phan-5-nen-keo-cat-chung.md` | `rc-column` (cột BTCT 7.4: giới hạn thép, Pr, P–M, độ mảnh, uốn hai chiều; cột rỗng: tính tay) | Đã soi ảnh |
 | Ứng suất kéo chính dầm phân đoạn, cắt-xoắn dầm hộp phân đoạn, giới hạn ứng suất thép DƯL và bê tông (Bảng 6–9), mất mát dự ứng suất: ma sát (Bảng 10), co ngắn đàn hồi, gần đúng pt 127, chính xác pt 130–140 (Phần 5, Điều 8.5–9.5) | `references/phan-5-du-ung-luc.md` | `ps-loss` (mất mát DƯL, Bảng 6; ứng suất bê tông Bảng 7–9, phân đoạn: tính tay) | Đã soi ảnh |
 | Chi tiết cốt thép (Phần 5, Điều 10): móc tiêu chuẩn và móc động đất, đường kính uốn, cự ly thanh, tao và ống DƯL, kiềm chế bó cáp cong (pt 141–151), thép co ngót nhiệt độ, vùng neo kéo sau và kéo trước (Tburst, dburst, fca, ép tựa), cốt bó cột và trụ động đất, mặt cắt rỗng (pt 141–175) | `references/phan-5-chi-tiet-cot-thep.md` | — | Đã soi ảnh |
 | Chiều dài triển khai/neo cốt thép (λd, móc, lưới sợi hàn, tao DƯL), mối nối chồng loại A/B, nối nén, lớp bê tông bảo vệ Bảng 13, dầm cao, dầm hẫng ngắn, đầu dầm khấc, cốt treo, đế móng (cắt hai hướng), cọc bê tông và động đất cho cọc (Phần 5, Điều 11–13, pt 176–212) | `references/phan-5-trien-khai-dac-biet.md` | — | Đã soi ảnh |
@@ -111,30 +111,30 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 |---|---|---|---|
 | Móng nông, φ theo đất nền, TTGH đặc biệt (Phần 10): φ (Bảng 8–12), móng nông (sức kháng nén Bảng 17–20, lún, Bảng 13–14, lệch tâm, trượt) | `references/phan-10-nen-mong.md` | `footing` (móng nông; mái dốc, nền hai lớp, nền đá: tính tay) | Đã soi ảnh |
 | Khảo sát địa chất (Phần 10, Điều 4–5): số điểm và chiều sâu khoan Bảng 1, hiệu chỉnh SPT N1/N60/N160 (pt 1–7), góc ma sát theo SPT, đất trương nở, Hoek–Brown/GSI/mi, mô đun Em và Poisson của đá Bảng 2–7, TTGH và nguyên tắc φ | `references/phan-10-khao-sat-tong-quat.md` | — | Đã soi ảnh |
-| Cọc (Phần 10): cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-coc.md` | `pile` (cọc đơn; nhóm cọc, P–y, IGM: tính tay) | Đã soi ảnh |
+| Cọc (Phần 10): cọc đóng, nhóm cọc, sức kháng nhổ, P–y và Bảng 21, cọc khoan nhồi trong đất dính, đất rời và đá, Phụ lục B (IGM) | `references/phan-10-coc.md` | `pile` (cọc đơn), `pile-group` (nhóm cọc nén/nhổ, lún móng tương đương pt 52–54; phân phối tải từng cọc, P–y, IGM: tính tay) | Đã soi ảnh |
 
 ## Phần 11 — Mố, trụ, tường chắn
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Mố, trụ, tường chắn (Phần 11): φ theo Bảng 1 và TTGH đặc biệt, sức kháng ép nền, lệch tâm, xói ngầm, ổn định tổng thể, tường hẫng, tường neo | `references/phan-11-mo-tru.md` | — | Đã soi ảnh |
-| Tường đất có cốt MSE (Phần 11, Điều 10): kích thước, ổn định trong–ngoài, ăn mòn, động đất, Bảng 2–4 | `references/phan-11-tuong-mse.md` | — | Đã soi ảnh |
+| Mố, trụ, tường chắn (Phần 11): φ theo Bảng 1 và TTGH đặc biệt, sức kháng ép nền, lệch tâm, xói ngầm, ổn định tổng thể, tường hẫng, tường neo | `references/phan-11-mo-tru.md` | `wall-stability` (ổn định mố/tường trên móng nông; β, δ, nước, ổn định tổng thể: tính tay) | Đã soi ảnh |
+| Tường đất có cốt MSE (Phần 11, Điều 10): kích thước, ổn định trong–ngoài, ăn mòn, động đất, Bảng 2–4 | `references/phan-11-tuong-mse.md` | `mse-wall` (kích thước, ổn định ngoài, ổn định trong, động đất; đắp dốc, tải tập trung, mố trên MSE: tính tay) | Đã soi ảnh |
 | Tường chế tạo sẵn theo mô đun (Phần 11, Điều 11) | `references/phan-11-tuong-mo-dun.md` | — | Đã soi ảnh |
 
 ## Phần 12 — Kết cấu vùi, áo hầm
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Kết cấu vùi và áo hầm (Phần 12), Điều 1–6: phạm vi, Bảng 1 hệ số sức kháng (ống cống, bản mỏng, hộp, BTCT, nhựa), pt (1) Rr = ϕRn, Bảng 2–3 giới hạn hệ số độ uốn, Bảng 4 lớp đất phủ tối thiểu, khoảng cách giữa các ống (6.7) | `references/phan-12-tong-quat.md` | — | Đã soi ảnh |
-| Cống ống kim loại và vòm cung tròn (Phần 12), Điều 6.8–7: sức kháng oằn (pt 4–5, k = 0,22), lực nén TL (pt 2), sức kháng vách (pt 3), hệ số uốn FF (pt 6), ống lót trơn (760 mm, 75 mm, 60%) | `references/phan-12-kim-loai.md` | — | Đã soi ảnh |
-| Kết cấu bản mỏng nhịp lớn (Phần 12), Điều 8: Bảng 5 (chiều dày đỉnh vòm 2,82–6,32 mm, lớp đất phủ tối thiểu 600–1200 mm), giới hạn hình học, lún Δ ≤ 0,01S²/R (pt 7), phản lực móng (pt 8–9), đất bao 1 % khẩu độ và chiều rộng d (pt 10–11) | `references/phan-12-kim-loai.md` | — | Đã soi ảnh |
+| Kết cấu vùi và áo hầm (Phần 12), Điều 1–6: phạm vi, Bảng 1 hệ số sức kháng (ống cống, bản mỏng, hộp, BTCT, nhựa), pt (1) Rr = ϕRn, Bảng 2–3 giới hạn hệ số độ uốn, Bảng 4 lớp đất phủ tối thiểu, khoảng cách giữa các ống (6.7) | `references/phan-12-tong-quat.md` | `culvert` (tải đất, hoạt tải qua đất, lớp phủ Bảng 4) | Đã soi ảnh |
+| Cống ống kim loại và vòm cung tròn (Phần 12), Điều 6.8–7: sức kháng oằn (pt 4–5, k = 0,22), lực nén TL (pt 2), sức kháng vách (pt 3), hệ số uốn FF (pt 6), ống lót trơn (760 mm, 75 mm, 60%) | `references/phan-12-kim-loai.md` | `culvert` (ống kim loại: TL, oằn, mối nối, FF) | Đã soi ảnh |
+| Kết cấu bản mỏng nhịp lớn (Phần 12), Điều 8: Bảng 5 (chiều dày đỉnh vòm 2,82–6,32 mm, lớp đất phủ tối thiểu 600–1200 mm), giới hạn hình học, lún Δ ≤ 0,01S²/R (pt 7), phản lực móng (pt 8–9), đất bao 1 % khẩu độ và chiều rộng d (pt 10–11) | `references/phan-12-kim-loai.md` | `culvert` (nhịp lớn S = 2RT; Bảng 5: tra tay) | Đã soi ảnh |
 | Cống hộp kim loại bản mỏng (Phần 12), Điều 9: Bảng 7 kích thước, mô men tĩnh và hoạt tải (pt 12–17, Bảng 8), mô men dẻo (pt 18–19, Bảng 9–10), CH (pt 20), phản lực móng (pt 21), bản giảm tải (pt 22, Bảng 11–13) | `references/phan-12-kim-loai.md` | — | Đã soi ảnh |
-| Cống bê tông cốt thép đúc sẵn (Phần 12), Điều 10.1–10.4.2.4.2: tải đất WE (pt 23), hệ số Bảng 16 theo Hình 8 (VAF, HAF, A1–A6), pt 24–26, vết nứt 0,25 mm, cốt thép chịu uốn pt 27–28, cốt thép tối thiểu pt 29–31 | `references/phan-12-btct.md` | — Bảng 15 loại 2 có ô 95% ML nghi lỗi in (⚠). | Đã soi ảnh |
+| Cống bê tông cốt thép đúc sẵn (Phần 12), Điều 10.1–10.4.2.4.2: tải đất WE (pt 23), hệ số Bảng 16 theo Hình 8 (VAF, HAF, A1–A6), pt 24–26, vết nứt 0,25 mm, cốt thép chịu uốn pt 27–28, cốt thép tối thiểu pt 29–31 | `references/phan-12-btct.md` | `culvert` (tải đất ống BTCT VAF pt 23; thiết kế kết cấu: tính tay) Bảng 15 loại 2 có ô 95% ML nghi lỗi in (⚠). | Đã soi ảnh |
 | Cống bê tông cốt thép (Phần 12), Điều 10.4.2.4.3–10.4.2.6: cốt thép tối đa và Frt (pt 32–35), bề rộng vết nứt Fcr và Bảng 17 (pt 36–41), cắt không có cốt đai Vn (pt 42–50), cắt có cốt đai (pt 51–55) | `references/phan-12-btct.md` | — Khoảng đầu của Frt in ký hiệu 'Fn', nghi lỗi in (⚠). | Đã soi ảnh |
 | Neo cốt đai và phương pháp gián tiếp (Phần 12), Điều 10.4.2.7–10.4.3.2.1: neo cốt đai (10.4.2.7.1–3), sức kháng ép D (pt 56), Bảng 18 hệ số nền ống tròn BFE | `references/phan-12-btct.md` | — | Đã soi ảnh |
 | Hệ số nền vòm và ống ellip (Phần 12), Điều 10.4.3.2.2–10.4.3.2.3: BFE pt (57)–(59) và Bảng 19, BFLL Bảng 20; khai triển lưới cốt thép vòng bổ sung (10.4.4), thi công (10.5) | `references/phan-12-btct.md` | — | Đã soi ảnh |
-| Cống hộp BTCT đúc tại chỗ và đúc sẵn, vòm BTCT (Phần 12), Điều 11: tải đất WE pt (60)–(63), Fe ≤ 1,15/1,40, Hình 12 Cd (Kμ' 0,110–0,1924), phân bố làn, cốt thép tối thiểu 0,002 và 0,06 mm²/mm | `references/phan-12-btct.md` | — Hình 12 là đồ thị, chỉ chép công thức và Kμ'. | Đã soi ảnh |
-| Ống nhựa dẻo nóng vùi PE, PP, PVC (Phần 12), Điều 12.1–12.3.6: Bảng 21 cơ học (Fu, E theo 50/75 năm), lực nén pt (64)–(68), Ms đất Bảng 22–23, sức kháng kéo và nén pt (69)–(70), oằn pt (71)–(73), oằn cục bộ pt (74)–(77), ứng biến pt (78)–(82), Bảng 24 Df, vận chuyển và lắp đặt FF pt (83) | `references/phan-12-ong-nhua.md` | — Pt (65), (68) có ký hiệu γW/γEV nghi lỗi in. | Đã soi ảnh |
+| Cống hộp BTCT đúc tại chỗ và đúc sẵn, vòm BTCT (Phần 12), Điều 11: tải đất WE pt (60)–(63), Fe ≤ 1,15/1,40, Hình 12 Cd (Kμ' 0,110–0,1924), phân bố làn, cốt thép tối thiểu 0,002 và 0,06 mm²/mm | `references/phan-12-btct.md` | `culvert` (tải đất Fe/Ft/Cd pt 60–63; thiết kế kết cấu: tính tay) Hình 12 là đồ thị, chỉ chép công thức và Kμ'. | Đã soi ảnh |
+| Ống nhựa dẻo nóng vùi PE, PP, PVC (Phần 12), Điều 12.1–12.3.6: Bảng 21 cơ học (Fu, E theo 50/75 năm), lực nén pt (64)–(68), Ms đất Bảng 22–23, sức kháng kéo và nén pt (69)–(70), oằn pt (71)–(73), oằn cục bộ pt (74)–(77), ứng biến pt (78)–(82), Bảng 24 Df, vận chuyển và lắp đặt FF pt (83) | `references/phan-12-ong-nhua.md` | `culvert` (ống nhựa: PF, oằn, ứng biến, FF) Pt (65), (68) có ký hiệu γW/γEV nghi lỗi in. | Đã soi ảnh |
 | Tấm áo hầm bằng thép (Phần 12), Điều 13: tải đất WE pt (84), Hình 14 Cdt, oằn k 0,22–0,44, độ cứng thi công Cs pt (85), Bảng 25 đặc trưng mặt cắt, Bảng 26 mối nối, Bảng 27 cơ học thép | `references/phan-12-kim-loai.md` | — Hình 14 là đồ thị, chỉ ghi đường cong. Điều 13.3.3 viện dẫn "Điều 13.2.2" không có trong bản in. | Đã soi ảnh |
 | Kết cấu ba mặt bản bê tông đúc sẵn (Phần 12), Điều 14: cốt thép 450 MPa, lớp bảo vệ 3d (≥ 25 mm; 50 mm khi đất < 600 mm), vách tối thiểu 200/250 mm, nách 45°, pt (86)–(87) truyền lực cắt, lấp đất 90% Proctor | `references/phan-12-btct.md` | — | Đã soi ảnh |
 | Phụ lục A Phần 12 (quy định): đặc trưng mặt cắt ống thép, nhôm, bản mỏng (Bảng A1–A6), cường độ mối nối đinh tán và bu lông (A7–A8), Fu/Fy/Em (A9–A10), ống nhựa PE và PVC (A11–A13) | `references/phan-12-phu-luc-a.md` | — Nhiều lỗi in nghi ở Bảng A5, A7, A9, A11 ghi ⚠. | Đã soi ảnh |
@@ -143,14 +143,14 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), chiều cao 685/810/1070 mm, chiều dày phần hẫng, phân cách thanh lan can 7.3.2.2 (ΣA ≥ 25%H, Hình 4–5), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | — | Đã soi ảnh |
-| Lan can bê tông đường chảy (Phần 13), Điều 7.3.4: Rw và Lc pt (6)–(9), lan can cột–dầm pt (10)–(12), tổ hợp tường và thanh kim loại pt (13)–(17), phần hẫng mặt cầu pt (18)–(29): Mđ, T, sức kháng cắt xuyên thủng φ = 1,0 | `references/phan-13-lan-can-tiep.md` | — Hình 7–10 chỉ minh họa. | Đã soi ảnh |
+| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), chiều cao 685/810/1070 mm, chiều dày phần hẫng, phân cách thanh lan can 7.3.2.2 (ΣA ≥ 25%H, Hình 4–5), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | `railing` (Bảng 2 TL-1…5, đường chảy tường pt 6–9, cột–dầm pt 10–12, tổ hợp pt 13–17, lực xuống bản hẫng pt 19–24) | Đã soi ảnh |
+| Lan can bê tông đường chảy (Phần 13), Điều 7.3.4: Rw và Lc pt (6)–(9), lan can cột–dầm pt (10)–(12), tổ hợp tường và thanh kim loại pt (13)–(17), phần hẫng mặt cầu pt (18)–(29): Mđ, T, sức kháng cắt xuyên thủng φ = 1,0 | `references/phan-13-lan-can-tiep.md` | `railing` Hình 7–10 chỉ minh họa. | Đã soi ảnh |
 
 ## Phần 14 — Khe co giãn, gối cầu
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | — | Đã soi ảnh |
+| Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | `joint` (ΔT pt 46 Phần 3 × γTU, co ngót/từ biến, độ mở khe Điều 5.3.2) | Đã soi ảnh |
 | Gối cầu (Phần 14): φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi.md` | `bearing-elastomer` (gối cao su cốt thép A/B; gối khác: tính tay). Báo lỗi in pt (38), (59). | Đã soi ảnh |
 
 ## Chung — sơ đồ, thuyết minh, nguồn

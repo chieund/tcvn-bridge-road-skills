@@ -45,7 +45,7 @@ Cột: Ban đầu (Fu min, E min); 50 năm (Fu min, E min); 75 năm (Fu min, E m
 
 **Áp lực đứng tính toán trên đỉnh vòm — pt (65):**
 
-`PF = ηEV · (γEV · VAF · Psp + 1,3 · γWA · PW) + ηLL · γLL · CL · PL` (65)
+`PF = ηEV · (γEV · VAF · Psp + 1,3 · γWA · PW) + ηLL · γLL · CL · PL` (65) — ⚠ công thức in `γWA`, danh mục ghi `γW`; nghi lỗi ký hiệu.
 
 **Pt (66) — hệ số vòm thẳng đứng:**
 
@@ -57,7 +57,7 @@ Cột: Ban đầu (Fu min, E min); 50 năm (Fu min, E min); 75 năm (Fu min, E m
 
 **Pt (68) — áp lực nước thủy tĩnh:**
 
-`PW = g · γEV · Hs × 10⁻⁹` (68)
+`PW = g · γEV · Hs × 10⁻⁹` (68) — ⚠ công thức in `γEV`, theo danh mục phải là `γW` (trọng lượng riêng nước); nghi lỗi ký hiệu.
 
 Ký hiệu:
 - `PF` áp lực đứng tính toán trên đỉnh (MPa);

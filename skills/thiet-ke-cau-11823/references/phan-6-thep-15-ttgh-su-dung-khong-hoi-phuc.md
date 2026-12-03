@@ -34,7 +34,7 @@ A.4 Nếu tổng mô men uốn dương tính toán lớn nhất do thi công l�
 - Thay đổi thiết kế hệ thống để tăng độ cứng.
 - Tính độ gia tăng chuyển vị do hiệu ứng thứ cấp của hệ dầm để đánh giá có nằm trong phạm vi cho phép không.
 
-Lỗi in: pt 105 dùng Ix, nhưng danh sách ký hiệu không định nghĩa Ix. Mục Iy được định nghĩa hai lần với hai nghĩa gần nhau (quanh trục dầm đơn; quanh trục trọng tâm thẳng đứng của đơn nguyên). Xem mục E.
+⚠ Lỗi in: pt 105 dùng Ix, nhưng danh sách ký hiệu không định nghĩa Ix. Mục Iy được định nghĩa hai lần với hai nghĩa gần nhau (quanh trục dầm đơn; quanh trục trọng tâm thẳng đứng của đơn nguyên). Xem mục E.
 
 ## B. Độ võng do tĩnh tải — Điều 10.3.5 (tr.108)
 
