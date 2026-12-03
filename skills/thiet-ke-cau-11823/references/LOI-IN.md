@@ -282,8 +282,11 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 ## `phan-6-thep-05-uon-cat-tru-keo-bulong.md`
 
 - Bảng 9 trường hợp 6: F trong x̄ không được định nghĩa (xem mục A.2).
-- Điều 8.6.2 và 8.7.3: "không lớn hơn đường kính chốt 0,8 mm". Ghi nguyên văn. Cần soi ảnh tr.74 để xác nhận có phải là "0,8 mm" (không phải dấu phẩy thập phân hoặc hệ số).
+- Điều 8.6.2 (tr.74) và 8.7.3 (tr.75), đã soi ảnh (2026-12-03): bản in ghi rõ "Đường kính lỗ chốt không được lớn hơn đường kính chốt 0,8 mm" — hiểu là lỗ lớn hơn chốt không quá 0,8 mm.
 - Điều 8.7.1 (tr.75): "tăt" là lỗi chính tả (tắt). Điều 8.7.1 viết "gọi tăt là bản chốt" trong bản in.
+- **Bảng 9, ký hiệu W (tr.71), đã soi ảnh:** bản in định nghĩa "W = chiều dày bản thép", nhưng hình trường hợp 4 (tr.70) ghi w là bề rộng bản đo vuông góc phương lực. Hiểu w = chiều rộng bản (mm).
+- **Bảng 9, ký hiệu d (tr.71), đã soi ảnh:** bản in định nghĩa "d = chiều dày danh định của mặt cắt"; trường hợp 7 so b_f với (2/3)·d nên d phải là chiều cao danh định của mặt cắt.
+- **Bảng 9, ký hiệu H và D (tr.70–71), đã soi ảnh:** dùng trong trường hợp 5–6 nhưng không có trong danh sách ký hiệu; đọc theo hình: H là kích thước hộp đo trong mặt phẳng bản nút, D là đường kính ngoài ống tròn.
 - Điều 9.2.2 (tr.76): xem mục "Mry theo trục x (tr.76)" ở `phan-6-thep-06-nen-doc-truc.md`.
 
 ## `phan-6-thep-06-nen-doc-truc.md`
@@ -339,6 +342,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **Điều 10.1.1.1.2 (tr.96):** "3n" là tỷ số mô đun dài hạn trong bản in. Ghi nguyên văn.
 - **Điều 10.1.6 (tr.98):** "fι" trong bản in là ký hiệu ft (không phải chữ Hy Lạp). Ghi nhận.
 - **Điều 10.1.1.1.4 (tr.97):** ghi "tính theo tỷ số mô đun đàn hồi ngắn hạn n" cho cả dài hạn và tức thời. Ghi nguyên văn.
+- **Pt (74) (tr.96), đã soi ảnh 400 dpi:** in `n = Ee / Ec`, Ee không được định nghĩa. Hiểu là mô đun đàn hồi của thép Es: `n = Es / Ec`.
 
 ## `phan-6-thep-13-hieu-ung-oan-ban-bung.md`
 
@@ -445,6 +449,8 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 - **Điều 11.3.2 (tr.140):** pt (215) tham chiếu "Rh" và "Fyf"; Δ được định nghĩa trong pt (216). Ghi nguyên văn.
 - **Điều 11.4 (tr.141):** đã đọc trên ảnh: áp dụng Điều 6.10.4 của bản in, pt 109–111 (`fλ` bằng không trong pt 109). Chưa đối chiếu các pt 109–111.
 - **Điều 11.2.3 (tr.139):** "Điều 6.2.2.2.2 Phần 4" được viện dẫn nhiều lần. Đã đọc trên ảnh, ghi nguyên văn.
+- **Điều 11.4 (tr.141), đã soi ảnh:** dẫn "Điều 6.10.4" (số hiệu AASHTO); trong TCVN 11823-6 là Điều 10.4 (chứa pt 109–111). Đại lượng in là f với chỉ số λ, hiểu là fℓ (ứng suất uốn ngang bản cánh) trong pt 109.
+- **Pt (208)–(209) (tr.138):** đã soi ảnh, khớp (D/tw ≤ 150 và ≤ 300).
 
 ## `phan-6-thep-24-hop-uon-duong.md`
 

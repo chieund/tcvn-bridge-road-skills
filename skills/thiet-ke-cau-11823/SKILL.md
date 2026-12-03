@@ -205,7 +205,7 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - ⚠ pt 40 (vế trái As·fy/(Ag·f'c), giới hạn min(0,135f'c/fy; 0,015)), Ast pt 44–45, Phần 4 pt 4 (δb → δs): theo `LOI-IN.md`. Không có DƯL, cột rỗng 7.4.7, động đất.
 - `earth-pressure`: áp lực đất ngang Phần 3 Điều 10. k_o pt 23–24 (OCR), k_a Coulomb pt 25–26, k_p = R × k_p (Hình 7/8, k_p nhập tay `--kp-curve`, R tra bảng) hoặc Coulomb tham khảo, chất lỏng tương đương Bảng 21.
   - Biểu đồ p = k·γ·z có mực nước (10.3), ES pt 38, LS pt 45 (h_eq Bảng 22/23). In hợp lực, cánh tay đòn, mô men đáy theo EH/WA/ES/LS. Tùy chọn AEP tường neo đất rời pt 31–32, động đất tường MSE giản lược (Phần 11 pt 18–24).
-  - Không có Mononobe–Okabe tổng quát (bản in không in công thức).
+  - `--kh [--kv]`: áp lực đất động đất Mononobe–Okabe (k_AE, P_AE, ΔP_AE tại 0,6H). **Ngoài bản in**: TCVN chỉ nêu tên phương pháp (Phần 11 Điều 6.5, tr.23), kết quả có ⚠. Không có quy tắc kh trong bản in, nhập tay. `wall-stability --kh` cũng tự tính kae bằng M-O từ `--phi-s`.
 - `wall-stability`: ổn định mố/tường trọng lực, bán trọng lực, tường hẫng trên móng nông, Phần 11 Điều 5–6, 1 m dài, mô men quanh mũi. `--ka` hoặc `--phi-s` (ka pt 25 với δ = β = 0); `--heq` hoặc `--ls-auto` (Bảng 22).
   - Tổ hợp Cường độ Ia (γ min DC/EV, γ max EH) và Ib (γ max) theo Bảng 3–4 Phần 3; Sử dụng I chỉ báo; Đặc biệt I khi có `--kae`. Kiểm lệch tâm 6.3.3, ép nền pt 1–5 (`--qR`, `--qn`×φb, hoặc `--c/--phi` qua `footing`), trượt (φτ Bảng 1), bị động `--kp`.
   - Chưa làm: mặt đất dốc β, góc δ, áp lực nước, xói ngầm, ổn định tổng thể, thiết kế kết cấu thân/bản đáy.
@@ -213,7 +213,8 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
   - ⚠ Bảng 4 "RF_ID, RF_D phải nhỏ hơn 1,1" (nghi thiếu "không", `LOI-IN.md`): chỉ cảnh báo. Không có đắp dốc, tải tập trung, mố trên MSE.
 - `culvert`: kết cấu vùi Phần 12. Tải đất (lăng thể; Fe/Ft/Cd pt 60–63 cống hộp BTCT; VAF pt 23 ống BTCT), hoạt tải HL-93 qua đất (Phần 3 pt 3–10, IM pt 12), lớp phủ Bảng 4.
   - `--type metal`: TL pt 2, sức kháng vách pt 3, oằn pt 4/5, mối nối φ 0,67, FF Bảng 2/3; nhịp lớn S = 2RT. `--type plastic`: PF, Ms Bảng 22, oằn pt 71–73, ứng biến pt 78–82, FF ≤ 0,54. Đặc trưng mặt cắt (Phụ lục A) nhập tay.
-  - ⚠ PL không có công thức trong bản in (lấy γEV·đất + 1,75·P_L). Không thiết kế kết cấu ống/hộp BTCT, cống hộp kim loại, áo hầm.
+  - `--type rcpipe-design`: ống BTCT thiết kế trực tiếp Điều 10.4.2 từ nội lực vòng ống nhập tay (`--Mu --Nu --Vu --Ms --Ns` trên m dài): As yêu cầu pt 27–28, As min pt 29–31, As max kéo hướng tâm/nén pt 32–35, nứt Fcr pt 36–41 (Bảng 17), lớp bảo vệ, Vr pt 42–49, cốt đai pt 50–55, φ Bảng 1. `--type rcbox-design`: bản/tường cống hộp Điều 11.4 (Mr theo Phần 5 với φ Bảng 1 Phần 12, As min, cắt bản pt 219 Phần 5 khi đất đắp ≥ 600 mm, lớp bảo vệ Bảng 13 Phần 5).
+  - ⚠ PL không có công thức trong bản in (lấy γEV·đất + 1,75·P_L). Frt khoảng đầu in "Fn"; ngưỡng Fcr không in (mặc định 1,0, `--Fcr-lim`). Không tự phân tích nội lực vòng ống (Heger, Hình 8–9), không D-load, không cống hộp kim loại, áo hầm.
 - `railing --level TL-x --type wall|post-beam|combined`: lan can ô tô Phần 13 Điều 7.3. Lực thiết kế Bảng 2 (TL-1…TL-5). Tường bê tông theo đường chảy (Rw, Lc pt 6–7; `--end` va ở đầu tường pt 8–9), cột–dầm R nhỏ nhất theo N nhịp (pt 10–12), tổ hợp tường + thanh R̄, Ȳ (pt 13–17). Kiểm R̄ ≥ Ft, Ȳ ≥ He, H ≥ H min (φ = 1,0).
   - Mw, Mc nhập (kN·m/m) hoặc tính từ cốt thép (`--fc --fy --As-w --d-w --As-c --d-c`). Xuất lực xuống bản hẫng (T pt 19; Md, T, Pv pt 20–24), không thiết kế bản, không cắt xuyên thủng pt 25–29.
   - ⚠ pt 7 "L1/2" đọc Lt/2; pt 12 "Li" đọc Lt; RR, R'R của tổ hợp lấy pt 10 (N = 1), pt 11 (N = 2) khi không nhập (cách hiểu).

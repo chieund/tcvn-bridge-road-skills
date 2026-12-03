@@ -104,14 +104,14 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 | 2 | Điều 4.3–4.9 và 5.1–5.3 (bulông, đai ốc, đinh neo, đúc, không gỉ, cáp, TTGH) | `references/phan-6-thep-02-bulong-dinh-neo-vat-lieu.md` | Đã soi ảnh |  |
 | 3 | Điều 6.2 (Bảng 8), Điều 7.1–7.5 | `references/phan-6-thep-03-tiet-dien-vach-khung-giang.md` | Đã soi ảnh |  |
 | 4 | Điều 7.6, 7.7, 8.1, 8.2.1 | `references/phan-6-thep-04-chot-uon-nhiet.md` | Đã soi ảnh | 2 |
-| 5 | Điều 8.2.2–8.7, Bảng 9 | `references/phan-6-thep-05-uon-cat-tru-keo-bulong.md` | Đã soi ảnh | 1 |
+| 5 | Điều 8.2.2–8.7, Bảng 9 | `references/phan-6-thep-05-uon-cat-tru-keo-bulong.md` | Đã soi ảnh | 4 |
 | 6 | Điều 9.1–9.4.1.1 | `references/phan-6-thep-06-nen-doc-truc.md` | Đã soi ảnh | 2 |
 | 7 | Điều 9.4.1.2–9.4.1.3 | `references/phan-6-thep-07-on-dinh-xoan.md` | Đã soi ảnh |  |
 | 8 | Bảng 10, Điều 9.4.2.1, pt 38–40 | `references/phan-6-thep-08-on-dinh-tuong-tac-nen-uon.md` | Đã soi ảnh | 1 |
 | 9 | Bảng 11, Điều 9.4.2.2 | `references/phan-6-thep-09-be-rong-ban-hieu-k-b.md` | Đã soi ảnh |  |
 | 10 | Điều 9.4.3–9.5 | `references/phan-6-thep-10-cau-kien-to-hop-cft-lien-hop.md` | Đã soi ảnh | 2 |
 | 11 | Điều 9.6 CFST | `references/phan-6-thep-11-ong-cft.md` | Đã soi ảnh | 3 |
-| 12 | Điều 10.1.1–10.1.6 | `references/phan-6-thep-12-uon-chu-i-tiet-dien.md` | Đã soi ảnh |  |
+| 12 | Điều 10.1.1–10.1.6 | `references/phan-6-thep-12-uon-chu-i-tiet-dien.md` | Đã soi ảnh | 2 |
 | 13 | Điều 10.1.6–10.1.10.2 (đến pt 89) | `references/phan-6-thep-13-hieu-ung-oan-ban-bung.md` | Đã soi ảnh | 2 |
 | 14 | λrw, awc, Điều 10.2 và 10.3.1–10.3.4.1 | `references/phan-6-thep-14-chieu-day-vach-khong-that.md` | Đã soi ảnh |  |
 | 15 | Điều 10.3.4.2–10.6.2.3 (đến pt 114) | `references/phan-6-thep-15-ttgh-su-dung-khong-hoi-phuc.md` | Đã soi ảnh | 1 |
@@ -122,7 +122,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
 | 20 | Điều 10.10.1.3–10.10.4.3 (pt 163–181) | `references/phan-6-thep-20-neo-chong-cat.md` | Đã soi ảnh | 2 |
 | 21 | Điều 10.11.1–10.11.2.4.2 (pt 183–192, 196–198) | `references/phan-6-thep-21-suon-tang-cung-ngang.md` | Đã soi ảnh | 2 |
 | 22 | Điều 10.11.3, 10.12.1–10.12.2.3 (pt 199–206) | `references/phan-6-thep-22-suon-tang-cung-doc.md` | Đã soi ảnh |  |
-| 23 | Điều 11.1–11.5 (pt 207–217) | `references/phan-6-thep-23-mat-cat-hop.md` | Đã soi ảnh | 1 |
+| 23 | Điều 11.1–11.5 (pt 207–217) | `references/phan-6-thep-23-mat-cat-hop.md` | Đã soi ảnh | 3 |
 | 24 | Điều 11.1 phần cuối, 11.6, 11.7 (pt 218–228) | `references/phan-6-thep-24-hop-uon-duong.md` | Đã soi ảnh | 1 |
 | 25 | Điều 11.8.1–11.8.2.3 đầu (pt 229–245) | `references/phan-6-thep-25-hop-canh-nen.md` | Đã soi ảnh | 3 |
 | 26 | Điều 11.8.2.3 phần cuối, 11.8.3, 11.9–11.11 | `references/phan-6-thep-26-hop-ban-keo-neo.md` | Đã soi ảnh | 4 |

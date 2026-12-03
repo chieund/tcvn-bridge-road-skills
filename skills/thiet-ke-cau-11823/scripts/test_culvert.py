@@ -349,5 +349,253 @@ class OngNhua(unittest.TestCase):
         self.assertEqual(r["ket_luan"], "Không đạt")     # FF = 990²/(758×300) = 4,31 > 0,54
 
 
+
+# ---------------------------------------------------------------------------
+# Ống BTCT thiết kế trực tiếp (10.4.2) và cống hộp BTCT (11.4)
+# ---------------------------------------------------------------------------
+P5K = (REF_DIR / "phan-5-loai-ket-cau.md").read_text(encoding="utf-8")
+P5D = (REF_DIR / "phan-5-trien-khai-dac-biet.md").read_text(encoding="utf-8")
+
+
+class KhopThamChieuBTCT(unittest.TestCase):
+    def test_bang1_phi_btct(self):
+        sec = _section(TQ, "**Bảng 1 —", "Ghi chú bảng")
+        i1 = sec.index("lắp đặt loại 1 | Uốn | 0,9 |")
+        blk1 = sec[i1:i1 + 200]
+        self.assertIn("| | Cắt | 0,82 |", blk1)
+        self.assertIn("| | Kéo hướng tâm | 0,82 |", blk1)
+        self.assertEqual(cv.PHI_RCPIPE["type1"], {"f": 0.9, "v": 0.82, "r": 0.82})
+        i2 = sec.index("các loại lắp đặt khác | Uốn | 1,0 |")
+        blk2 = sec[i2:i2 + 200]
+        self.assertIn("| | Cắt | 0,9 |", blk2)
+        self.assertIn("| | Kéo hướng tâm | 0,9 |", blk2)
+        self.assertEqual(cv.PHI_RCPIPE["other"], {"f": 1.0, "v": 0.9, "r": 0.9})
+        self.assertIn("| Kết cấu hộp bê tông cốt thép đổ tại chỗ | Uốn | 0,90 |\n| | Cắt | 0,85 |", sec)
+        self.assertIn("| Kết cấu hộp bê tông cốt thép đúc sẵn | Uốn | 1,00 |\n| | Cắt | 0,90 |", sec)
+        self.assertEqual(cv.PHI_RCBOX, {"cip": {"f": 0.90, "v": 0.85}, "precast": {"f": 1.00, "v": 0.90}})
+        self.assertEqual(cv.rcpipe_phi(3), cv.PHI_RCPIPE["other"])
+
+    def test_hang_so_10_4_2(self):
+        self.assertIn("lấy bằng **1,0** cho ống cống bê tông cốt thép chế tạo tại nhà máy", BT)
+        self.assertEqual((cv.FRP_DEFAULT, cv.FVP_DEFAULT), (1.0, 1.0))
+        for coef, key in (("2,26×10⁻⁵", "inner"), ("1,36×10⁻⁵", "outer"), ("4,5×10⁻⁵", "single")):
+            self.assertIn(f"{coef} · (Si + h)² / fy ≥ 0,15", BT)
+            self.assertAlmostEqual(cv.AS_MIN_COEF[key], _num(coef.replace("×10⁻⁵", "")) * 1e-5)
+        self.assertIn("bằng hoặc nhỏ hơn **840 mm**", BT)
+        self.assertIn("`f'cmax` = **49 MPa**", BT)
+        self.assertIn("`ρ = As / d ≤ 0,02`", BT)
+        self.assertIn("vượt quá **915 mm**", BT)
+        self.assertIn("nhỏ hơn **63 mm**: lớp bảo vệ không được mỏng hơn **20 mm**", BT)
+        self.assertIn("không nhỏ hơn **63 mm**: lớp bảo vệ không mỏng hơn **26 mm**", BT)
+        self.assertEqual(cv.PIPE_COVER, (63.0, 20.0, 26.0))
+        self.assertIn("**không được vượt quá 150 mm**", BT)
+        self.assertEqual((cv.FC_MAX_SHEAR, cv.RHO_MAX_SHEAR, cv.D_SINGLE_CAGE, cv.D_FD_14,
+                          cv.STIRRUP_SV_SHEAR_MAX), (49.0, 0.02, 840.0, 915.0, 150.0))
+
+    def test_bang17_C1_va_cong_thuc(self):
+        sec = _section(BT, "**Bảng 17", "### C. Lớp")
+        got = {int(r[0]): _num(r[2]) for r in _rows(sec) if r[0].isdigit()}
+        self.assertEqual(got, cv.C1_TABLE)
+        self.assertIn("`tb²·Si/n > 50000`", sec)
+        for f in ("`Vn = 5,23·d·Fvp·√f'c · (0,0175 + ρ) · [Fd·Fn / Fc]` (43)", "`Fd = 0,8 + 41/d ≤ 1,3` (45)",
+                  "`Fd = 0,8 + 41/d ≤ 1,4` (46)", "`Fn = 1 + Nu / (4200·h)` (47)", "`Fn = 1 + Nu / (1050·h)` (48)",
+                  "`Mnu = Mu − Nu · [4(h − d) / 8]` (50)", "`Sv ≤ 0,75·φv·d` (52)",
+                  "`Vc = 4·Vr / (Mnu/(Vu·d) + 1) ≤ 0,166·φv·d·√f'c` (55)",
+                  "`Asmax ≤ 0,111·rs·Frp·√(f'c)·(Rφ)·Frt / fy` (32)", "`g' = f'c · [0,85 − 0,0073·(f'c − 28)]` (34)"):
+            self.assertIn(f, BT)
+
+    def test_hop_11_4_va_phan5(self):
+        self.assertIn("không được nhỏ hơn **0,002** lần diện tích nguyên", BT)
+        self.assertIn("**0,06 mm²/mm** trên mỗi mặt", BT)
+        self.assertEqual((cv.BOX_AS_MIN_RATIO, cv.BOX_LONG_MIN), (0.002, 0.06))
+        self.assertIn("Phải kiểm soát sức kháng cắt trong cống theo Điều 14.5.3 Phần 5", BT)
+        self.assertIn("`Vc = (0,178√f'c + 32·(As/(b·de))·(Vu·de/Mu))·b·de` (pt 219)", P5K)
+        self.assertIn("`Vc ≤ 0,332√f'c·b·de`", P5K)
+        self.assertIn("bản ngàm với tường `Vc ≥ 0,25√f'c·b·de`; bản đỡ giản đơn `Vc ≥ 0,207√f'c·b·de`", P5K)
+        for txt, key in (("xe chạy trực tiếp trên bản nắp hộp | 60", "traffic"),
+                         ("đất đắp trên đỉnh cống < 600 mm | 50", "fill_lt600"),
+                         ("các bộ phận khác | 25", "other")):
+            self.assertIn("| Cống hộp đúc sẵn — " + txt + " |", P5D)
+            self.assertEqual(cv.BOX_COVER[key], float(txt.split("| ")[-1]))
+
+    def test_loi_in_da_ghi(self):
+        self.assertIn("Fn = 1 + 0,000328(1830 − Si)", LOI)
+        self.assertIn("pt (41) và điều kiện dưới Bảng 17", LOI)
+
+
+class OngBTCTTrucTiep(unittest.TestCase):
+    # Ví dụ: Si = 1500, h = 150, tb = 25, db = 8 → d = 121; f'c = 35, fy = 420; lắp đặt loại 1 (φf 0,9)
+    KW = dict(h=150, Si=1500, fc=35, fy=420, tb=25, db=8)
+
+    def test_As_yeu_cau_pt27_tinh_tay(self):
+        # g = 29,75; φd = 108,9; g(φd)² = 352812,1; Nu(2φd − h) = 50·67,8 = 3390; 2Mu = 60000
+        # căn = √(29,75·289422,1) = 2934,33; As = (3239,78 − 50 − 2934,33)/420 = 0,6082 mm²/mm
+        As, g, _ = cv.rcpipe_As_required(30e3, 50, 150, 121, 35, 420, 0.9)
+        self.assertAlmostEqual(g, 29.75)
+        self.assertAlmostEqual(As, 0.6082, places=4)
+        self.assertIsNone(cv.rcpipe_As_required(500e3, 0, 150, 121, 35, 420, 0.9)[0])   # căn âm
+
+    def test_As_min_pt29_31(self):
+        # (1500 + 150)² = 2,7225e6: inner 2,26e-5·2,7225e6/420 = 0,1465 → 0,15; single 4,5e-5 → 0,2917
+        self.assertEqual(cv.rcpipe_As_min(1500, 150, 420, "inner"), 0.15)
+        self.assertAlmostEqual(cv.rcpipe_As_min(1500, 150, 420, "single"), 4.5e-5 * 2.7225e6 / 420)
+        self.assertAlmostEqual(cv.rcpipe_As_min(3000, 250, 420, "outer"), 1.36e-5 * 3250 ** 2 / 420)
+
+    def test_Frt_ba_khoang_va_As_max(self):
+        w = []
+        self.assertAlmostEqual(cv.rcpipe_Frt(1500, w), 1 + 0.000328 * 330)       # 1,10824
+        self.assertTrue(any("Fn = 1 + 0,000328" in x for x in w))
+        self.assertAlmostEqual(cv.rcpipe_Frt(2400), 1260 ** 2 / 16.77e6 + 0.8)   # 0,8947
+        self.assertEqual(cv.rcpipe_Frt(4000), 0.80)
+        self.assertAlmostEqual(cv.rcpipe_Frt(1830), 1.0)
+        # pt 32: rs = 779, √35 = 5,9161, Rφ = 0,82/0,9 → 0,111·779·5,9161·0,91111·1,10824/420 = 1,2298
+        Asm, _ = cv.rcpipe_As_max_radial(779, 35, 420, 1500, 0.82, 0.9)
+        self.assertAlmostEqual(Asm, 0.111 * 779 * math.sqrt(35) * (0.82 / 0.9) * 1.10824 / 420)
+        # pt 33–35: f'c = 35 → g' = 35·(0,85 − 0,0511) = 27,9615; f'c = 70 → 70·0,5434 < 0,65·70 → 45,5
+        self.assertAlmostEqual(cv.rcpipe_g_prime(35), 27.9615)
+        self.assertAlmostEqual(cv.rcpipe_g_prime(70), 45.5)
+        self.assertAlmostEqual(cv.rcpipe_g_prime(20), 0.85 * 20)
+        Asc, _ = cv.rcpipe_As_max_comp(35, 420, 121, 50, 0.9)
+        self.assertAlmostEqual(Asc, (380 * 27.9615 * 0.9 * 121 / 1020 - 37.5) / 420)
+
+    def test_Fcr_nen_va_keo(self):
+        # Ms = 30000, Ns = 20, d = 125, h = 150, As = 0,8, f'c = 35, tb = 25, Sl = 50, n = 1, loại 3, φ = 0,9
+        # B1 = (25,4·25·50/2)^(1/3) = 25,133; e = 1500 + 50 = 1550; j = min(0,74 + 1,24; 0,9) = 0,9
+        # i = 1/(1 − 0,9·125/1550) = 1,07826; [31000/(0,97043) − 0,083·1,9·22500·5,9161] = 31944,5 − 20991,2
+        # Fcr = 1,9e-4·25,133·0,9/(125·0,8)·10953 = 0,4707
+        r = cv.rcpipe_crack(30000, 20, 125, 150, 0.8, 35, 25, 50, 1, 3, 0.9)
+        B1 = (25.4 * 25 * 50 / 2) ** (1 / 3)
+        i = 1 / (1 - 0.9 * 125 / 1550)
+        F = 1.9e-4 * B1 * 0.9 / 100 * (31000 / (i * 0.9) - 0.083 * 1.9 * 22500 * math.sqrt(35))
+        self.assertAlmostEqual(r["Fcr"], F)
+        self.assertAlmostEqual(r["Fcr"], 0.4707, places=3)
+        self.assertEqual(r["ket_luan"], "Đạt")
+        self.assertIn("pt (36), tr.49", _labels(r))
+        # Ns kéo (âm) → pt (37)
+        r2 = cv.rcpipe_crack(30000, -20, 125, 150, 0.8, 35, 25, 50, 1, 3, 0.9)
+        F2 = 1.9e-4 * B1 * 0.9 / 100 * (1.1 * 30000 + 0.6 * 20 * 125 - 0.083 * 1.9 * 22500 * math.sqrt(35))
+        self.assertAlmostEqual(r2["Fcr"], F2)
+        self.assertIn("pt (37), tr.49", _labels(r2))
+
+    def test_Fcr_loai2_khao_sat_loai3(self):
+        # tb²·Sl/n = 30²·100/1 = 90000 > 50000 → lấy max(C1 = 1,5; C1 = 1,9) → với Ms dương C1 nhỏ cho Fcr lớn
+        r = cv.rcpipe_crack(40000, 30, 125, 150, 0.8, 35, 30, 100, 1, 2, 1.0)
+        F2 = cv._fcr_one(40000, 30, 125, 150, 0.8, 35, cv.rcpipe_B1(30, 100, 1), 1.5, 1.0)[0]
+        self.assertAlmostEqual(r["Fcr"], F2)
+        self.assertTrue(any("50000" in b["noi_dung"] for b in r["buoc"]))
+
+    def test_cat_pt42_49_tinh_tay(self):
+        # d = 121, As = 0,6082 → ρ = 0,005026; Fd = 0,8 + 41/121 = 1,13884; Fn = 1 + 50/(4200·150) = 1,0000794
+        # r = 825, Fc = 1 + 121/1650 = 1,07333; Vn = 5,23·121·√35·(0,022526)·1,13884·1,0000794/1,07333 = 89,49
+        r = cv.rcpipe_shear(60, 50, 150, 121, 0.6082, 35, 825, 1500, "double", "inner", 0.82)
+        Vn = 5.23 * 121 * math.sqrt(35) * (0.0175 + 0.6082 / 121) * (0.8 + 41 / 121) * (1 + 50 / 630000) / (1 + 121 / 1650)
+        self.assertAlmostEqual(r["Vn"], Vn)
+        self.assertAlmostEqual(r["Vr"], 0.82 * Vn)
+        self.assertAlmostEqual(r["Vn"], 89.49, places=1)
+        self.assertEqual(r["ket_luan"], "Đạt")
+        # mặt ngoài chịu kéo: Fc = 1 − d/(2r); Nu kéo dùng pt (48)
+        self.assertAlmostEqual(cv.rcpipe_Fc(121, 825, "outer"), 1 - 121 / 1650)
+        self.assertAlmostEqual(cv.rcpipe_Fn(-30, 150), 1 - 30 / 157500)
+
+    def test_Fd_can_va_fc_max(self):
+        self.assertEqual(cv.rcpipe_Fd(50, "double", 1500)[0], 1.3)          # 0,8 + 0,82 = 1,62 → 1,3
+        self.assertEqual(cv.rcpipe_Fd(50, "single", 1200)[0], 1.4)          # D > 915
+        Fd, cap, w = cv.rcpipe_Fd(50, "single", 800)
+        self.assertEqual((Fd, cap), (1.3, 1.3))
+        self.assertIsNotNone(w)
+        r = cv.rcpipe_shear(60, 0, 150, 121, 3.0, 60, 825, 1500)       # f'c 60 → 49; ρ = 0,0248 → 0,02
+        self.assertAlmostEqual(r["rho"], 0.02)
+        self.assertAlmostEqual(r["Vn"], 5.23 * 121 * 7.0 * 0.0375 * (0.8 + 41 / 121) / (1 + 121 / 1650))
+        self.assertTrue(any("49 MPa" in w for w in r["canh_bao"]))
+
+    def test_cot_dai_pt50_55(self):
+        # Mu = 30000, Nu = 50, Vu = 120, h = 150, d = 121, φr = 0,82, φv = 0,82, rs = 779, sv = 75, fy = 420
+        # Avr = 1,1·75·(30000 − 0,45·50·0,82·121)/(420·779·0,82·121) = 0,07513
+        # Mnu = 30000 − 50·4·29/8 = 29275; Mnu/(Vu·d) = 2,0161; Vr = 73,38
+        r = cv.rcpipe_stirrups(30000, 50, 120, 150, 121, 35, 420, 779, 75, 73.38, 1.07333, 0.82, 0.82, True, True)
+        Avr = 1.1 * 75 * (30000 - 0.45 * 50 * 0.82 * 121) / (420 * 779 * 0.82 * 121)
+        self.assertAlmostEqual(r["Avr"], Avr)
+        Mnu = 30000 - 50 * 4 * (150 - 121) / 8
+        Vc = min(4 * 73.38 / (Mnu / (120 * 121) + 1), 0.166 * 0.82 * 121 * math.sqrt(35))
+        self.assertAlmostEqual(r["Vc"], Vc)
+        Avs = 1.1 * 75 * (120 * 1.07333 - Vc) / (420 * 0.82 * 121) + Avr
+        self.assertAlmostEqual(r["Avs"], max(Avs - Avr, 0) + Avr)
+        self.assertAlmostEqual(r["sv_max"], 0.75 * 0.82 * 121)
+        self.assertEqual(r["ket_luan"], "Không đạt")               # sv 75 > 0,75·0,82·121 = 74,4 (pt 52)
+        r70 = cv.rcpipe_stirrups(30000, 50, 120, 150, 121, 35, 420, 779, 70, 73.38, 1.07333, 0.82, 0.82)
+        self.assertEqual(r70["ket_luan"], "Đạt")
+        self.assertTrue(any("4(h − d)/8" in w for w in r["canh_bao"]))
+
+    def test_dai_chi_chiu_cat_cu_ly_150(self):
+        r = cv.rcpipe_stirrups(30000, 50, 120, 300, 260, 35, 420, 900, 160, 100, 1.1, 0.9, 0.9, False, True)
+        self.assertEqual(r["ket_luan"], "Không đạt")             # sv 160 > 150 (10.4.2.7.2)
+        self.assertIn("10.4.2.7.2, tr.53", _labels(r))
+
+    def test_tong_hop_ong(self):
+        r = cv.rc_pipe_design(30e3, 50, 60, h=150, Si=1500, fc=35, fy=420, tb=26, db=8, Ms=20e3, Ns=35, Sl=50)
+        self.assertAlmostEqual(r["d"], 120.0)
+        self.assertGreaterEqual(r["As"], r["As_min"])
+        self.assertFalse(r["need_radial"])
+        self.assertFalse(r["need_shear"])
+        self.assertEqual(r["ket_luan"], "Đạt")
+        for lab in ("pt (27), tr.47", "pt (29), tr.47", "pt (33), tr.48", "pt (32), tr.48", "10.4.2.4.5, tr.50",
+                    "pt (43), tr.50"):
+            self.assertIn(lab, _labels(r))
+        # lớp bảo vệ 25 < 26 → Không đạt; mặt ngoài chịu kéo không kiểm pt 32 và dùng pt (30)
+        r2 = cv.rc_pipe_design(30e3, 50, 60, h=150, Si=1500, fc=35, fy=420, tb=25, db=8, tension_face="outer")
+        self.assertEqual(r2["ket_luan"], "Không đạt")
+        self.assertIn("pt (30), tr.47", _labels(r2))
+        self.assertNotIn("pt (32), tr.48", _labels(r2))
+
+    def test_ong_can_dai(self):
+        # Vu lớn → Vu > Vr → cần đai; không nhập sv → Không đạt và ⚠
+        r = cv.rc_pipe_design(30e3, 50, 150, h=150, Si=1500, fc=35, fy=420, d=121)
+        self.assertTrue(r["need_shear"])
+        self.assertEqual(r["ket_luan"], "Không đạt")
+        self.assertTrue(any("chưa nhập sv" in w for w in r["canh_bao"]))
+        r2 = cv.rc_pipe_design(30e3, 50, 150, h=150, Si=1500, fc=35, fy=420, d=121, sv=70)
+        self.assertIsNotNone(r2["Avs"])
+        self.assertIn("pt (53), tr.52", _labels(r2))
+
+
+class CongHopBTCT(unittest.TestCase):
+    def test_hop_duc_san_tinh_tay(self):
+        # φf = 1,0: Mn = As·fy·(d − a/2), a = As·fy/(0,85·28) — As = 0,78357 → T = 329,10; a = 13,83
+        # Mn = 329,10·(250 − 6,914) = 80000 N·mm/mm; As min = 0,002·300 = 0,6
+        r = cv.rc_box_design(80e3, 150, 300, 250, 28, 420, cast="precast", H_fill=1500, single_cell=True,
+                             cover=50)
+        self.assertAlmostEqual(r["As_req"], 0.78357, places=4)
+        self.assertAlmostEqual(r["As_min"], 0.6)
+        # pt 219: Vu·de/Mu = 0,46875; Vc = (0,178·5,2915 + 32·0,78357/250·0,46875)·250 = 247,23
+        # một cửa ngàm: ≥ 0,25·5,2915·250 = 330,72 → Vr = 0,9·330,72 = 297,65
+        As = r["As"]
+        Vc219 = (0.178 * math.sqrt(28) + 32 * As / 250 * 0.46875) * 250
+        self.assertAlmostEqual(Vc219, 247.23, places=1)
+        self.assertAlmostEqual(r["Vr"], 0.9 * 0.25 * math.sqrt(28) * 250)
+        self.assertEqual(r["ket_luan"], "Đạt")
+
+    def test_hop_do_tai_cho_As_min_Mcr(self):
+        # Mcr = 0,67·1,6·0,63·√28·300²/6 = 53605 < 1,33·80000 → Mr min = 53605
+        r = cv.rc_box_design(80e3, 150, 300, 250, 28, 420, cast="cip", H_fill=1500)
+        Mcr = 0.67 * 1.6 * 0.63 * math.sqrt(28) * 300 ** 2 / 6
+        self.assertTrue(any(abs((b["gia_tri"] or 0) - Mcr) < 1e-6 for b in r["buoc"]))
+        self.assertAlmostEqual(r["Mr"], 80e3, delta=1.0)
+        self.assertLess(r["As_min"], r["As_req"])
+        # As bố trí thiếu → Không đạt; tường → không kiểm cắt pt 219
+        r2 = cv.rc_box_design(80e3, 150, 300, 250, 28, 420, As=0.5, cast="cip", member="wall")
+        self.assertEqual(r2["ket_luan"], "Không đạt")
+        self.assertNotIn("Vr", r2)
+        self.assertTrue(any("Điều 8 và 13.3.6" in w for w in r2["canh_bao"]))
+
+    def test_hop_lop_bao_ve_bang13(self):
+        r = cv.rc_box_design(30e3, 50, 250, 200, 35, 420, cast="precast", H_fill=400, cover=40,
+                             cover_case="fill_lt600")
+        self.assertEqual(r["ket_luan"], "Không đạt")             # 40 < 50
+        self.assertNotIn("Vr", r)                                # H < 600 → không dùng pt 219
+        r2 = cv.rc_box_design(30e3, 50, 250, 200, 35, 420, cast="precast", H_fill=400, cover=40,
+                              cover_case="other", wc_factor=0.8)  # 25·0,8 = 20 → chặn 25
+        self.assertEqual(r2["ket_luan"], "Đạt")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -77,5 +77,19 @@ class CliTuongCot(unittest.TestCase):
         self.assertIn("khe hở đơn", t)
 
 
+    def test_culvert_rc_designs(self):
+        t = run(["culvert", "--type", "rcpipe-design", "--D", "1500", "--h", "150", "--cover", "26", "--db", "8", "--fc", "35",
+                 "--fy", "420", "--Mu", "30", "--Nu", "50", "--Vu", "60", "--Ms", "20", "--Ns", "35", "--Sl", "50"])
+        self.assertIn("pt (41)", t)
+        t = run(["culvert", "--type", "rcbox-design", "--precast", "--h", "300", "--d", "250", "--fc", "28", "--fy", "420",
+                 "--Mu", "80", "--Vu", "150", "--H-fill", "1.5", "--single-cell", "--cover", "50", "--As", "800"])
+        self.assertIn("11.4", t)
+
+    def test_earth_pressure_mo(self):
+        t = run(["earth-pressure", "--phi", "30", "--gamma", "19", "--H", "6", "--kh", "0.2"])
+        self.assertIn("0.47326", t)
+        self.assertIn("ngoài bản in", t)
+
+
 if __name__ == "__main__":
     unittest.main()
