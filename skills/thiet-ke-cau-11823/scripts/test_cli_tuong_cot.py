@@ -45,6 +45,25 @@ class CliTuongCot(unittest.TestCase):
             bc.main(["wall-stability", "--H", "6", "--toe", "1", "--stem", "0.6", "--heel", "2.4", "--tbase", "0.6"])
         self.assertEqual(e.exception.code, 2)
 
+    def test_pile_group(self):
+        t = run(["pile-group", "--kind", "driven", "--rows", "3", "--cols", "3", "--D", "400", "--s", "1200", "--soil", "roi",
+                 "--Rn1", "1500", "--RR1", "675", "--Pu", "5500", "--Q", "4500", "--case", "16", "--Db", "6000",
+                 "--z-bear", "9000", "--N160", "25", "--S-allow", "25"])
+        self.assertIn("pt 52", t)
+        self.assertIn("KẾT LUẬN: KHÔNG ĐẠT", t)
+
+    def test_mse_wall(self):
+        t = run(["mse-wall", "--H", "6", "--L", "5", "--reinf", "strip", "--Sv", "0.75", "--phi-r", "34", "--gamma-r", "19.6",
+                 "--phi-f", "30", "--gamma-f", "18.6", "--ls-auto", "--b", "50", "--t", "4", "--Sh", "0.375", "--Fy", "450",
+                 "--qR", "0.6", "--phi", "30", "--embed", "0.6", "--embed-case", "scour"])
+        self.assertIn("KẾT LUẬN CHUNG: ĐẠT", t)
+
+    def test_culvert_metal(self):
+        t = run(["culvert", "--type", "metal", "--D", "1800", "--H-fill", "1.5", "--gamma-s", "18.64", "--A", "2.05",
+                 "--I", "39.2", "--r", "4.37", "--Fy", "228", "--Fu", "310", "--corr", "steel-12.7", "--seam", "300",
+                 "--live", "HL93"])
+        self.assertIn("0.41327", t)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -170,7 +170,7 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Đợt 3: lún nhóm cọc 7.2.3.1–7.2.3.2 (pt 52–54, Hình 15–16 mô tả, `references/phan-10-nen-mong.md`, mục G).
   - Đợt 6: Phụ lục A (tham khảo, động đất: pt A1, Hình A1–A9). Đợt 5: Phụ lục C phân loại RMR (Bảng C1–C3). Đợt 4: Điều 9 cọc siêu nhỏ (pt 103–117, Bảng 10.9.3.5.2-1 αb). Hệ số sức kháng Bảng 13–14 của Điều 9 không có trong bản in: không dùng (`references/phan-10-nen-mong.md`, mục G2.6).
   - Không số hóa biểu đồ (Hình 4–14, 18–31, B1, B3). Phần 10 đã khóa đủ Điều 4–9 và Phụ lục A–C; Phụ lục A chỉ có mục tham khảo.
-  - Lệnh: `pile` (cọc đơn, Điều 7.3.8.6 và 8.3.5), `footing` (móng nông, Điều 6).
+  - Lệnh: `pile` (cọc đơn, Điều 7.3.8.6 và 8.3.5), `pile-group` (nhóm cọc, 7.2.3, 7.3.9–7.3.11), `footing` (móng nông, Điều 6).
   - Đợt 7 (2026-12-02): đã lấp đủ mục lục, soi ảnh. Điều 4–5 (khảo sát, Bảng 1–7, pt 1–7) ở `phan-10-khao-sat-tong-quat.md`; Điều 7.1–7.7 và 8.1–8.4 ở `phan-10-coc.md`. Sửa theo ảnh: pt (55) `B/2,5` (bản ghi cũ 5,2·B), Bảng 9 lệch dòng (⚠), pt (96)–(97) `qs/pa`.
 
 ### Phần 11
@@ -182,12 +182,13 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Tường MSE (Điều 10): kích thước, ổn định ngoài và trong, ăn mòn, Bảng 2–4, động đất pt 17–34.
   - Tường mô đun (Điều 11).
   - Lỗi in ghi ở `LOI-IN.md`. Chưa số hóa Hình 1–19.
-  - Lệnh `wall-stability`: ổn định mố/tường trên móng nông (Điều 5–6). Áp lực đất lấy từ lệnh `earth-pressure` (Phần 3 Điều 10; động đất MSE pt 18–24).
+  - Lệnh `wall-stability`: ổn định mố/tường trên móng nông (Điều 5–6). Áp lực đất lấy từ lệnh `earth-pressure` (Phần 3 Điều 10; động đất MSE pt 18–24). Lệnh `mse-wall`: tường MSE Điều 10.
   - Đợt 7 (2026-12-02): đã lấp đủ mục lục (4.2, 6.1.5, 6.2.1, 8.3, 8.5.1, 8.6, 9.3.2, 9.5, 9.6, 10.4), soi ảnh.
 
 ### Phần 12
 
 - **Phần 12** — TCVN 11823-12:2017, kết cấu vùi và áo hầm. Đã khóa Điều 1–14 và Phụ lục A, gộp theo nhóm kết cấu: `phan-12-tong-quat.md`, `phan-12-kim-loai.md`, `phan-12-btct.md`, `phan-12-ong-nhua.md`, `phan-12-phu-luc-a.md`. Mỗi đoạn gộp có dòng `nguồn:` ghi file gốc; tra theo Điều trong `INDEX.md`. Mức đã đối chiếu của từng file ghi ở mục "Trạng thái phần tiếp theo" cuối file đó.
+  - Lệnh `culvert`: tải đất và hoạt tải qua đất, ống kim loại (Điều 7–8), ống nhựa (Điều 12.3), tải cống BTCT (pt 23, 60–63).
 
 ### Phần 13
 

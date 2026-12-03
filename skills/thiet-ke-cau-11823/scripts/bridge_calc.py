@@ -46,6 +46,12 @@ Lệnh:
                động đất MSE — Phần 3, Điều 10; Phần 11 pt 18–24
   wall-stability Ổn định mố/tường chắn trên móng nông: lệch tâm, ép nền, trượt
                — Phần 11, Điều 5–6
+  pile-group   Nhóm cọc: nén, nhổ, lún móng tương đương (pt 52–54) — Phần 10,
+               Điều 7.2.3, 7.3.9–7.3.11, 8.3.6
+  mse-wall     Tường MSE: kích thước, ổn định ngoài, ổn định trong (pt 7–16),
+               động đất (pt 18–31) — Phần 11, Điều 10
+  culvert      Cống: tải đất, hoạt tải qua đất, ống kim loại gợn sóng, ống nhựa
+               — Phần 12
   flexure      Sức kháng uốn danh định/dùng φMn cho mặt cắt BTCT-DƯL —
                Phần 5, Điều 7.3.2 (phương trình 31-32)
 
@@ -1253,6 +1259,276 @@ def cmd_wall_stability(a):
         print(f"⚠ {w}")
 
 
+def cmd_pile_group(a):
+    import piles as pl
+    kN = 1e3                                                   # kN -> N
+    n = a.rows * a.cols
+    if a.s is None and a.sD is None:
+        print("THIẾU SỐ LIỆU: cần --s (mm, tim–tim) hoặc --sD (s/D).")
+        sys.exit(2)
+    s = a.s if a.s is not None else a.sD * a.D
+    s_y = a.s_y if a.s_y is not None else s
+    sD = min(s, s_y) / a.D
+    Bg, Yg = pl.group_plan(a.rows, a.cols, a.D, s, s_y)
+    if a.Bg is not None:
+        Bg, Yg = min(a.Bg, a.Yg or a.Bg), max(a.Bg, a.Yg or a.Bg)
+    warns = []
+    try:
+        # --- 1. cọc đơn: nhập Rn1/RR1 hoặc tính từ --layer như lệnh `pile`
+        Lp, Rs1, phi_up1 = None, None, a.phi_up
+        if a.layer:
+            layers = [pl.parse_layer(x) for x in a.layer]
+            Lp = sum(l["h"] for l in layers)
+            tip = pl.parse_layer("h=0 type=_ " + a.tip) if a.tip else None
+            if tip:
+                tip.pop("h"); tip.pop("type")
+            if a.kind == "driven":
+                r1 = pl.driven_pile(layers, a.D, a.shape, displacement=not a.non_displacement,
+                                    omega_deg=a.omega, tip=tip, sigma0=a.sigma0, K_sc=a.Ksc)
+            else:
+                r1 = pl.drilled_shaft(layers, a.D, sigma0=a.sigma0, fc=a.fc, tip=tip)
+            Rn1, RR1, Rs1 = r1["Rn"], r1["RR"], r1["Rs"]
+            if phi_up1 is None and Rs1 > 0:
+                phi_up1 = r1["RR_uplift"] / Rs1                # φup bình quân theo lớp (Bảng 9/10)
+            warns += r1["warnings"]
+            src = f"tính theo {len(layers)} lớp (như lệnh pile), L = {num(Lp, 0)} mm"
+        else:
+            if a.Rn1 is None or a.RR1 is None:
+                print("THIẾU SỐ LIỆU: cần --Rn1 và --RR1 (kN) hoặc --layer để tính cọc đơn.")
+                sys.exit(2)
+            Rn1, RR1 = a.Rn1 * kN, a.RR1 * kN
+            src = "nhập tay"
+        if a.Rs1_up is not None:
+            Rs1 = a.Rs1_up * kN
+        print(f"Nhóm cọc {'đóng' if a.kind == 'driven' else 'khoan nhồi'} — TCVN 11823-10:2017 "
+              f"Điều 7.2.3, 7.3.9–7.3.11{', 8.3.6' if a.kind == 'drilled' else ''}")
+        print(f"{a.rows} hàng × {a.cols} cột = {n} cọc; D = {num(a.D, 0)} mm; s = {num(s, 0)}"
+              f"{'' if s_y == s else '/' + num(s_y, 0)} mm (s/D = {sD:.2f}); hình bao B×Y = "
+              f"{num(Bg, 0)}×{num(Yg, 0)} mm")
+        print(f"Cọc đơn ({src}): Rn = {num(Rn1 / kN)} kN, RR = {num(RR1 / kN)} kN")
+        print()
+        verdicts, k = [], 0
+        # --- 2. nén nhóm
+        rows_kind = "mot_hang" if min(a.rows, a.cols) == 1 else "nhieu_hang"
+        rc = pl.group_compression(n, Rn1, RR1, a.soil, sD, kind=a.kind, cap_firm=a.cap_firm,
+                                  surface_soft=not a.surface_stiff,
+                                  R_block=None if a.R_block is None else a.R_block * kN,
+                                  rows=rows_kind, special=a.special)
+        k += 1
+        print(f"{k}. Sức kháng nén nhóm (7.3.9" + ("; 8.3.6, Bảng 23" if a.kind == "drilled" else "") + ")")
+        print(pl.format_report(dict(rc, warnings=[])))
+        warns += rc["warnings"]
+        print(f"   → Rn nhóm = {num(rc['Rn'] / kN)} kN; RR nhóm = {num(rc['RR'] / kN)} kN ({rc['governs']})")
+        print()
+        if a.Pu is not None:
+            r = pl.group_check(a.Pu * kN, rc["RR"], "nén")
+            _print_steps("   Kiểm nén nhóm", r)
+            verdicts.append(r["ket_luan"])
+        # --- 3. nhổ nhóm
+        if a.Pu_up is not None or a.Su is not None or a.W_block is not None:
+            if Rs1 is None or phi_up1 is None:
+                print("THIẾU SỐ LIỆU: nhổ nhóm cần --layer, hoặc --Rs1-up (kN) và --phi-up.")
+                sys.exit(2)
+            X, Y = (a.X if a.X is not None else Bg), (a.Y if a.Y is not None else Yg)
+            Z = a.Z if a.Z is not None else Lp
+            if a.soil == "dinh" and (Z is None or a.Su is None or a.Wg is None):
+                print("THIẾU SỐ LIỆU: nhổ nhóm trong sét (pt 75) cần --Su, --Wg và --Z (hoặc --layer).")
+                sys.exit(2)
+            if a.soil == "roi" and a.W_block is None:
+                print("THIẾU SỐ LIỆU: nhổ nhóm trong đất rời cần --W-block (kN, nêm 4:1 Hình 32).")
+                sys.exit(2)
+            ru = pl.group_uplift(n, Rs1, phi_up1, kind=a.kind, soil=a.soil, X=X, Y=Y, Z=Z, su=a.Su,
+                                 Wg=None if a.Wg is None else a.Wg * kN,
+                                 W_block=None if a.W_block is None else a.W_block * kN)
+            k += 1
+            print(f"{k}. Sức kháng nhổ nhóm (7.3.11, pt 74–75)")
+            print(pl.format_report(dict(ru, warnings=[])))
+            warns += ru["warnings"]
+            print(f"   → RR nhổ nhóm = {num(ru['RR'] / kN)} kN ({ru['governs']})")
+            print()
+            if a.Pu_up is not None:
+                r = pl.group_check(a.Pu_up * kN, ru["RR"], "nhổ")
+                _print_steps("   Kiểm nhổ nhóm", r)
+                verdicts.append(r["ket_luan"])
+        # --- 4. lún nhóm — móng tương đương
+        if a.Q is not None:
+            Db = a.Db if a.Db is not None else (Lp - a.z_bear if Lp is not None else None)
+            if Db is None:
+                print("THIẾU SỐ LIỆU: lún nhóm cần --Db (mm) hoặc --layer.")
+                sys.exit(2)
+            sp = 0.0 if a.no_upper_spread else None
+            done = False
+            if a.N160 is not None or a.qc is not None:
+                r = pl.group_settlement_sand(a.Q * kN, Bg, Yg, Db, a.case, a.z_bear, N160=a.N160, qc=a.qc,
+                                             S_allow=a.S_allow, spread_above=sp)
+                k += 1
+                _print_steps(f"{k}. Lún nhóm trong đất rời — móng tương đương, pt {'52' if a.N160 is not None else '53'}, 54", r)
+                warns += r["canh_bao"]; verdicts.append(r["ket_luan"]); done = True
+            if a.Es is not None or a.settle_layer:
+                sl = [pl.parse_layer(x) for x in (a.settle_layer or [])]
+                r = pl.group_settlement_footing(a.Q * kN, Bg, Yg, Db, a.case, a.z_bear, Es=a.Es, nu=a.nu,
+                                                rigid=not a.flexible, layers=sl, S_allow=a.S_allow,
+                                                spread_above=sp)
+                k += 1
+                _print_steps(f"{k}. Lún nhóm — phương pháp móng nông trên móng tương đương (7.2.3.2; pt 9–18)", r)
+                print(f"   Se = {num(r['Se'])} mm; Sc = {num(r['Sc'])} mm; St = {num(r['St'])} mm")
+                print()
+                warns += r["canh_bao"]; verdicts.append(r["ket_luan"]); done = True
+            if not done:
+                print("THIẾU SỐ LIỆU: lún nhóm cần --N160/--qc (pt 52/53) hoặc --Es/--settle-layer.")
+                sys.exit(2)
+    except ValueError as err:
+        print(f"NGOÀI PHẠM VI / THIẾU: {err}")
+        sys.exit(2)
+    print("Không tính phân phối tải lên từng cọc (P/n ± M·x/Σx²): Phần 10 không có — 7.1.6.1 tr.65 dẫn Phần 4.")
+    for w in dict.fromkeys(warns):
+        print(f"⚠ {w}")
+    v = [x for x in verdicts if x]
+    if v:
+        print(f"KẾT LUẬN: {'ĐẠT' if all(x == 'Đạt' for x in v) else 'KHÔNG ĐẠT'}")
+    print("Cần kỹ sư kiểm chứng trước khi đưa vào hồ sơ.")
+
+
+def cmd_mse_wall(a):
+    import mse_wall as msw
+    g = msw.G
+    reinf = "geogrid" if a.reinf == "geosynthetic" else a.reinf
+    mm = lambda x: None if x is None else x * 1e3                      # m -> mm
+    rho = lambda x, d: d if x is None else x * 1e3 / g                 # kN/m³ -> kg/m³
+    levels = None
+    if a.levels:
+        try:
+            levels = [float(s) * 1e3 for s in a.levels.replace(";", ",").split(",") if s.strip()]
+        except ValueError:
+            print("LỖI: --levels là danh sách độ sâu (m) cách nhau bởi dấu phẩy, ví dụ 0.375,1.125,1.875")
+            sys.exit(2)
+    elif a.Sv is None:
+        print("THIẾU SỐ LIỆU: cần --Sv hoặc --levels.")
+        sys.exit(2)
+    try:
+        r = msw.mse_wall(
+            H=mm(a.H), L=mm(a.L), reinf=reinf, phi_r=a.phi_r, rho_r=rho(a.gamma_r, 1925.0),
+            Sv=mm(a.Sv), levels=levels, z1=mm(a.z1),
+            phi_f=a.phi_f, rho_f=None if a.gamma_f is None else rho(a.gamma_f, None),
+            qs=(a.qs or 0.0) * 1e-3, heq=mm(a.heq) or 0.0, ls_auto=a.ls_auto,             # kPa -> MPa
+            b=a.b, Sh=mm(a.Sh), En=a.t, D=a.D, n_bars=a.n_bars, Fy=a.Fy, t=a.t_cross, St=a.St, Cu=a.Cu,
+            smooth=a.smooth, design_life=a.design_life, zinc_t=a.zinc,
+            Tult=a.Tult, RF=a.RF, RF_ID=a.RF_ID, RF_CR=a.RF_CR, RF_D=a.RF_D, CR_cr=a.CR_cr,
+            temporary=a.temporary, Rc=a.Rc,
+            ground=a.ground, qR=a.qR, qn=a.qn, c=a.c, phi_found=a.phi, rho_found=rho(a.gamma_found, None),
+            Dw=mm(a.Dw), Su=a.Su, rho_int=a.rho_int, continuous=True if a.continuous else None,
+            embed=mm(a.embed), embed_case=a.embed_case, scour=mm(a.scour) or 0.0, flexible=a.flexible,
+            A=a.A, gamma_eq=a.gamma_eq, g=g)
+    except ValueError as ex:
+        print(f"LỖI: {ex}")
+        sys.exit(2)
+    print("Tường chắn đất có cốt (MSE) — TCVN 11823-11:2017 Điều 10 (tr.29–69), 1 m dài.")
+    print(f"H = {a.H:g} m, L = {a.L:g} m, cốt: {msw.REINF_NAME[reinf]}, {len(r['levels'])} lớp, "
+          f"φr = {a.phi_r:g}°, φf = {a.phi_f if a.phi_f is not None else 30:g}°")
+    print("Đơn vị trong các bước: lực N/mm (= kN/m), ứng suất MPa, chiều dài mm.")
+    print()
+    if r["buoc"]:
+        _print_steps("0. Hệ số chung", {"buoc": r["buoc"], "ket_luan": None})
+    _print_steps("1. Kích thước tối thiểu (10.2)", r["kich_thuoc"])
+    if r["suc_khang_cot"]:
+        _print_steps("2. Sức kháng kéo dài hạn của cốt (10.6.4.2–10.6.4.3)", r["suc_khang_cot"])
+    ext = r["ngoai"]
+    _print_steps("3. Ổn định ngoài — lực danh định (Hình 6)", {"buoc": ext["luc"]["buoc"], "ket_luan": None})
+    i = 4
+    for name, t in ext["to_hop"].items():
+        steps = t["buoc"] + t["lech_tam"]["buoc"] + t["ep_nen"]["buoc"] + t["truot"]["buoc"]
+        _print_steps(f"{i}. Ổn định ngoài — {name}", {"buoc": steps, "ket_luan": t["ket_luan"]})
+        i += 1
+    ins = r["trong"]
+    _print_steps(f"{i}. Ổn định trong (10.6) — hệ số chung", {"buoc": ins["buoc"], "ket_luan": None})
+    print("   z(m)   Sv(m)  kr      σv(MPa)  Tmax(kN/m)  La(m)  Le(m)  Le cần(m)  φTalRc(kN/m)  KL")
+    for l in ins["lop"]:
+        rr = f"{l['R_rupture']:12.2f}" if "R_rupture" in l else "           —"
+        print(f"   {l['z'] / 1e3:5.3f}  {l['Sv'] / 1e3:5.3f}  {l['kr']:.4f}  {l['sigma_v']:.5f}  {l['Tmax']:10.2f}"
+              f"  {l['La'] / 1e3:5.2f}  {l['Le'] / 1e3:5.2f}  {l['Le_req'] / 1e3:9.2f}  {rr}  {l['ket_luan']}")
+    worst = max(ins["lop"], key=lambda l: l["util"])
+    print()
+    _print_steps(f"   Chi tiết lớp bất lợi nhất z = {worst['z'] / 1e3:.3f} m (hệ số sử dụng {worst['util']:.2f})",
+                 {"buoc": worst["buoc"], "ket_luan": worst["ket_luan"]})
+    if "dong_dat" in ins:
+        _print_steps(f"{i + 1}. Ổn định trong — động đất (10.7.2)", {"buoc": ins["dong_dat"]["buoc"], "ket_luan": None})
+        print("   z(m)   Tmd(kN/m)  Ttotal(kN/m)  sử dụng  KL")
+        for l in ins["lop"]:
+            print(f"   {l['z'] / 1e3:5.3f}  {l['Tmd']:9.2f}  {l['Ttotal']:12.2f}  {l['util_eq']:7.2f}  {l['ket_luan_eq']}")
+        we = max(ins["lop"], key=lambda l: l["util_eq"])
+        print()
+        _print_steps(f"   Chi tiết lớp bất lợi nhất (động đất) z = {we['z'] / 1e3:.3f} m",
+                     {"buoc": we["buoc_eq"], "ket_luan": we["ket_luan_eq"]})
+    print("Tóm tắt ổn định ngoài (V, H kN/m; e m; σ, qR MPa):")
+    for name, t in ext["to_hop"].items():
+        ep_, tr = t["ep_nen"], t["truot"]
+        sig = f"σ = {ep_['sigma']:.4f}" + (f" / qR = {ep_['qR']:.4f}" if ep_.get("qR") is not None else "")
+        rr = f"H = {t['H']:.1f} / RR = {tr['RR']:.1f}" if tr.get("RR") is not None else "trượt: chưa kiểm"
+        print(f"   {name:12s} V = {t['V']:.1f}  e = {t['e'] / 1e3:.3f} / {t['lech_tam']['limit'] / 1e3:.3f}"
+              f"  {sig}  {rr}  → {t['ket_luan'] or '—'}")
+    print(f"Kích thước: {r['kich_thuoc']['ket_luan'] or '—'}; ổn định ngoài: {ext['ket_luan'] or '—'}; "
+          f"ổn định trong: {ins['ket_luan'] or '—'}")
+    print(f"KẾT LUẬN CHUNG: {(r['ket_luan'] or 'chưa đủ số liệu').upper()}")
+    print()
+    for w in r["canh_bao"]:
+        print(f"⚠ {w}")
+
+
+def cmd_culvert(a):
+    import culvert as cu
+    H = a.H_fill * 1e3                                              # m -> mm
+    rho = 1900.0 if a.gamma_s is None else a.gamma_s * 1e3 / cu.G   # kN/m³ -> kg/m³
+    live = a.live == "HL93"
+    kw = dict(live=live, eta_EV=a.eta_EV, eta_LL=a.eta_LL, direction=a.traffic,
+              vehicle=a.vehicle, m=a.m_lane)
+    S = a.D if a.D is not None else a.span
+    print(f"Kết cấu vùi — TCVN 11823-12:2017 / 11823-3:2017 Điều 6.1.2.6. Loại: {a.type}, "
+          f"H = {a.H_fill:g} m, γs = {rho * cu.G / 1e3:.2f} kN/m³ ({rho:.0f} kg/m³), "
+          f"hoạt tải: {'HL-93' if live else 'không'}")
+    print()
+    try:
+        if a.type in ("metal", "spiral-steel", "spiral-al", "plate", "longspan"):
+            miss = [n for n, v in (("--D/--span", S), ("--A", a.A), ("--Fy", a.Fy), ("--Fu", a.Fu)) if v is None]
+            if miss:
+                print("THIẾU SỐ LIỆU: " + ", ".join(miss))
+                sys.exit(2)
+            r = cu.metal_pipe(S, H, rho, a.A, a.Fy, a.Fu, a.E or 200000.0, r=a.r, I=a.I, kind=a.type,
+                              RT=a.RT, k=a.k, seam_Rn=a.seam, ff_key=a.corr, ff_limit=a.FF_limit, **kw)
+            _print_steps("Ống kim loại gợn sóng / bản mỏng — Điều 7 (tr.23–25), TTGH cường độ I", r)
+            print(f"   TL = {r['TL']:.2f} N/mm; A cần (chảy) = {r['A_req']:.3f} mm²/mm")
+        elif a.type == "plastic":
+            miss = [n for n, v in (("--D", a.D), ("--A", a.A), ("--I", a.I), ("--pipe", a.pipe),
+                                   ("--soil", a.soil)) if v is None]
+            if miss:
+                print("THIẾU SỐ LIỆU: " + ", ".join(miss))
+                sys.exit(2)
+            r = cu.plastic_pipe(a.D, H, rho, a.A, a.I, a.pipe, a.soil, Aeff=a.Aeff, Do=a.Do, ID=a.ID,
+                                c=a.c, backfill=a.backfill, life=a.life,
+                                Hs_water=(a.Hs_water or 0.0) * 1e3, hw=(a.hw or 0.0) * 1e3, **kw)
+            _print_steps("Ống nhựa nhiệt dẻo — Điều 12.3 (tr.61–70), TTGH cường độ I", r)
+            print(f"   PF = {r['PF']:.4f} MPa; TL = {r['TL']:.2f} N/mm")
+        else:  # box | rcpipe — chỉ tải trọng
+            Bc = a.Bc if a.Bc is not None else S
+            if Bc is None:
+                print("THIẾU SỐ LIỆU: --Bc (bề rộng ngoài, mm)")
+                sys.exit(2)
+            r = cu.rigid_loads(a.type, H, Bc, rho, span=a.span, rise=a.rise, install=a.install,
+                               compacted=not a.loose, Bd=a.Bd,
+                               Kmu=(cu.KMU[a.Kmu] if a.Kmu in cu.KMU else
+                                    (float(a.Kmu) if a.Kmu else None)),
+                               install_type=a.install_type, Di=a.D, **kw)
+            ten = "Cống hộp BTCT — Điều 11.2" if a.type == "box" else "Ống BTCT đúc sẵn — Điều 10.2"
+            _print_steps(f"{ten}: tải trọng (không thiết kế kết cấu)", r)
+            print(f"   WE = {r['WE']:.2f} N/mm; áp lực đất = {r['p_earth'] * 1e3:.2f} kPa; "
+                  f"hoạt tải P_L = {r['PL_live'] * 1e3:.2f} kPa; áp lực đứng có hệ số = {r['p_u'] * 1e3:.2f} kPa")
+    except ValueError as e:
+        print(f"LỖI SỐ LIỆU: {e}")
+        sys.exit(2)
+    print()
+    for w in dict.fromkeys(r["canh_bao"]):
+        print(f"⚠ {w}")
+
+
 def cmd_combine(a):
     r = combine(a.limit_state, a.dc, a.dw, a.truck, a.lane, a.m, a.eta, a.use_min, a.deck_joint)
     S, unit = a.symbol, a.unit
@@ -1868,6 +2144,172 @@ def main(argv=None):
     wp.add_argument("--kh", type=float, default=0.0, help="hệ số gia tốc ngang cho lực quán tính tường + đất gót")
     wp.add_argument("--gamma-eq", type=float, default=0.0, help="γEQ cho LL/LS ở Đặc biệt I (0–1)")
     wp.set_defaults(func=cmd_wall_stability)
+
+    pg = sub.add_parser("pile-group", help="Nhóm cọc — Phần 10, Điều 7.3.9–7.3.11, 8.3.6 (nén, nhổ) "
+                                            "và 7.2.3 (lún móng tương đương, pt 52–54)")
+    pg.add_argument("--kind", choices=["driven", "drilled"], required=True)
+    pg.add_argument("--rows", type=int, required=True, help="số hàng cọc (phương Y)")
+    pg.add_argument("--cols", type=int, required=True, help="số cọc mỗi hàng (phương B)")
+    pg.add_argument("--D", type=float, required=True, help="đường kính / cạnh cọc (mm)")
+    pg.add_argument("--s", type=float, help="khoảng cách tim–tim theo phương cột (mm)")
+    pg.add_argument("--s-y", type=float, help="khoảng cách tim–tim giữa các hàng (mm), mặc định = s")
+    pg.add_argument("--sD", type=float, help="s/D thay cho --s")
+    pg.add_argument("--Bg", type=float, help="ghi đè bề rộng hình bao nhóm (mm)")
+    pg.add_argument("--Yg", type=float, help="ghi đè chiều dài hình bao nhóm (mm)")
+    pg.add_argument("--soil", choices=["dinh", "roi"], required=True, help="đất dính (sét) / đất rời")
+    # cọc đơn: nhập hoặc tính như lệnh pile
+    pg.add_argument("--Rn1", type=float, help="sức kháng danh định cọc đơn (kN)")
+    pg.add_argument("--RR1", type=float, help="sức kháng tính toán cọc đơn φ·Rn (kN)")
+    pg.add_argument("--layer", action="append",
+                    help="như lệnh pile: 'h=… type=dinh|roi|da g=…' (mm, kN/m³, MPa) → tính cọc đơn trước")
+    pg.add_argument("--tip", help="như lệnh pile: ghi đè dữ liệu mũi")
+    pg.add_argument("--shape", choices=["tron", "vuong"], default="tron")
+    pg.add_argument("--non-displacement", action="store_true")
+    pg.add_argument("--omega", type=float, default=0.0)
+    pg.add_argument("--Ksc", type=float)
+    pg.add_argument("--sigma0", type=float, default=0.0, help="σ'v tại đỉnh lớp 1 (MPa)")
+    pg.add_argument("--fc", type=float, help="cọc khoan: f'c (MPa)")
+    # nén nhóm
+    pg.add_argument("--cap-firm", action="store_true", help="bệ tiếp xúc chắc với đất (7.3.9: η = 1)")
+    pg.add_argument("--surface-stiff", action="store_true", help="đất mặt cứng (7.3.9: η = 1)")
+    pg.add_argument("--special", action="store_true", help="Bảng 23: điều kiện đặc biệt (η = 1 khi s ≥ 2D)")
+    pg.add_argument("--R-block", type=float, help="sét: Rn móng khối quy ước (kN), tự tính theo Điều 6")
+    pg.add_argument("--Pu", type=float, help="lực nén tính toán lên nhóm (kN)")
+    # nhổ nhóm
+    pg.add_argument("--Pu-up", type=float, help="lực nhổ tính toán lên nhóm (kN)")
+    pg.add_argument("--Rs1-up", type=float, help="Rs ma sát cọc đơn dùng cho nhổ (kN), nếu không có --layer")
+    pg.add_argument("--phi-up", type=float, help="φup cọc đơn (Bảng 9/10); mặc định bình quân từ --layer")
+    pg.add_argument("--X", type=float, help="pt 75: bề rộng khối (mm), mặc định Bg")
+    pg.add_argument("--Y", type=float, help="pt 75: chiều dài khối (mm), mặc định Yg")
+    pg.add_argument("--Z", type=float, help="pt 75: chiều sâu khối (mm), mặc định chiều dài cọc")
+    pg.add_argument("--Su", type=float, help="pt 75: Su trung bình dọc khối (MPa)")
+    pg.add_argument("--Wg", type=float, help="pt 75: trọng lượng khối đất + cọc + bệ (kN)")
+    pg.add_argument("--W-block", type=float, help="đất rời: trọng lượng nêm 4:1 Hình 32, đã trừ đẩy nổi (kN)")
+    # lún nhóm — móng tương đương
+    pg.add_argument("--Q", type=float, help="tĩnh tải thường xuyên tại đỉnh nhóm, không gồm cọc + đất giữa cọc (kN)")
+    pg.add_argument("--case", choices=["a", "b", "c", "d", "16"], default="d",
+                    help="sơ đồ Hình 15a–d / Hình 16 (mặc định d: 2/3·Db, lan 1H:4V)")
+    pg.add_argument("--Db", type=float, help="chiều sâu cọc ngập trong lớp chịu lực (mm); mặc định L − z_bear")
+    pg.add_argument("--z-bear", type=float, default=0.0, help="độ sâu đỉnh lớp chịu lực dưới đáy bệ (mm)")
+    pg.add_argument("--no-upper-spread", action="store_true", help="bỏ lan 1H:4V phía trên móng tương đương")
+    pg.add_argument("--N160", type=float, help="pt 52: N160 trung bình trong chiều sâu B dưới móng tương đương")
+    pg.add_argument("--qc", type=float, help="pt 53: qc trung bình (MPa)")
+    pg.add_argument("--Es", type=float, help="lún đàn hồi pt 10 trên móng tương đương (MPa)")
+    pg.add_argument("--nu", type=float, default=0.3)
+    pg.add_argument("--flexible", action="store_true", help="βz cột mềm Bảng 13 (mặc định bệ cứng)")
+    pg.add_argument("--settle-layer", action="append",
+                    help="lớp dưới móng tương đương: 'h=… type=set s0=… e0=… Cc=… Cr=… sp=…' hoặc "
+                         "'h=… type=hough Cp=… s0=…' (mm, MPa); z=… độ sâu đỉnh lớp nếu không liền")
+    pg.add_argument("--S-allow", type=float, help="lún cho phép (mm)")
+    pg.set_defaults(func=cmd_pile_group)
+
+    mp = sub.add_parser("mse-wall",
+                        help="Tường chắn đất có cốt (MSE) — Phần 11 Điều 10: kích thước, ổn định ngoài, ổn định trong")
+    mp.add_argument("--H", type=float, required=True, help="chiều cao tường tính từ đỉnh bệ (m)")
+    mp.add_argument("--L", type=float, required=True, help="chiều dài cốt (m), ≥ 0,7H (10.2.1)")
+    mp.add_argument("--reinf", choices=["strip", "grid", "geogrid", "geotextile", "geosynthetic"], required=True,
+                    help="loại cốt: dải thép | lưới thép | lưới địa kỹ thuật | vải địa kỹ thuật (geosynthetic = geogrid)")
+    mp.add_argument("--Sv", type=float, help="khoảng cách đứng các lớp cốt đều (m); lớp đầu tại Sv/2")
+    mp.add_argument("--z1", type=float, help="độ sâu lớp cốt trên cùng (m), dùng với --Sv")
+    mp.add_argument("--levels", help="danh sách độ sâu lớp cốt từ đỉnh tường (m), cách nhau dấu phẩy")
+    mp.add_argument("--phi-r", type=float, required=True, help="góc ma sát đất đắp có cốt (độ), ≤ 40, > 34 cần thí nghiệm")
+    mp.add_argument("--gamma-r", type=float, help="trọng lượng riêng đất có cốt (kN/m³); mặc định ρ = 1925 kg/m³")
+    mp.add_argument("--phi-f", type=float, help="góc ma sát đất đắp sau khối cốt (độ); mặc định 30°")
+    mp.add_argument("--gamma-f", type=float, help="trọng lượng riêng đất đắp sau (kN/m³); mặc định = --gamma-r")
+    mp.add_argument("--qs", type=float, help="tĩnh tải chất thêm rải đều (kPa)")
+    mp.add_argument("--heq", type=float, help="chiều cao đất tương đương hoạt tải (m), ≥ 0,6 m (10.10.2)")
+    mp.add_argument("--ls-auto", action="store_true", help="heq = max(Bảng 22 Phần 3; 0,6 m)")
+    mp.add_argument("--b", type=float, help="bề rộng dải thép / bề rộng lưới thép (mm)")
+    mp.add_argument("--t", type=float, help="chiều dày danh định dải thép En (mm)")
+    mp.add_argument("--Sh", type=float, help="khoảng cách ngang giữa các cốt thép (m) → Rc = b/Sh")
+    mp.add_argument("--D", type=float, help="đường kính thanh dọc lưới thép (mm)")
+    mp.add_argument("--n-bars", type=int, help="số thanh dọc của một lưới thép")
+    mp.add_argument("--t-cross", type=float, help="chiều dày (đường kính) thanh ngang lưới thép (mm) — F* Hình 11")
+    mp.add_argument("--St", type=float, help="khoảng cách thanh ngang lưới thép (mm) — F* Hình 11")
+    mp.add_argument("--Fy", type=float, help="giới hạn chảy cốt thép (MPa)")
+    mp.add_argument("--Cu", type=float, help="hệ số đồng nhất Cu của đất đắp (dải có gờ); mặc định 4,0")
+    mp.add_argument("--smooth", action="store_true", help="dải thép trơn (F* = 0,4)")
+    mp.add_argument("--design-life", type=float, default=100, help="tuổi thọ thiết kế (năm), mặc định 100 (5.1)")
+    mp.add_argument("--zinc", type=float, default=0.086, help="chiều dày lớp mạ kẽm (mm), tối thiểu 0,086")
+    mp.add_argument("--Tult", type=float, help="cường độ kéo giới hạn MARV cốt địa kỹ thuật (kN/m)")
+    mp.add_argument("--RF", type=float, help="hệ số chiết giảm tổng RF; bỏ trống thì Bảng 4 (7,0 / 3,5)")
+    mp.add_argument("--RF-ID", type=float, help="RF hư hại lắp đặt")
+    mp.add_argument("--RF-CR", type=float, help="RF từ biến")
+    mp.add_argument("--RF-D", type=float, help="RF hóa học, sinh học")
+    mp.add_argument("--CR-cr", type=float, help="hệ số chiết giảm cường độ liên kết theo thời gian (pt 16)")
+    mp.add_argument("--temporary", action="store_true", help="tường tạm thời (RF mặc định 3,5)")
+    mp.add_argument("--Rc", type=float, help="tỷ lệ phủ của cốt; mặc định b/Sh (thép) hoặc 1 (địa kỹ thuật)")
+    mp.add_argument("--ground", choices=["soil", "rock"], default="soil")
+    mp.add_argument("--qR", type=float, help="sức kháng ép tính toán (MPa, đã nhân φ)")
+    mp.add_argument("--qn", type=float, help="sức kháng ép danh định (MPa) → qR = 0,65·qn (Bảng 1)")
+    mp.add_argument("--c", type=float, help="lực dính đất nền (MPa) — tính qn qua footing (pt 28)")
+    mp.add_argument("--phi", type=float, help="góc ma sát đất nền (độ): trượt và qn; mặc định 30° cho trượt")
+    mp.add_argument("--gamma-found", type=float, help="trọng lượng riêng đất nền (kN/m³); mặc định = --gamma-r")
+    mp.add_argument("--Dw", type=float, help="độ sâu mực nước ngầm (m)")
+    mp.add_argument("--Su", type=float, help="cường độ kháng cắt không thoát nước nền (MPa) — trượt trên sét")
+    mp.add_argument("--rho-int", type=float, help="góc ma sát tương tác đất–cốt ρ (độ), cốt liên tục")
+    mp.add_argument("--continuous", action="store_true", help="coi lưới thép là cốt liên tục khi kiểm trượt")
+    mp.add_argument("--embed", type=float, help="độ chôn tấm mặt tường (m) — cũng là Df cho ép nền")
+    mp.add_argument("--embed-case", choices=["flat", "slope", "scour", "river"], default="flat",
+                    help="điều kiện độ chôn 10.2.2: flat 300 mm, slope/scour 600 mm, river = xói + 600 mm")
+    mp.add_argument("--scour", type=float, help="chiều sâu xói (m) khi --embed-case river")
+    mp.add_argument("--flexible", action="store_true", help="mặt tường mềm: Sv ≤ 600 mm (10.2.3.2)")
+    mp.add_argument("--A", type=float, help="hệ số gia tốc động đất → thêm Đặc biệt I (pt 18–31)")
+    mp.add_argument("--gamma-eq", type=float, default=0.0, help="γEQ cho hoạt tải chất thêm ở Đặc biệt I (0–1)")
+    mp.set_defaults(func=cmd_mse_wall)
+
+    cu_p = sub.add_parser("culvert", help="Kết cấu vùi — Phần 12: tải đất (Fe/Ft), hoạt tải qua đất, "
+                                          "ống kim loại gợn sóng (TL, oằn, FF), ống nhựa, tải cống hộp/ống BTCT")
+    cu_p.add_argument("--type", required=True,
+                      choices=["metal", "spiral-steel", "spiral-al", "plate", "longspan", "plastic", "box", "rcpipe"],
+                      help="metal: ống KL gợn sóng; spiral-*: ống dải xoắn; plate: bản mỏng; longspan: Điều 8; "
+                           "plastic: Điều 12; box/rcpipe: chỉ tải (Điều 11.2 / 10.2)")
+    cu_p.add_argument("--D", type=float, help="đường kính/khẩu độ S (mm); ống nhựa: đường kính tim vách")
+    cu_p.add_argument("--span", type=float, help="nhịp (mm) — thay --D cho vòm/hộp")
+    cu_p.add_argument("--rise", type=float, help="chiều cao ngoài B'c (mm), ống BTCT — lớp phủ Bảng 4")
+    cu_p.add_argument("--H-fill", type=float, required=True, help="chiều dày đất đắp trên đỉnh (m)")
+    cu_p.add_argument("--gamma-s", type=float, help="trọng lượng riêng đất (kN/m³), mặc định ρ = 1900 kg/m³")
+    cu_p.add_argument("--install", choices=["embankment", "trench"], default="embankment",
+                      help="đắp nền (Fe pt 61) / đào hào (Ft pt 63) — cống hộp BTCT")
+    cu_p.add_argument("--loose", action="store_true", help="không đầm chặt hai bên (Fe ≤ 1,40 thay 1,15)")
+    cu_p.add_argument("--Bc", type=float, help="bề rộng ngoài cống (mm) — hộp/ống BTCT")
+    cu_p.add_argument("--Bd", type=float, help="bề rộng hào (mm) — đào hào")
+    cu_p.add_argument("--Kmu", help="Kμ' Hình 12: granular_min|sand_gravel|saturated_top|clay|saturated_clay hoặc số")
+    cu_p.add_argument("--install-type", type=int, default=1, choices=[1, 2, 3, 4],
+                      help="loại lắp đặt chuẩn ống BTCT (VAF Bảng 16)")
+    cu_p.add_argument("--live", choices=["HL93", "none"], default="none", help="HL93: bật hoạt tải qua đất")
+    cu_p.add_argument("--traffic", choices=["parallel", "perpendicular"], default="parallel",
+                      help="xe chạy song song (6.1.2.6.2) / vuông góc (6.1.2.6.3) với nhịp cống")
+    cu_p.add_argument("--vehicle", choices=["both", "truck", "tandem"], default="both")
+    cu_p.add_argument("--m-lane", type=float, help="hệ số làn m (mặc định 1,20 — một làn)")
+    cu_p.add_argument("--eta-EV", type=float, default=1.0, help="η cho EV (Điều 5.4: không dư)")
+    cu_p.add_argument("--eta-LL", type=float, default=1.0, help="η cho LL")
+    cu_p.add_argument("--A", type=float, help="diện tích vách (mm²/mm)")
+    cu_p.add_argument("--I", type=float, help="mô men quán tính (mm⁴/mm)")
+    cu_p.add_argument("--r", type=float, help="bán kính quán tính gợn sóng (mm)")
+    cu_p.add_argument("--Fy", type=float, help="cường độ chảy (MPa), thép Bảng A9: 228")
+    cu_p.add_argument("--Fu", type=float, help="cường độ kéo (MPa), thép Bảng A9: 310")
+    cu_p.add_argument("--E", type=float, help="mô đun đàn hồi kim loại (MPa), mặc định 200000")
+    cu_p.add_argument("--k", type=float, default=0.22, help="hệ số độ cứng đất (7.2.4: 0,22)")
+    cu_p.add_argument("--RT", type=float, help="bán kính đỉnh (mm) — longspan, S = 2RT (8.3.2)")
+    cu_p.add_argument("--corr", help="mã gợn sóng cho giới hạn FF: Bảng 2 (steel-12.7, al-25.4, steel-plate-pipe…) "
+                                     "hoặc Bảng 3 (spiral-steel-emb-19x19x190…)")
+    cu_p.add_argument("--FF-limit", type=float, help="giới hạn FF nhập tay (mm/N)")
+    cu_p.add_argument("--seam", type=float, help="sức kháng danh định mối nối dọc (N/mm, Bảng A7/A8)")
+    cu_p.add_argument("--pipe", help="ống nhựa Bảng 21: pe-solid-F714|pe-corr-M294|pe-profile-F894-334433C|"
+                                     "pe-profile-F894-335434C|pvc-solid-12454C|pvc-solid-12364C|"
+                                     "pvc-profile-12454C|pvc-profile-12364C")
+    cu_p.add_argument("--soil", help="đất đắp Bảng 22: Sn-100|Sn-95|Sn-90|Sn-85|Si-95|Si-90|Si-85|Cl-95|Cl-90|Cl-85")
+    cu_p.add_argument("--backfill", choices=["gravel-loose", "gravel-dense", "sand-loose", "sand-dense"],
+                      help="Bảng 24 (Df) cho ứng biến kết hợp")
+    cu_p.add_argument("--life", choices=["0", "50", "75"], default="75", help="Fu, E theo tuổi thọ (Bảng 21)")
+    cu_p.add_argument("--Aeff", type=float, help="diện tích hữu hiệu vách (mm²/mm), mặc định = A")
+    cu_p.add_argument("--Do", type=float, help="đường kính ngoài ống nhựa (mm)")
+    cu_p.add_argument("--ID", type=float, help="đường kính trong ống nhựa (mm)")
+    cu_p.add_argument("--c", type=float, help="khoảng cách trục trung hòa – thớ ngoài (mm), pt 81")
+    cu_p.add_argument("--Hs-water", type=float, help="mực nước trên đường chân vòm (m), pt 68")
+    cu_p.add_argument("--hw", type=float, help="mặt nước trên đỉnh ống (m), pt 73")
+    cu_p.set_defaults(func=cmd_culvert)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)

@@ -91,6 +91,7 @@ Các mục 3–7, 12–13 của `phan-11-mo-tru.md` ở trên cũng thuộc tư�
 7. **10.7.2 pt (29), tr.61:** in `S_rs ≥ T_max RF_ID RF_D/(φ R_c)` cho thành phần động; nghi đúng là `S_rt` và `T_md`.
 8. **10.7.2 pt (31), tr.61:** T_total "tính theo Phương trình 26"; T_total được định nghĩa ở pt (27).
 9. **10.7.3 pt (33), tr.62:** vế trái in `S_rs` cho thành phần động; phải là `S_rt`.
+10. **10.6.4.3.2 và Bảng 4, tr.53:** "cả RF_ID và RF_D phải **nhỏ hơn** 1,1" (in hai lần, trong lời văn và trong ô Bảng 4). RF là hệ số chiết giảm ≥ 1, nên nghi thiếu chữ "không" (không nhỏ hơn 1,1). Lệnh `mse-wall` chỉ cảnh báo, không kiểm điều kiện này.
 
 ## `phan-12-btct.md`
 

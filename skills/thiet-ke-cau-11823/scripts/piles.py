@@ -4,6 +4,10 @@ Nguồn (chép theo ảnh trang in, xem references/phan-10-coc.md, phan-10-nen-m
 LOI-IN.md mục phan-10-*):
   - Cọc đóng, phân tích tĩnh: Điều 7.3.8.6 (pt 58–72, tr.76–88); φ theo Bảng 9 (tr.33–34).
   - Nhóm cọc, nhổ: Điều 7.3.9–7.3.11 (pt 73–75, tr.89–91).
+  - Lún nhóm cọc, móng tương đương: Điều 7.2.3.1–7.2.3.2 (pt 52–54, Hình 15–16, tr.66–69, đã soi
+    ảnh) — tái dùng footing.py (pt 9–18, Bảng 13) cho lún đàn hồi / cố kết / Hough. Các hàm lún nhóm
+    trả dict kiểu footing.py ("buoc", "canh_bao", "ket_luan") vì gộp bước của footing.py.
+    Phần 10 KHÔNG có công thức phân phối tải lên từng cọc (7.1.6.1 tr.65 chuyển sang Phần 4) -> không cài.
   - Cọc khoan nhồi: Điều 8.3.5 (pt 82–100, tr.106–111), Bảng 22 (tr.111); φ theo Bảng 10 (tr.36);
     nhóm cọc khoan Điều 8.3.6, Bảng 23 (tr.113); nhổ Điều 8.3.7.
 
@@ -631,6 +635,173 @@ def group_uplift(n, Rs_single, phi_up_single, kind="driven", soil="dinh", X=None
     if kind == "drilled":
         warn.append(W_TABLE12)
     return dict(Rn_sum=Rsum, Rn_block=Rb, Rn=Rn, RR=RR, governs=gov, phi_ug=phi_ug, steps=steps, warnings=warn)
+
+
+# ---------------------------------------------------------------------------
+# Lún nhóm cọc — Điều 7.2.3 (tr.66–69), móng tương đương Hình 15–16 (đã soi ảnh)
+# ---------------------------------------------------------------------------
+EQ_CASES = {
+    "a": "Hình 15a — cọc chống trong sét cứng/cát trên sét mềm: móng tương đương tại mũi cọc (độ sâu D)",
+    "b": "Hình 15b — cọc ma sát trong sét: móng tương đương tại 2/3·Db",
+    "c": "Hình 15c — cọc ma sát trong cát chặt trên các lớp sét: tại 2/3·Db trong lớp cát (hình ghi 8/9D)",
+    "d": "Hình 15d — cọc ma sát + chống mũi trong đất nhiều lớp: tại 2/3·Db",
+    "16": "Hình 16 (Duncan & Buchignani) — lớp yếu trên, lớp tốt dưới: tại 2Db/3 trong lớp tốt",
+}
+EQ_DEPTH_RATIO = 2.0 / 3.0       # Hình 15b–d, Hình 16; D' = 2Db/3 (pt 54)
+SPREAD_ABOVE = 4.0               # 1H:4V từ đỉnh lớp chịu lực tới móng tương đương (Hình 15b–d)
+SPREAD_BELOW = 2.0               # 1H:2V dưới móng tương đương (Hình 15; Hình 16 "1:2")
+GROUP_SPT_COEF = 30.0            # pt 52
+GROUP_CPT_COEF = 24.0            # pt 53
+GROUP_I_COEF, GROUP_I_MIN = 0.125, 0.5    # pt 54
+W_GROUP_FIG = ("Vị trí móng tương đương và độ dốc lan ứng suất (1H:4V trên, 1H:2V dưới) đọc từ Hình 15–16 "
+               "tr.67–68 (đã soi ảnh) — hình không ghi công thức; kỹ sư kiểm tra lại sơ đồ.")
+
+
+def group_plan(rows, cols, D, s, s_y=None):
+    """Kích thước hình bao nhóm cọc (B)(Y) theo chú dẫn Hình 15 (tr.68): mép ngoài cọc biên.
+    cols cọc theo phương B cách s, rows hàng theo phương Y cách s_y (mặc định s). Trả (B, Y) mm, B ≤ Y."""
+    s_y = s if s_y is None else s_y
+    Bx = (cols - 1) * s + D
+    Yy = (rows - 1) * s_y + D
+    return min(Bx, Yy), max(Bx, Yy)
+
+
+def equivalent_footing(Bg, Yg, Db, case="d", z_bear=0.0, Q=None, spread_above=None):
+    """Móng tương đương (7.2.3.1, Hình 15–16). Bg, Yg: hình bao nhóm (mm); Db: chiều sâu cọc ngập trong
+    lớp chịu lực (mm); z_bear: độ sâu đỉnh lớp chịu lực tính từ đáy bệ (mm). Q: tĩnh tải thường xuyên
+    tại đỉnh nhóm (N), không gồm trọng lượng cọc và đất giữa cọc -> q = Q/(B1·Y1) (MPa).
+    spread_above: None -> theo hình (4 cho b, c, d; không lan cho a, 16); 0 -> không lan."""
+    if case not in EQ_CASES:
+        raise ValueError(f"case phải thuộc {list(EQ_CASES)}")
+    from footing import _step as _fstep
+    steps, warn = [], [W_GROUP_FIG]
+    _fstep(steps, "7.2.3.1, Hình 15–16, tr.67–68", EQ_CASES[case])
+    if case == "a":
+        z_eq = _fstep(steps, "Hình 15a, tr.67", f"z = z_đỉnh lớp + Db = {z_bear:g} + {Db:g} (mm, tại mũi cọc)",
+                      z_bear + Db)
+        n_up = 0.0
+    else:
+        z_eq = _fstep(steps, "Hình 15b–d / 16, tr.67–68",
+                      f"z = z_đỉnh lớp + 2Db/3 = {z_bear:g} + 2×{Db:g}/3 (mm)", z_bear + EQ_DEPTH_RATIO * Db)
+        if case == "c":
+            warn.append("Hình 15c ghi \"móng tương đương tại độ sâu 8/9D\" — đúng khi Db = D/3 (2D/3 + 2/9D); "
+                        "script đặt tại 2/3·Db dưới đỉnh lớp cát chặt.")
+        n_up = (SPREAD_ABOVE if case in ("b", "c", "d") else 0.0) if spread_above is None else spread_above
+    if n_up:
+        dz = EQ_DEPTH_RATIO * Db
+        B1 = _fstep(steps, "Hình 15b–d, tr.67", f"lan 1H:{n_up:g}V qua 2Db/3: B1 = B + 2·(2Db/3)/{n_up:g} = "
+                    f"{Bg:g} + 2×{dz:.0f}/{n_up:g} (mm)", Bg + 2 * dz / n_up)
+        Y1 = _fstep(steps, "Hình 15b–d, tr.67", f"Y1 = Y + 2·(2Db/3)/{n_up:g} = {Yg:g} + 2×{dz:.0f}/{n_up:g} (mm)",
+                    Yg + 2 * dz / n_up)
+    else:
+        B1, Y1 = Bg, Yg
+        _fstep(steps, "Hình 15a / 16, tr.67–68", f"không lan phía trên: B1 = B = {Bg:g}, Y1 = Y = {Yg:g} (mm)")
+    _fstep(steps, "7.2.3.1, tr.67", "Không chiết giảm B', L' như móng nông (không xét lệch tâm)")
+    res = {"case": case, "z_eq": z_eq, "B": Bg, "Y": Yg, "B1": B1, "Y1": Y1, "A1": B1 * Y1,
+           "D_eff": EQ_DEPTH_RATIO * Db, "buoc": steps, "canh_bao": warn, "ket_luan": None}
+    if Q is not None:
+        res["q"] = _fstep(steps, "7.2.3.2, tr.68", f"q = Q/(B1·Y1) = {Q / 1e3:g} kN ×1e3/({B1:.0f}×{Y1:.0f}) (MPa)",
+                          Q / (B1 * Y1))
+    return res
+
+
+def stress_below(Q, B1, Y1, z, slope=SPREAD_BELOW):
+    """Δσ (MPa) ở độ sâu z (mm) dưới móng tương đương, lan 1H:2V (Hình 15–16): Q/((B1 + 2z/2)(Y1 + 2z/2))."""
+    w = 2 * z / slope
+    return Q / ((B1 + w) * (Y1 + w))
+
+
+def group_settlement_sand(Q, Bg, Yg, Db, case="b", z_bear=0.0, N160=None, qc=None, S_allow=None,
+                          spread_above=None):
+    """Lún nhóm cọc trong đất rời, pt 52 (SPT) / pt 53 (CPT), I theo pt 54 (7.2.3.2, tr.68–69, đã soi ảnh).
+    ρ = 30·q·I·√B/N160 ; ρ = q·B·I/(24·qc) ; I = 1 − 0,125·D'/B ≥ 0,5, D' = 2Db/3.
+    B = kích thước nhỏ nhất của nhóm cọc (mm); q = Q/diện tích móng tương đương (MPa)."""
+    import footing as fd
+    if (N160 is None) == (qc is None):
+        raise ValueError("pt 52/53: nhập đúng một trong N160 hoặc qc")
+    eq = equivalent_footing(Bg, Yg, Db, case, z_bear, Q, spread_above)
+    steps, warn = list(eq["buoc"]), list(eq["canh_bao"]) + [fd.W_NOTE]
+    if case not in ("b", "16"):
+        warn.append("7.2.3.2 tr.69: pt 52/53 chỉ dùng sự phân bố áp lực như Hình 15b và Hình 16 — "
+                    f"trường hợp '{case}' nằm ngoài điều kiện bản in.")
+    B = min(Bg, Yg)
+    Dp = eq["D_eff"]
+    I_raw = 1 - GROUP_I_COEF * Dp / B
+    I = fd._step(steps, "pt 54, tr.68", f"I = 1 − 0,125·D'/B = 1 − 0,125×{Dp:.0f}/{B:.0f} = {I_raw:.4f} "
+                 f"(≥ 0,5)", max(I_raw, GROUP_I_MIN))
+    q = eq["q"]
+    if N160 is not None:
+        rho = fd._step(steps, "pt 52, tr.68", f"ρ = 30·q·I·√B/N160 = 30×{q:.5f}×{I:.4f}×√{B:.0f}/{N160:g} (mm)",
+                       GROUP_SPT_COEF * q * I * math.sqrt(B) / N160)
+        warn.append("N160 lấy trung bình trên chiều sâu B dưới móng tương đương (7.2.3.2, tr.69).")
+    else:
+        rho = fd._step(steps, "pt 53, tr.68", f"ρ = q·B·I/(24·qc) = {q:.5f}×{B:.0f}×{I:.4f}/(24×{qc:g}) (mm)",
+                       q * B * I / (GROUP_CPT_COEF * qc))
+        warn.append("qc lấy trung bình trên chiều sâu B dưới móng tương đương (7.2.3.2, tr.69).")
+    res = dict(eq, I=I, rho=rho, buoc=steps, canh_bao=warn, ket_luan=None)
+    fd._settle_check(res, rho, S_allow)
+    return res
+
+
+def group_settlement_footing(Q, Bg, Yg, Db, case="d", z_bear=0.0, Es=None, nu=0.3, rigid=True,
+                             layers=None, S_allow=None, spread_above=None):
+    """Lún nhóm cọc theo phương pháp móng nông trên móng tương đương (7.2.3.2, tr.68): tái dùng footing.py.
+    - Es: lún đàn hồi pt 10 (footing.elastic_settlement) với q, B1, Y1, không lệch tâm.
+    - layers: lớp dưới móng tương đương, từ trên xuống, mỗi lớp dict h (mm), type "set" | "hough",
+      s0 = σ'0 giữa lớp (MPa), z = độ sâu đỉnh lớp dưới móng tương đương (mm, mặc định nối tiếp);
+      "set": e0, Cc, Cr, sp (σ'p) [, spc, mu_c] hoặc Cce, Cre -> footing.consolidation_settlement;
+      "hough": Cp (C', Hình 5) -> footing.hough_settlement. Δσ giữa lớp theo lan 1H:2V.
+    Tổng St = Se + ΣSc (pt 9, footing.total_settlement)."""
+    import footing as fd
+    if Es is None and not layers:
+        raise ValueError("cần Es (lún đàn hồi) hoặc layers (cố kết / Hough)")
+    eq = equivalent_footing(Bg, Yg, Db, case, z_bear, Q, spread_above)
+    steps, warn = list(eq["buoc"]), list(eq["canh_bao"])
+    q, B1, Y1 = eq["q"], eq["B1"], eq["Y1"]
+    Se, Sc, parts = 0.0, 0.0, []
+    if Es is not None:
+        r = fd.elastic_settlement(q, B1, Y1, Es, nu, rigid=rigid)
+        steps += r["buoc"]
+        warn += [w for w in r["canh_bao"] if not w.startswith("Chưa so lún")]
+        Se = r["Se"]
+        parts.append(("elastic", r))
+    z = 0.0
+    for i, ly in enumerate(layers or [], 1):
+        h = float(ly["h"])
+        z_top = float(ly.get("z", z))
+        zm = z_top + h / 2
+        ds = fd._step(steps, "Hình 15–16, lan 1H:2V", f"lớp {i} ({ly['type']}): giữa lớp z = {zm:.0f} mm dưới móng "
+                      f"tương đương, Δσ = Q/((B1 + z)(Y1 + z)) (MPa)", stress_below(Q, B1, Y1, zm))
+        s0 = float(ly["s0"])
+        if ly["type"] == "set":
+            kw = dict(e0=ly.get("e0"), Cc=ly.get("Cc"), Cr=ly.get("Cr"), Cc_eps=ly.get("Cce"),
+                      Cr_eps=ly.get("Cre"), sigma_pc=ly.get("spc"), mu_c=float(ly.get("mu_c", 1.0)))
+            r = fd.consolidation_settlement(h, s0, s0 + ds, float(ly.get("sp", s0)), **kw)
+            Sc += r["Sc"]
+        elif ly["type"] == "hough":
+            r = fd.hough_settlement([dict(Hc=h, C_prime=float(ly["Cp"]), sigma0=s0, dsigma=ds)])
+            Se += r["Se"]           # lún tức thời đất rời -> cộng vào Se (pt 9)
+        else:
+            raise ValueError("lớp lún: type phải là 'set' hoặc 'hough'")
+        steps += r["buoc"]
+        warn += [w for w in r["canh_bao"] if not w.startswith("Chưa so lún")]
+        parts.append((ly["type"], r))
+        z = z_top + h
+    tot = fd.total_settlement(Se, Sc, 0.0, S_allow)
+    steps += tot["buoc"]
+    warn += tot["canh_bao"]
+    if Es is not None and layers:
+        warn.append("Cộng lún đàn hồi (Es) với lún các lớp: tránh tính trùng cùng một lớp đất.")
+    return dict(eq, Se=Se, Sc=Sc, St=tot["St"], parts=parts, buoc=steps, canh_bao=list(dict.fromkeys(warn)),
+                ket_luan=tot["ket_luan"])
+
+
+def group_check(Pu, RR, label="nén"):
+    """Kiểm Pu ≤ RR nhóm (N). Trả dict kiểu footing.py."""
+    ok = Pu <= RR + 1e-9
+    steps = [{"nhan": "Phần 10, 7.3.9 / 7.3.11", "noi_dung": f"{label}: Pu = {Pu / 1e3:.1f} kN ≤ RR nhóm = "
+              f"{RR / 1e3:.1f} kN", "gia_tri": Pu / RR if RR else float("inf")}]
+    return {"buoc": steps, "canh_bao": [], "ket_luan": "Đạt" if ok else "Không đạt"}
 
 
 def format_report(r):
