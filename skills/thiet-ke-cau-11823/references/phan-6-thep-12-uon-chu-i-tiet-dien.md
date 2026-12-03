@@ -5,7 +5,7 @@
 > Đợt 12 khóa: Điều 10.1 (tổng quát mặt chữ I chịu uốn, tr.95–98): 10.1.1 mặt cắt liên hợp và ứng suất, 10.1.2 mặt cắt không liên hợp, 10.1.3 mặt cắt lai, 10.1.4 chiều cao bản bụng thay đổi, 10.1.5 độ cứng, 10.1.6 ứng suất bản cánh và mô men (pt 74–77).
 > Đợt 1–11: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-11-ong-cft.md`.
 > Phần tiếp theo: Điều 10.1.6–10.1.10.2 ở `phan-6-thep-13-hieu-ung-oan-ban-bung.md`. Các Điều khác: xem bản đồ Phần 6 ở mục G.
-> Đã soi ảnh: tr.98 (pt 75–77). Pt 74 (tr.96) chép từ text, khớp với ký hiệu đã có.
+> Đã soi ảnh toàn bộ tr.95–98 ngày 2026-12-03. Chỗ bản in đáng ngờ đánh dấu ⚠.
 
 ## A. Ứng suất và trình tự chất tải — Điều 10.1.1 (tr.96–97)
 
@@ -22,11 +22,15 @@ A.2 Ứng suất trong mặt cắt vùng mô men dương (10.1.1.1.2, tr.96):
 - Khi mô men tức thời và dài hạn ngược dấu ở TTGH cường độ: mỗi mô men dùng mặt cắt liên hợp tương ứng, nếu ứng suất thực trong bản bê tông do tổng mô men danh định là nén.
 - Ứng suất trong mặt cắt thép: theo Điều 10.1.1.1.3. Ứng suất trong bản bê tông: theo Điều 10.1.1.1.4.
 
-Tỷ số mô đun đàn hồi, pt (74), đã soi ảnh tr.96:
+Tỷ số mô đun đàn hồi, pt (74) (tr.96):
+
+`n = Ee / Ec` (nguyên văn bản in, pt 74)
+
+Trong đó: Ec là mô đun đàn hồi của bê tông theo Điều 4.2.4 Phần 5 (MPa).
+
+⚠ Bản in ghi tử số là **Ee** và không định nghĩa Ee. Theo ngữ cảnh (tỷ số mô đun thép/bê tông để tính đổi bản bê tông), hiểu là Es = mô đun đàn hồi của thép (Điều 4.1, 200 000 MPa). Dùng:
 
 `n = Es / Ec` (pt 74)
-
-Trong đó: Ec là mô đun đàn hồi của bê tông theo Điều 4.2.4 Phần 5 (MPa). Tử số là mô đun đàn hồi của thép (Es, bản in không định nghĩa riêng).
 
 A.3 Ứng suất trong mặt cắt vùng mô men âm (10.1.1.1.3, tr.96–97):
 - Mặt cắt liên hợp cho cả mô men dài hạn và ngắn hạn gồm mặt cắt thép và cốt thép dọc trong phạm vi bề rộng có hiệu của bản bê tông, trừ các ngoại lệ ở Điều 6.1.2.1, 10.1.1.1.4 hoặc 10.4.2.1.

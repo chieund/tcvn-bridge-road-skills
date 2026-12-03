@@ -50,8 +50,8 @@ Lệnh:
                Điều 7.2.3, 7.3.9–7.3.11, 8.3.6
   mse-wall     Tường MSE: kích thước, ổn định ngoài, ổn định trong (pt 7–16),
                động đất (pt 18–31) — Phần 11, Điều 10
-  culvert      Cống: tải đất, hoạt tải qua đất, ống kim loại gợn sóng, ống nhựa
-               — Phần 12
+  culvert      Cống: tải đất, hoạt tải qua đất, ống kim loại gợn sóng, ống nhựa;
+               thiết kế ống BTCT (10.4.2) và cống hộp BTCT (11.4) — Phần 12
   railing      Lan can: Bảng 2 TL-1…5, đường chảy tường, cột–dầm, tổ hợp,
                lực xuống bản hẫng — Phần 13, Điều 7.3
   joint        Khe co giãn: ΔT (pt 46, Bảng 24 Phần 3), co ngót/từ biến, độ mở
@@ -1183,6 +1183,31 @@ def cmd_earth_pressure(a):
         else:
             print(f"   P_IR = {rs['P_IR']:.2f} kN/m tại {rs['y_IR'] / 1e3:.3f} m (P_AE đắp dốc: không có pt in)\n")
         warns += rs["canh_bao"]
+    if a.kh is not None:
+        try:
+            rm = ep.pae_mononobe_okabe(a.phi, rho, H, a.kh, a.kv, a.delta, a.beta, a.theta)
+        except ValueError as ex:
+            print(f"LỖI M-O: {ex}")
+            sys.exit(2)
+        _print_steps(f"Động đất — Mononobe–Okabe (NGOÀI BẢN IN), k_h = {a.kh:g}, k_v = {a.kv:g}", rm)
+        print(f"   k_AE = {rm['k_AE']:.4f} (k_a = {rm['k_a']:.4f}, θ_MO = {rm['theta_MO']:.3f}°)")
+        print(f"   P_A   = {rm['P_A']:.2f} kN/m tại {rm['y_A'] / 1e3:.3f} m (H/3, 10.5.1 tr.49)")
+        print(f"   ΔP_AE = {rm['dP_AE']:.2f} kN/m tại {rm['y_dP'] / 1e3:.3f} m (0,6H — giả thiết Seed–Whitman)")
+        print(f"   P_AE  = {rm['P_AE']:.2f} kN/m tại {rm['y'] / 1e3:.3f} m trên đáy tường; "
+              f"P_AE,h = {rm['P_h']:.2f} kN/m, P_AE,v = {rm['P_v']:.2f} kN/m")
+        print(f"   M đáy (P_AE) = {rm['P_AE'] * rm['y'] / 1e3:.2f} kN·m/m\n")
+        warns += rm["canh_bao"]
+        if a.case in ("passive", "all"):
+            try:
+                rpe = ep.kpe_mononobe_okabe(a.phi, a.delta, a.beta, a.theta, a.kh, a.kv)
+                _print_steps("Bị động động đất k_PE — Mononobe–Okabe (NGOÀI BẢN IN)", rpe)
+                print(f"   k_PE = {rpe['k']:.4f}\n")
+                warns += rpe["canh_bao"]
+            except ValueError as ex:
+                warns.append(f"k_PE M-O: {ex}")
+        if a.Dw is not None or a.qs or a.ls:
+            warns.append("M-O chỉ tính đất khô đồng nhất (không gồm nước ngầm, ES, LS); áp lực nước, tải chất thêm "
+                         "khi động đất xét riêng (6.5 Phần 11: γ_EQ áp cho ES).")
     warns.append(ep.W_NOTE)
     for w in dict.fromkeys(warns):
         print(f"⚠ {w}")
@@ -1197,6 +1222,17 @@ def cmd_wall_stability(a):
             sys.exit(2)
         a.ka = ep.ka_coulomb(a.phi_s)["k"]
         print(f"ka = tan²(45° − φ/2) theo pt 25–26 Phần 3 (δ = β = 0, θ = 90°), φ = {a.phi_s:g}°: {a.ka:.4f}")
+    if a.kae is None and a.kh and a.phi_s is not None:
+        try:
+            rm = ep.kae_mononobe_okabe(a.phi_s, kh=a.kh)
+        except ValueError as ex:
+            print(f"LỖI M-O: {ex}")
+            sys.exit(2)
+        a.kae = rm["k"]
+        print(f"kae theo Mononobe–Okabe (NGOÀI BẢN IN; δ = β = 0, lưng đứng, k_v = 0), φ = {a.phi_s:g}°, "
+              f"k_h = {a.kh:g}, θ_MO = {rm['theta_MO']:.3f}°: {a.kae:.4f}")
+        for w in rm["canh_bao"]:
+            print(f"⚠ {w}")
     if a.ls_auto and a.heq is None:
         a.heq = ep.heq_ls(a.H * 1e3, kind="abutment")["heq"] / 1e3
         print(f"heq theo Bảng 22 Phần 3 (tr.76), H = {a.H:g} m: {a.heq:.3f} m")
@@ -1478,8 +1514,65 @@ def cmd_mse_wall(a):
         print(f"⚠ {w}")
 
 
+def _culvert_rc_design(a, cu):
+    """--type rcpipe-design (Điều 10.4.2) / rcbox-design (Điều 11.4): nội lực trên 1 m dài nhập tay."""
+    miss = [n for n, v in (("--Mu", a.Mu), ("--Vu", a.Vu), ("--h", a.h), ("--fc", a.fc), ("--fy", a.fy))
+            if v is None]
+    if a.type == "rcpipe-design" and a.D is None:
+        miss.append("--D (đường kính trong Si, mm)")
+    if a.d is None and (a.cover is None or (a.db is None and a.type == "rcpipe-design")):
+        miss.append("--d hoặc --cover (+ --db)")
+    if miss:
+        print("THIẾU SỐ LIỆU: " + ", ".join(miss))
+        sys.exit(2)
+    Mu, Vu = a.Mu * 1e3, a.Vu                                       # kN·m/m -> N·mm/mm; kN/m = N/mm
+    Nu = a.Nu or 0.0
+    As = None if a.As is None else a.As / 1e3                       # mm²/m -> mm²/mm
+    try:
+        if a.type == "rcpipe-design":
+            print(f"Ống BTCT đúc sẵn — thiết kế trực tiếp TCVN 11823-12:2017 Điều 10.4.2. Si = {a.D:g} mm, "
+                  f"h = {a.h:g} mm, f'c = {a.fc:g} MPa, fy = {a.fy:g} MPa, lồng {a.cage}, mặt {a.face} chịu kéo, "
+                  f"lắp đặt loại {a.install_type}")
+            print(f"Nội lực (nhập tay): Mu = {a.Mu:g} kN·m/m, Nu = {Nu:g} kN/m, Vu = {a.Vu:g} kN/m")
+            print()
+            r = cu.rc_pipe_design(Mu, Nu, Vu, a.h, a.D, a.fc, a.fy, d=a.d, tb=a.cover, db=a.db, As=As,
+                                  cage=a.cage, tension_face=a.face, install_type=a.install_type,
+                                  Ms=None if a.Ms is None else a.Ms * 1e3, Ns=a.Ns, Sl=a.Sl, n_layers=a.n_layers,
+                                  reinf_type=a.C1_type, Fcr_lim=a.Fcr_lim, sv=a.sv, fy_v=a.fy_v, rs=a.rs)
+            _print_steps("Ống BTCT — 10.4.2.4–10.4.2.7 (tr.47–53), TTGH cường độ (nứt: TTGH sử dụng)", r)
+            print(f"   d = {r['d']:.1f} mm; As yêu cầu = {r['As_req'] * 1e3:.0f} mm²/m; As min = {r['As_min'] * 1e3:.0f} "
+                  f"mm²/m; As = {r['As'] * 1e3:.0f} mm²/m; Vr = {r['Vr']:.1f} kN/m"
+                  + (f"; Fcr = {r['Fcr']:.3f}" if r.get("Fcr") is not None else ""))
+        else:
+            d = a.d if a.d is not None else a.h - a.cover - (a.db or 0.0) / 2.0
+            H = None if a.H_fill is None else a.H_fill * 1e3
+            print(f"Cống hộp BTCT {'đúc sẵn' if a.precast else 'đổ tại chỗ'} — TCVN 11823-12:2017 Điều 11.4 → Phần 5. "
+                  f"h = {a.h:g} mm, d = {d:g} mm, f'c = {a.fc:g} MPa, fy = {a.fy:g} MPa, cấu kiện: {a.member}")
+            print(f"Nội lực (nhập tay): Mu = {a.Mu:g} kN·m/m, Vu = {a.Vu:g} kN/m"
+                  + ("" if H is None else f"; đất đắp H = {a.H_fill:g} m"))
+            print()
+            r = cu.rc_box_design(Mu, Vu, a.h, d, a.fc, a.fy, As=As, cast="precast" if a.precast else "cip",
+                                 H_fill=H, member=a.member, single_cell=a.single_cell, support=a.support,
+                                 cover=a.cover, cover_case=a.cover_case, wc_factor=a.wc_factor, steel=a.steel)
+            _print_steps("Cống hộp BTCT — 11.4 (tr.60), uốn 7.3 Phần 5, cắt bản pt 219 Phần 5", r)
+            print(f"   As yêu cầu = {r['As_req'] * 1e3:.0f} mm²/m; As min = {r['As_min'] * 1e3:.0f} mm²/m; "
+                  f"As = {r['As'] * 1e3:.0f} mm²/m; Mr = {r['Mr'] / 1e3:.1f} kN·m/m"
+                  + (f"; Vr = {r['Vr']:.1f} kN/m" if "Vr" in r else ""))
+    except ValueError as e:
+        print(f"LỖI SỐ LIỆU: {e}")
+        sys.exit(2)
+    print()
+    for w in dict.fromkeys(r["canh_bao"]):
+        print(f"⚠ {w}")
+
+
 def cmd_culvert(a):
     import culvert as cu
+    if a.type in ("rcpipe-design", "rcbox-design"):
+        return _culvert_rc_design(a, cu)
+    if a.H_fill is None:
+        print("THIẾU SỐ LIỆU: --H-fill (m)")
+        sys.exit(2)
     H = a.H_fill * 1e3                                              # m -> mm
     rho = 1900.0 if a.gamma_s is None else a.gamma_s * 1e3 / cu.G   # kN/m³ -> kg/m³
     live = a.live == "HL93"
@@ -2224,6 +2317,9 @@ def main(argv=None):
     eap.add_argument("--aep-Hn1", type=float, help="AEP nhiều tầng neo: đáy hố đào tới tầng neo dưới cùng (m)")
     eap.add_argument("--A", type=float, help="hệ số gia tốc A → động đất MSE giản lược (P11 pt 18–24)")
     eap.add_argument("--gamma-EQ", type=float, default=1.0, help="γ_EQ trong pt 19–24")
+    eap.add_argument("--kh", type=float,
+                     help="hệ số gia tốc ngang động đất k_h (nhập tay) → Mononobe–Okabe (NGOÀI BẢN IN): k_AE, P_AE, ΔP_AE")
+    eap.add_argument("--kv", type=float, default=0.0, help="hệ số gia tốc đứng k_v cho M-O (dương = hướng lên)")
     eap.set_defaults(func=cmd_earth_pressure)
 
     wp = sub.add_parser("wall-stability",
@@ -2267,8 +2363,10 @@ def main(argv=None):
                     help="dùng φτ Bảng 8 Phần 10 thay 1,0 Bảng 1 Phần 11")
     wp.add_argument("--kp", type=float, help="hệ số bị động đất trước mũi → Rep (6.3.5, tùy chọn)")
     wp.add_argument("--D-front", type=float, help="chiều sâu đất trước mũi tới đáy móng (m); mặc định Df")
-    wp.add_argument("--kae", type=float, help="hệ số áp lực động đất (nhập) → thêm tổ hợp Đặc biệt I")
-    wp.add_argument("--kh", type=float, default=0.0, help="hệ số gia tốc ngang cho lực quán tính tường + đất gót")
+    wp.add_argument("--kae", type=float, help="hệ số áp lực động đất (nhập) → thêm tổ hợp Đặc biệt I; "
+                    "bỏ trống + có --kh, --phi-s → tính theo Mononobe–Okabe (ngoài bản in)")
+    wp.add_argument("--kh", type=float, default=0.0, help="hệ số gia tốc ngang cho lực quán tính tường + đất gót "
+                    "(và kae M-O khi không nhập --kae)")
     wp.add_argument("--gamma-eq", type=float, default=0.0, help="γEQ cho LL/LS ở Đặc biệt I (0–1)")
     wp.set_defaults(func=cmd_wall_stability)
 
@@ -2386,15 +2484,19 @@ def main(argv=None):
     mp.set_defaults(func=cmd_mse_wall)
 
     cu_p = sub.add_parser("culvert", help="Kết cấu vùi — Phần 12: tải đất (Fe/Ft), hoạt tải qua đất, "
-                                          "ống kim loại gợn sóng (TL, oằn, FF), ống nhựa, tải cống hộp/ống BTCT")
+                                          "ống kim loại gợn sóng (TL, oằn, FF), ống nhựa, tải cống hộp/ống BTCT, "
+                                          "thiết kế ống BTCT (10.4.2) và cống hộp BTCT (11.4)")
     cu_p.add_argument("--type", required=True,
-                      choices=["metal", "spiral-steel", "spiral-al", "plate", "longspan", "plastic", "box", "rcpipe"],
+                      choices=["metal", "spiral-steel", "spiral-al", "plate", "longspan", "plastic", "box", "rcpipe",
+                               "rcpipe-design", "rcbox-design"],
                       help="metal: ống KL gợn sóng; spiral-*: ống dải xoắn; plate: bản mỏng; longspan: Điều 8; "
-                           "plastic: Điều 12; box/rcpipe: chỉ tải (Điều 11.2 / 10.2)")
+                           "plastic: Điều 12; box/rcpipe: chỉ tải (Điều 11.2 / 10.2); rcpipe-design: thiết kế "
+                           "trực tiếp ống BTCT (10.4.2); rcbox-design: mặt cắt cống hộp BTCT (11.4)")
     cu_p.add_argument("--D", type=float, help="đường kính/khẩu độ S (mm); ống nhựa: đường kính tim vách")
     cu_p.add_argument("--span", type=float, help="nhịp (mm) — thay --D cho vòm/hộp")
     cu_p.add_argument("--rise", type=float, help="chiều cao ngoài B'c (mm), ống BTCT — lớp phủ Bảng 4")
-    cu_p.add_argument("--H-fill", type=float, required=True, help="chiều dày đất đắp trên đỉnh (m)")
+    cu_p.add_argument("--H-fill", type=float, help="chiều dày đất đắp trên đỉnh (m) — bắt buộc trừ rcpipe-design; "
+                                                    "rcbox-design: quyết định dùng pt 219 (≥ 0,6 m)")
     cu_p.add_argument("--gamma-s", type=float, help="trọng lượng riêng đất (kN/m³), mặc định ρ = 1900 kg/m³")
     cu_p.add_argument("--install", choices=["embankment", "trench"], default="embankment",
                       help="đắp nền (Fe pt 61) / đào hào (Ft pt 63) — cống hộp BTCT")
@@ -2436,6 +2538,40 @@ def main(argv=None):
     cu_p.add_argument("--c", type=float, help="khoảng cách trục trung hòa – thớ ngoài (mm), pt 81")
     cu_p.add_argument("--Hs-water", type=float, help="mực nước trên đường chân vòm (m), pt 68")
     cu_p.add_argument("--hw", type=float, help="mặt nước trên đỉnh ống (m), pt 73")
+    g_rc = cu_p.add_argument_group("thiết kế BTCT (rcpipe-design / rcbox-design) — nội lực trên 1 m dài")
+    g_rc.add_argument("--Mu", type=float, help="mô men tính toán (kN·m/m)")
+    g_rc.add_argument("--Nu", type=float, help="lực dọc tính toán (kN/m), dương khi nén — ống")
+    g_rc.add_argument("--Vu", type=float, help="lực cắt tính toán (kN/m); ống: tại mặt cắt Mn/(Vu·d) = 3,0")
+    g_rc.add_argument("--Ms", type=float, help="mô men TTGH sử dụng (kN·m/m) — kiểm nứt Fcr ống")
+    g_rc.add_argument("--Ns", type=float, help="lực dọc TTGH sử dụng (kN/m), dương khi nén")
+    g_rc.add_argument("--h", type=float, help="bề dày vách ống / bản, tường hộp (mm)")
+    g_rc.add_argument("--d", type=float, help="chiều cao có hiệu (mm); thiếu → d = h − cover − db/2")
+    g_rc.add_argument("--cover", type=float, help="lớp bảo vệ phía chịu kéo tb (mm)")
+    g_rc.add_argument("--db", type=float, help="đường kính cốt thép chịu kéo (mm)")
+    g_rc.add_argument("--fc", type=float, help="f'c (MPa)")
+    g_rc.add_argument("--fy", type=float, help="fy cốt thép (MPa)")
+    g_rc.add_argument("--As", type=float, help="As bố trí (mm²/m) để kiểm; thiếu → chỉ tính As yêu cầu")
+    g_rc.add_argument("--cage", choices=["double", "single", "ellip"], default="double",
+                      help="ống: hai lồng / một lồng tròn đơn / lồng e-líp")
+    g_rc.add_argument("--face", choices=["inner", "outer"], default="inner",
+                      help="ống: mặt chịu kéo — inner (đỉnh/đáy), outer (hông)")
+    g_rc.add_argument("--Sl", type=float, help="ống: cự ly cốt thép vòng (mm) — pt 41")
+    g_rc.add_argument("--n-layers", type=float, default=1.0, choices=[1.0, 2.0], help="ống: n pt 41 (1 hoặc 2 lớp)")
+    g_rc.add_argument("--C1-type", type=int, default=3, choices=[1, 2, 3], help="ống: loại cốt thép Bảng 17")
+    g_rc.add_argument("--Fcr-lim", type=float, default=1.0, help="ống: ngưỡng Fcr (bản in không ghi; mặc định 1,0)")
+    g_rc.add_argument("--sv", type=float, help="ống: cự ly cốt đai hướng tâm (mm)")
+    g_rc.add_argument("--fy-v", type=float, help="ống: fy cốt đai / khả năng neo (MPa), mặc định = --fy")
+    g_rc.add_argument("--rs", type=float, help="ống: bán kính thép trong (mm), mặc định Si/2 + (h − d)")
+    g_rc.add_argument("--precast", action="store_true", help="hộp: đúc sẵn (mặc định đổ tại chỗ)")
+    g_rc.add_argument("--member", choices=["top", "bottom", "wall"], default="top", help="hộp: bản nắp/đáy/tường")
+    g_rc.add_argument("--single-cell", action="store_true", help="hộp một cửa — Vc tối thiểu 14.5.3 Phần 5")
+    g_rc.add_argument("--support", choices=["fixed", "simple"], default="fixed",
+                      help="hộp một cửa: bản ngàm với tường / đỡ giản đơn")
+    g_rc.add_argument("--cover-case", choices=["traffic", "fill_lt600", "other"], default="other",
+                      help="hộp đúc sẵn, Bảng 13 Phần 5: xe trực tiếp trên nắp / đất < 600 mm / khác")
+    g_rc.add_argument("--wc-factor", type=float, default=1.0, help="hệ số W/C Điều 12.3 Phần 5 (0,8 / 1,2)")
+    g_rc.add_argument("--steel", choices=["A615-420", "A706-420"], default="A615-420",
+                      help="hộp đổ tại chỗ: γ3 trong Mcr (pt 33 Phần 5)")
     cu_p.set_defaults(func=cmd_culvert)
 
     rlp = sub.add_parser("railing", help="Lan can ô tô — Phần 13 Điều 7.3: Bảng 2, đường chảy tường, cột–dầm, tổ hợp")

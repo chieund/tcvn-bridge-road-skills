@@ -291,5 +291,89 @@ class AepDongDat(unittest.TestCase):
         self.assertAlmostEqual(0.5 * H2 * t, H2 - 6000)
 
 
+# ---------------------------------------------------------------------------
+# Mononobe–Okabe — NGOÀI BẢN IN (công thức gốc; bản in chỉ nêu tên, Phần 11 Điều 6.5 tr.23)
+# ---------------------------------------------------------------------------
+class MononobeOkabe(unittest.TestCase):
+    def test_trung_coulomb_khi_kh_0(self):
+        for args in ((30, 0, 0, 90), (30, 20, 10, 90), (30, 20, 10, 80), (35, 15, 0, 110), (28, 0, 15, 95)):
+            self.assertAlmostEqual(ep.kae_mononobe_okabe(*args)["k"], ep.ka_coulomb(*args)["k"], places=12,
+                                   msg=str(args))
+        for args in ((30, 0, 0, 90), (30, 10, 0, 90), (35, 15, 5, 90), (30, 10, 0, 100)):
+            self.assertAlmostEqual(ep.kpe_mononobe_okabe(*args)["k"], ep.kp_coulomb(*args)["k"], places=10,
+                                   msg=str(args))
+
+    def test_vi_du_tay_delta_0(self):
+        # φ=30, δ=β=0, lưng đứng, kh=0,2, kv=0: θ_MO = arctan 0,2 = 11,3099°
+        # cos²(18,6901) = 0,94726² = 0,89730; cosθ_MO = 0,98058
+        # √(sin30·sin18,6901/cos11,3099) = √(0,5×0,32049/0,98058) = √0,163419 = 0,40425
+        # k_AE = 0,89730/[0,98058×0,98058×1,40425²] = 0,89730/1,89608 = 0,47324
+        r = ep.kae_mononobe_okabe(30, kh=0.2)
+        self.assertAlmostEqual(r["theta_MO"], 11.30993, places=4)
+        self.assertAlmostEqual(r["k"], 0.47324, places=4)
+        self.assertEqual(r["omega"], 0.0)
+
+    def test_vi_du_tay_delta_15(self):
+        # δ=15: cos(δ+θ_MO) = cos26,3099 = 0,89640; √(sin45·sin18,6901/0,89640) = √0,25281 = 0,50280
+        # k_AE = 0,89730/[0,98058×0,89640×1,50280²] = 0,89730/1,98510 = 0,45202
+        self.assertAlmostEqual(ep.kae_mononobe_okabe(30, delta=15, kh=0.2)["k"], 0.45202, places=4)
+
+    def test_dong_nhat_thuc_xoay_trong_luc(self):
+        # Kiểm độc lập: M-O = Coulomb với hệ trục xoay θ_MO (β → β+θ_MO, ω → ω+θ_MO), nhân
+        # cos²(ω+θ_MO)/(cosθ_MO·cos²ω); θ Coulomb = 90 − (ω + θ_MO). Coulomb pt 25 đã kiểm bằng lăng thể.
+        c = lambda a: math.cos(math.radians(a))
+        for phi, d, b, th, kh, kv in ((30, 0, 0, 90, 0.2, 0), (35, 17.5, 5, 90, 0.15, 0.05), (32, 10, 0, 95, 0.1, -0.05)):
+            t = math.degrees(math.atan(kh / (1 - kv)))
+            om = 90 - th
+            ref = ep.ka_coulomb(phi, d, b + t, 90 - (om + t))["k"] * c(om + t) ** 2 / (c(t) * c(om) ** 2)
+            self.assertAlmostEqual(ep.kae_mononobe_okabe(phi, d, b, th, kh, kv)["k"], ref, places=10)
+
+    def test_lang_the_so(self):
+        # Lăng thể giả tĩnh tính số (_wedge) với trọng lực xoay θ_MO: k_AE·cosθ_MO/… ↔ Coulomb xoay
+        t = math.degrees(math.atan(0.2))
+        k_w = _wedge(30, 0, t, 90 - t) * math.cos(math.radians(t)) ** 2 / math.cos(math.radians(t))
+        self.assertAlmostEqual(ep.kae_mononobe_okabe(30, kh=0.2)["k"], k_w, places=4)
+
+    def test_loi_can_am(self):
+        # φ=30, β=20, kh=0,2: φ − θ_MO − β = 30 − 11,31 − 20 < 0
+        with self.assertRaises(ValueError):
+            ep.kae_mononobe_okabe(30, beta=20, kh=0.2)
+        with self.assertRaises(ValueError):
+            ep.kae_mononobe_okabe(30, kh=0.7)        # θ_MO = 35° > φ
+        with self.assertRaises(ValueError):
+            ep.kae_mononobe_okabe(30, kh=0.1, kv=1.0)
+
+    def test_canh_bao_va_nhan(self):
+        for r in (ep.kae_mononobe_okabe(30, kh=0.2), ep.kpe_mononobe_okabe(30, kh=0.2),
+                  ep.pae_mononobe_okabe(30, 2000, 6000, 0.2)):
+            self.assertTrue(any("không có trong bản in TCVN 11823:2017" in w and "Điều 6.5" in w
+                                and "kỹ sư kiểm chứng" in w for w in r["canh_bao"]))
+            self.assertTrue(any(s["nhan"].startswith("M-O (ngoài bản in)") for s in r["buoc"]))
+            self.assertFalse(any(s["nhan"].startswith("pt") and "M-O" in s["noi_dung"] for s in r["buoc"]))
+
+    def test_kh_tang_kae_tang(self):
+        ks = [ep.kae_mononobe_okabe(30, kh=x)["k"] for x in (0, 0.1, 0.2, 0.3)]
+        self.assertEqual(ks, sorted(ks))
+        kp = [ep.kpe_mononobe_okabe(30, kh=x)["k"] for x in (0, 0.1, 0.2)]
+        self.assertEqual(kp, sorted(kp, reverse=True))
+
+    def test_pae_tach_dpae(self):
+        # ρ = 19000/9,81 kg/m³ (γ = 19 kN/m³), H = 6 m, φ = 30, kh = 0,2:
+        # P_A = 0,5×(1/3)×19×36 = 114,0 kN/m; P_AE = 0,5×0,47326×19×36 = 161,86 kN/m; ΔP_AE = 47,86
+        # y = (114×2 + 47,86×3,6)/161,86 = 2,473 m
+        r = ep.pae_mononobe_okabe(30, 19000 / G, 6000, 0.2)
+        self.assertAlmostEqual(r["P_A"], 114.0, places=6)
+        self.assertAlmostEqual(r["P_AE"], 0.5 * r["k_AE"] * 19 * 36, places=6)
+        self.assertAlmostEqual(r["P_AE"], 161.86, places=1)
+        self.assertAlmostEqual(r["dP_AE"], r["P_AE"] - 114.0, places=9)
+        self.assertAlmostEqual(r["y"], (114 * 2000 + r["dP_AE"] * 3600) / r["P_AE"], places=6)
+        self.assertAlmostEqual(r["P_h"], r["P_AE"], places=9)
+        self.assertTrue(any("0,6H" in w and "GIẢ THIẾT" in w for w in r["canh_bao"]))
+        # k_v: P_AE nhân (1 − k_v)
+        r2 = ep.pae_mononobe_okabe(30, 19000 / G, 6000, 0.2, kv=0.1)
+        k2 = ep.kae_mononobe_okabe(30, kh=0.2, kv=0.1)["k"]
+        self.assertAlmostEqual(r2["P_AE"], 0.5 * k2 * 19 * 36 * 0.9, places=6)
+
+
 if __name__ == "__main__":
     unittest.main()

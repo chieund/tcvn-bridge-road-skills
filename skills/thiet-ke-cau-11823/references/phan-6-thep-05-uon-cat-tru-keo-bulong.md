@@ -5,7 +5,7 @@
 > Đợt 5 khóa: Điều 8.2.2 và Bảng 9 (hệ số cắt trễ U), Điều 8.2.3 (kéo và uốn kết hợp, pt 17–18), Điều 8.3 (diện tích thực), Điều 8.4 (độ mảnh giới hạn), Điều 8.5 (cấu kiện tổ hợp), Điều 8.6 (thanh đầu có lỗ chốt), Điều 8.7 (bản ốp liên kết chốt).
 > Đợt 1–4: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-04-chot-uon-nhiet.md`.
 > Phần tiếp theo: Điều 9.1–9.4.1.1 ở `phan-6-thep-06-nen-doc-truc.md`. Các Điều khác: xem bản đồ Phần 6 ở mục I.
-> Đã soi ảnh: Bảng 9 (tr.70, 71), pt 17–18 (tr.72), độ mảnh 8.4 (tr.73). Pt 19 (tr.75) và các mục còn lại chép từ text trích PDF.
+> Đã soi ảnh toàn bộ tr.69–76 ngày 2026-12-03. Chỗ bản in đáng ngờ đánh dấu ⚠.
 
 ## A. Hệ số cắt trễ U — Điều 8.2.2 và Bảng 9 (tr.69–71)
 
@@ -29,16 +29,16 @@ A.2 Bảng 9 — Hệ số cắt trễ cho các mối nối cấu kiện chịu 
 
 Ghi chú của Bảng 9 (tr.71):
 - L: chiều dài mối nối (mm).
-- W: chiều dày bản thép (mm).
-- x̄: độ lệch tâm mối nối (mm). Bản in ghi "x" có gạch trên.
+- W: chiều dày bản thép (mm). ⚠ Bản in ghi "W = chiều dày bản thép", nhưng hình ví dụ trường hợp 4 (tr.70) ghi w là kích thước bản đo vuông góc phương lực, tức **chiều rộng bản**; so L với 2w, 1,5w chỉ có nghĩa khi w là bề rộng. Hiểu w = chiều rộng bản (mm).
+- x̄: độ lệch tâm mối nối. Bản in ghi "x" có gạch trên, không ghi đơn vị (hiểu là mm).
 - B: chiều cao của cấu kiện mặt cắt rỗng hình hộp đo theo chiều vuông góc mặt phẳng mối nối (mm).
-- d: chiều dày danh định của mặt cắt (mm).
+- d: chiều dày danh định của mặt cắt (mm). ⚠ Trường hợp 7 so b_f với (2/3)·d; so bề rộng cánh với "chiều dày" mặt cắt không hợp lý. Hiểu d = chiều cao danh định của mặt cắt (mm).
 - b_f: chiều rộng bản cánh (mm).
 - Ký hiệu thép hình: W = thép hình H (I cánh rộng); S = thép hình I tiêu chuẩn; HP = thép hình H có chiều dày bản bụng bằng bản cánh. Các loại không phân loại tương tự.
 - (*) Ký hiệu ở trường hợp 4 của bản in. Không kèm chú thích cụ thể.
 
 Lỗi in và điểm cần lưu ý trong Bảng 9:
-- ⚠ Trường hợp 6: bản in dùng ký hiệu **F** trong x̄ nhưng không định nghĩa F trong danh sách ký hiệu (tr.71). Chưa xác định F. Không dùng công thức này khi chưa rõ F.
+- ⚠ Trường hợp 6: bản in dùng ký hiệu **F** trong x̄ nhưng không định nghĩa F trong danh sách ký hiệu (tr.71). Chưa xác định F. Không dùng công thức này khi chưa rõ F. H (trường hợp 6) và D (trường hợp 5) cũng không có trong danh sách ký hiệu; theo hình tr.70, H là kích thước hộp đo trong mặt phẳng bản nút, D là đường kính ngoài ống tròn.
 - Trường hợp 5: dòng "D ≤ L ≤ 1,3D" có ký hiệu "U = 1 − x̄/L" trong bản in. Ghi nguyên văn.
 - Trường hợp 2: ghi chú "(ngoài ra cho I cánh rộng(W), …)" trong bản in là câu rút gọn. Ghi nguyên văn.
 
@@ -62,7 +62,7 @@ Trong đó:
 
 Ổn định bản cánh chịu ứng suất nén thực do kéo và uốn phải kiểm tra về oằn cục bộ.
 
-## C. Diện tích thực — Điều 8.3 (tr.72–74)
+## C. Diện tích thực — Điều 8.3 (tr.72–73)
 
 C.1 Diện tích mặt cắt thực (diện tích có hiệu) An của một chi tiết = bề dày chi tiết × bề rộng có hiệu nhỏ nhất của nó.
 
@@ -125,7 +125,7 @@ F.3 Lắp đặt (8.6.3, tr.74):
 
 G.1 Tổng quát (8.7.1): nên tránh bản ốp liên kết chốt khi có thể (gọi tắt là bản chốt). Bản ốp nối chốt theo Điều 8.2.1.
 
-G.2 Sức kháng ép mặt bản chốt (8.7.2). Pt (19), đã soi ảnh tr.75:
+G.2 Sức kháng ép mặt bản chốt (8.7.2, tr.75). Pt (19):
 
 `Pr = φb·Pn = φb·Ab·Fy` (pt 19)
 

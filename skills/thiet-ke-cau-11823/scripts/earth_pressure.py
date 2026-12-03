@@ -22,9 +22,12 @@ Phạm vi:
   nước ngầm (10.3: ρ ngập nước + áp lực nước), hợp lực và cánh tay đòn; ES rải đều pt 38;
   LS pt 45 + Bảng 22, 23; AEP tường neo đất rời pt 31–32 (Hình 16); tường MSE động đất
   pt 18–24 (P_AE, P_IR giản lược).
+  Mononobe–Okabe (k_AE, k_PE, P_AE, ΔP_AE) — NGOÀI BẢN IN: TCVN 11823 chỉ nêu tên phương pháp
+  (Phần 11 Điều 6.5 tr.23; Điều 10.7.1 tr.56), không in công thức → cài theo công thức gốc
+  (Mononobe 1929, Okabe 1926; dạng Seed & Whitman 1970 / AASHTO LRFD Phụ lục A11), mọi kết quả kèm ⚠.
+  k_h (hệ số gia tốc ngang) NHẬP TAY: bản in không có quy tắc k_h = f(A) cho tường chắn/mố.
 KHÔNG có:
-  - Mononobe–Okabe tổng quát (k_AE theo k_h, k_v): bản in chỉ nêu tên phương pháp, không in công
-    thức → không cài, không có --kh/--kv.
+  - Gợi ý k_h từ A (kiểu k_h = 0,5A): bản in không quy định (đã soi Phần 3 tr.49, Phần 11 tr.23, 56).
   - k_p tự động từ đường cong Hình 7/8 (đọc hình, phải nhập tay). Hàm kp_coulomb() là lời giải
     đóng của "phương pháp thử dần theo lăng thể trượt" phẳng mà 10.5.4 cho phép khi điều kiện khác
     Hình 7/8 — công thức KHÔNG in trong tiêu chuẩn, có ⚠ kèm theo, giới hạn δ ≤ φ_f/2.
@@ -494,3 +497,140 @@ def mse_seismic(A, rho, H, gamma_EQ=1.0, beta=0.0, g=G):
     warn.append("γ_EQ đã nằm trong pt 19–24; ổn định ngoài: tĩnh + P_IR + 50 % P_AE (10.7.1, P11 tr.56).")
     out.update(P_IR=PIR, y_IR=yIR, H2=H2)
     return _res(steps, warn, **out)
+
+
+# ---------------------------------------------------------------------------
+# Mononobe–Okabe — NGOÀI BẢN IN (bản in chỉ nêu tên phương pháp)
+# ---------------------------------------------------------------------------
+MO_LABEL = "M-O (ngoài bản in)"
+W_MO = ("Công thức M-O không có trong bản in TCVN 11823:2017 (chỉ nêu tên phương pháp ở Điều 6.5 Phần 11, "
+        "tr.23 và Điều 10.7.1 Phần 11, tr.56) — lấy theo công thức gốc Mononobe–Okabe (Mononobe 1929, "
+        "Okabe 1926; dạng Seed & Whitman 1970 / AASHTO LRFD Phụ lục A11); kỹ sư kiểm chứng.")
+W_MO_KH = ("k_h ở đây là hệ số gia tốc ngang động đất (nhập tay; bản in không có quy tắc k_h theo A cho tường/mố), "
+           "KHÔNG phải k_h \"hệ số áp lực ngang\" của pt 22 (Phần 3 tr.49).")
+W_MO_KV = "k_v > 0 hiểu là gia tốc đứng hướng lên (giảm trọng lượng hữu hiệu, nhân (1 − k_v)); k_v < 0 là hướng xuống."
+W_MO_Y = ("Điểm đặt: P_A tại H/3 (Phần 3 Điều 10.5.1, tr.49); ΔP_AE tại 0,6H — GIẢ THIẾT theo Seed & Whitman "
+          "(1970), bản in không quy định cho tường/mố (0,6H chỉ in cho tường MSE, Hình 15 Phần 11 tr.58).")
+W_MO_RED = ("Điều 6.5 Phần 11 (tr.23) cho phép chiết giảm tải ngang động đất M-O khi tường được phép trượt (đủ 3 "
+            "điều kiện) nhưng KHÔNG cho cách tính — module không chiết giảm.")
+
+
+def _mo_angles(phi, theta, kh, kv):
+    if not 0 < phi < 90:
+        raise ValueError("φ'_f phải trong (0°, 90°)")
+    if kh < 0:
+        raise ValueError("k_h phải ≥ 0")
+    if kv >= 1:
+        raise ValueError("k_v phải < 1")
+    if not 0 < theta < 180:
+        raise ValueError("θ phải trong (0°, 180°)")
+    th_mo = math.degrees(math.atan(kh / (1 - kv)))
+    omega = 90.0 - theta          # góc lưng tường so với phương đứng (quy đổi từ θ của pt 25: ω = 90° − θ)
+    return th_mo, omega
+
+
+def _cos(a):
+    return math.cos(math.radians(a))
+
+
+def kae_mononobe_okabe(phi, delta=0.0, beta=0.0, theta=90.0, kh=0.0, kv=0.0):
+    """k_AE chủ động Mononobe–Okabe — NGOÀI BẢN IN (TCVN 11823 chỉ nêu tên, Phần 11 Điều 6.5 tr.23).
+
+    θ_MO = arctan[k_h/(1 − k_v)]; ω = 90° − θ (θ theo quy ước pt 25, đo từ phương ngang phía tường);
+    k_AE = cos²(φ − θ_MO − ω) / {cos θ_MO·cos²ω·cos(δ + ω + θ_MO)·
+           [1 + √(sin(φ + δ)·sin(φ − θ_MO − β) / (cos(δ + ω + θ_MO)·cos(β − ω)))]²}
+    k_h = k_v = 0 → trùng k_a Coulomb pt 25–26. Lỗi khi φ − θ_MO − β < 0 (căn âm).
+    """
+    th, om = _mo_angles(phi, theta, kh, kv)
+    if phi - th - beta < -1e-12:
+        raise ValueError(f"φ − θ_MO − β = {phi:g} − {th:.3f} − {beta:g} = {phi - th - beta:.3f}° < 0: căn trong "
+                         "M-O âm (gia tốc quá lớn hoặc đắp quá dốc) — không có lời giải M-O")
+    c1 = _cos(delta + om + th)
+    c2 = _cos(beta - om)
+    if c1 <= 0 or c2 <= 0:
+        raise ValueError("Góc δ, β, θ, θ_MO ngoài miền xác định của M-O")
+    steps, warn = [], [W_MO]
+    _step(steps, MO_LABEL, f"θ_MO = arctan[k_h/(1 − k_v)] = arctan[{kh:g}/(1 − {kv:g})] (độ)", th)
+    _step(steps, MO_LABEL, f"ω = 90° − θ = 90 − {theta:g} (góc lưng tường so với phương đứng, độ)", om)
+    root = math.sqrt(max(0.0, _sin(phi + delta) * _sin(phi - th - beta)) / (c1 * c2))
+    Gam = _step(steps, MO_LABEL,
+                f"Γ_AE = [1 + √(sin(φ+δ)·sin(φ−θ_MO−β) / (cos(δ+ω+θ_MO)·cos(β−ω)))]², φ={phi:g}°, δ={delta:g}°, "
+                f"β={beta:g}°", (1 + root) ** 2)
+    k = _step(steps, MO_LABEL, "k_AE = cos²(φ − θ_MO − ω) / [cos θ_MO·cos²ω·cos(δ + ω + θ_MO)·Γ_AE]",
+              _cos(phi - th - om) ** 2 / (_cos(th) * _cos(om) ** 2 * c1 * Gam))
+    warn.append(W_MO_KH)
+    if kv:
+        warn.append(W_MO_KV)
+    if theta != 90:
+        warn.append(W_THETA)
+    if delta > phi:
+        warn.append(f"δ = {delta:g}° > φ'_f: kiểm lại δ theo Bảng 20 (tr.51).")
+    return _res(steps, warn, k=k, theta_MO=th, omega=om, Gamma=Gam)
+
+
+def kpe_mononobe_okabe(phi, delta=0.0, beta=0.0, theta=90.0, kh=0.0, kv=0.0):
+    """k_PE bị động Mononobe–Okabe — NGOÀI BẢN IN (lăng thể phẳng; dạng Seed & Whitman / AASHTO A11).
+
+    k_PE = cos²(φ − θ_MO + ω) / {cos θ_MO·cos²ω·cos(δ − ω + θ_MO)·
+           [1 − √(sin(φ + δ)·sin(φ − θ_MO + β) / (cos(δ − ω + θ_MO)·cos(β − ω)))]²}
+    k_h = k_v = 0 → trùng kp_coulomb(). Mặt trượt phẳng đánh giá cao k_p khi δ lớn.
+    """
+    th, om = _mo_angles(phi, theta, kh, kv)
+    if phi - th + beta < -1e-12:
+        raise ValueError(f"φ − θ_MO + β = {phi - th + beta:.3f}° < 0: căn trong M-O bị động âm")
+    c1 = _cos(delta - om + th)
+    c2 = _cos(beta - om)
+    if c1 <= 0 or c2 <= 0:
+        raise ValueError("Góc δ, β, θ, θ_MO ngoài miền xác định của M-O bị động")
+    q = _sin(phi + delta) * _sin(phi - th + beta) / (c1 * c2)
+    if q >= 1:
+        raise ValueError("M-O bị động: biểu thức dưới căn ≥ 1 — ngoài miền xác định")
+    steps, warn = [], [W_MO]
+    _step(steps, MO_LABEL, f"θ_MO = arctan[k_h/(1 − k_v)] = arctan[{kh:g}/(1 − {kv:g})] (độ)", th)
+    _step(steps, MO_LABEL, f"ω = 90° − θ = 90 − {theta:g} (độ)", om)
+    Gam = _step(steps, MO_LABEL, "Γ_PE = [1 − √(sin(φ+δ)·sin(φ−θ_MO+β) / (cos(δ−ω+θ_MO)·cos(β−ω)))]²",
+                (1 - math.sqrt(max(q, 0.0))) ** 2)
+    k = _step(steps, MO_LABEL, "k_PE = cos²(φ − θ_MO + ω) / [cos θ_MO·cos²ω·cos(δ − ω + θ_MO)·Γ_PE]",
+              _cos(phi - th + om) ** 2 / (_cos(th) * _cos(om) ** 2 * c1 * Gam))
+    warn.append(W_MO_KH)
+    warn.append("k_PE lăng thể phẳng: không an toàn khi δ lớn (10.5.4 tr.51: δ ≤ φ_f/2 khi dùng lăng thể thử dần).")
+    if delta > phi / 2 + 1e-9:
+        warn.append(f"δ = {delta:g}° > φ_f/2 = {phi / 2:g}° (10.5.4, tr.51).")
+    if kv:
+        warn.append(W_MO_KV)
+    if theta != 90:
+        warn.append(W_THETA)
+    return _res(steps, warn, k=k, theta_MO=th, omega=om, Gamma=Gam)
+
+
+def pae_mononobe_okabe(phi, rho, H, kh, kv=0.0, delta=0.0, beta=0.0, theta=90.0, g=G, y_dyn=0.6):
+    """P_AE = 0,5·k_AE·γ_s·g·H²·(1 − k_v)·10⁻⁹ (N/mm) — M-O, NGOÀI BẢN IN; tách ΔP_AE = P_AE − P_A.
+
+    P_A = 0,5·k_a·γ_s·g·H²·10⁻⁹ (k_a pt 25–26, cùng δ, β, θ) tại H/3 (10.5.1, tr.49);
+    ΔP_AE tại y_dyn·H (mặc định 0,6H — giả thiết Seed & Whitman 1970). ρ kg/m³; H mm.
+    Hợp lực nghiêng δ so với pháp tuyến lưng tường (như Hình 6); trả cả P_h, P_v của P_AE.
+    """
+    if H <= 0 or rho <= 0:
+        raise ValueError("H, ρ phải > 0")
+    rk = kae_mononobe_okabe(phi, delta, beta, theta, kh, kv)
+    ra = ka_coulomb(phi, delta, beta, theta)
+    steps = list(rk["buoc"])
+    warn = list(rk["canh_bao"])
+    _step(steps, "pt 25–26, tr.50", f"k_a tĩnh (cùng φ, δ, β, θ)", ra["k"])
+    PAE = _step(steps, MO_LABEL, f"P_AE = 0,5·k_AE·γ_s·g·H²·(1 − k_v)·10⁻⁹ = 0,5×{rk['k']:.4f}×{rho:g}×{g:g}×"
+                f"{H:g}²×(1 − {kv:g})×10⁻⁹ (N/mm)", 0.5 * rk["k"] * rho * g * H ** 2 * (1 - kv) * 1e-9)
+    PA = _step(steps, "pt 22, 25, tr.49–50", "P_A = 0,5·k_a·γ_s·g·H²·10⁻⁹ (N/mm)", 0.5 * ra["k"] * rho * g * H ** 2 * 1e-9)
+    dP = _step(steps, MO_LABEL, "ΔP_AE = P_AE − P_A (N/mm)", PAE - PA)
+    yA = _step(steps, "10.5.1, tr.49", "điểm đặt P_A = H/3 (mm)", H / 3)
+    yD = _step(steps, MO_LABEL + " — giả thiết", f"điểm đặt ΔP_AE = {y_dyn:g}H (Seed & Whitman 1970) (mm)", y_dyn * H)
+    y = _step(steps, MO_LABEL, "điểm đặt P_AE = (P_A·H/3 + ΔP_AE·y_Δ)/P_AE (mm)", (PA * yA + dP * yD) / PAE)
+    Ph, Pv = resolve_inclined(PAE, delta, theta)
+    _step(steps, "Hình 6, tr.50 (cách hiểu)", "P_AE,h = P_AE·sin(θ − δ) (N/mm)", Ph)
+    _step(steps, "Hình 6, tr.50 (cách hiểu)", "P_AE,v = P_AE·cos(θ − δ) (N/mm)", Pv)
+    warn.append(W_MO_Y)
+    if dP < 0:
+        warn.append("ΔP_AE < 0 (thường do k_v > 0 lớn): kiểm lại k_v.")
+    warn.append(W_MO_RED)
+    warn.append("Chưa gồm lực quán tính bản thân tường (10.4 Phần 3, tr.49 yêu cầu xét) — tính riêng k_h·W.")
+    return _res(steps, warn, k_AE=rk["k"], k_a=ra["k"], theta_MO=rk["theta_MO"], P_AE=PAE, P_A=PA, dP_AE=dP,
+                y_A=yA, y_dP=yD, y=y, P_h=Ph, P_v=Pv)

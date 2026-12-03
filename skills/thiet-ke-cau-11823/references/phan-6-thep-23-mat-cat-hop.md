@@ -5,7 +5,7 @@
 > Đợt 23 khóa: Điều 11.1 (tổng quát mặt cắt hộp, 11.1.1 xác định ứng suất, 11.1.2 gối, 11.1.3 liên kết bản cánh–thành hộp, 11.1.4 lỗ kiểm tra), Điều 11.2 (giới hạn tỷ lệ mặt cắt hộp, pt 208–212, Điều 11.2.3 hạn chế mặt cắt nhiều hộp), Điều 11.3 (khả năng thi công, pt 213–217), Điều 11.4–11.5 (tổng quát TTGH sử dụng, mỏi).
 > Đợt 1–22: `phan-6-thep-01-vat-lieu-chot-phi.md` … `phan-6-thep-22-suon-tang-cung-doc.md`.
 > Phần tiếp theo: Điều 11.6–11.7, 11.8.1 ở `phan-6-thep-24-hop-uon-duong.md`. Các Điều khác: xem bản đồ Phần 6 ở mục J.
-> Đã soi ảnh: tr.137 (pt 207 và 135 MPa), tr.139–141 (pt 210–217, giới hạn hình học 11.2.3, 11.3, 11.4, 11.5). Pt 208–209 (tr.138) vẫn chép từ text.
+> Đã soi ảnh toàn bộ tr.136–141 ngày 2026-12-03. Chỗ bản in đáng ngờ đánh dấu ⚠.
 
 ## A. Tổng quát — Điều 11.1 (tr.136–137)
 
@@ -66,25 +66,25 @@ B.4 Ứng suất uốn ngang do biến dạng vặn mặt cắt phải xét khi 
 
 F.1 Thành hộp (Điều 11.2.1.1, tr.138): thành hộp có thể thẳng đứng hoặc xiên. Độ xiên của thành hộp so với mặt phẳng vuông góc đáy hộp không nên vượt **1/4**. Với thành xiên, kích thước xiên dùng để kiểm tra mọi yêu cầu thiết kế. Bản thành nối vào chính giữa bản cánh trên trong dầm lòng máng.
 
-F.2 Thành hộp không có sườn tăng cứng dọc (Điều 11.2.1.2), pt (208) (tr.138). Đã soi ảnh:
+F.2 Thành hộp không có sườn tăng cứng dọc (Điều 11.2.1.2), pt (208) (tr.138):
 
 `D / tw ≤ 150` (pt 208)
 
-F.3 Thành hộp có sườn tăng cứng dọc (Điều 11.2.1.3), pt (209) (tr.138). Đã soi ảnh:
+F.3 Thành hộp có sườn tăng cứng dọc (Điều 11.2.1.3), pt (209) (tr.138):
 
 `D / tw ≤ 300` (pt 209)
 
 Trong đó: D chiều cao thành hộp, tw chiều dày thành hộp.
 
-F.4 Tỷ lệ bản cánh mặt cắt hình chậu — Điều 11.2.2 (tr.138–139). Bản cánh trên chịu nén hoặc chịu kéo của dầm mặt cắt hình chậu phải thỏa (chép từ text):
+F.4 Tỷ lệ bản cánh mặt cắt hình chậu — Điều 11.2.2 (tr.138–139). Bản cánh trên chịu nén hoặc chịu kéo của dầm mặt cắt hình chậu phải thỏa (tr.139):
 
 - `bf / (2·tf) ≤ 12,0` (pt 210)
 - `bf ≥ D / 6` (pt 211)
 - Và: `tf ≥ 1,1·tw` (pt 212)
 
-Trong đó: bf chiều rộng bản cánh (mm); tf bề dày bản cánh (mm); D chiều cao hộp (mm). Pt 210–212 đã soi ảnh tr.139, khớp.
+Trong đó: bf chiều rộng bản cánh; tf bề dày bản cánh; D chiều cao hộp (bản in viết hoa "Bf", "Tf" trong danh sách và không ghi đơn vị; tw không định nghĩa lại ở đây, là chiều dày thành hộp như pt 208).
 
-F.5 Hạn chế đặc biệt khi dùng hệ số phân bố hoạt tải cho mặt cắt nhiều hộp — Điều 11.2.3 (tr.139). Chép từ text:
+F.5 Hạn chế đặc biệt khi dùng hệ số phân bố hoạt tải cho mặt cắt nhiều hộp — Điều 11.2.3 (tr.139):
 - Cầu thẳng gồm hai hoặc nhiều hộp khoang đơn, mô men do hoạt tải lên mỗi hộp xác định theo Điều 6.2.2.2.2 Phần 4, phải thỏa hạn chế kích thước hình học. Đường tim gối không được chéo.
 - Khoảng cách giữa các tim bản cánh các hộp kề nhau, a, lấy ở giữa nhịp, không lớn hơn **120 %** và không nhỏ hơn **80 %** khoảng cách giữa các tim bản cánh của mỗi hộp đó, w.
 - Với mặt cắt hộp không song song: khoảng cách giữa các tim bản cánh liền kề tại gối không lớn hơn **135 %** và không nhỏ hơn **65 %** khoảng cách giữa các tim bản cánh của các hộp liền kề.
@@ -92,7 +92,7 @@ F.5 Hạn chế đặc biệt khi dùng hệ số phân bố hoạt tải cho m�
 - Độ xiên của thành hộp với mặt phẳng vuông góc cánh dưới không nên vượt **1:4**.
 - Cánh hẫng của bản bê tông, gồm gờ chắn và lan can, không lớn hơn **60 %** khoảng cách trung bình giữa tim các bản cánh thép của mặt cắt hộp liền kề, a, hoặc **1800 mm**.
 
-Hình 2 (tr.139): khoảng cách tim giữa các bản cánh. Chỉ có mô tả.
+Hình 2 (tr.139): khoảng cách tim giữa các bản cánh; hình ghi w (tim hai bản cánh của một hộp) và "a = 0.8 w ÷ 1.2 w" (tim bản cánh hai hộp kề nhau).
 
 ## G. Khả năng thi công — Điều 11.3 (tr.140–141)
 
@@ -124,7 +124,7 @@ G.4 Khả năng chịu lực cắt — Điều 11.3.3 (tr.141): khi kiểm toán
 
 ## H. TTGH sử dụng và mỏi — Điều 11.4–11.5 (tr.141)
 
-H.1 Điều 11.4 (TTGH sử dụng): áp dụng Điều 6.10.4 (trừ khi quy định khác). Đại lượng λf trong pt 109 lấy bằng **không**. Không áp dụng pt 110. Trừ mặt cắt chịu mô men uốn dương có bản thành hộp thỏa Điều 11.2.1.2, mọi mặt cắt phải thỏa pt 111. Không áp dụng phương pháp Phụ lục B khi xác định phân bố lại mô men âm ở đỉnh trụ giữa với tổ hợp Sử dụng II.
+H.1 Điều 11.4 (TTGH sử dụng): áp dụng Điều 6.10.4 (trừ khi quy định khác). ⚠ "Điều 6.10.4" là số hiệu AASHTO; trong TCVN 11823-6 là Điều 10.4 (TTGH sử dụng mặt cắt I, chứa pt 109–111, xem `phan-6-thep-15-ttgh-su-dung-khong-hoi-phuc.md`). Đại lượng fℓ (ứng suất uốn ngang bản cánh; bản in in f với chỉ số λ) trong pt 109 lấy bằng **không**. Không áp dụng pt 110. Trừ mặt cắt chịu mô men uốn dương có bản thành hộp thỏa Điều 11.2.1.2, mọi mặt cắt phải thỏa pt 111. Không áp dụng phương pháp Phụ lục B khi xác định phân bố lại mô men âm ở đỉnh trụ giữa với tổ hợp Sử dụng II.
 
 H.2 Điều 11.5 (mỏi và nứt gãy): áp dụng Điều 10.5 trừ khi quy định khác. Khi tính mỏi neo chống cắt, áp dụng Điều 11.10 khi thích hợp. Không áp dụng quy định mỏi của neo chống cắt trong Điều 10.10.3.
 
