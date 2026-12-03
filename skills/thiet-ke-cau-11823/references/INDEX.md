@@ -143,14 +143,14 @@ Xác định nhóm câu hỏi, tra bảng dưới, rồi đọc đúng file tham
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), chiều cao 685/810/1070 mm, chiều dày phần hẫng, phân cách thanh lan can 7.3.2.2 (ΣA ≥ 25%H, Hình 4–5), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | — | Đã soi ảnh |
-| Lan can bê tông đường chảy (Phần 13), Điều 7.3.4: Rw và Lc pt (6)–(9), lan can cột–dầm pt (10)–(12), tổ hợp tường và thanh kim loại pt (13)–(17), phần hẫng mặt cầu pt (18)–(29): Mđ, T, sức kháng cắt xuyên thủng φ = 1,0 | `references/phan-13-lan-can-tiep.md` | — Hình 7–10 chỉ minh họa. | Đã soi ảnh |
+| Lan can (Phần 13): cấp thử nghiệm TL1–TL5 (Bảng 1), lực thiết kế lan can ô tô (Bảng 2), chiều cao 685/810/1070 mm, chiều dày phần hẫng, phân cách thanh lan can 7.3.2.2 (ΣA ≥ 25%H, Hình 4–5), người đi bộ (1 070 mm, w = 0,37 N/mm, pt 30), xe đạp, bó vỉa | `references/phan-13-lan-can.md` | `railing` (Bảng 2 TL-1…5, đường chảy tường pt 6–9, cột–dầm pt 10–12, tổ hợp pt 13–17, lực xuống bản hẫng pt 19–24) | Đã soi ảnh |
+| Lan can bê tông đường chảy (Phần 13), Điều 7.3.4: Rw và Lc pt (6)–(9), lan can cột–dầm pt (10)–(12), tổ hợp tường và thanh kim loại pt (13)–(17), phần hẫng mặt cầu pt (18)–(29): Mđ, T, sức kháng cắt xuyên thủng φ = 1,0 | `references/phan-13-lan-can-tiep.md` | `railing` Hình 7–10 chỉ minh họa. | Đã soi ảnh |
 
 ## Phần 14 — Khe co giãn, gối cầu
 
 | Câu hỏi về | File | Lệnh | Đối chiếu |
 |---|---|---|---|
-| Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | — | Đã soi ảnh |
+| Khe co giãn (Phần 14): góc quay dự phòng θs/θu, khe hở, răng lược, khe mô đun MBJS (Bảng 2–3) | `references/phan-14-khe.md` | `joint` (ΔT pt 46 Phần 3 × γTU, co ngót/từ biến, độ mở khe Điều 5.3.2) | Đã soi ảnh |
 | Gối cầu (Phần 14): φ gối = 1,0, Bảng 4 chọn gối, lực ngang và mô men qua gối, PTFE (Bảng 5–6), gối chậu, gối cao su A và B (Bảng 7), đồng thiếc (Bảng 8), gối đĩa, dẫn hướng | `references/phan-14-goi.md` | `bearing-elastomer` (gối cao su cốt thép A/B; gối khác: tính tay). Báo lỗi in pt (38), (59). | Đã soi ảnh |
 
 ## Chung — sơ đồ, thuyết minh, nguồn

@@ -183,14 +183,14 @@ Ký hiệu:
 
 Ký hiệu:
 - `Vu` lực cắt đã nhân hệ số tại mặt cắt (N);
-- `At` diện tích bản cánh cột chịu nén (mm²) (ký hiệu `Af` trong danh mục biến);
+- `At` diện tích bản cánh cột chịu nén (mm²) (⚠ danh mục biến ghi `Af`, pt (25) dùng `At`; nghi lỗi ký hiệu);
 - `Vr` sức kháng cắt đã nhân hệ số (N);
 - `Vn` sức kháng cắt danh định của mặt cắt xem xét (N);
 - `νc` sức kháng cắt danh định cung cấp bởi ứng suất kéo trong bê tông (N);
 - `h` chiều dày bản (mm);
 - `Wb` chiều rộng tấm đáy (mm);
 - `Fy` cường độ chảy của bản cánh cột chịu nén (MPa);
-- `b` chiều dài mặt cầu chịu sức chống của cột hoặc tải trọng cắt (mm);
+- `b` chiều dài mặt cầu chịu sức chống của cột hoặc tải trọng cắt (mm) (⚠ danh mục bản in ghi `b = h + Wb`, khác pt (24) `b = 2X + Wb`; xem `LOI-IN.md`);
 - `B` khoảng cách giữa các trọng tâm tổng hợp ứng suất kéo và nén trong cột (mm);
 - `βc` tỷ lệ của mặt dài với mặt ngắn của vùng chịu tải trọng tập trung hoặc diện tích phản lực `D`;
 - `db` khoảng cách từ mép ngoài cùng của tấm đáy đến hàng trong cùng của bu lông (mm);

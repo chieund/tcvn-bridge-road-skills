@@ -119,7 +119,7 @@ Lựa chọn cấp thử nghiệm theo trọng lượng xe, tốc độ va và g
 - Mỗi bộ phận theo chiều dọc: tải tập trung **890 N** tại đỉnh, đồng thời với tải trên, theo hướng bất kỳ.
 - Cột: lực ngang tập trung tại trọng tâm bộ phận dọc, hoặc tại **1 500 mm** trên mặt lề nếu tổng cao hơn 1 500 mm.
 - Pt (30): `PLL = 890 + 0,73·L` (N), `L` là cự ly cột (mm).
-- Lan can dây xích và lưới: bản in ghi `7,2×10⁻⁴ MPa` tác dụng thẳng góc lên toàn bộ bề mặt. **Ghi nhận đơn vị lạ (mục G).**
+- Lan can dây xích và lưới: bản in ghi `7,2×10⁻⁴ MPa` tác dụng thẳng góc lên toàn bộ bề mặt. ⚠ **Trị số rất nhỏ, nghi thiếu ký tự; không dùng khi chưa đối chiếu (xem `LOI-IN.md`).**
 - Vị trí tác dụng: Hình 11.
 
 ## F. Xe đạp — Điều 9 (tr.28)

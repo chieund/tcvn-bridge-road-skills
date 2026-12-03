@@ -38,7 +38,7 @@ Ghi chú của Bảng 9 (tr.71):
 - (*) Ký hiệu ở trường hợp 4 của bản in. Không kèm chú thích cụ thể.
 
 Lỗi in và điểm cần lưu ý trong Bảng 9:
-- Trường hợp 6: bản in dùng ký hiệu **F** trong x̄ nhưng không định nghĩa F trong danh sách ký hiệu (tr.71). Chưa xác định F. Không dùng công thức này khi chưa rõ F.
+- ⚠ Trường hợp 6: bản in dùng ký hiệu **F** trong x̄ nhưng không định nghĩa F trong danh sách ký hiệu (tr.71). Chưa xác định F. Không dùng công thức này khi chưa rõ F.
 - Trường hợp 5: dòng "D ≤ L ≤ 1,3D" có ký hiệu "U = 1 − x̄/L" trong bản in. Ghi nguyên văn.
 - Trường hợp 2: ghi chú "(ngoài ra cho I cánh rộng(W), …)" trong bản in là câu rút gọn. Ghi nguyên văn.
 

@@ -261,7 +261,7 @@ trong tuổi thọ thiết kế (ví dụ phần bị xói, phần chịu lực 
 
 ⚠ Bản in (tr.106) ghi φqp, φqs "quy định trong **Bảng 12**" — nhưng Bảng 12 là hệ số **kết cấu**
 của **cọc siêu nhỏ**. Bảng đúng cho cọc khoan nhồi là **Bảng 10 (tr.36)**. Skill dùng Bảng 10 và
-ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
+ghi rõ sai lệch này khi trích hồ sơ (xem `LOI-IN.md`).
 
 ### D.2 Cọc khoan trong đất dính — 8.3.5.1 (tr.106–108)
 
@@ -328,7 +328,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
   (8.3.5.3, tr.109–110).
 - **IGM — Điều 8.3.5.5 (tr.112):** theo Brown và cộng sự (2010), Phụ lục B (mục G dưới đây).
 - **Thử tải (8.3.5.6, tr.112):** phá hoại khi cọc **tụt không dừng** (chỉ gia tải nhỏ **1x10⁴ N** mà lún không dừng) hoặc **lún/nâng = 5% đường kính**;
-  φ theo Bảng 12?? — bản in ghi "Bảng 12" (xem mục H; thực chất là **Bảng 10**). Thử theo ASTM D1143. Số lượng và vị trí cọc thử theo Điều 5.5.2.3.
+  φ: bản in ghi "Bảng 12" ⚠ (cùng sai lệch Bảng 12/Bảng 10 như D.1, xem `LOI-IN.md`; thực chất là **Bảng 10**). Thử theo ASTM D1143. Số lượng và vị trí cọc thử theo Điều 5.5.2.3.
 
 ### D.5 Sức kháng nhổ cọc khoan — 8.3.7, pt (101)–(102), tr.114
 
@@ -343,7 +343,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
   - Nu = hệ số dính chịu nhổ; Dp = đường kính phần mở rộng hình chuông (mm); Db = chiều sâu ngàm
     cọc trong lớp đất móng (mm); D = đường kính cọc (mm); Su = sức kháng cắt không thoát nước trung
     bình trong phạm vi **2Dp** phía trên chân cọc (MPa); φup = hệ số sức kháng "quy định trong Bảng 12"
-    (bản in; cùng sai lệch Bảng 12/Bảng 10 như D.1).
+    (bản in ⚠; cùng sai lệch Bảng 12/Bảng 10 như D.1).
   - Đất phía trên lớp đất móng là đất trương nở: Su lấy trung bình trong phạm vi **nhỏ hơn** của
     **2,0Dp** và **2,0Db**.
   - **Nu** nội suy tuyến tính từ **0,0 khi Db/Dp = 0,75** tới **8,0 khi Db/Dp = 2,5**; Db là chiều sâu
@@ -388,7 +388,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
 - 8.3.9.6 Cốt thép liên kết với bệ/thân trụ: thỏa chịu lực mối nối; neo vào bệ theo Phần 5 (cọc đổ tại chỗ).
 - 8.3.9.7 Đáy cọc mở rộng: bê tông đáy không vượt sức kháng bê tông; mặt bên dốc **không quá 30°** so với phương đứng; đường kính đáy mở rộng **không lớn hơn 3 lần** đường kính cọc; bề dày phần đáy **không nhỏ hơn 150 mm**.
 
-**Điều 8.4 Trạng thái giới hạn đặc biệt (tr.116):** theo "Điều 5.3 và Điều 7.4" (bản in; về hệ số sức kháng TTGH đặc biệt là Điều 5.5.3).
+**Điều 8.4 Trạng thái giới hạn đặc biệt (tr.116):** theo "Điều 5.3 và Điều 7.4" (bản in ⚠; về hệ số sức kháng TTGH đặc biệt là Điều 5.5.3).
 
 ## G. Phụ lục B (tham khảo) — cọc khoan trong đá và IGM (tr.140–148)
 
@@ -401,7 +401,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
 | Ma sát thành đơn vị | `fSN = α·ϕ·qu`; `α` theo Hình B1 (φrc = 30°, 115 < Em/qu < 500, wt = 25 mm) | (B1) |
 | Hiệu chỉnh góc ma sát mặt tiếp giáp | `α = α_biểu đồ · tan φrc / tan 30°` | — |
 | Áp lực bê tông lỏng | `σn = 0,65·γc·g·zi* × 10⁻⁹`; dùng khi độ sụt **≥ 17,5 cm**, tốc độ đổ **≥ 1,2 m/giờ**; `zi*` lớn nhất **1,2 m** | (B2) |
-| Loại I, tương quan SPT (như bản in) | `qu (MPa) = 1,66·N`; `fSN (MPa) = 0,52·N`; `qBN (MPa) = 6,35·N` — ⚠ nghi sai đơn vị (mục H) | (B3)–(B5) |
+| Loại I, tương quan SPT (như bản in) | `qu (MPa) = 1,66·N`; `fSN (MPa) = 0,52·N`; `qBN (MPa) = 6,35·N` — ⚠ nghi sai đơn vị (xem `LOI-IN.md`) | (B3)–(B5) |
 | Sức kháng mũi, IGM loại II–III | `qBN = 3·qu·Ksp·d` | (B6) |
 | | `Ksp = (3 + sv/B) / [10·√(1 + 300·td/sv)]` | (B7) |
 | | `d = 1 + 0,4·Ds/B ≤ 3,4` | (B8) |
@@ -418,7 +418,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
 
 | Đoạn | Công thức | pt |
 |---|---|---|
-| Đàn hồi | `wc = (2·Qc/(Gr·B)) · [1 + (4/(1−νb))·(1/(π·λ·ξ))·(2L/B)·(tanh(µL)/(µL))] / [(4/(1−µb))·(1/ξ) + (2π/ζ)·(2L/B)·(tanh(µL)/(µL))]` (bản in) | (B9) |
+| Đàn hồi | `wc = (2·Qc/(Gr·B)) · [1 + (4/(1−νb))·(1/(π·λ·ξ))·(2L/B)·(tanh(µL)/(µL))] / [(4/(1−µb))·(1/ξ) + (2π/ζ)·(2L/B)·(tanh(µL)/(µL))]` (bản in; ⚠ mẫu số in `1 − µb`, hiểu là `1 − νb`) | (B9) |
 | | `(µL)² = (2/(ζ·L))·(2L/B)²` (bản in) | (B10) |
 | | `ζ = ln[5·(1 − νr)·L/B]`; `λ = Ec/Gr`; `Gr = Er/[2(1+νr)]`; `ξ = Gr/Gb`; `Gb = Eb/[2(1+νb)]` | (B11)–(B15) |
 | | `Qb/Qc = [(4/(1−νb))·(1/ξ)·(1/cosh(µD))] / [(4/(1−νb))·(1/ξ)·(2D/B)·(tanh(µD)/(µD))]` (như bản in, mẫu số là một tích) | (B16) |
@@ -437,7 +437,7 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
 | | `P4 = a2·(exp[λ2·D] − exp[λ1·D]) / (D4 − D3)` | (B30) |
 | Thông số Mohr–Coulomb khi thiếu thí nghiệm | `c/pa = 0,1·(qu/pa)^(2/3)`; `tan φ·tan ψ = 0,001·(qu/pa)^(2/3)` | (B31), (B32) |
 
-- Điểm giao `(Qc1, wc1)`: cân bằng (B9) với (B17). `ψ` = góc nở phình. Mô đun khối đá coi là không đổi theo chiều sâu.
+- Điểm giao `(Qc1, wc1)`: cân bằng (B9) với (B17). ⚠ Bản in (tr.146) ghi điểm này "trên Hình B1"; đường cong tải–lún ở Hình B2. `ψ` = góc nở phình. Mô đun khối đá coi là không đổi theo chiều sâu.
 
 ### G.3 Lún cọc khoan trong IGM — O'Neill (B3, tr.146–148)
 
@@ -454,5 +454,5 @@ ghi rõ sai lệch này khi trích hồ sơ (xem mục E).
 
 - `n`: thành nhẵn theo Hình B3; thành nhám `n = σn/qu`. Mặt tiếp giáp giả thiết dẻo.
 - Dự đoán đúng tới lún **5 cm** cho cọc đường kính tới **1,8 m**. `qb` không vượt `qBN` của B1.
-- Bản in **không định nghĩa `faa`** (mục H).
+- ⚠ Bản in **không định nghĩa `faa`** (xem `LOI-IN.md`).
 

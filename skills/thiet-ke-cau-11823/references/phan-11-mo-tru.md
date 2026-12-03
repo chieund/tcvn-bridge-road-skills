@@ -161,7 +161,7 @@ Miễn trừ **không áp dụng** cho tường chắn làm việc như **trụ 
 - **Điều 6.1.1 Tổng quát (tr.16)** — ⚠ bản in đánh số đề mục là "**1.1** Tổng quát" (đã soi ảnh tr.16), nằm ngay sau 6.1 và trước 6.1.2; hiểu là 6.1.1. **Tường ngàm trọng lực và bán trọng lực:** dùng được cho kết cấu phần dưới cầu, nút giao thông và công trình vĩnh cửu khác.
 - **Không dùng** loại này khi không có móng đỡ đặt sâu tới đất tốt hoặc đá (dễ hư do lún tổng thể hoặc lún lệch lớn).
 - **Tải trọng (6.1.2):** áp lực ngang của đất và nước (kể cả gia tải hoạt tải và tĩnh tải khác); trọng lượng bản thân; tải từ kết cấu phần trên; biến dạng do nhiệt độ và co ngót; động đất.
-- Với ổn định: hệ số tải trọng đất lấy **lớn nhất và/hoặc nhỏ nhất** theo Bảng 3 Phần 3.
+- Với ổn định: hệ số tải trọng đất lấy **lớn nhất và/hoặc nhỏ nhất** theo Bảng 3 Phần 3 (⚠ bản in dẫn Bảng 3; trị γp max/min nằm ở Bảng 4 Phần 3, xem `LOI-IN.md`).
 - **Mố tích hợp (6.1.3):** thiết kế chịu biến dạng từ biến, co ngót, nhiệt độ của kết cấu phần trên.
   Bản quá độ nối **trực tiếp vào mố**, không nối vào tường cánh. Có biện pháp thoát nước đọng.
 - **Tường cánh (6.1.4):** liền khối với mố, hoặc tách riêng bằng khe co giãn và thiết kế riêng.
@@ -263,7 +263,7 @@ Nếu hợp lực nằm ngoài đoạn 1/3 giữa:
 
 - **7.1 Tải trọng:** tải từ kết cấu phần trên và trọng lượng bản thân trụ, truyền xuống móng. Tổ hợp theo Phần 3. Thiết kế kết cấu theo Phần 5 và 6.
 - **7.2.1 Va chạm:** nơi có khả năng va do đường bộ hoặc đường sông, phải phân tích rủi ro để định mức chịu va, hoặc lắp hệ bảo vệ. Tải va theo Điều 6.5 và Điều 13 Phần 3.
-- **7.2.2 Tường chắn chống va chạm:** nếu trụ nằm trong phạm vi **cách đường sắt 7,5 m**, nên xây tường chắn chống va.
+- **7.2.2 Tường chắn chống va chạm:** nếu trụ nằm trong phạm vi **cách đường sắt 7,5 m**, nên xây tường chắn chống va. ⚠ Bản in không nêu chiều so sánh (nhỏ hơn hay lớn hơn); hỏi lại khi áp dụng.
   (Bản in không nói rõ "nhỏ hơn" hay "lớn hơn"; xem mục I.)
 - **7.2.3 Xói:** thiết kế trụ chịu xói theo Điều 6.4.4.2 Phần 2.
 - **7.2.4 Mặt vát thân trụ:** làm mũi vát để lệch hướng vật trôi, cây trôi khi cần.

@@ -52,6 +52,10 @@ Lệnh:
                động đất (pt 18–31) — Phần 11, Điều 10
   culvert      Cống: tải đất, hoạt tải qua đất, ống kim loại gợn sóng, ống nhựa
                — Phần 12
+  railing      Lan can: Bảng 2 TL-1…5, đường chảy tường, cột–dầm, tổ hợp,
+               lực xuống bản hẫng — Phần 13, Điều 7.3
+  joint        Khe co giãn: ΔT (pt 46, Bảng 24 Phần 3), co ngót/từ biến, độ mở
+               khe — Phần 14, Điều 5.3.2
   flexure      Sức kháng uốn danh định/dùng φMn cho mặt cắt BTCT-DƯL —
                Phần 5, Điều 7.3.2 (phương trình 31-32)
 
@@ -1529,6 +1533,129 @@ def cmd_culvert(a):
         print(f"⚠ {w}")
 
 
+def cmd_railing(a):
+    import railing as rl
+    warns = []
+    f = rl.design_forces(a.level)
+    _print_steps(f"1. Lực thiết kế lan can ô tô (Bảng 2, tr.18) — {f['level']}", f)
+    warns += f["canh_bao"]
+    Lt = a.Lt                                                           # mm (None → Bảng 2)
+
+    def wall_part():
+        if a.H is None:
+            print("THIẾU SỐ LIỆU: tường cần --H (mm).")
+            sys.exit(2)
+        Mw = None if a.Mw is None else a.Mw * 1e3                       # kN·m/m -> N·mm/mm
+        Mc = None if a.Mc is None else a.Mc * 1e3
+        if Mw is None or Mc is None:
+            if a.fc is None or a.fy is None:
+                print("THIẾU SỐ LIỆU: tường cần --Mw, --Mc (kN·m/m) hoặc --fc, --fy với --As-w/--d-w, --As-c/--d-c.")
+                sys.exit(2)
+            for key, As, d in (("Mw", a.As_w, a.d_w), ("Mc", a.As_c, a.d_c)):
+                if (Mw if key == "Mw" else Mc) is not None:
+                    continue
+                if As is None or d is None:
+                    print(f"THIẾU SỐ LIỆU: {key} cần --{key} hoặc As, d tương ứng.")
+                    sys.exit(2)
+                rm = rl.wall_moment_from_rebar(a.fc, As, d, a.fy)
+                _print_steps(f"   {key} từ cốt thép (rc_flexure, dải 1 m)", rm)
+                warns.extend(rm["canh_bao"])
+                if key == "Mw":
+                    Mw = rm["M"]
+                else:
+                    Mc = rm["M"]
+        r = rl.wall_yield_line(a.Mb * 1e6, Mw, Mc, a.H, Lt=Lt, end=a.end, level=a.level)
+        ten = "va ở đầu tường/mối nối, pt 8–9" if a.end else "va trong đoạn tường, pt 6–7"
+        _print_steps(f"2. Tường bê tông — đường chảy ({ten})", r)
+        warns.extend(r["canh_bao"])
+        print(f"   Rw = {r['Rw'] / 1e3:.1f} kN, Lc = {r['Lc']:.0f} mm; xuống phần hẫng: "
+              f"T = {r['T']:.1f} N/mm (= kN/m), Mc = {Mc / 1e3:.1f} kN·m/m")
+        print()
+        return r
+
+    if a.type == "wall":
+        wall_part()
+    elif a.type == "post-beam":
+        if a.Mp is None or a.Pp is None or a.L is None:
+            print("THIẾU SỐ LIỆU: cột–dầm cần --Mp (kN·m), --Pp (kN), --L (mm).")
+            sys.exit(2)
+        r = rl.post_and_beam(a.Mp * 1e6, a.Pp * 1e3, a.L, Lt=Lt, N_max=a.N, end=a.end, Y=a.Y, level=a.level)
+        _print_steps("2. Lan can cột–dầm (" + ("va ở đầu đơn nguyên, pt 12" if a.end else "pt 10–11") + ")", r)
+        warns.extend(r["canh_bao"])
+        if a.Y is None:
+            print("   (Chưa kiểm Ȳ ≥ He: nhập --Y = cao độ hợp lực các thanh, pt 5.)\n")
+        if a.Mpost is not None and a.Wb is not None and a.D is not None:
+            rd = rl.deck_post_forces(a.Mpost * 1e6, a.Pp * 1e3, a.Wb, a.D, L=a.L, X=a.X, level=a.level)
+            _print_steps("3. Lực truyền xuống phần hẫng (pt 20–24)", rd)
+            warns.extend(rd["canh_bao"])
+    else:  # combined
+        if a.HR is None or a.Pp is None:
+            print("THIẾU SỐ LIỆU: tổ hợp cần --HR (mm), --Pp (kN) và --RR/--RR2 (kN) hoặc --Mp, --L.")
+            sys.exit(2)
+        rw = wall_part()
+        r = rl.combined(rw["Rw"], a.H, a.HR, a.Pp * 1e3,
+                        RR=None if a.RR is None else a.RR * 1e3, R2R=None if a.RR2 is None else a.RR2 * 1e3,
+                        Mp=None if a.Mp is None else a.Mp * 1e6, L=a.L, Lt=Lt, level=a.level)
+        _print_steps("3. Tổ hợp tường + thanh kim loại (pt 13–17)", r)
+        warns.extend(r["canh_bao"])
+    seen = set()
+    for w in warns:
+        if w not in seen:
+            seen.add(w)
+            print(f"⚠ {w}")
+
+
+def cmd_joint(a):
+    import expansion_joint as ej
+    L = a.L * 1e3                                                        # m -> mm
+    shrink_kw = {}
+    if a.eps_sh is not None:
+        shrink_kw["eps_sh"] = a.eps_sh
+    for k in ("H", "VS", "fci", "ti", "psi"):
+        if getattr(a, k) is not None:
+            shrink_kw[k] = getattr(a, k)
+    if a.t_set is not None:
+        shrink_kw["t_set"] = a.t_set
+    if a.t_end is not None:
+        shrink_kw["t_end"] = a.t_end
+    if a.eps_el is not None:
+        shrink_kw["eps_el"] = a.eps_el
+    if a.early_dry:
+        shrink_kw["early_dry"] = True
+    if a.segmental:
+        shrink_kw["segmental"] = True
+    if a.zone is None and (a.Tmin is None or a.Tmax is None):
+        print("THIẾU SỐ LIỆU: cần --zone north|south hoặc cả --Tmin và --Tmax.")
+        sys.exit(2)
+    try:
+        r = ej.joint_design(L, material=a.material, structure=a.structure, zone=a.zone, altitude_m=a.altitude,
+                            Tmin=a.Tmin, Tmax=a.Tmax, Tset=a.Tset, alpha=a.alpha, shrink_kw=shrink_kw or None,
+                            d_ps=a.dps, tol=a.tol, extra_open=a.extra_open, extra_close=a.extra_close,
+                            gap_set=a.gap_set, joint=a.joint, n_gaps=a.n_gaps, skew=a.skew,
+                            finger_overlap_set=a.finger_overlap)
+    except ValueError as e:
+        print(f"LỖI SỐ LIỆU: {e}")
+        sys.exit(2)
+    print(f"Khe co giãn — TCVN 11823-14:2017 Điều 4–5; TU Phần 3 Điều 11.2. L = {a.L:g} m, "
+          f"vật liệu {a.material}, khe {a.joint}" + (f" ({a.n_gaps} ô)" if a.joint == "modular" else "")
+          + (f", chéo {a.skew:g}°" if a.skew else ""))
+    print()
+    _print_steps("1. Nhiệt độ thiết kế (Bảng 24 Phần 3, tr.79)", r["nhiet_do"])
+    _print_steps("2. Chuyển vị nhiệt (pt 46, γTU = 1,20)", r["nhiet"])
+    if r["co_ngot_tu_bien"]:
+        _print_steps("3. Co ngót, từ biến (Phần 5 pt 1–7; Bảng 5 Phần 3)", r["co_ngot_tu_bien"])
+    _print_steps("4. Tổng chuyển vị có hệ số (TTGH cường độ)", r["tong"])
+    _print_steps("5. Độ mở khe (Điều 5.3.2 Phần 14, pt 1–2)", r["kiem_tra"])
+    _print_steps("6. Đối chiếu loại khe (3.41, 3.45, Bảng 2, 5.6.5–5.6.6)", r["goi_y"])
+    print("Gợi ý: " + "; ".join(r["goi_y"]["goi_y"]))
+    warns = []
+    for k in ("nhiet_do", "nhiet", "co_ngot_tu_bien", "tong", "kiem_tra", "goi_y"):
+        if r[k]:
+            warns += r[k]["canh_bao"]
+    for w in dict.fromkeys(warns):
+        print(w if w.startswith("⚠") else f"⚠ {w}")
+
+
 def cmd_combine(a):
     r = combine(a.limit_state, a.dc, a.dw, a.truck, a.lane, a.m, a.eta, a.use_min, a.deck_joint)
     S, unit = a.symbol, a.unit
@@ -2310,6 +2437,70 @@ def main(argv=None):
     cu_p.add_argument("--Hs-water", type=float, help="mực nước trên đường chân vòm (m), pt 68")
     cu_p.add_argument("--hw", type=float, help="mặt nước trên đỉnh ống (m), pt 73")
     cu_p.set_defaults(func=cmd_culvert)
+
+    rlp = sub.add_parser("railing", help="Lan can ô tô — Phần 13 Điều 7.3: Bảng 2, đường chảy tường, cột–dầm, tổ hợp")
+    rlp.add_argument("--level", required=True, choices=["TL-1", "TL-2", "TL-3", "TL-4", "TL-5"],
+                     help="cấp thử nghiệm (Bảng 2, tr.18; bản in không có TL-6)")
+    rlp.add_argument("--type", choices=["wall", "post-beam", "combined"], default="wall")
+    rlp.add_argument("--H", type=float, help="chiều cao tường Hw (mm)")
+    rlp.add_argument("--Mb", type=float, default=0.0, help="sức kháng uốn dầm đỉnh tường (kN·m)")
+    rlp.add_argument("--Mw", type=float, help="sức kháng uốn tường quanh trục đứng (kN·m/m)")
+    rlp.add_argument("--Mc", type=float, help="sức kháng uốn tường hẫng quanh trục ngang (kN·m/m)")
+    rlp.add_argument("--fc", type=float, help="f'c bê tông tường (MPa) — tính Mw/Mc từ cốt thép")
+    rlp.add_argument("--fy", type=float, help="fy cốt thép (MPa)")
+    rlp.add_argument("--As-w", type=float, help="cốt ngang chịu kéo cho Mw (mm²/m)")
+    rlp.add_argument("--d-w", type=float, help="d cho Mw (mm)")
+    rlp.add_argument("--As-c", type=float, help="cốt đứng chịu kéo cho Mc (mm²/m)")
+    rlp.add_argument("--d-c", type=float, help="d cho Mc (mm)")
+    rlp.add_argument("--Lt", type=float, help="ghi đè Lt (mm); mặc định Bảng 2")
+    rlp.add_argument("--end", action="store_true", help="va ở đầu tường/mối nối (pt 8–9) hoặc đầu đơn nguyên (pt 12)")
+    rlp.add_argument("--Mp", type=float, help="Mp các thanh tham gia khớp dẻo (kN·m)")
+    rlp.add_argument("--Pp", type=float, help="sức kháng ngang một cột (kN)")
+    rlp.add_argument("--L", type=float, help="khoảng cách cột (mm)")
+    rlp.add_argument("--N", type=int, default=10, help="số nhịp lớn nhất xét (pt 10–12)")
+    rlp.add_argument("--Y", type=float, help="Ȳ hợp lực các thanh, cột–dầm (mm)")
+    rlp.add_argument("--HR", type=float, help="cao độ thanh lan can kim loại (mm) — tổ hợp")
+    rlp.add_argument("--RR", type=float, help="RR sức kháng thanh trên 1 nhịp (kN) — tổ hợp")
+    rlp.add_argument("--RR2", type=float, help="R'R sức kháng thanh qua 2 nhịp (kN) — tổ hợp")
+    rlp.add_argument("--Mpost", type=float, help="sức kháng uốn cột (kN·m) — lực xuống phần hẫng pt 20")
+    rlp.add_argument("--Wb", type=float, help="bề rộng tấm đáy cột (mm)")
+    rlp.add_argument("--D", type=float, help="mép ngoài tấm đáy tới hàng bu lông trong cùng (mm)")
+    rlp.add_argument("--X", type=float, help="mép ngoài tấm đáy tới mặt cắt xét (mm), pt 23–24")
+    rlp.set_defaults(func=cmd_railing)
+
+    jp = sub.add_parser("joint", help="Khe co giãn — Phần 14 Điều 4–5: ΔT pt 46 (Bảng 24), co ngót/từ biến, W pt 1–2")
+    jp.add_argument("--L", type=float, required=True, help="chiều dài giãn nở từ khe tới điểm trung hòa (m)")
+    jp.add_argument("--material", choices=["concrete", "lightweight", "steel"], default="concrete",
+                    help="vật liệu quyết định α (10,8 / 9,0 / 11,7 ×10⁻⁶ /°C)")
+    jp.add_argument("--structure", choices=["concrete", "composite", "steel"],
+                    help="cột Bảng 24: KC bê tông / mặt cầu BT trên dầm thép / mặt cầu thép (mặc định theo --material)")
+    jp.add_argument("--zone", choices=["north", "south"], help="Bắc / Nam vĩ độ 16°B (Đèo Hải Vân)")
+    jp.add_argument("--altitude", type=float, help="cao độ trên mặt biển (m); > 700 m phía bắc: Tmin − 5 °C")
+    jp.add_argument("--Tmin", type=float, help="nhiệt độ thấp nhất thiết kế (°C), thay Bảng 24")
+    jp.add_argument("--Tmax", type=float, help="nhiệt độ cao nhất thiết kế (°C), thay Bảng 24")
+    jp.add_argument("--Tset", type=float, help="nhiệt độ lắp đặt = trung bình 24 h trước khi lắp (°C)")
+    jp.add_argument("--alpha", type=float, help="hệ số giãn nở nhiệt nhập tay (1/°C)")
+    jp.add_argument("--eps-sh", type=float, help="ứng biến co ngót còn lại sau khi lắp khe (nhập trực tiếp)")
+    jp.add_argument("--H", type=float, help="độ ẩm tương đối (%%) cho pt 3, 7")
+    jp.add_argument("--VS", type=float, help="tỷ lệ thể tích/bề mặt V/S (mm)")
+    jp.add_argument("--fci", type=float, help="f'ci (MPa)")
+    jp.add_argument("--t-set", type=float, help="tuổi bê tông (ngày, từ cuối bảo dưỡng) lúc lắp khe")
+    jp.add_argument("--t-end", type=float, help="thời điểm xét cuối (ngày), ví dụ 10000")
+    jp.add_argument("--early-dry", action="store_true", help="bê tông để khô trước 5 ngày: εsh +20%%")
+    jp.add_argument("--eps-el", type=float, help="ứng biến đàn hồi nén dọc trục lâu dài σ/Ec (cho từ biến)")
+    jp.add_argument("--psi", type=float, help="hệ số từ biến còn lại sau khi lắp khe (nhập trực tiếp)")
+    jp.add_argument("--ti", type=float, help="tuổi bê tông lúc đặt tải (ngày) cho pt 1")
+    jp.add_argument("--segmental", action="store_true", help="KCPT phân đoạn: γCR,SH = γp DC = 1,25")
+    jp.add_argument("--dps", type=float, default=0.0, help="co ngắn do DƯL sau khi lắp khe (mm)")
+    jp.add_argument("--tol", type=float, default=0.0, help="sai số lắp ráp (mm), cộng cả mở và đóng")
+    jp.add_argument("--extra-open", type=float, default=0.0, help="chuyển vị mở khác: lún, cố kết (mm)")
+    jp.add_argument("--extra-close", type=float, default=0.0, help="chuyển vị đóng khác (mm)")
+    jp.add_argument("--gap-set", type=float, help="khe hở lúc lắp đặt theo hướng xe chạy (mm; mô đun: mỗi ô)")
+    jp.add_argument("--joint", choices=["single", "modular", "finger", "longitudinal"], default="single")
+    jp.add_argument("--n-gaps", type=int, default=1, help="số ô khe mô đun")
+    jp.add_argument("--skew", type=float, default=0.0, help="góc chéo của khe (độ)")
+    jp.add_argument("--finger-overlap", type=float, help="chiều dài cài răng lược lúc lắp (mm)")
+    jp.set_defaults(func=cmd_joint)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)

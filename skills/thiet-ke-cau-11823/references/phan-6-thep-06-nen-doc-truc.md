@@ -41,7 +41,7 @@ Trong đó:
 - φf: hệ số sức kháng uốn theo Điều 5.4.2 (1,00).
 - Mux, Muy: mô men theo trục đối xứng, xác định theo phân tích bậc hai nêu dưới (tr.77, đã soi ảnh ngày 2026-12-02: Điều 9.2.2 chỉ gồm hai cách tính đó, không có công thức riêng).
 
-Lỗi in: mục Mry ghi "sức kháng uốn danh định theo trục x" (tr.76). Lẽ ra là trục y, vì Mry là sức kháng quanh trục y. Đây là lỗi in đã kiểm chứng trên ảnh. Không sửa, chỉ ghi nhận. Khi dùng, lấy theo trục y.
+⚠ Lỗi in: mục Mry ghi "sức kháng uốn danh định theo trục x" (tr.76). Lẽ ra là trục y, vì Mry là sức kháng quanh trục y. Đây là lỗi in đã kiểm chứng trên ảnh. Không sửa, chỉ ghi nhận. Khi dùng, lấy theo trục y.
 
 Phân tích bậc hai (tr.77): tính Mux, Muy bằng giải tích đàn hồi bậc hai có xét khuếch đại mô men do tải trục tính toán, hoặc tính gần đúng bằng phương pháp điều chỉnh bước đơn theo Điều 5.3.2.2.2 Phần 4.
 
@@ -82,7 +82,7 @@ D.2 Sức kháng nén danh định Pn, pt (23), (24). Đã soi ảnh tr.78.
   `Pn = 0,877 · Pe` (pt 24)
 
 Trong đó:
-- As: diện tích mặt cắt ngang nguyên (mm²). Bản in ghi As, nhưng công thức P0 dùng Ag. Xem mục F.
+- As: diện tích mặt cắt ngang nguyên (mm²). ⚠ Bản in ghi As, nhưng công thức P0 dùng Ag. Xem mục F.
 - Fy: cường độ chảy nhỏ nhất quy định (MPa).
 - Pe: sức kháng tới hạn đàn hồi. Với mất ổn định uốn theo Điều 9.4.1.2; với xoắn và uốn xoắn cũng theo Điều 9.4.1.2 (N). Chi tiết Pe (pt 25–34) ở `phan-6-thep-07-on-dinh-xoan.md`.
 - P0 = Q·Fy·Ag (N): sức kháng danh định tương đương giới hạn chảy.

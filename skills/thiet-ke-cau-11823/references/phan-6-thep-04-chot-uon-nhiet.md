@@ -15,7 +15,7 @@ A.1 Uốn và cắt kết hợp (7.6.2.1, tr.65–66). Pt (7):
 
 `6,0·Mu / (φf·D³·Fy) + [2,2·Vu / (φv·D²·Fy)]³ ≤ 0,95`
 
-- D: đường kính chốt, **đơn vị ghi trong bản in là m**. Xem mục E.
+- D: đường kính chốt, **đơn vị ghi trong bản in là m**. ⚠ Nghi lỗi đơn vị (pt 9–10 dùng mm). Xem mục E.
 - Mu: mô men tính toán (N·mm). Vu: lực cắt tính toán (N). Fy: giới hạn chảy nhỏ nhất của chốt (MPa).
 - φf, φv: hệ số sức kháng uốn và cắt theo Điều 5.4.2 (1,00 và 1,00).
 - Mu và Vu lấy cùng một mặt cắt thiết kế dọc chốt.
@@ -54,7 +54,7 @@ B.2 Bán kính cong nhỏ nhất (7.7.2, tr.67). Bán kính cong bằng theo tim
 
 `R = 37·b·D / √(Fyw·ψ·tw)` (pt 11)
 
-`R = 51 700·b / (Fyw·ψ·t)` (pt 12)
+`R = 51 700·b / (Fyw·ψ·t)` (pt 12) ⚠ bản in ghi `t` không chỉ số (pt 11 dùng `tw`), xem mục E.
 
 Trong đó:
 - ψ: tỷ số diện tích tổng mặt cắt ngang và diện tích hai bản cánh.

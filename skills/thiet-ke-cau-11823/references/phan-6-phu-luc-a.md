@@ -19,7 +19,7 @@ Quy định này chỉ áp dụng cho các mặt cắt trong dầm cầu thẳng
   `Iyc / Iyt ≥ 0,3` (A2)
 
 Trong đó:
-- `Dc` = chiều cao bản bụng trong vùng bản bụng chịu nén trong phạm vi đàn hồi (mm). Đối với mặt cắt liên hợp, `Dc` xác định theo Điều **D3.1 Phụ lục D**.
+- `Dc` = chiều cao bản bụng trong vùng bản bụng chịu nén trong phạm vi đàn hồi (mm). Đối với mặt cắt liên hợp, `Dc` xác định theo Điều **D3.1 Phụ lục D**. ⚠ Bản in ghi "D6.3.1" ở A1 (A2.1, A2.2 ghi D3.1); tham chiếu đúng là D3.1.
 - `Iyc` = mô men quán tính của bản cánh chịu nén của mặt cắt ngang thép quanh trục thẳng đứng trong mặt phẳng bản bụng (mm⁴).
 - `Iyt` = mô men quán tính của bản cánh chịu kéo của mặt cắt ngang thép quanh trục thẳng đứng trong mặt phẳng bản bụng (mm⁴).
 

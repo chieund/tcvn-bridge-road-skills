@@ -48,7 +48,7 @@ Với sườn tăng cứng ngang kề các khoang bản bụng không chịu tá
 Trong đó:
 - `It1 = b·tw³·J` (pt 187)
 - `It2 = D⁴·ρt^1,3 / 40 · (Fyw / E)^1,5` (pt 188)
-- `J = 2,5 / (d / D)² − 2,0 ≥ 0,5` (pt 189). Bản in ghi `d`, danh sách ký hiệu chỉ có `do`: đọc là do.
+- `J = 2,5 / (d / D)² − 2,0 ≥ 0,5` (pt 189). ⚠ Bản in ghi `d`, danh sách ký hiệu chỉ có `do`: đọc là do.
 - `Fcrs = 0,31·E / (bt / tp)² ≤ Fys` (pt 190)
 
 Ký hiệu:

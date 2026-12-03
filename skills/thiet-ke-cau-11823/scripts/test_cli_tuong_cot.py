@@ -65,5 +65,17 @@ class CliTuongCot(unittest.TestCase):
         self.assertIn("0.41327", t)
 
 
+    def test_railing_wall(self):
+        t = run(["railing", "--level", "TL-4", "--type", "wall", "--H", "860", "--Mw", "30", "--Mc", "40"])
+        self.assertIn("2708.4", t)
+        self.assertIn("Rw = 251.9 kN", t)
+
+    def test_joint(self):
+        t = run(["joint", "--L", "60", "--zone", "north", "--Tset", "25", "--H", "80", "--VS", "100", "--fci", "35",
+                 "--t-set", "90", "--t-end", "10000", "--gap-set", "50"])
+        self.assertIn("pt (46)", t)
+        self.assertIn("khe hở đơn", t)
+
+
 if __name__ == "__main__":
     unittest.main()

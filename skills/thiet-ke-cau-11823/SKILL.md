@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing`, `rc-column`, `earth-pressure`, `wall-stability`, `pile-group`, `mse-wall`, `culvert` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing`, `rc-column`, `earth-pressure`, `wall-stability`, `pile-group`, `mse-wall`, `culvert`, `railing`, `joint` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -132,6 +132,9 @@ python3 scripts/bridge_calc.py mse-wall --H 6 --L 5 --reinf strip --Sv 0.75 --ph
         --phi-f 30 --gamma-f 18.6 --ls-auto --b 50 --t 4 --Sh 0.375 --Fy 450 --qR 0.6 --phi 30   # tường MSE — Phần 11, Điều 10
 python3 scripts/bridge_calc.py culvert --type metal --D 1800 --H-fill 1.5 --gamma-s 18.64 --A 2.05 --I 39.2 \
         --r 4.37 --Fy 228 --Fu 310 --corr steel-12.7 --seam 300 --live HL93   # cống ống kim loại — Phần 12
+python3 scripts/bridge_calc.py railing --level TL-4 --type wall --H 860 --Mw 30 --Mc 40   # lan can — Phần 13
+python3 scripts/bridge_calc.py joint --L 60 --zone north --Tset 25 --H 80 --VS 100 --fci 35 \
+        --t-set 90 --t-end 10000 --gap-set 50              # khe co giãn — Phần 14, Phần 3 pt 46
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -211,6 +214,12 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
 - `culvert`: kết cấu vùi Phần 12. Tải đất (lăng thể; Fe/Ft/Cd pt 60–63 cống hộp BTCT; VAF pt 23 ống BTCT), hoạt tải HL-93 qua đất (Phần 3 pt 3–10, IM pt 12), lớp phủ Bảng 4.
   - `--type metal`: TL pt 2, sức kháng vách pt 3, oằn pt 4/5, mối nối φ 0,67, FF Bảng 2/3; nhịp lớn S = 2RT. `--type plastic`: PF, Ms Bảng 22, oằn pt 71–73, ứng biến pt 78–82, FF ≤ 0,54. Đặc trưng mặt cắt (Phụ lục A) nhập tay.
   - ⚠ PL không có công thức trong bản in (lấy γEV·đất + 1,75·P_L). Không thiết kế kết cấu ống/hộp BTCT, cống hộp kim loại, áo hầm.
+- `railing --level TL-x --type wall|post-beam|combined`: lan can ô tô Phần 13 Điều 7.3. Lực thiết kế Bảng 2 (TL-1…TL-5). Tường bê tông theo đường chảy (Rw, Lc pt 6–7; `--end` va ở đầu tường pt 8–9), cột–dầm R nhỏ nhất theo N nhịp (pt 10–12), tổ hợp tường + thanh R̄, Ȳ (pt 13–17). Kiểm R̄ ≥ Ft, Ȳ ≥ He, H ≥ H min (φ = 1,0).
+  - Mw, Mc nhập (kN·m/m) hoặc tính từ cốt thép (`--fc --fy --As-w --d-w --As-c --d-c`). Xuất lực xuống bản hẫng (T pt 19; Md, T, Pv pt 20–24), không thiết kế bản, không cắt xuyên thủng pt 25–29.
+  - ⚠ pt 7 "L1/2" đọc Lt/2; pt 12 "Li" đọc Lt; RR, R'R của tổ hợp lấy pt 10 (N = 1), pt 11 (N = 2) khi không nhập (cách hiểu).
+- `joint`: khe co giãn. Nhiệt độ Bảng 24 Phần 3 (vùng bắc/nam 16°B, loại kết cấu, độ cao), ΔT = α·L·ΔT_tk (pt 46) × γTU = 1,20, tách mở/đóng theo `--Tset`; co ngót/từ biến còn lại sau lắp khe (Phần 5 pt 1–7) hoặc nhập `--eps-sh`; DƯL, sai số nhập tay.
+  - Kiểm độ mở khe Điều 5.3.2 Phần 14 (khe đơn ≤ 100, mô đun ≤ 75 mỗi ô, kết cấu thép Wmin ≥ 25, răng lược), dải khe hở lắp đặt khả thi, gợi ý loại khe theo 3.41, 3.45, Bảng 2.
+  - ⚠ pt 46 in không có γTU, lời văn 11.2.2 yêu cầu dùng trị lớn. Bản in không có bảng chọn loại khe; không xét TG, xoay, cường độ MBJS.
 - Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 

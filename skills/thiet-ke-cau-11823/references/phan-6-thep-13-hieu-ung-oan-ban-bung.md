@@ -73,7 +73,7 @@ D.2 Bản bụng có sườn tăng cứng dọc — Điều 10.1.9.2 (tr.101):
 
 Thay cho một phân tích chính xác khác, sức kháng uốn oằn danh định có thể xác định theo pt 81 với hệ số ổn định k:
 - Nếu `ds / Dc ≥ 0,4`: `k = 5,17 / (ds / D)² ≥ 9 / (Dc / D)` (pt 83).
-- Nếu `ds / Dc < 0,4`: `k = 11,64 / (Dc − dc)²` (pt 84). Bản in ghi mẫu số là "(Dc − dc)²", ký hiệu dc không được định nghĩa. Xem mục F.
+- Nếu `ds / Dc < 0,4`: `k = 11,64 / (Dc − dc)²` (pt 84). ⚠ Bản in ghi mẫu số là "(Dc − dc)²", ký hiệu dc không được định nghĩa. Xem mục F.
 
 Trong đó:
 - ds: khoảng cách từ tim của sườn tăng cứng dọc gần nhất hoặc cạnh của sườn tăng cứng bằng thép góc gần nhất tới mặt trong hoặc chân của cánh chịu nén (mm).

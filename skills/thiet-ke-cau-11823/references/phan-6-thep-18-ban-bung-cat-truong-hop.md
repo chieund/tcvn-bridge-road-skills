@@ -30,7 +30,7 @@ Sức kháng uốn danh định của bản cánh chịu kéo, pt (144):
 
 Trong đó: Rh theo Điều 10.1.10.1.
 
-Lưu ý: bản in ghi Rb trong danh sách ký hiệu, nhưng công thức dùng Rh. Ghi nguyên văn, xem mục F.
+⚠ Lưu ý: bản in ghi Rb trong danh sách ký hiệu, nhưng công thức dùng Rh. Ghi nguyên văn, xem mục F.
 
 ## C. Sức kháng cắt — Điều 10.9.1 (tr.119)
 

@@ -68,7 +68,7 @@ Trong đó:
 
 B.5 Tỷ số độ mảnh lớn nhất thực tế của thép góc không được vượt giới hạn tỷ số độ mảnh của Điều 9.3. Thép góc đơn thiết kế với (Kλ/r)eff không phải kiểm toán ổn định chịu uốn kết hợp xoắn.
 
-Ghi chú: pt (55) trong bản in có (Kλ/r)eff ở cả hai vế. Ghi nguyên văn, chưa chắc về cách đọc. Cần xác nhận với nguồn trước khi dùng pt 55.
+⚠ Ghi chú: pt (55) trong bản in có (Kλ/r)eff ở cả hai vế. Ghi nguyên văn, chưa chắc về cách đọc. Cần xác nhận với nguồn trước khi dùng pt 55.
 
 ## C. Cấu kiện liên hợp — Điều 9.5 (tr.90–91)
 
@@ -77,7 +77,7 @@ C.1 Sức kháng nén danh định, Điều 9.5.1 (tr.90). Áp dụng cho cột 
 Cột có mặt cắt liên hợp thỏa Điều 9.5.2 thì sức kháng nén danh định:
 
 - Nếu λ ≤ 2,25: `Pn = 0,66^λ · Fe · As` (pt 59).
-- Nếu λ > 2,25: `Pn = 0,88 · Fe · As / λ` (pt 60). Bản in ghi mẫu số là "l" trong pt 60, có thể là λ. Ghi nhận, xem mục E.
+- Nếu λ > 2,25: `Pn = 0,88 · Fe · As / λ` (pt 60). ⚠ Bản in ghi mẫu số là "l" trong pt 60, có thể là λ. Ghi nhận, xem mục E.
 
 Trong đó:
 - `λ = [K·ℓ / (rs·π)]² · (Fe / Ee)` (pt 61).
