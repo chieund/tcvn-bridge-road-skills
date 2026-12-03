@@ -90,6 +90,7 @@ Mỗi file tham chiếu tự ghi mức đối chiếu ở đầu file và ở t�
   - Bản in không có đường cong σ–ε bằng số (7.2.1).
   - Đợt 5 (2026-12-02), đã soi ảnh toàn bộ tr.15–193: vật liệu, TTGH, chống-và-giằng (`phan-5-vat-lieu-ttgh.md`); cốt thép vỏ, cột, ép mặt, ngưỡng xoắn (`phan-5-nen-keo-cat-chung.md`); 8.5–9.5 phân đoạn và mất mát DƯL (`phan-5-du-ung-luc.md`); Điều 10 chi tiết cốt thép (`phan-5-chi-tiet-cot-thep.md`); Điều 11–13 triển khai, nối, lớp bảo vệ, dầm cao, đế móng, cọc (`phan-5-trien-khai-dac-biet.md`); Điều 14 và Phụ lục A (`phan-5-loai-ket-cau.md`). Phần 5 đã chép đủ pt 1–219.
   - Lệnh `ps-loss`: mất mát dự ứng suất Điều 9.5 (ma sát, co ngắn đàn hồi, gần đúng pt 127, chính xác pt 130–140).
+  - Lệnh `rc-column`: cột BTCT Điều 7.4 (pt 38–49, P–M, độ mảnh theo Phần 4 pt 1–6).
   - Mục J `phan-5-betong.md` đã sửa theo ảnh: pt 68–69 và pt 73 không có căn (0,125·f'c, 0,25·f'c), pt 71 dùng Aps·fps, pt 75 có sinα.
 
 ### Phần 6 — TCVN 11823-6:2017
@@ -180,7 +181,8 @@ Lệnh dùng Phần 6: `steel-flexure` (Điều 10.7, Phụ lục D1–D3), `ste
   - Trụ (Điều 7), tường hẫng (Điều 8), tường neo (Điều 9, pt 6).
   - Tường MSE (Điều 10): kích thước, ổn định ngoài và trong, ăn mòn, Bảng 2–4, động đất pt 17–34.
   - Tường mô đun (Điều 11).
-  - Lỗi in ghi ở `LOI-IN.md`. Chưa số hóa Hình 1–19. Chưa có lệnh script.
+  - Lỗi in ghi ở `LOI-IN.md`. Chưa số hóa Hình 1–19.
+  - Lệnh `wall-stability`: ổn định mố/tường trên móng nông (Điều 5–6). Áp lực đất lấy từ lệnh `earth-pressure` (Phần 3 Điều 10; động đất MSE pt 18–24).
   - Đợt 7 (2026-12-02): đã lấp đủ mục lục (4.2, 6.1.5, 6.2.1, 8.3, 8.5.1, 8.6, 9.3.2, 9.5, 9.6, 10.4), soi ảnh.
 
 ### Phần 12

@@ -76,6 +76,7 @@ Gom toàn bộ mục lỗi in, sai lệch với bản in từ các file tham chi
 12. **10.2.3.1, tr.32 (đã soi ảnh):** ảnh in rõ "Tấm mặt tường cứngbằng bê tông và thép", chỉ dính chữ "cứngbằng". Chữ vỡ font trong bản ghi cũ là lỗi của text trích.
 13. **10.6.2.1, tr.41, pt (8):** công thức in dính `Tmax = σHSV(8)`; đọc là `T_max = σ_H S_V`, số (8) là số phương trình.
 14. **Điều 6.1.1 (tr.16), đã soi ảnh:** đề mục in "1.1 Tổng quát" ngay sau 6.1 và trước 6.1.2 — hiểu là 6.1.1.
+15. **Điều 6.1.2 (tr.16):** dẫn hệ số tải trọng đất lớn nhất/nhỏ nhất "trong Bảng 3 Phần 3"; trị γp max/min nằm ở Bảng 4 Phần 3 (tr.17). Lệnh `wall-stability` dùng Bảng 4.
 
 ## `phan-11-tuong-mse.md`
 
@@ -321,7 +322,7 @@ Soi ảnh 2026-12-02. Mục 5.6.9.4 (Mỏi I), 5.6.9.5 (nhỏ hơn 50%) và ký 
 1. **Điều 7.3.4, pt (35) (tr.47), đã soi ảnh:** điều kiện "> 900 mm" và pt (35) dùng dc; cùng đoạn nói khoảng de/2. Hiểu là de.
 2. **Điều 7.3.5 (tr.48), đã soi ảnh:** "εt bằng hoặc lớn hơn 1,5εt" tự so sánh; hiểu là εt ≥ 1,5·εtl (= 0,0075 khi fy ≤ 420).
 3. **Điều 7.3.6.2, pt (36) (tr.48), đã soi ảnh:** vế phải "≤ I" không chỉ số; hiểu là Ig.
-4. **Điều 7.4.2, pt (40) (tr.50), đã soi ảnh:** "Nhưng không được lớn hơn 0,015" không rõ áp cho đại lượng nào; vế phải 0,135·f'c/fy đáng ngờ.
+4. **Điều 7.4.2, pt (40) (tr.50), đã soi ảnh:** "Nhưng không được lớn hơn 0,015" không rõ áp cho đại lượng nào; vế phải 0,135·f'c/fy đáng ngờ. Lệnh `rc-column` kiểm As·fy/(Ag·f'c) ≤ min(0,135·f'c/fy; 0,015) theo bản in và in thêm ρ = As/Ag để tham khảo.
 5. **Điều 7.4.4 (tr.52), đã soi ảnh:** Ast định nghĩa là "giới hạn chảy quy định của cốt thép (MPa)"; đúng là diện tích cốt thép dọc (mm²).
 6. **Điều 7.4.7.2.2–7.4.7.2.3 (tr.55), đã soi ảnh:** dẫn "Điều 5.7.3" (AASHTO, tương ứng 7.3) và "hệ số sức kháng Điều 4.2" (đúng 5.4.2).
 7. **Điều 7.6.1, pt (57) (tr.56), đã soi ảnh:** Pn dẫn "Điều 6.3.4"; có thể là giằng kéo chống-giằng, cần đối chiếu.

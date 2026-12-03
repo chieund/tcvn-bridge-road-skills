@@ -40,6 +40,12 @@ Lệnh:
                pt 127 hoặc chính xác pt 130–140, kiểm Bảng 6 — Phần 5, Điều 9.5
   footing      Móng nông: B', L', lệch tâm, sức kháng nén qR (pt 27–49), trượt
                (pt 50–51), lún (pt 9–26) — Phần 10, Điều 6
+  rc-column    Cột BTCT: giới hạn thép, Pr, biểu đồ P–M, độ mảnh, uốn hai chiều
+               — Phần 5, Điều 7.4 (pt 38–49)
+  earth-pressure Áp lực đất k_o, k_a, k_p, nước ngầm, ES, LS (Bảng 22/23), AEP,
+               động đất MSE — Phần 3, Điều 10; Phần 11 pt 18–24
+  wall-stability Ổn định mố/tường chắn trên móng nông: lệch tâm, ép nền, trượt
+               — Phần 11, Điều 5–6
   flexure      Sức kháng uốn danh định/dùng φMn cho mặt cắt BTCT-DƯL —
                Phần 5, Điều 7.3.2 (phương trình 31-32)
 
@@ -977,6 +983,276 @@ def cmd_footing(a):
         print(f"⚠ {w}")
 
 
+def cmd_rc_column(a):
+    import math
+    import rc_column as rc
+
+    def _parse_bars(s):
+        out = []
+        for item in s.split(","):
+            As, d = item.split(":")
+            out.append((float(As), float(d)))
+        return out
+
+    # --- mặt cắt ---
+    if a.D is not None:
+        if a.n is None or a.db is None:
+            print("THIẾU SỐ LIỆU: mặt cắt tròn cần --n --db --cover.")
+            sys.exit(2)
+        sec = rc.circle_section(a.D, a.n, a.db, a.cover)
+        desc = f"tròn D = {a.D:g} mm, {a.n}Ø{a.db:g}, lớp bảo vệ {a.cover:g} mm"
+    else:
+        if a.b is None or a.h is None:
+            print("THIẾU SỐ LIỆU: cần --b --h (chữ nhật) hoặc --D (tròn).")
+            sys.exit(2)
+        if a.bars:
+            sec = rc.rect_section(a.b, a.h, _parse_bars(a.bars),
+                                  _parse_bars(a.bars_y) if a.bars_y else None, n_bars=a.n, db=a.db)
+            desc = f"chữ nhật {a.b:g}×{a.h:g} mm, lớp thép (As:d) = {a.bars}"
+        elif a.n is not None and a.db is not None:
+            lx, ly, _ = rc.rect_perimeter_bars(a.b, a.h, a.n, a.db, a.cover)
+            sec = rc.rect_section(a.b, a.h, lx, ly, n_bars=a.n, db=a.db)
+            desc = f"chữ nhật {a.b:g}×{a.h:g} mm, {a.n}Ø{a.db:g} theo chu vi, lớp bảo vệ {a.cover:g} mm"
+        else:
+            print("THIẾU SỐ LIỆU: chữ nhật cần --bars \"As:d,...\" hoặc --n --db --cover.")
+            sys.exit(2)
+    Pu = a.Pu * 1e3                                       # kN -> N
+    Mux = abs(a.Mu) * 1e6                                 # kN·m -> N·mm
+    Muy = abs(a.Muy or 0.0) * 1e6
+    Mus = abs(a.Mus or 0.0) * 1e6
+    print(f"Cột BTCT — TCVN 11823-5:2017 Điều 7.4. {desc}; f'c = {a.fc:g} MPa, fy = {a.fy:g} MPa, "
+          f"đai {'xoắn' if a.tie == 'spiral' else 'thường'}")
+    print(f"Ag = {sec['Ag']:.0f} mm², Ast = {sec['Ast']:.0f} mm²; Pu = {a.Pu:g} kN, Mu = {a.Mu:g} kN·m"
+          + (f", Muy = {a.Muy:g} kN·m" if a.Muy else ""))
+    print()
+    warns, verdicts = [], []
+
+    r = rc.reinforcement_limits(sec, a.fc, a.fy)
+    _print_steps("1. Giới hạn cốt thép (Điều 7.4.2, tr.50–51)", r)
+    warns += r["canh_bao"]; verdicts.append(r["ket_luan"])
+
+    r = rc.axial_resistance(sec, a.fc, a.fy, a.tie, Pu=Pu)
+    _print_steps("2. Sức kháng dọc trục (Điều 7.4.4, pt 43–45)", r)
+    warns += r["canh_bao"]; verdicts.append(r["ket_luan"])
+
+    Mcx, Mcy = Mux + Mus, Muy
+    if a.lu is not None:
+        kw = dict(K=a.K, sway=a.sway, M1M2=a.M1M2, transverse=a.transverse, betad=a.betad, Ec=a.Ec,
+                  K_braced=a.K_braced,
+                  sumPu=None if a.sumPu is None else a.sumPu * 1e3,
+                  sumPe=None if a.sumPe is None else a.sumPe * 1e3)
+        for ax, M2b, M2s in (("x", Mux, Mus), ("y", Muy, 0.0)):
+            if ax == "y" and (not Muy or sec["shape"] == "circle"):
+                continue
+            s = rc.slenderness(sec, a.fc, Pu, a.lu * 1e3, axis=ax, **kw)
+            Mc = rc.magnified_moment(M2b, M2s, s["delta_b"], s["delta_s"])
+            s["buoc"].append({"nhan": "Phần 4 pt 1, tr.25",
+                              "noi_dung": f"Mc = δb·M2b + δs·M2s = {s['delta_b']:.3f}×{M2b / 1e6:.1f} + "
+                                          f"{s['delta_s']:.3f}×{M2s / 1e6:.1f} (kN·m)",
+                              "gia_tri": Mc / 1e6})
+            _print_steps(f"3{ax}. Độ mảnh gần đúng (Điều 7.4.3; Phần 4 Điều 5.3.2.2.2) — trục {ax}", s)
+            warns += s["canh_bao"]; verdicts.append(s["ket_luan"])
+            if ax == "x":
+                Mcx = Mc
+            else:
+                Mcy = Mc
+    if sec["shape"] == "circle" and Mcy:
+        Mcx = math.hypot(Mcx, Mcy)
+        warns.append("Mặt cắt tròn: dùng M = √(Mx² + My²) (đối xứng trục); 7.4.5 chỉ cho mặt cắt không tròn.")
+        Mcy = 0.0
+    if Mcy and sec["shape"] == "rect":
+        r = rc.biaxial(sec, a.fc, a.fy, Pu, Mcx, Mcy, a.tie)
+        _print_steps("4. Uốn hai chiều (Điều 7.4.5, pt 46–48)", r)
+    else:
+        r = rc.check_uniaxial(sec, a.fc, a.fy, Pu, Mcx, a.tie, "x")
+        _print_steps("4. Biểu đồ tương tác P–M, tương thích biến dạng (Điều 7.2, 7.4)", r)
+    warns += r["canh_bao"]; verdicts.append(r["ket_luan"])
+
+    if a.tie == "spiral" and a.Dc is not None:
+        Ac = math.pi * a.Dc ** 2 / 4
+        r = rc.spiral_min(sec["Ag"], Ac, a.fc, a.fyh or a.fy, rho_s=a.rho_s)
+        _print_steps("5. Đai xoắn tối thiểu (Điều 7.4.6, pt 49)", r)
+        warns += r["canh_bao"]; verdicts.append(r["ket_luan"])
+
+    if a.out_csv:
+        curve = rc.interaction(sec, a.fc, a.fy, a.tie, "x")
+        rc.write_csv(a.out_csv, curve)
+        print(f"Đã ghi {len(curve['points'])} điểm tương tác (trục x) vào {a.out_csv}")
+    vs = [v for v in verdicts if v]
+    print(f"KẾT LUẬN CHUNG: {'ĐẠT' if all(v == 'Đạt' for v in vs) else 'KHÔNG ĐẠT'}")
+    for w in dict.fromkeys(warns + [rc.W_NOTE]):
+        print(f"⚠ {w}")
+
+
+def cmd_earth_pressure(a):
+    import earth_pressure as ep
+    H = a.H * 1e3                                              # m -> mm
+    Dw = None if a.Dw is None else a.Dw * 1e3
+    rho = a.gamma * 1e3 / ep.G                                 # kN/m³ -> kg/m³ (ρ = γ/g)
+    rho_sat = None if a.gamma_sat is None else a.gamma_sat * 1e3 / ep.G
+    qs = (a.qs or 0.0) * 1e-3                                  # kPa -> MPa
+    c = (a.c or 0.0) * 1e-3                                    # kPa -> MPa
+    print(f"Áp lực đất ngang — TCVN 11823-3:2017 Điều 10. H = {a.H:g} m, φ = {a.phi:g}°, δ = {a.delta:g}°,"
+          f" β = {a.beta:g}°, θ = {a.theta:g}°, γ = {a.gamma:g} kN/m³ (ρ = {rho:.0f} kg/m³)"
+          + (f", Dw = {a.Dw:g} m" if a.Dw is not None else "")
+          + (f", q_s = {a.qs:g} kPa" if a.qs else ""))
+    print()
+    warns = []
+    heq = 0.0
+    if a.ls and a.case != "passive":
+        rl = ep.heq_ls(H, a.ls, (a.ls_dist or 0.0) * 1e3)
+        heq = rl["heq"]
+        _print_steps(f"LS — chiều cao đất tương đương ({'Bảng 22' if a.ls == 'abutment' else 'Bảng 23'})", rl)
+        warns += rl["canh_bao"]
+    cases = ["active", "at-rest", "passive"] if a.case == "all" else [a.case]
+    title = {"active": "Chủ động k_a (pt 25–26)", "at-rest": "Tĩnh k_o (pt 23–24)", "passive": "Bị động k_p (10.5.4)"}
+    for n, cs in enumerate(cases, 1):
+        if cs == "active":
+            rk = ep.ka_coulomb(a.phi, a.delta, a.beta, a.theta)
+        elif cs == "at-rest":
+            rk = ep.ko(a.phi, a.OCR)
+            if a.beta or a.theta != 90:
+                warns.append("k_o (pt 23–24) không có tham số β, θ — kiểm lại khi đắp dốc / lưng nghiêng.")
+        elif a.kp_curve is not None:
+            ratio = a.kp_ratio if a.kp_ratio is not None else -a.delta / a.phi
+            rk = ep.kp_figure(a.kp_curve, a.phi, ratio, a.kp_R)
+        else:
+            rk = ep.kp_coulomb(a.phi, a.delta, a.beta, a.theta)
+        warns += rk["canh_bao"]
+        k = rk["k"]
+        passive = cs == "passive"
+        r = ep.lateral_resultant(k, rho, H, Dw=Dw, rho_sat=rho_sat,
+                                 qs=0.0 if passive else qs, heq=0.0 if passive else heq,
+                                 c=c if passive else 0.0)
+        warns += r["canh_bao"]
+        _print_steps(f"{n}. {title[cs]}", rk)
+        _print_steps(f"   Biểu đồ áp lực (pt 22, 10.3{', 38' if qs and not passive else ''}"
+                     f"{', 45' if heq and not passive else ''}{', 27' if c and passive else ''})", r)
+        print(f"   {'Thành phần':<34}{'P (kN/m)':>10}{'y (m)':>9}{'M đáy (kN·m/m)':>16}")
+        for cp in r["thanh_phan"]:
+            print(f"   {cp['ten']:<34}{cp['P']:>10.2f}{cp['y'] / 1e3:>9.3f}{cp['P'] * cp['y'] / 1e3:>16.2f}")
+        print(f"   {'TỔNG':<34}{r['P']:>10.2f}{r['y'] / 1e3:>9.3f}{r['M'] / 1e3:>16.2f}")
+        z, p, u, pt = r["bieu_do"][-1]
+        print(f"   Tại đáy: p đất = {p * 1e3:.2f} kPa, u nước = {u * 1e3:.2f} kPa, tổng = {pt * 1e3:.2f} kPa")
+        if cs != "at-rest" and (a.delta or a.theta != 90):
+            Pe = sum(cp["P"] for cp in r["thanh_phan"] if cp["loai"] != "WA")
+            d = -a.delta if passive else a.delta
+            Ph, Pv = ep.resolve_inclined(Pe, d, a.theta)
+            print(f"   Phần đất (EH+ES+LS) nghiêng δ so với pháp tuyến lưng tường (Hình 6): "
+                  f"P_h = {Ph:.2f} kN/m, P_v = {Pv:.2f} kN/m")
+            warns.append("P_h = P·sin(θ − δ), P_v = P·cos(θ − δ): cách hiểu Hình 6 (tr.50); bị động lấy δ âm "
+                         "(ma sát tường hướng xuống). Áp lực nước coi vuông góc lưng tường.")
+        print()
+    if a.eq_fluid:
+        back = "level" if a.beta == 0 else "slope25"
+        for cs in [x for x in cases if x != "passive"]:
+            g_eq = ep.gamma_eq_table(a.eq_fluid, back, cs)
+            re_ = ep.equivalent_fluid(g_eq, H, a.beta, from_table=True)
+            _print_steps(f"Chất lỏng tương đương (10.5.5, Bảng 21: {a.eq_fluid}, {back}, {cs}, "
+                         f"γ_eq = {g_eq:g} kg/m³)", re_)
+            print(f"   P_h = {re_['P_h']:.2f} kN/m tại {re_['y'] / 1e3:.3f} m; P_v = {re_['P_v']:.2f} kN/m\n")
+            warns += re_["canh_bao"]
+    if a.aep_H1 is not None:
+        # 10.5.7.1: k_a = tan²(45° − φ/2) khi β = 0 (= pt 25 với δ = 0, θ = 90°); β ≠ 0: pt 25
+        ka0 = ep.ka_coulomb(a.phi, a.delta if a.beta else 0.0, a.beta, 90.0)["k"]
+        rho_eff = rho if Dw is None else (rho_sat or rho) - ep.RHO_W
+        if Dw is not None:
+            warns.append("AEP: có Dw → dùng ρ' = ρ_sat − ρ_w cho toàn chiều cao (đơn giản hóa).")
+        ra = ep.aep_cohesionless(ka0, rho_eff, H, a.aep_H1 * 1e3,
+                                 None if a.aep_Hn1 is None else a.aep_Hn1 * 1e3)
+        _print_steps(f"AEP tường neo, đất rời (10.5.7.1, k_a = {ka0:.4f})", ra)
+        print(f"   p_a = {ra['pa'] * 1e3:.2f} kPa; tổng = {ra['P']:.2f} kN/m tại {ra['y'] / 1e3:.3f} m trên đáy hố đào\n")
+        warns += ra["canh_bao"]
+    if a.A is not None:
+        rs = ep.mse_seismic(a.A, rho, H, a.gamma_EQ, a.beta)
+        _print_steps("Động đất tường MSE — giản lược (Phần 11, 10.7.1, pt 18–24)", rs)
+        if rs["P_AE"] is not None:
+            print(f"   P_AE = {rs['P_AE']:.2f} kN/m tại {rs['y_AE'] / 1e3:.3f} m; "
+                  f"P_IR = {rs['P_IR']:.2f} kN/m tại {rs['y_IR'] / 1e3:.3f} m; "
+                  f"P_IR + 0,5·P_AE = {rs['P_IR'] + 0.5 * rs['P_AE']:.2f} kN/m\n")
+        else:
+            print(f"   P_IR = {rs['P_IR']:.2f} kN/m tại {rs['y_IR'] / 1e3:.3f} m (P_AE đắp dốc: không có pt in)\n")
+        warns += rs["canh_bao"]
+    warns.append(ep.W_NOTE)
+    for w in dict.fromkeys(warns):
+        print(f"⚠ {w}")
+
+
+def cmd_wall_stability(a):
+    import wall_stability as wsm
+    import earth_pressure as ep
+    if a.ka is None:
+        if a.phi_s is None:
+            print("THIẾU SỐ LIỆU: cần --ka hoặc --phi-s (góc ma sát đất đắp).")
+            sys.exit(2)
+        a.ka = ep.ka_coulomb(a.phi_s)["k"]
+        print(f"ka = tan²(45° − φ/2) theo pt 25–26 Phần 3 (δ = β = 0, θ = 90°), φ = {a.phi_s:g}°: {a.ka:.4f}")
+    if a.ls_auto and a.heq is None:
+        a.heq = ep.heq_ls(a.H * 1e3, kind="abutment")["heq"] / 1e3
+        print(f"heq theo Bảng 22 Phần 3 (tr.76), H = {a.H:g} m: {a.heq:.3f} m")
+    g = wsm.G
+    mm = lambda x: None if x is None else x * 1e3                      # m -> mm
+    kN = lambda x: x or 0.0                                            # kN/m == N/mm
+    heel = a.heel
+    if heel is None:
+        if a.B is None:
+            print("THIẾU SỐ LIỆU: cần --heel hoặc --B.")
+            sys.exit(2)
+        heel = a.B - a.toe - a.stem
+    elif a.B is not None and abs(a.B - (a.toe + a.stem + heel)) > 1e-6:
+        print(f"LỖI: --B = {a.B:g} ≠ toe + stem + heel = {a.toe + a.stem + heel:g} m.")
+        sys.exit(2)
+    rho_c = wsm.RHO_CONCRETE if a.gamma_c is None else a.gamma_c * 1e3 / g   # kN/m³ -> kg/m³
+    rho_s = wsm.RHO_SOIL if a.gamma_s is None else a.gamma_s * 1e3 / g
+    rho_f = None if a.gamma_f is None else a.gamma_f * 1e3 / g
+    try:
+        r = wsm.wall_stability(
+            H=mm(a.H), toe=mm(a.toe), stem=mm(a.stem), heel=mm(heel), tbase=mm(a.tbase), ka=a.ka,
+            rho_c=rho_c, rho_s=rho_s, stem_top=mm(a.stem_top), hs=mm(a.hs),
+            qs=(a.qs or 0.0) * 1e-3, heq=mm(a.heq) or 0.0,                      # kPa -> MPa
+            P_dc=kN(a.Pdc), P_dw=kN(a.Pdw), P_ll=kN(a.Pll), xP=mm(a.xP),
+            extra_H=kN(a.Hx), y_extra=mm(a.yHx),
+            ground=a.ground, qR=a.qR, qn=a.qn, c=a.c, phi=a.phi, rho_f=rho_f, Df=mm(a.Df), Dw=mm(a.Dw),
+            phi_b_method=a.phi_b, slide_soil=a.soil, phi_f=a.phi_f, Su=a.Su, precast=a.precast, pad=a.pad,
+            phi_tau_case=a.phi_tau, kp=a.kp, D_front=mm(a.D_front),
+            kae=a.kae, kh=a.kh, gamma_eq=a.gamma_eq)
+    except ValueError as ex:
+        print(f"LỖI: {ex}")
+        sys.exit(2)
+    wf = r["luc"]
+    print(f"Ổn định tường chắn / mố trên móng nông — TCVN 11823-11:2017 Điều 5–6 (tr.11–23), 1 m dài.")
+    print(f"H = {a.H:g} m, B = {r['B'] / 1e3:g} m (mũi {a.toe:g} + thân {a.stem:g} + gót {heel:g}), "
+          f"tbase = {a.tbase:g} m, ka = {a.ka:g}, nền: {'đất' if a.ground == 'soil' else 'đá'}")
+    print("Đơn vị trong các bước: lực N/mm (= kN/m), mô men N·mm/mm (= 10⁻³ kN·m/m), ứng suất MPa.")
+    print()
+    print("1. Lực danh định trên 1 mm dài, cánh tay đòn quanh mép mũi")
+    for s in wf["buoc"]:
+        v = s["gia_tri"]
+        tail = f" = {v:.5g}" if isinstance(v, float) else ""
+        print(f"   [{s['nhan']}] {s['noi_dung']}{tail}")
+    print()
+    i = 2
+    for name, t in r["to_hop"].items():
+        steps = t["buoc"] + sum((t[k]["buoc"] for k in ("lech_tam", "ep_nen", "truot") if k in t), [])
+        _print_steps(f"{i}. {name} — {t['muc_dich']}", {"buoc": steps, "ket_luan": t["ket_luan"]})
+        i += 1
+    print("Tóm tắt (V, H kN/m; e m; σ, qR MPa):")
+    for name, t in r["to_hop"].items():
+        if "lech_tam" not in t:
+            print(f"   {name:12s} V = {t['V']:.1f}  H = {t['H']:.1f}  e = {t['e'] / 1e3:.3f}  σ = {t['sigma']:.4f}"
+                  "  (để tính lún: lệnh footing)")
+            continue
+        ep, tr = t["ep_nen"], t["truot"]
+        sig = f"σ = {ep['sigma']:.4f}" + (f" / qR = {ep['qR']:.4f}" if ep.get("qR") is not None else "")
+        rr = f"Hu = {t['H']:.1f} / RR = {tr['RR']:.1f}" if tr.get("RR") is not None else "trượt: chưa kiểm"
+        print(f"   {name:12s} V = {t['V']:.1f}  e = {t['e'] / 1e3:.3f} / {t['lech_tam']['limit'] / 1e3:.3f}"
+              f"  {sig}  {rr}  → {t['ket_luan'] or '—'}")
+    print(f"KẾT LUẬN CHUNG: {(r['ket_luan'] or 'chưa đủ số liệu').upper()}")
+    print()
+    for w in r["canh_bao"]:
+        print(f"⚠ {w}")
+
+
 def cmd_combine(a):
     r = combine(a.limit_state, a.dc, a.dw, a.truck, a.lane, a.m, a.eta, a.use_min, a.deck_joint)
     S, unit = a.symbol, a.unit
@@ -1483,6 +1759,115 @@ def main(argv=None):
     fp.add_argument("--rigid", action="store_true", help="βz cột cứng Bảng 13")
     fp.add_argument("--S-allow", type=float, help="lún cho phép (mm)")
     fp.set_defaults(func=cmd_footing)
+
+    rcp = sub.add_parser("rc-column", help="Cột BTCT chịu nén lệch tâm — Phần 5 Điều 7.4: "
+                                           "giới hạn thép, Pr, P–M, độ mảnh, uốn hai chiều")
+    rcp.add_argument("--b", type=float, help="bề rộng chữ nhật, phương x (mm)")
+    rcp.add_argument("--h", type=float, help="chiều cao chữ nhật, phương uốn của --Mu (mm)")
+    rcp.add_argument("--D", type=float, help="đường kính cột tròn (mm)")
+    rcp.add_argument("--fc", type=float, required=True, help="f'c (MPa)")
+    rcp.add_argument("--fy", type=float, default=420.0, help="fy cốt thép dọc (MPa)")
+    rcp.add_argument("--bars", help="lớp thép quanh trục x: \"As:d,As:d\" (mm², d từ thớ nén theo h, mm)")
+    rcp.add_argument("--bars-y", help="lớp thép quanh trục y: \"As:d,...\" (d từ mép theo b) — cho --Muy")
+    rcp.add_argument("--n", type=int, help="số thanh dọc (tròn: đều trên vòng; chữ nhật: theo chu vi)")
+    rcp.add_argument("--db", type=float, help="đường kính thanh dọc (mm)")
+    rcp.add_argument("--cover", type=float, default=50.0, help="lớp bảo vệ tới mép thanh dọc (mm)")
+    rcp.add_argument("--tie", choices=["spiral", "tie"], default="tie", help="đai xoắn (pt 44) / đai thường (pt 45)")
+    rcp.add_argument("--Pu", type=float, required=True, help="lực dọc có hệ số, nén dương (kN)")
+    rcp.add_argument("--Mu", type=float, default=0.0, help="mômen quanh trục x có hệ số, M2b (kN·m)")
+    rcp.add_argument("--Mus", type=float, help="M2s — phần mômen gây chuyển vị ngang, cột không giằng (kN·m)")
+    rcp.add_argument("--Muy", type=float, help="mômen quanh trục y (kN·m) — uốn hai chiều 7.4.5")
+    rcp.add_argument("--lu", type=float, help="chiều dài không giằng λu (m) → xét độ mảnh 7.4.3")
+    rcp.add_argument("--K", type=float, default=1.0, help="hệ số chiều dài có hiệu")
+    rcp.add_argument("--sway", action="store_true", help="cột không giằng chống chuyển vị ngang")
+    rcp.add_argument("--K-braced", type=float, default=1.0, help="K thanh có giằng dùng cho δb khi --sway")
+    rcp.add_argument("--M1M2", type=float, help="M1/M2 (dương: cong một chiều) cho giới hạn 34 − 12·M1/M2 và Cm")
+    rcp.add_argument("--transverse", action="store_true", help="có tải ngang giữa hai gối → Cm = 1,0")
+    rcp.add_argument("--betad", type=float, default=0.0, help="βd pt 41–42")
+    rcp.add_argument("--Ec", type=float, help="Ec (MPa); mặc định pt 8 với wc = 2400")
+    rcp.add_argument("--sumPu", type=float, help="ΣPu nhóm cột cho δs (kN)")
+    rcp.add_argument("--sumPe", type=float, help="ΣPe nhóm cột cho δs (kN)")
+    rcp.add_argument("--Dc", type=float, help="đường kính lõi tới mép ngoài đai xoắn (mm) → pt 49")
+    rcp.add_argument("--rho-s", type=float, help="ρs thực tế của đai xoắn")
+    rcp.add_argument("--fyh", type=float, help="fyh đai xoắn (MPa), mặc định = fy")
+    rcp.add_argument("--out-csv", help="ghi các điểm tương tác trục x ra CSV (kN, kN·m)")
+    rcp.set_defaults(func=cmd_rc_column)
+
+    eap = sub.add_parser("earth-pressure",
+                         help="Áp lực đất ngang — Phần 3, Điều 10: k_o, k_a, k_p, biểu đồ có nước ngầm, ES, LS, "
+                              "AEP tường neo, động đất MSE giản lược")
+    eap.add_argument("--phi", type=float, required=True, help="φ'_f góc ma sát trong có hiệu (độ)")
+    eap.add_argument("--delta", type=float, default=0.0, help="δ góc ma sát đất–tường, Bảng 20 (độ)")
+    eap.add_argument("--beta", type=float, default=0.0, help="β góc mặt đất đắp với phương ngang (độ)")
+    eap.add_argument("--theta", type=float, default=90.0,
+                     help="θ góc lưng tường với phương ngang, đo phía tường (Hình 6); 90 = lưng đứng")
+    eap.add_argument("--gamma", type=float, default=19.0, help="trọng lượng riêng tổng của đất (kN/m³)")
+    eap.add_argument("--gamma-sat", type=float, help="trọng lượng riêng bão hòa dưới mực nước (kN/m³)")
+    eap.add_argument("--H", type=float, required=True, help="chiều cao tường (m)")
+    eap.add_argument("--Dw", type=float, help="độ sâu mực nước ngầm sau tường từ mặt đất đắp (m)")
+    eap.add_argument("--OCR", type=float, default=1.0, help="tỷ lệ quá cố kết cho k_o (pt 24)")
+    eap.add_argument("--qs", type=float, default=0.0, help="tải chất thêm rải đều ES (kPa), pt 38")
+    eap.add_argument("--ls", choices=["abutment", "parallel"],
+                     help="bật LS: abutment = Bảng 22 (mố vuông góc), parallel = Bảng 23 (tường song song xe)")
+    eap.add_argument("--ls-dist", type=float, default=0.0, help="lưng tường tới lề xe chạy (m), Bảng 23")
+    eap.add_argument("--case", choices=["active", "at-rest", "passive", "all"], default="active")
+    eap.add_argument("--c", type=float, default=0.0, help="lực dính c (kPa) — bị động đất dính pt 27")
+    eap.add_argument("--kp-curve", type=float, help="k_p đọc từ Hình 7/8 (đường cong δ/φ = −1)")
+    eap.add_argument("--kp-ratio", type=float, help="δ/φ_f để tra R (−0,7…0); mặc định −δ/φ")
+    eap.add_argument("--kp-R", type=float, help="R nhập tay (bỏ qua bảng R)")
+    eap.add_argument("--eq-fluid", choices=["loose", "medium", "dense"],
+                     help="thêm phương pháp chất lỏng tương đương, γ_eq theo Bảng 21")
+    eap.add_argument("--aep-H1", type=float, help="AEP tường neo: mặt đất tới tầng neo trên cùng (m)")
+    eap.add_argument("--aep-Hn1", type=float, help="AEP nhiều tầng neo: đáy hố đào tới tầng neo dưới cùng (m)")
+    eap.add_argument("--A", type=float, help="hệ số gia tốc A → động đất MSE giản lược (P11 pt 18–24)")
+    eap.add_argument("--gamma-EQ", type=float, default=1.0, help="γ_EQ trong pt 19–24")
+    eap.set_defaults(func=cmd_earth_pressure)
+
+    wp = sub.add_parser("wall-stability",
+                        help="Ổn định mố / tường chắn trọng lực, tường hẫng trên móng nông — Phần 11 Điều 5–6")
+    for name, h in (("H", "chiều cao tường từ đỉnh thân tới đáy móng (m)"), ("toe", "chiều dài mũi (m)"),
+                    ("stem", "bề dày chân thân tường (m)"), ("tbase", "bề dày bản đáy (m)")):
+        wp.add_argument(f"--{name}", type=float, required=True, help=h)
+    wp.add_argument("--ka", type=float, help="hệ số áp lực đất chủ động (Phần 3 Điều 10.5); bỏ trống thì cần --phi-s")
+    wp.add_argument("--phi-s", type=float, help="góc ma sát đất đắp (độ): tính ka theo pt 25–26 với δ = β = 0")
+    wp.add_argument("--ls-auto", action="store_true", help="lấy heq theo Bảng 22 Phần 3 (mố) khi không nhập --heq")
+    wp.add_argument("--heel", type=float, help="chiều dài gót (m); bỏ trống thì = B − toe − stem")
+    wp.add_argument("--B", type=float, help="bề rộng đáy (m); kiểm = toe + stem + heel")
+    wp.add_argument("--stem-top", type=float, help="bề dày đỉnh thân (m), mặt trước vát; mặc định = --stem")
+    wp.add_argument("--hs", type=float, help="chiều cao đất lấp trên gót (m); mặc định H − tbase")
+    wp.add_argument("--gamma-c", type=float, help="trọng lượng riêng bê tông (kN/m³); mặc định ρ = 2320 kg/m³")
+    wp.add_argument("--gamma-s", type=float, help="trọng lượng riêng đất đắp (kN/m³); mặc định ρ = 1925 kg/m³")
+    wp.add_argument("--qs", type=float, help="tải chất thêm rải đều ES (kPa), pt 38")
+    wp.add_argument("--heq", type=float, help="chiều cao đất tương đương LS (m), Bảng 22–23 Phần 3")
+    wp.add_argument("--Pdc", type=float, help="phản lực tĩnh tải kết cấu trên (kN/m) — mố")
+    wp.add_argument("--Pdw", type=float, help="phản lực lớp phủ kết cấu trên (kN/m)")
+    wp.add_argument("--Pll", type=float, help="phản lực hoạt tải kết cấu trên (kN/m, đã gồm IM)")
+    wp.add_argument("--xP", type=float, help="vị trí phản lực kết cấu trên, tính từ mép mũi (m)")
+    wp.add_argument("--Hx", type=float, help="lực ngang thêm ĐÃ hệ số (kN/m), ví dụ BR, FR")
+    wp.add_argument("--yHx", type=float, help="cao độ lực ngang thêm, tính từ đáy móng (m)")
+    wp.add_argument("--ground", choices=["soil", "rock"], default="soil")
+    wp.add_argument("--qR", type=float, help="sức kháng ép tính toán (MPa, đã nhân φ)")
+    wp.add_argument("--qn", type=float, help="sức kháng ép danh định (MPa) → qR = 0,55·qn (Bảng 1)")
+    wp.add_argument("--c", type=float, help="lực dính nền (MPa) — tính qn qua footing (pt 28)")
+    wp.add_argument("--phi", type=float, help="Φf nền (độ) — tính qn qua footing (pt 28)")
+    wp.add_argument("--gamma-f", type=float, help="trọng lượng riêng đất nền (kN/m³); mặc định = --gamma-s")
+    wp.add_argument("--Df", type=float, help="chiều sâu đặt móng (m); mặc định = tbase")
+    wp.add_argument("--Dw", type=float, help="độ sâu mực nước ngầm (m)")
+    wp.add_argument("--phi-b", choices=["clay", "sand_cpt", "sand_spt", "meyerhof", "rock", "plate"],
+                    help="dùng φb Bảng 8 Phần 10 thay 0,55 Bảng 1 Phần 11")
+    wp.add_argument("--soil", choices=["sand", "clay"], default="sand", help="đất nền cho trượt")
+    wp.add_argument("--phi-f", type=float, help="góc ma sát đất nền dưới đáy (độ) — trượt pt 51")
+    wp.add_argument("--Su", type=float, help="cường độ kháng cắt không thoát nước (MPa) — trượt trên sét")
+    wp.add_argument("--precast", action="store_true", help="đáy lắp ghép: tanδ = 0,8·tanφf")
+    wp.add_argument("--pad", action="store_true", help="sét có lớp đệm hạt ≥ 150 mm")
+    wp.add_argument("--phi-tau", choices=["precast_sand", "cip_sand", "clay", "soil_soil"],
+                    help="dùng φτ Bảng 8 Phần 10 thay 1,0 Bảng 1 Phần 11")
+    wp.add_argument("--kp", type=float, help="hệ số bị động đất trước mũi → Rep (6.3.5, tùy chọn)")
+    wp.add_argument("--D-front", type=float, help="chiều sâu đất trước mũi tới đáy móng (m); mặc định Df")
+    wp.add_argument("--kae", type=float, help="hệ số áp lực động đất (nhập) → thêm tổ hợp Đặc biệt I")
+    wp.add_argument("--kh", type=float, default=0.0, help="hệ số gia tốc ngang cho lực quán tính tường + đất gót")
+    wp.add_argument("--gamma-eq", type=float, default=0.0, help="γEQ cho LL/LS ở Đặc biệt I (0–1)")
+    wp.set_defaults(func=cmd_wall_stability)
 
     c = sub.add_parser("combine", help="Tổ hợp tải trọng có hệ số, in theo khuôn báo cáo 4 dòng")
     c.add_argument("--limit-state", choices=list(LIMIT_STATES), required=True)

@@ -67,7 +67,7 @@ Thiếu đầu vào: liệt kê đúng các mục còn thiếu và hỏi lại. 
 ### Công cụ tính
 
 Có lệnh thì phải chạy lệnh. Không tự nhẩm số.
-Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
+Lệnh hiện có: `hl93`, `continuous`, `combine`, `deflection`, `dist`, `special`, `flexure`, `shear`, `mcr`, `steel-flexure`, `steel-negative`, `steel-shear`, `steel-fatigue`, `steel-stud`, `steel-stiffener`, `pile`, `bearing-elastomer`, `ps-loss`, `footing`, `rc-column`, `earth-pressure`, `wall-stability` (trong `scripts/bridge_calc.py`) và `scripts/sketch.py`.
 
 Phần lớn Phần 6 và Phần 9–14 chưa có lệnh (cột cuối `references/INDEX.md` ghi "chưa có lệnh"). Khi đó được tính tay theo pt đã dẫn, với điều kiện:
 
@@ -120,6 +120,12 @@ python3 scripts/bridge_calc.py ps-loss --fpbt 1395 --Aps 4200 --Ag 500000 --Ig 1
         --Mg 1500 --fci 35 --H 75                         # mất mát DƯL — Phần 5, Điều 9.5
 python3 scripts/bridge_calc.py footing --B 3 --L 6 --Df 1.5 --phi 32 --rho 1900 --Dw 2 --Vu 6000 \
         --MB 900 --V 4200 --H 300 --Hu 450 --Es 40 --S-allow 25   # móng nông — Phần 10, Điều 6
+python3 scripts/bridge_calc.py rc-column --b 500 --h 800 --fc 30 --fy 420 --n 12 --db 25 --cover 50 \
+        --Pu 2000 --Mu 400 --Muy 200 --lu 8 --K 1.5 --sway   # cột BTCT — Phần 5, Điều 7.4
+python3 scripts/bridge_calc.py earth-pressure --phi 30 --delta 20 --H 6 --gamma 19 --gamma-sat 20 \
+        --Dw 2 --qs 10 --ls abutment --case active        # áp lực đất — Phần 3, Điều 10
+python3 scripts/bridge_calc.py wall-stability --H 6 --toe 1 --stem 0.6 --heel 2.4 --tbase 0.6 \
+        --phi-s 30 --ls-auto --gamma-c 24 --gamma-s 19 --phi-f 30 --qn 0.6   # ổn định mố/tường — Phần 11, Điều 5–6
 python3 scripts/bridge_calc.py mcr --fc 35 --Sc 5.4e6 --Mdnc 900 --gamma3 A706-420 \
         --Mu 1200 --Mr 2100                              # Mcr pt(33) + ngưỡng As,min — Điều 7.3.3
 # Sơ đồ minh họa: chỉ vẽ đầu vào và kết quả đã tính. Thiếu thì ghi "chưa có".
@@ -182,6 +188,15 @@ python3 scripts/sketch.py --L 30 --B 9 --lanes 2 --girders 5 --S 2000 --h 1500 -
 - `footing`: móng nông Điều 6. Kích thước m, lực kN (`--Vu`, `--Hu`, `--MB/--ML` có hệ số; `--V`, `--H` không hệ số cho hệ số nghiêng). B', L' pt 8; lệch tâm e ≤ B/3 (đất), 0,45B (đá); qR theo lý thuyết pt 27–38 (Bảng 17–20) hoặc SPT/CPT pt 48–49; trượt pt 50–51; lún pt 9–26 khi có `--Es`.
   - ⚠ pt 28 số hạng thứ ba dùng Cwγ (bản in Cwq); nội suy Bảng 13, 17, 18, 20 là cách hiểu của script. φb mặc định theo Bảng 8 cần chọn lại theo phương pháp xác định thông số đất (`--phi-b`).
   - Chưa làm: móng gần mái dốc, nền hai lớp (pt 42–47), sức kháng nén nền đá 6.3.2, ổn định tổng thể.
+- `rc-column`: cột BTCT chịu nén lệch tâm Phần 5 Điều 7.4. Mặt cắt chữ nhật (lớp `--bars "As:d,..."` hoặc `--n --db --cover` rải theo chu vi) hoặc tròn `--D`. Giới hạn thép pt 38/40, Pr pt 43–45, biểu đồ P–M theo tương thích biến dạng (εcu = 0,003, φ theo εt pt 13), kiểm (Pu, Mu); `--out-csv` xuất điểm tương tác.
+  - Độ mảnh 7.4.3 khi có `--lu`: EI pt 41/42, δb/δs theo Phần 4 pt 3–6 (`--sway`, `--Mus`, `--sumPu/--sumPe` cho nhóm cột). `--Muy`: uốn hai chiều pt 46–48 (mặt cắt không tròn).
+  - ⚠ pt 40 (vế trái As·fy/(Ag·f'c), giới hạn min(0,135f'c/fy; 0,015)), Ast pt 44–45, Phần 4 pt 4 (δb → δs): theo `LOI-IN.md`. Không có DƯL, cột rỗng 7.4.7, động đất.
+- `earth-pressure`: áp lực đất ngang Phần 3 Điều 10. k_o pt 23–24 (OCR), k_a Coulomb pt 25–26, k_p = R × k_p (Hình 7/8, k_p nhập tay `--kp-curve`, R tra bảng) hoặc Coulomb tham khảo, chất lỏng tương đương Bảng 21.
+  - Biểu đồ p = k·γ·z có mực nước (10.3), ES pt 38, LS pt 45 (h_eq Bảng 22/23). In hợp lực, cánh tay đòn, mô men đáy theo EH/WA/ES/LS. Tùy chọn AEP tường neo đất rời pt 31–32, động đất tường MSE giản lược (Phần 11 pt 18–24).
+  - Không có Mononobe–Okabe tổng quát (bản in không in công thức).
+- `wall-stability`: ổn định mố/tường trọng lực, bán trọng lực, tường hẫng trên móng nông, Phần 11 Điều 5–6, 1 m dài, mô men quanh mũi. `--ka` hoặc `--phi-s` (ka pt 25 với δ = β = 0); `--heq` hoặc `--ls-auto` (Bảng 22).
+  - Tổ hợp Cường độ Ia (γ min DC/EV, γ max EH) và Ib (γ max) theo Bảng 3–4 Phần 3; Sử dụng I chỉ báo; Đặc biệt I khi có `--kae`. Kiểm lệch tâm 6.3.3, ép nền pt 1–5 (`--qR`, `--qn`×φb, hoặc `--c/--phi` qua `footing`), trượt (φτ Bảng 1), bị động `--kp`.
+  - Chưa làm: mặt đất dốc β, góc δ, áp lực nước, xói ngầm, ổn định tổng thể, thiết kế kết cấu thân/bản đáy.
 - Ngoài phạm vi script: dầm liên tục có EI thay đổi, dầm thép theo Phụ lục A (bản bụng đặc chắc), dầm cong, dầm hộp, gió, động đất.
   Nói rõ. Không tự tính tay rồi trình bày như kết quả đã kiểm.
 
